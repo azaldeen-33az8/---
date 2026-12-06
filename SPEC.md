@@ -106,16 +106,17 @@ Config via env: `DATABASE_URL`, `PORT` (4000), `CONTENT_DIR` (../content).
 ## Frontend (app/, Expo SDK latest stable, expo-router, JavaScript is fine; TypeScript optional)
 API base: `process.env.EXPO_PUBLIC_API_URL` default `http://localhost:4000`.
 
-### Theme — 60 / 30 / 10
-- **60% black**: app background `#0A0A0B`, deep surfaces `#111113`.
-- **30% light gray**: the glassy side panel (frosted light-gray translucent: `rgba(220,224,230,0.10)`, 1px border `rgba(220,224,230,0.18)`, blur ~20px via expo-blur / CSS backdrop-filter on web), card surfaces (`rgba(220,224,230,0.06)`), and all body text `#D6D9DE` / muted `#9AA0A8`.
-- **10% cyan `#0FE6DD`**: accents only — active nav item, primary buttons, chapter number badges, links, focus rings, quiz correct state. (Error state: soft red `#FF6B6B`, used sparingly.)
-- **Background pattern**: an Islamic-geometric tessellation over the black: a faint triangular grid (thin lines in 6 directions) overlaid with thicker polylines forming interlocking three-armed pinwheel tiles on a hexagonal lattice. Draw it as a repeating SVG tile (react-native-svg `Pattern`), stroke light gray at ~4–6% opacity so it is barely visible. It must not reduce text contrast.
-- Logo `assets/logo.png` (its "UNIVERSITY" text is white, so always on dark).
+### Themes — 60 / 30 / 10, with a theme switcher
+A theme switch (sun/moon icon button next to the language toggle at the bottom of the side panel) toggles two themes; the choice persists (AsyncStorage) and applies instantly. All colours come from theme tokens — no hard-coded colours in components.
+- **Dark (default)** — 60% black `#0A0A0B` background · 30% light gray: glass side panel `rgba(220,224,230,0.10)` + border `rgba(220,224,230,0.18)`, cards `rgba(220,224,230,0.06)`, body text `#D6D9DE`, muted `#9AA0A8`, headings `#FFFFFF` · 10% cyan `#0FE6DD` accents only (active nav, buttons, badges, links, focus, quiz correct). Pattern layer opacity 0.075.
+- **Light** — 60% cyan `#0FE6DD` background · 30% light gray: glass panel `rgba(236,239,242,0.84)`, cards `rgba(236,239,242,0.80)`, borders `rgba(255,255,255,0.95)` · 10% black `#0A0A0B` accents (active nav, buttons, badges, icons, headings); body text `#0E2F2E`, muted `#2F5553`. The logo sits on a black rounded badge. Pattern layer opacity 0.2.
+- Error state: soft red `#FF6B6B` (dark) / `#B3261E` (light), sparingly.
+- **Background pattern**: the aperiodic "hat" monotile tiling over its kite grid (hexagons + spokes), as in the user's reference image. Use the generated asset `assets/pattern-hat.svg` (white strokes; made by `tools/pattern/generate-hat-pattern.mjs`, 2560×1600, slice-scaled) as a fixed full-screen layer behind everything, with the theme's pattern opacity so it is barely visible. On native render it with react-native-svg `SvgXml`/`SvgUri` (or a pre-rendered PNG if performance requires).
+- Logo `assets/logo.png` (its "UNIVERSITY" text is white, so always on a dark background/badge).
 - Font: system; Arabic text uses a font with Arabic glyphs (e.g. `@expo-google-fonts/noto-naskh-arabic` or Cairo).
 
 ### Layout
-**Visual reference:** `prototype/landing.html` is the approved look for the side panel, pattern, colours and landing page — match it (copy, sizes, icons, Sense→Think→Act diagram incl. its RTL mirroring) in React Native.
+**Visual reference:** `prototype/landing.html` is the approved look for the side panel, pattern, colours and landing page — match it (copy, sizes, icons, both themes and the theme switch, Sense→Think→Act diagram incl. its RTL mirroring) in React Native.
 
 - **Side panel (navbar)**: glassy, full height. Top: logo + "AI & Robotics" / "الذكاء الاصطناعي والروبوتات". Then "Home" and the 7 classes (icon + name, chapter count). Bottom: language toggle (عربي / English). Width ≥ 900px: fixed 280px panel on the start side (left in EN, right in AR). Below 900px: hidden, opened by a hamburger as a slide-in drawer with backdrop; closes on navigate.
 - **Landing (`/`)**: explains AI and robotics simply, in exactly one screen (no scroll at 1280×800 and 1440×900; on phones it may scroll minimally). Suggested: title "What are AI & Robotics?", three glass tiles — AI = "machines that learn and decide" (learn from data → find patterns → make decisions), Robotics = "machines that sense and act" (sensors → controller → motors), Together = the Sense → Think → Act loop with a small cyan diagram; a one-line call to action "Pick a class from the side panel".
