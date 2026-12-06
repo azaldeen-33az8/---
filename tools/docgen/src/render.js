@@ -30,10 +30,12 @@ export class Renderer {
     const f = path.join(this.tmp, `${crypto.randomUUID()}.html`);
     fs.writeFileSync(f, html);
     await page.goto(fileUrl(f), { waitUntil: 'load' });
-    await page.evaluate(() => document.fonts.ready);
-    const ok = await page.evaluate(() =>
-      document.fonts.check("16px 'Noto Naskh Arabic'", 'مرحبا') && document.fonts.check("16px 'Noto Sans'", 'Hello'),
-    );
+    const ok = await page.evaluate(async () => {
+      const specs = [["16px 'Noto Naskh Arabic'", 'مرحبا'], ["bold 16px 'Noto Naskh Arabic'", 'مرحبا'], ["16px 'Noto Sans'", 'Hello'], ["bold 16px 'Noto Sans'", 'Hello']];
+      const loaded = await Promise.all(specs.map(([f, t]) => document.fonts.load(f, t)));
+      await document.fonts.ready;
+      return loaded.every((l) => l.length > 0) && specs.every(([f, t]) => document.fonts.check(f, t));
+    });
     if (!ok) throw new Error('docgen: bundled fonts failed to load');
   }
 
@@ -87,7 +89,7 @@ html,body{margin:0;padding:0;background:transparent}
       await page.setContent(
         `<!doctype html><html><body style="margin:0">${patternSvg(width, height)}</body></html>`,
       );
-      await page.screenshot({ path: outPath, clip: { x: 0, y: 0, width, height } });
+      await page.screenshot({ path: outPath, type: 'jpeg', quality: 88, clip: { x: 0, y: 0, width, height } });
       return outPath;
     } finally {
       await page._ctx.close();
