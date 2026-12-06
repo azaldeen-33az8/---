@@ -3,7 +3,7 @@ import { Platform, Pressable, StyleSheet, View } from 'react-native';
 import { router, useLocalSearchParams } from 'expo-router';
 import { getChapter, useClasses, useFetch } from '../../../api';
 import { useLang } from '../../../i18n';
-import { ErrorState, GlassCard, Icon, Loading, ScreenContainer, Txt, focusRing } from '../../../components';
+import { Button, EmptyState, ErrorState, GlassCard, Icon, Loading, ScreenContainer, Txt, focusRing } from '../../../components';
 import { useTheme } from '../../../theme/ThemeProvider';
 import { useLayoutMode } from '../../../hooks/useLayoutMode';
 import { radius, space } from '../../../theme/tokens';
@@ -109,7 +109,16 @@ export default function ChapterScreen() {
   ];
 
   let body;
-  if (error) body = <ErrorState error={error} onRetry={retry} />;
+  if (error?.notFound) {
+    body = (
+      <EmptyState
+        icon="alert"
+        title={t('notFoundTitle')}
+        message={t('notFoundText')}
+        action={<Button title={className || t('back')} icon="arrowLeft" mirrorIcon variant="secondary" onPress={() => router.push(`/class/${slug}`)} />}
+      />
+    );
+  } else if (error) body = <ErrorState error={error} onRetry={retry} />;
   else if (!ch || loading) body = <Loading />;
   else {
     body = (

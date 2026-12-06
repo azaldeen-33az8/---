@@ -4,7 +4,7 @@ import { StyleSheet, View } from 'react-native';
 import { router, useLocalSearchParams } from 'expo-router';
 import { getClass, useClasses, useFetch } from '../../api';
 import { useLang } from '../../i18n';
-import { Badge, EmptyState, ErrorState, GlassCard, Icon, Loading, ScreenContainer, Txt } from '../../components';
+import { Badge, Button, EmptyState, ErrorState, GlassCard, Icon, Loading, ScreenContainer, Txt } from '../../components';
 import { useTheme } from '../../theme/ThemeProvider';
 import { useLayoutMode } from '../../hooks/useLayoutMode';
 import { radius, space } from '../../theme/tokens';
@@ -107,7 +107,14 @@ export default function ClassScreen() {
   return (
     <ScreenContainer>
       {name ? <ClassHeader icon={icon} name={name} count={cls ? chapters.length : null} /> : null}
-      {error ? (
+      {error?.notFound ? (
+        <EmptyState
+          icon="alert"
+          title={t('notFoundTitle')}
+          message={t('notFoundText')}
+          action={<Button title={t('goHome')} icon="home" variant="secondary" onPress={() => router.replace('/')} />}
+        />
+      ) : error ? (
         <ErrorState error={error} onRetry={retry} />
       ) : !cls || loading ? (
         <Loading />
