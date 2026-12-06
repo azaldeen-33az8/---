@@ -1,0 +1,174 @@
+// Chapter page: breadcrumb, lesson (block renderers), Downloads, Chapter Quiz, prev/next navigation.
+import { Platform, Pressable, StyleSheet, View } from 'react-native';
+import { router, useLocalSearchParams } from 'expo-router';
+import { getChapter, useClasses, useFetch } from '../../../api';
+import { useLang } from '../../../i18n';
+import { ErrorState, GlassCard, Icon, Loading, ScreenContainer, Txt, focusRing } from '../../../components';
+import { useTheme } from '../../../theme/ThemeProvider';
+import { useLayoutMode } from '../../../hooks/useLayoutMode';
+import { radius, space } from '../../../theme/tokens';
+import { Lesson } from '../../../lesson/Blocks';
+import { Downloads } from '../../../lesson/Downloads';
+import { Quiz } from '../../../lesson/Quiz';
+
+const isWeb = Platform.OS === 'web';
+
+function Crumb({ label, onPress, current }) {
+  const { colors } = useTheme();
+  if (current) {
+    return (
+      <Txt variant="small" color="muted" numberOfLines={1} aria-current="page" style={{ flexShrink: 1 }}>
+        {label}
+      </Txt>
+    );
+  }
+  return (
+    <Pressable onPress={onPress} accessibilityRole="link" style={{ flexShrink: 1 }}>
+      {({ hovered, focused }) => (
+        <View style={[styles.crumb, focusRing(focused, colors), isWeb && { cursor: 'pointer' }]}>
+          <Txt
+            variant="small"
+            color="accent"
+            weight="semibold"
+            numberOfLines={1}
+            style={hovered ? { textDecorationLine: 'underline' } : null}
+          >
+            {label}
+          </Txt>
+        </View>
+      )}
+    </Pressable>
+  );
+}
+
+function Breadcrumb({ items }) {
+  const { colors } = useTheme();
+  const { isRTL, t } = useLang();
+  return (
+    <View style={styles.breadcrumb} accessibilityRole="navigation" aria-label={t('breadcrumb')}>
+      {items.map((it, i) => (
+        <View key={i} style={styles.crumbWrap}>
+          {i > 0 ? <Icon name="chevronRight" size={14} color={colors.muted} mirror={isRTL} strokeWidth={2} /> : null}
+          <Crumb {...it} />
+        </View>
+      ))}
+    </View>
+  );
+}
+
+function ChapterNavCard({ dir, item, slug }) {
+  const { t, tr, isRTL } = useLang();
+  const { colors } = useTheme();
+  const prev = dir === 'prev';
+  if (!item) return <View style={styles.navCell} />;
+  return (
+    <View style={styles.navCell}>
+      <GlassCard
+        onPress={() => router.push(`/class/${slug}/${item.number}`)}
+        accessibilityLabel={`${prev ? t('prevChapter') : t('nextChapter')}: ${tr(item.title)}`}
+        accessibilityRole="link"
+        padding={16}
+        testID={`chapter-${dir}`}
+      >
+        <View style={styles.navInner}>
+          {prev ? <Icon name="arrowLeft" size={22} color={colors.accent} mirror={isRTL} /> : null}
+          <View style={{ flex: 1 }}>
+            <Txt variant="caption" align={prev ? 'start' : 'end'}>
+              {`${prev ? t('prevChapter') : t('nextChapter')} · ${t('chapter', { number: item.number })}`}
+            </Txt>
+            <Txt variant="label" color="heading" align={prev ? 'start' : 'end'} numberOfLines={2}>
+              {tr(item.title)}
+            </Txt>
+          </View>
+          {prev ? null : <Icon name="arrowRight" size={22} color={colors.accent} mirror={isRTL} />}
+        </View>
+      </GlassCard>
+    </View>
+  );
+}
+
+export default function ChapterScreen() {
+  const { slug, chapter } = useLocalSearchParams();
+  const n = Number(chapter);
+  const { t, tr } = useLang();
+  const { bySlug } = useClasses();
+  const { colors } = useTheme();
+  const { isDesktop, width } = useLayoutMode();
+  const { data, error, loading, retry } = useFetch(
+    slug && Number.isFinite(n) ? (signal) => getChapter(slug, n, { signal }) : null,
+    [slug, n],
+  );
+  const ch = data && data.number === n && data.class?.slug === slug ? data : null;
+  const className = ch ? tr(ch.class.name) : bySlug[slug] ? tr(bySlug[slug].name) : slug;
+  const narrow = width < 600;
+
+  const crumbs = [
+    { label: t('home'), onPress: () => router.push('/') },
+    { label: className, onPress: () => router.push(`/class/${slug}`) },
+    { label: t('chapter', { number: chapter }), current: true },
+  ];
+
+  let body;
+  if (error) body = <ErrorState error={error} onRetry={retry} />;
+  else if (!ch || loading) body = <Loading />;
+  else {
+    body = (
+      <View style={{ gap: space.xxl }}>
+        <View style={styles.titleBlock}>
+          <View style={styles.titleRow}>
+            <View style={[styles.num, { backgroundColor: colors.accent }]}>
+              <Txt variant="h3" color="onAccent" weight="bold" align="center">
+                {String(ch.number).padStart(2, '0')}
+              </Txt>
+            </View>
+            <Txt variant="eyebrow" style={{ flex: 1 }}>
+              {t('chapter', { number: ch.number })}
+            </Txt>
+          </View>
+          <Txt variant="h1" size={isDesktop ? 34 : 26} accessibilityRole="header" aria-level={1}>
+            {tr(ch.title)}
+          </Txt>
+          {ch.summary ? (
+            <Txt variant="body" color="muted" size={16}>
+              {tr(ch.summary)}
+            </Txt>
+          ) : null}
+        </View>
+
+        <GlassCard padding={narrow ? 16 : 32} radius={radius.xl} testID="lesson">
+          <Lesson blocks={ch.blocks} classSlug={slug} />
+        </GlassCard>
+
+        <Downloads files={ch.files} stacked={narrow} />
+
+        <Quiz key={`${slug}/${ch.number}`} slug={slug} chapter={ch.number} />
+
+        {ch.prev || ch.next ? (
+          <View style={[styles.nav, narrow && { flexDirection: 'column' }]}>
+            {ch.prev || !narrow ? <ChapterNavCard dir="prev" item={ch.prev} slug={slug} /> : null}
+            {ch.next || !narrow ? <ChapterNavCard dir="next" item={ch.next} slug={slug} /> : null}
+          </View>
+        ) : null}
+      </View>
+    );
+  }
+
+  return (
+    <ScreenContainer maxWidth={880}>
+      <Breadcrumb items={crumbs} />
+      {body}
+    </ScreenContainer>
+  );
+}
+
+const styles = StyleSheet.create({
+  breadcrumb: { flexDirection: 'row', flexWrap: 'wrap', alignItems: 'center', gap: 6, marginBottom: space.xl },
+  crumbWrap: { flexDirection: 'row', alignItems: 'center', gap: 6, flexShrink: 1 },
+  crumb: { minHeight: 44, justifyContent: 'center', paddingHorizontal: 2, borderRadius: 6 },
+  titleBlock: { gap: space.sm },
+  titleRow: { flexDirection: 'row', alignItems: 'center', gap: space.md },
+  num: { minWidth: 40, height: 40, borderRadius: radius.md, alignItems: 'center', justifyContent: 'center', paddingHorizontal: 6 },
+  nav: { flexDirection: 'row', gap: space.lg },
+  navCell: { flexGrow: 1, flexBasis: 0 },
+  navInner: { flexDirection: 'row', alignItems: 'center', gap: space.md },
+});

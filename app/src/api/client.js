@@ -1,0 +1,95 @@
+// API client for the Express server (SPEC "API"). All functions return parsed JSON or throw ApiError.
+
+const DEFAULT_BASE = 'http://localhost:4000';
+
+export const API_BASE = String(process.env.EXPO_PUBLIC_API_URL || DEFAULT_BASE).replace(/\/+$/, '');
+
+export class ApiError extends Error {
+  /**
+   * @param {string} message
+   * @param {{ status?: number, code?: string, network?: boolean }} info
+   *   status 0 + network=true means the server could not be reached.
+   */
+  constructor(message, { status = 0, code = 'NETWORK', network = false } = {}) {
+    super(message);
+    this.name = 'ApiError';
+    this.status = status;
+    this.code = code;
+    this.network = network;
+  }
+  get notFound() {
+    return this.status === 404;
+  }
+}
+
+async function request(path, { method = 'GET', body, signal, timeoutMs = 15000 } = {}) {
+  const ctrl = new AbortController();
+  const timer = setTimeout(() => ctrl.abort(), timeoutMs);
+  const onAbort = () => ctrl.abort();
+  if (signal) {
+    if (signal.aborted) ctrl.abort();
+    else signal.addEventListener('abort', onAbort);
+  }
+  let res;
+  try {
+    res = await fetch(API_BASE + path, {
+      method,
+      headers: body !== undefined ? { 'Content-Type': 'application/json', Accept: 'application/json' } : { Accept: 'application/json' },
+      body: body !== undefined ? JSON.stringify(body) : undefined,
+      signal: ctrl.signal,
+    });
+  } catch (e) {
+    if (signal?.aborted) throw e; // caller cancelled — let it propagate as AbortError
+    throw new ApiError(e?.message || 'Network request failed', { network: true });
+  } finally {
+    clearTimeout(timer);
+    signal?.removeEventListener?.('abort', onAbort);
+  }
+  let data = null;
+  const text = await res.text();
+  if (text) {
+    try {
+      data = JSON.parse(text);
+    } catch {
+      data = null;
+    }
+  }
+  if (!res.ok) {
+    const err = data?.error || {};
+    throw new ApiError(err.message || `HTTP ${res.status}`, { status: res.status, code: err.code || 'HTTP_ERROR' });
+  }
+  return data;
+}
+
+const enc = encodeURIComponent;
+
+/** GET /api/health -> { ok, db } */
+export const getHealth = (opts) => request('/api/health', opts);
+
+/** GET /api/classes -> [{ slug, name: T, icon, chapterCount }] */
+export const getClasses = (opts) => request('/api/classes', opts);
+
+/** GET /api/classes/:slug -> { slug, name, icon, chapters: [{ number, slug, title, summary, questionCount, files }] } */
+export const getClass = (slug, opts) => request(`/api/classes/${enc(slug)}`, opts);
+
+/** GET /api/classes/:slug/chapters/:number -> { class, number, slug, title, summary, blocks, files, prev, next } */
+export const getChapter = (slug, number, opts) => request(`/api/classes/${enc(slug)}/chapters/${enc(number)}`, opts);
+
+/** GET /api/classes/:slug/chapters/:number/quiz -> [{ id, type, prompt, options }] (no answers) */
+export const getQuiz = (slug, number, opts) => request(`/api/classes/${enc(slug)}/chapters/${enc(number)}/quiz`, opts);
+
+/**
+ * POST /api/quiz/:id/check { choice } -> { correct, correctIndex, explanation: T, chosenExplanation: T|null }
+ * `choice` must be a JSON number (the server rejects strings).
+ */
+export const checkAnswer = (questionId, choice, opts) =>
+  request(`/api/quiz/${enc(questionId)}/check`, { ...opts, method: 'POST', body: { choice: Number(choice) } });
+
+/** Turn a relative `/files/...` URL from a Files object into an absolute URL (null stays null). */
+export function fileUrl(relative) {
+  if (!relative) return null;
+  if (/^https?:\/\//i.test(relative)) return relative;
+  return API_BASE + (relative.startsWith('/') ? relative : `/${relative}`);
+}
+
+export const api = { getHealth, getClasses, getClass, getChapter, getQuiz, checkAnswer, fileUrl, API_BASE };

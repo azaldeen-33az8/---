@@ -1,0 +1,41 @@
+{
+  "expo": {
+    "name": "AI & Robotics — Al-Farabi",
+    "slug": "alfarabi-ai-robotics",
+    "scheme": "alfarabi",
+    "version": "1.0.0",
+    "orientation": "default",
+    "icon": "./assets/icon.png",
+    "userInterfaceStyle": "automatic",
+    "backgroundColor": "#0A0A0B",
+    "splash": {
+      "image": "./assets/splash-icon.png",
+      "resizeMode": "contain",
+      "backgroundColor": "#0A0A0B"
+    },
+    "ios": {
+      "supportsTablet": true,
+      "bundleIdentifier": "edu.alfarabi.airobotics"
+    },
+    "android": {
+      "package": "edu.alfarabi.airobotics",
+      "adaptiveIcon": {
+        "foregroundImage": "./assets/android-icon-foreground.png",
+        "backgroundColor": "#0A0A0B"
+      }
+    },
+    "web": {
+      "bundler": "metro",
+      "output": "single",
+      "favicon": "./assets/favicon.png",
+      "name": "AI & Robotics — Al-Farabi University",
+      "backgroundColor": "#0A0A0B",
+      "themeColor": "#0A0A0B"
+    },
+    "plugins": [
+      "expo-router",
+      "expo-font",
+      "expo-web-browser"
+    ]
+  }
+}
