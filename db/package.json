@@ -1,0 +1,14 @@
+{
+  "name": "@alfarabi/db",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "migrate": "node migrate.js",
+    "seed": "node seed.js",
+    "validate": "node validate.js"
+  },
+  "dependencies": {
+    "pg": "^8.13.1"
+  }
+}

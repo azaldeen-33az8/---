@@ -115,6 +115,8 @@ API base: `process.env.EXPO_PUBLIC_API_URL` default `http://localhost:4000`.
 - Font: system; Arabic text uses a font with Arabic glyphs (e.g. `@expo-google-fonts/noto-naskh-arabic` or Cairo).
 
 ### Layout
+**Visual reference:** `prototype/landing.html` is the approved look for the side panel, pattern, colours and landing page — match it (copy, sizes, icons, Sense→Think→Act diagram incl. its RTL mirroring) in React Native.
+
 - **Side panel (navbar)**: glassy, full height. Top: logo + "AI & Robotics" / "الذكاء الاصطناعي والروبوتات". Then "Home" and the 7 classes (icon + name, chapter count). Bottom: language toggle (عربي / English). Width ≥ 900px: fixed 280px panel on the start side (left in EN, right in AR). Below 900px: hidden, opened by a hamburger as a slide-in drawer with backdrop; closes on navigate.
 - **Landing (`/`)**: explains AI and robotics simply, in exactly one screen (no scroll at 1280×800 and 1440×900; on phones it may scroll minimally). Suggested: title "What are AI & Robotics?", three glass tiles — AI = "machines that learn and decide" (learn from data → find patterns → make decisions), Robotics = "machines that sense and act" (sensors → controller → motors), Together = the Sense → Think → Act loop with a small cyan diagram; a one-line call to action "Pick a class from the side panel".
 - **Class page (`/class/[slug]`)**: header (icon, name), grid of chapter cards (number badge, title, summary, question count, file badges). Empty state when no chapters.

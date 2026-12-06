@@ -1,0 +1,1766 @@
+{
+  "class": "computer-fundamentals",
+  "number": 2,
+  "slug": "computer-components",
+  "title": {
+    "en": "Computer Components",
+    "ar": "مكونات الحاسوب"
+  },
+  "summary": {
+    "en": "The internal hardware (motherboard, CPU, GPU, power supply, cooling, storage), the memory hierarchy and memory types, the basic parts of the CPU and the instruction cycle, computer ports, and personal computers and their types.",
+    "ar": "مكونات العتاد الداخلية (اللوحة الأم، والمعالج، ومعالج الرسوميات، ومزوّد الطاقة، والتبريد، والتخزين)، وهرمية الذاكرة وأنواعها، والمكونات الأساسية للمعالج ودورة التعليمة، ومنافذ الحاسوب، والحواسيب الشخصية وأنواعها."
+  },
+  "blocks": [
+    {
+      "type": "paragraph",
+      "text": {
+        "en": "In this chapter we open the computer and look inside: the **internal hardware components**, the **types of memory**, the **basic components of the CPU**, **computer ports**, and finally the **personal computer** and its types.",
+        "ar": "نفتح الحاسوب في هذا الفصل وننظر إلى داخله: **مكونات العتاد الداخلية**، و**أنواع الذاكرة**، و**المكونات الأساسية لوحدة المعالجة المركزية**، و**منافذ الحاسوب**، وأخيراً **الحاسوب الشخصي** وأنواعه."
+      }
+    },
+    {
+      "type": "heading",
+      "level": 2,
+      "text": {
+        "en": "1. Internal hardware components",
+        "ar": "1. مكونات العتاد الداخلية"
+      }
+    },
+    {
+      "type": "heading",
+      "level": 3,
+      "text": {
+        "en": "Motherboard",
+        "ar": "اللوحة الأم"
+      }
+    },
+    {
+      "type": "definition",
+      "term": {
+        "en": "Motherboard",
+        "ar": "اللوحة الأم"
+      },
+      "text": {
+        "en": "The main printed circuit board of the computer. It provides the electrical connections, sockets and interfaces for the processor, memory, storage units and expansion devices.",
+        "ar": "لوحة الدوائر المطبوعة الرئيسية في الحاسوب، توفّر التوصيلات الكهربائية والمقابس والواجهات للمعالج والذاكرة ووحدات التخزين وأجهزة التوسعة."
+      }
+    },
+    {
+      "type": "list",
+      "ordered": false,
+      "items": [
+        {
+          "en": "Its design determines **component compatibility** and the **available communication interfaces**.",
+          "ar": "يحدّد تصميمها **توافق المكونات** و**واجهات الاتصال المتاحة**."
+        },
+        {
+          "en": "Modern systems may integrate several controllers inside the **processor** or the **chipset**.",
+          "ar": "قد تدمج الأنظمة الحديثة عدة متحكّمات داخل **المعالج** أو **مجموعة الشرائح**."
+        }
+      ]
+    },
+    {
+      "type": "heading",
+      "level": 3,
+      "text": {
+        "en": "Processor (CPU) and graphics processing unit (GPU)",
+        "ar": "المعالج (CPU) ووحدة معالجة الرسوميات (GPU)"
+      }
+    },
+    {
+      "type": "definition",
+      "term": {
+        "en": "Central processing unit (CPU)",
+        "ar": "وحدة المعالجة المركزية (CPU)"
+      },
+      "text": {
+        "en": "Executes general-purpose program instructions.",
+        "ar": "تنفّذ تعليمات البرامج ذات الأغراض العامة."
+      }
+    },
+    {
+      "type": "definition",
+      "term": {
+        "en": "Graphics processing unit (GPU)",
+        "ar": "وحدة معالجة الرسوميات (GPU)"
+      },
+      "text": {
+        "en": "Designed to perform many operations in parallel, especially graphics-related operations. It may be integrated inside the processor package or provided as a separate expansion device.",
+        "ar": "مصمّمة لتنفيذ عمليات كثيرة على التوازي، ولا سيّما العمليات المرتبطة بالرسوميات. وقد تكون مدمجة داخل حزمة المعالج، أو تُقدَّم جهازَ توسعة منفصلاً."
+      }
+    },
+    {
+      "type": "svg",
+      "xml": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 660 290\" width=\"100%\" role=\"img\"><defs><marker id=\"cf2-cores-ar\" viewBox=\"0 0 10 10\" refX=\"9\" refY=\"5\" markerWidth=\"7\" markerHeight=\"7\" orient=\"auto-start-reverse\"><path d=\"M0,0 L10,5 L0,10 z\" fill=\"#0FE6DD\"/></marker></defs><rect x=\"20\" y=\"20\" width=\"260\" height=\"220\" rx=\"14\" fill=\"rgba(214,217,222,0.06)\" stroke=\"#D6D9DE\" stroke-width=\"1.5\"/><rect x=\"45\" y=\"45\" width=\"95\" height=\"70\" rx=\"8\" fill=\"none\" stroke=\"#D6D9DE\" stroke-width=\"2\"/><rect x=\"155\" y=\"45\" width=\"95\" height=\"70\" rx=\"8\" fill=\"none\" stroke=\"#D6D9DE\" stroke-width=\"2\"/><rect x=\"45\" y=\"130\" width=\"95\" height=\"70\" rx=\"8\" fill=\"none\" stroke=\"#D6D9DE\" stroke-width=\"2\"/><rect x=\"155\" y=\"130\" width=\"95\" height=\"70\" rx=\"8\" fill=\"none\" stroke=\"#D6D9DE\" stroke-width=\"2\"/><text x=\"150\" y=\"270\" text-anchor=\"middle\" font-family=\"system-ui, -apple-system, 'Segoe UI', 'Noto Naskh Arabic', Tahoma, sans-serif\" font-size=\"22\" font-weight=\"700\" fill=\"#D6D9DE\">CPU</text><rect x=\"340\" y=\"20\" width=\"300\" height=\"220\" rx=\"14\" fill=\"rgba(15,230,221,0.05)\" stroke=\"#0FE6DD\" stroke-width=\"1.5\"/><rect x=\"358\" y=\"36\" width=\"18\" height=\"18\" rx=\"3\" fill=\"rgba(15,230,221,0.25)\" stroke=\"#0FE6DD\" stroke-width=\"1\"/><rect x=\"383\" y=\"36\" width=\"18\" height=\"18\" rx=\"3\" fill=\"rgba(15,230,221,0.25)\" stroke=\"#0FE6DD\" stroke-width=\"1\"/><rect x=\"408\" y=\"36\" width=\"18\" height=\"18\" rx=\"3\" fill=\"rgba(15,230,221,0.25)\" stroke=\"#0FE6DD\" stroke-width=\"1\"/><rect x=\"433\" y=\"36\" width=\"18\" height=\"18\" rx=\"3\" fill=\"rgba(15,230,221,0.25)\" stroke=\"#0FE6DD\" stroke-width=\"1\"/><rect x=\"458\" y=\"36\" width=\"18\" height=\"18\" rx=\"3\" fill=\"rgba(15,230,221,0.25)\" stroke=\"#0FE6DD\" stroke-width=\"1\"/><rect x=\"483\" y=\"36\" width=\"18\" height=\"18\" rx=\"3\" fill=\"rgba(15,230,221,0.25)\" stroke=\"#0FE6DD\" stroke-width=\"1\"/><rect x=\"508\" y=\"36\" width=\"18\" height=\"18\" rx=\"3\" fill=\"rgba(15,230,221,0.25)\" stroke=\"#0FE6DD\" stroke-width=\"1\"/><rect x=\"533\" y=\"36\" width=\"18\" height=\"18\" rx=\"3\" fill=\"rgba(15,230,221,0.25)\" stroke=\"#0FE6DD\" stroke-width=\"1\"/><rect x=\"558\" y=\"36\" width=\"18\" height=\"18\" rx=\"3\" fill=\"rgba(15,230,221,0.25)\" stroke=\"#0FE6DD\" stroke-width=\"1\"/><rect x=\"583\" y=\"36\" width=\"18\" height=\"18\" rx=\"3\" fill=\"rgba(15,230,221,0.25)\" stroke=\"#0FE6DD\" stroke-width=\"1\"/><rect x=\"608\" y=\"36\" width=\"18\" height=\"18\" rx=\"3\" fill=\"rgba(15,230,221,0.25)\" stroke=\"#0FE6DD\" stroke-width=\"1\"/><rect x=\"358\" y=\"61\" width=\"18\" height=\"18\" rx=\"3\" fill=\"rgba(15,230,221,0.25)\" stroke=\"#0FE6DD\" stroke-width=\"1\"/><rect x=\"383\" y=\"61\" width=\"18\" height=\"18\" rx=\"3\" fill=\"rgba(15,230,221,0.25)\" stroke=\"#0FE6DD\" stroke-width=\"1\"/><rect x=\"408\" y=\"61\" width=\"18\" height=\"18\" rx=\"3\" fill=\"rgba(15,230,221,0.25)\" stroke=\"#0FE6DD\" stroke-width=\"1\"/><rect x=\"433\" y=\"61\" width=\"18\" height=\"18\" rx=\"3\" fill=\"rgba(15,230,221,0.25)\" stroke=\"#0FE6DD\" stroke-width=\"1\"/><rect x=\"458\" y=\"61\" width=\"18\" height=\"18\" rx=\"3\" fill=\"rgba(15,230,221,0.25)\" stroke=\"#0FE6DD\" stroke-width=\"1\"/><rect x=\"483\" y=\"61\" width=\"18\" height=\"18\" rx=\"3\" fill=\"rgba(15,230,221,0.25)\" stroke=\"#0FE6DD\" stroke-width=\"1\"/><rect x=\"508\" y=\"61\" width=\"18\" height=\"18\" rx=\"3\" fill=\"rgba(15,230,221,0.25)\" stroke=\"#0FE6DD\" stroke-width=\"1\"/><rect x=\"533\" y=\"61\" width=\"18\" height=\"18\" rx=\"3\" fill=\"rgba(15,230,221,0.25)\" stroke=\"#0FE6DD\" stroke-width=\"1\"/><rect x=\"558\" y=\"61\" width=\"18\" height=\"18\" rx=\"3\" fill=\"rgba(15,230,221,0.25)\" stroke=\"#0FE6DD\" stroke-width=\"1\"/><rect x=\"583\" y=\"61\" width=\"18\" height=\"18\" rx=\"3\" fill=\"rgba(15,230,221,0.25)\" stroke=\"#0FE6DD\" stroke-width=\"1\"/><rect x=\"608\" y=\"61\" width=\"18\" height=\"18\" rx=\"3\" fill=\"rgba(15,230,221,0.25)\" stroke=\"#0FE6DD\" stroke-width=\"1\"/><rect x=\"358\" y=\"86\" width=\"18\" height=\"18\" rx=\"3\" fill=\"rgba(15,230,221,0.25)\" stroke=\"#0FE6DD\" stroke-width=\"1\"/><rect x=\"383\" y=\"86\" width=\"18\" height=\"18\" rx=\"3\" fill=\"rgba(15,230,221,0.25)\" stroke=\"#0FE6DD\" stroke-width=\"1\"/><rect x=\"408\" y=\"86\" width=\"18\" height=\"18\" rx=\"3\" fill=\"rgba(15,230,221,0.25)\" stroke=\"#0FE6DD\" stroke-width=\"1\"/><rect x=\"433\" y=\"86\" width=\"18\" height=\"18\" rx=\"3\" fill=\"rgba(15,230,221,0.25)\" stroke=\"#0FE6DD\" stroke-width=\"1\"/><rect x=\"458\" y=\"86\" width=\"18\" height=\"18\" rx=\"3\" fill=\"rgba(15,230,221,0.25)\" stroke=\"#0FE6DD\" stroke-width=\"1\"/><rect x=\"483\" y=\"86\" width=\"18\" height=\"18\" rx=\"3\" fill=\"rgba(15,230,221,0.25)\" stroke=\"#0FE6DD\" stroke-width=\"1\"/><rect x=\"508\" y=\"86\" width=\"18\" height=\"18\" rx=\"3\" fill=\"rgba(15,230,221,0.25)\" stroke=\"#0FE6DD\" stroke-width=\"1\"/><rect x=\"533\" y=\"86\" width=\"18\" height=\"18\" rx=\"3\" fill=\"rgba(15,230,221,0.25)\" stroke=\"#0FE6DD\" stroke-width=\"1\"/><rect x=\"558\" y=\"86\" width=\"18\" height=\"18\" rx=\"3\" fill=\"rgba(15,230,221,0.25)\" stroke=\"#0FE6DD\" stroke-width=\"1\"/><rect x=\"583\" y=\"86\" width=\"18\" height=\"18\" rx=\"3\" fill=\"rgba(15,230,221,0.25)\" stroke=\"#0FE6DD\" stroke-width=\"1\"/><rect x=\"608\" y=\"86\" width=\"18\" height=\"18\" rx=\"3\" fill=\"rgba(15,230,221,0.25)\" stroke=\"#0FE6DD\" stroke-width=\"1\"/><rect x=\"358\" y=\"111\" width=\"18\" height=\"18\" rx=\"3\" fill=\"rgba(15,230,221,0.25)\" stroke=\"#0FE6DD\" stroke-width=\"1\"/><rect x=\"383\" y=\"111\" width=\"18\" height=\"18\" rx=\"3\" fill=\"rgba(15,230,221,0.25)\" stroke=\"#0FE6DD\" stroke-width=\"1\"/><rect x=\"408\" y=\"111\" width=\"18\" height=\"18\" rx=\"3\" fill=\"rgba(15,230,221,0.25)\" stroke=\"#0FE6DD\" stroke-width=\"1\"/><rect x=\"433\" y=\"111\" width=\"18\" height=\"18\" rx=\"3\" fill=\"rgba(15,230,221,0.25)\" stroke=\"#0FE6DD\" stroke-width=\"1\"/><rect x=\"458\" y=\"111\" width=\"18\" height=\"18\" rx=\"3\" fill=\"rgba(15,230,221,0.25)\" stroke=\"#0FE6DD\" stroke-width=\"1\"/><rect x=\"483\" y=\"111\" width=\"18\" height=\"18\" rx=\"3\" fill=\"rgba(15,230,221,0.25)\" stroke=\"#0FE6DD\" stroke-width=\"1\"/><rect x=\"508\" y=\"111\" width=\"18\" height=\"18\" rx=\"3\" fill=\"rgba(15,230,221,0.25)\" stroke=\"#0FE6DD\" stroke-width=\"1\"/><rect x=\"533\" y=\"111\" width=\"18\" height=\"18\" rx=\"3\" fill=\"rgba(15,230,221,0.25)\" stroke=\"#0FE6DD\" stroke-width=\"1\"/><rect x=\"558\" y=\"111\" width=\"18\" height=\"18\" rx=\"3\" fill=\"rgba(15,230,221,0.25)\" stroke=\"#0FE6DD\" stroke-width=\"1\"/><rect x=\"583\" y=\"111\" width=\"18\" height=\"18\" rx=\"3\" fill=\"rgba(15,230,221,0.25)\" stroke=\"#0FE6DD\" stroke-width=\"1\"/><rect x=\"608\" y=\"111\" width=\"18\" height=\"18\" rx=\"3\" fill=\"rgba(15,230,221,0.25)\" stroke=\"#0FE6DD\" stroke-width=\"1\"/><rect x=\"358\" y=\"136\" width=\"18\" height=\"18\" rx=\"3\" fill=\"rgba(15,230,221,0.25)\" stroke=\"#0FE6DD\" stroke-width=\"1\"/><rect x=\"383\" y=\"136\" width=\"18\" height=\"18\" rx=\"3\" fill=\"rgba(15,230,221,0.25)\" stroke=\"#0FE6DD\" stroke-width=\"1\"/><rect x=\"408\" y=\"136\" width=\"18\" height=\"18\" rx=\"3\" fill=\"rgba(15,230,221,0.25)\" stroke=\"#0FE6DD\" stroke-width=\"1\"/><rect x=\"433\" y=\"136\" width=\"18\" height=\"18\" rx=\"3\" fill=\"rgba(15,230,221,0.25)\" stroke=\"#0FE6DD\" stroke-width=\"1\"/><rect x=\"458\" y=\"136\" width=\"18\" height=\"18\" rx=\"3\" fill=\"rgba(15,230,221,0.25)\" stroke=\"#0FE6DD\" stroke-width=\"1\"/><rect x=\"483\" y=\"136\" width=\"18\" height=\"18\" rx=\"3\" fill=\"rgba(15,230,221,0.25)\" stroke=\"#0FE6DD\" stroke-width=\"1\"/><rect x=\"508\" y=\"136\" width=\"18\" height=\"18\" rx=\"3\" fill=\"rgba(15,230,221,0.25)\" stroke=\"#0FE6DD\" stroke-width=\"1\"/><rect x=\"533\" y=\"136\" width=\"18\" height=\"18\" rx=\"3\" fill=\"rgba(15,230,221,0.25)\" stroke=\"#0FE6DD\" stroke-width=\"1\"/><rect x=\"558\" y=\"136\" width=\"18\" height=\"18\" rx=\"3\" fill=\"rgba(15,230,221,0.25)\" stroke=\"#0FE6DD\" stroke-width=\"1\"/><rect x=\"583\" y=\"136\" width=\"18\" height=\"18\" rx=\"3\" fill=\"rgba(15,230,221,0.25)\" stroke=\"#0FE6DD\" stroke-width=\"1\"/><rect x=\"608\" y=\"136\" width=\"18\" height=\"18\" rx=\"3\" fill=\"rgba(15,230,221,0.25)\" stroke=\"#0FE6DD\" stroke-width=\"1\"/><rect x=\"358\" y=\"161\" width=\"18\" height=\"18\" rx=\"3\" fill=\"rgba(15,230,221,0.25)\" stroke=\"#0FE6DD\" stroke-width=\"1\"/><rect x=\"383\" y=\"161\" width=\"18\" height=\"18\" rx=\"3\" fill=\"rgba(15,230,221,0.25)\" stroke=\"#0FE6DD\" stroke-width=\"1\"/><rect x=\"408\" y=\"161\" width=\"18\" height=\"18\" rx=\"3\" fill=\"rgba(15,230,221,0.25)\" stroke=\"#0FE6DD\" stroke-width=\"1\"/><rect x=\"433\" y=\"161\" width=\"18\" height=\"18\" rx=\"3\" fill=\"rgba(15,230,221,0.25)\" stroke=\"#0FE6DD\" stroke-width=\"1\"/><rect x=\"458\" y=\"161\" width=\"18\" height=\"18\" rx=\"3\" fill=\"rgba(15,230,221,0.25)\" stroke=\"#0FE6DD\" stroke-width=\"1\"/><rect x=\"483\" y=\"161\" width=\"18\" height=\"18\" rx=\"3\" fill=\"rgba(15,230,221,0.25)\" stroke=\"#0FE6DD\" stroke-width=\"1\"/><rect x=\"508\" y=\"161\" width=\"18\" height=\"18\" rx=\"3\" fill=\"rgba(15,230,221,0.25)\" stroke=\"#0FE6DD\" stroke-width=\"1\"/><rect x=\"533\" y=\"161\" width=\"18\" height=\"18\" rx=\"3\" fill=\"rgba(15,230,221,0.25)\" stroke=\"#0FE6DD\" stroke-width=\"1\"/><rect x=\"558\" y=\"161\" width=\"18\" height=\"18\" rx=\"3\" fill=\"rgba(15,230,221,0.25)\" stroke=\"#0FE6DD\" stroke-width=\"1\"/><rect x=\"583\" y=\"161\" width=\"18\" height=\"18\" rx=\"3\" fill=\"rgba(15,230,221,0.25)\" stroke=\"#0FE6DD\" stroke-width=\"1\"/><rect x=\"608\" y=\"161\" width=\"18\" height=\"18\" rx=\"3\" fill=\"rgba(15,230,221,0.25)\" stroke=\"#0FE6DD\" stroke-width=\"1\"/><rect x=\"358\" y=\"186\" width=\"18\" height=\"18\" rx=\"3\" fill=\"rgba(15,230,221,0.25)\" stroke=\"#0FE6DD\" stroke-width=\"1\"/><rect x=\"383\" y=\"186\" width=\"18\" height=\"18\" rx=\"3\" fill=\"rgba(15,230,221,0.25)\" stroke=\"#0FE6DD\" stroke-width=\"1\"/><rect x=\"408\" y=\"186\" width=\"18\" height=\"18\" rx=\"3\" fill=\"rgba(15,230,221,0.25)\" stroke=\"#0FE6DD\" stroke-width=\"1\"/><rect x=\"433\" y=\"186\" width=\"18\" height=\"18\" rx=\"3\" fill=\"rgba(15,230,221,0.25)\" stroke=\"#0FE6DD\" stroke-width=\"1\"/><rect x=\"458\" y=\"186\" width=\"18\" height=\"18\" rx=\"3\" fill=\"rgba(15,230,221,0.25)\" stroke=\"#0FE6DD\" stroke-width=\"1\"/><rect x=\"483\" y=\"186\" width=\"18\" height=\"18\" rx=\"3\" fill=\"rgba(15,230,221,0.25)\" stroke=\"#0FE6DD\" stroke-width=\"1\"/><rect x=\"508\" y=\"186\" width=\"18\" height=\"18\" rx=\"3\" fill=\"rgba(15,230,221,0.25)\" stroke=\"#0FE6DD\" stroke-width=\"1\"/><rect x=\"533\" y=\"186\" width=\"18\" height=\"18\" rx=\"3\" fill=\"rgba(15,230,221,0.25)\" stroke=\"#0FE6DD\" stroke-width=\"1\"/><rect x=\"558\" y=\"186\" width=\"18\" height=\"18\" rx=\"3\" fill=\"rgba(15,230,221,0.25)\" stroke=\"#0FE6DD\" stroke-width=\"1\"/><rect x=\"583\" y=\"186\" width=\"18\" height=\"18\" rx=\"3\" fill=\"rgba(15,230,221,0.25)\" stroke=\"#0FE6DD\" stroke-width=\"1\"/><rect x=\"608\" y=\"186\" width=\"18\" height=\"18\" rx=\"3\" fill=\"rgba(15,230,221,0.25)\" stroke=\"#0FE6DD\" stroke-width=\"1\"/><rect x=\"358\" y=\"211\" width=\"18\" height=\"18\" rx=\"3\" fill=\"rgba(15,230,221,0.25)\" stroke=\"#0FE6DD\" stroke-width=\"1\"/><rect x=\"383\" y=\"211\" width=\"18\" height=\"18\" rx=\"3\" fill=\"rgba(15,230,221,0.25)\" stroke=\"#0FE6DD\" stroke-width=\"1\"/><rect x=\"408\" y=\"211\" width=\"18\" height=\"18\" rx=\"3\" fill=\"rgba(15,230,221,0.25)\" stroke=\"#0FE6DD\" stroke-width=\"1\"/><rect x=\"433\" y=\"211\" width=\"18\" height=\"18\" rx=\"3\" fill=\"rgba(15,230,221,0.25)\" stroke=\"#0FE6DD\" stroke-width=\"1\"/><rect x=\"458\" y=\"211\" width=\"18\" height=\"18\" rx=\"3\" fill=\"rgba(15,230,221,0.25)\" stroke=\"#0FE6DD\" stroke-width=\"1\"/><rect x=\"483\" y=\"211\" width=\"18\" height=\"18\" rx=\"3\" fill=\"rgba(15,230,221,0.25)\" stroke=\"#0FE6DD\" stroke-width=\"1\"/><rect x=\"508\" y=\"211\" width=\"18\" height=\"18\" rx=\"3\" fill=\"rgba(15,230,221,0.25)\" stroke=\"#0FE6DD\" stroke-width=\"1\"/><rect x=\"533\" y=\"211\" width=\"18\" height=\"18\" rx=\"3\" fill=\"rgba(15,230,221,0.25)\" stroke=\"#0FE6DD\" stroke-width=\"1\"/><rect x=\"558\" y=\"211\" width=\"18\" height=\"18\" rx=\"3\" fill=\"rgba(15,230,221,0.25)\" stroke=\"#0FE6DD\" stroke-width=\"1\"/><rect x=\"583\" y=\"211\" width=\"18\" height=\"18\" rx=\"3\" fill=\"rgba(15,230,221,0.25)\" stroke=\"#0FE6DD\" stroke-width=\"1\"/><rect x=\"608\" y=\"211\" width=\"18\" height=\"18\" rx=\"3\" fill=\"rgba(15,230,221,0.25)\" stroke=\"#0FE6DD\" stroke-width=\"1\"/><text x=\"490\" y=\"270\" text-anchor=\"middle\" font-family=\"system-ui, -apple-system, 'Segoe UI', 'Noto Naskh Arabic', Tahoma, sans-serif\" font-size=\"22\" font-weight=\"700\" fill=\"#0FE6DD\">GPU</text></svg>",
+      "caption": {
+        "en": "Illustration: a CPU has a few powerful cores for general tasks; a GPU has many cores that work together at the same time.",
+        "ar": "رسم توضيحي: للمعالج أنوية قليلة قوية للمهام العامة، ولمعالج الرسوميات أنوية كثيرة تعمل معاً في الوقت نفسه."
+      }
+    },
+    {
+      "type": "callout",
+      "variant": "tip",
+      "text": {
+        "en": "Think of the CPU as a few expert chefs who can cook any dish, and the GPU as a large team of helpers who each do one small, simple job at the same time.",
+        "ar": "تخيّل المعالج طهاةً خبراء قليلين يستطيعون طهي أي طبق، وتخيّل معالج الرسوميات فريقاً كبيراً من المساعدين يؤدي كل منهم عملاً صغيراً بسيطاً في الوقت نفسه."
+      }
+    },
+    {
+      "type": "heading",
+      "level": 3,
+      "text": {
+        "en": "Power supply unit (PSU) and cooling system",
+        "ar": "وحدة تزويد الطاقة (PSU) ونظام التبريد"
+      }
+    },
+    {
+      "type": "definition",
+      "term": {
+        "en": "Power supply unit (PSU)",
+        "ar": "وحدة تزويد الطاقة (PSU)"
+      },
+      "text": {
+        "en": "Converts the electrical input into regulated direct-current (DC) outputs suitable for the computer components.",
+        "ar": "تحوّل المدخل الكهربائي إلى مخرجات تيار مستمر (DC) منظّمة ومناسبة لمكونات الحاسوب."
+      }
+    },
+    {
+      "type": "definition",
+      "term": {
+        "en": "Cooling system",
+        "ar": "نظام التبريد"
+      },
+      "text": {
+        "en": "Removes the heat generated during operation. Heat sinks, fans and liquid cooling systems help keep components within their specified operating temperature ranges.",
+        "ar": "يزيل الحرارة المتولّدة أثناء التشغيل. وتساعد المشتّتات الحرارية والمراوح وأنظمة التبريد السائل على إبقاء المكونات ضمن نطاقات درجات حرارة التشغيل المحدّدة لها."
+      }
+    },
+    {
+      "type": "heading",
+      "level": 3,
+      "text": {
+        "en": "Storage and expansion devices",
+        "ar": "أجهزة التخزين والتوسعة"
+      }
+    },
+    {
+      "type": "paragraph",
+      "text": {
+        "en": "**Storage devices** keep digital data independently of the main working memory.",
+        "ar": "تحتفظ **أجهزة التخزين** بالبيانات الرقمية بشكل مستقل عن ذاكرة العمل الرئيسية."
+      }
+    },
+    {
+      "type": "table",
+      "headers": [
+        {
+          "en": "Device",
+          "ar": "الجهاز"
+        },
+        {
+          "en": "How it stores data",
+          "ar": "طريقة التخزين"
+        }
+      ],
+      "rows": [
+        [
+          {
+            "en": "Hard disk drive (HDD)",
+            "ar": "القرص الصلب (HDD)"
+          },
+          {
+            "en": "Magnetic recording on rotating platters",
+            "ar": "التسجيل المغناطيسي على أقراص دوّارة"
+          }
+        ],
+        [
+          {
+            "en": "Solid-state drive (SSD)",
+            "ar": "قرص الحالة الصلبة (SSD)"
+          },
+          {
+            "en": "Usually non-volatile flash memory (no moving parts)",
+            "ar": "ذاكرة فلاش غير متطايرة عادةً (بلا أجزاء متحركة)"
+          }
+        ]
+      ]
+    },
+    {
+      "type": "definition",
+      "term": {
+        "en": "Expansion card",
+        "ar": "بطاقة التوسعة"
+      },
+      "text": {
+        "en": "Provides additional capabilities through compatible interfaces on the motherboard.",
+        "ar": "توفّر قدرات إضافية من خلال واجهات متوافقة في اللوحة الأم."
+      }
+    },
+    {
+      "type": "heading",
+      "level": 3,
+      "text": {
+        "en": "Hardware parts and their functions",
+        "ar": "أجزاء العتاد ووظائفها"
+      }
+    },
+    {
+      "type": "table",
+      "headers": [
+        {
+          "en": "Hardware part",
+          "ar": "جزء العتاد"
+        },
+        {
+          "en": "Function",
+          "ar": "الوظيفة"
+        }
+      ],
+      "rows": [
+        [
+          {
+            "en": "Motherboard",
+            "ar": "اللوحة الأم"
+          },
+          {
+            "en": "Connects the system components together",
+            "ar": "تربط مكونات النظام ببعضها"
+          }
+        ],
+        [
+          {
+            "en": "CPU",
+            "ar": "وحدة المعالجة المركزية"
+          },
+          {
+            "en": "Executes program instructions",
+            "ar": "تنفّذ تعليمات البرامج"
+          }
+        ],
+        [
+          {
+            "en": "GPU",
+            "ar": "وحدة معالجة الرسوميات"
+          },
+          {
+            "en": "Processes graphics and parallel workloads",
+            "ar": "تعالج الرسوميات وأحمال العمل المتوازية"
+          }
+        ],
+        [
+          {
+            "en": "PSU",
+            "ar": "وحدة تزويد الطاقة"
+          },
+          {
+            "en": "Supplies regulated electrical power",
+            "ar": "تزوّد طاقة كهربائية منظّمة"
+          }
+        ],
+        [
+          {
+            "en": "Cooling system",
+            "ar": "نظام التبريد"
+          },
+          {
+            "en": "Dissipates heat",
+            "ar": "يبدّد الحرارة"
+          }
+        ],
+        [
+          {
+            "en": "HDD / SSD",
+            "ar": "القرص الصلب / قرص الحالة الصلبة"
+          },
+          {
+            "en": "Provides persistent (permanent) storage",
+            "ar": "يوفّر تخزيناً دائماً"
+          }
+        ]
+      ]
+    },
+    {
+      "type": "heading",
+      "level": 2,
+      "text": {
+        "en": "2. Memory types",
+        "ar": "2. أنواع الذاكرة"
+      }
+    },
+    {
+      "type": "paragraph",
+      "text": {
+        "en": "Computer memory is organized as a **hierarchy** that balances **access speed, capacity, cost and persistence**. At the top are the **registers** (fastest and smallest), then **cache memory**, then **main memory**, and at the bottom **storage** (largest and permanent).",
+        "ar": "تُنظَّم ذاكرة الحاسوب على شكل **هرمية** توازن بين **سرعة الوصول والسعة والكلفة والديمومة**. في الأعلى **المسجلات** (الأسرع والأصغر)، ثم **الذاكرة المخبئية**، ثم **الذاكرة الرئيسية**، وفي الأسفل **التخزين** (الأكبر والدائم)."
+      }
+    },
+    {
+      "type": "svg",
+      "xml": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 680 360\" width=\"100%\" role=\"img\"><defs><marker id=\"cf2-hier-ar\" viewBox=\"0 0 10 10\" refX=\"9\" refY=\"5\" markerWidth=\"7\" markerHeight=\"7\" orient=\"auto-start-reverse\"><path d=\"M0,0 L10,5 L0,10 z\" fill=\"#0FE6DD\"/></marker></defs><rect x=\"250\" y=\"10\" width=\"180\" height=\"62\" rx=\"10\" fill=\"rgba(15,230,221,0.08)\" stroke=\"#0FE6DD\" stroke-width=\"1.5\"/><text x=\"340\" y=\"38\" text-anchor=\"middle\" font-family=\"system-ui, -apple-system, 'Segoe UI', 'Noto Naskh Arabic', Tahoma, sans-serif\" font-size=\"15\" font-weight=\"600\" fill=\"#0FE6DD\">Registers</text><text x=\"340\" y=\"58\" text-anchor=\"middle\" font-family=\"system-ui, -apple-system, 'Segoe UI', 'Noto Naskh Arabic', Tahoma, sans-serif\" font-size=\"14\" fill=\"#9AA0A8\" direction=\"rtl\">المسجلات</text><rect x=\"205\" y=\"88\" width=\"270\" height=\"62\" rx=\"10\" fill=\"rgba(214,217,222,0.06)\" stroke=\"#D6D9DE\" stroke-width=\"1.5\"/><text x=\"340\" y=\"116\" text-anchor=\"middle\" font-family=\"system-ui, -apple-system, 'Segoe UI', 'Noto Naskh Arabic', Tahoma, sans-serif\" font-size=\"15\" font-weight=\"600\" fill=\"#D6D9DE\">Cache</text><text x=\"340\" y=\"136\" text-anchor=\"middle\" font-family=\"system-ui, -apple-system, 'Segoe UI', 'Noto Naskh Arabic', Tahoma, sans-serif\" font-size=\"14\" fill=\"#9AA0A8\" direction=\"rtl\">الذاكرة المخبئية</text><rect x=\"160\" y=\"166\" width=\"360\" height=\"62\" rx=\"10\" fill=\"rgba(214,217,222,0.06)\" stroke=\"#D6D9DE\" stroke-width=\"1.5\"/><text x=\"340\" y=\"194\" text-anchor=\"middle\" font-family=\"system-ui, -apple-system, 'Segoe UI', 'Noto Naskh Arabic', Tahoma, sans-serif\" font-size=\"15\" font-weight=\"600\" fill=\"#D6D9DE\">Main memory (RAM)</text><text x=\"340\" y=\"214\" text-anchor=\"middle\" font-family=\"system-ui, -apple-system, 'Segoe UI', 'Noto Naskh Arabic', Tahoma, sans-serif\" font-size=\"14\" fill=\"#9AA0A8\" direction=\"rtl\">الذاكرة الرئيسية</text><rect x=\"115\" y=\"244\" width=\"450\" height=\"62\" rx=\"10\" fill=\"rgba(214,217,222,0.06)\" stroke=\"#D6D9DE\" stroke-width=\"1.5\"/><text x=\"340\" y=\"272\" text-anchor=\"middle\" font-family=\"system-ui, -apple-system, 'Segoe UI', 'Noto Naskh Arabic', Tahoma, sans-serif\" font-size=\"15\" font-weight=\"600\" fill=\"#D6D9DE\">Storage (HDD / SSD)</text><text x=\"340\" y=\"292\" text-anchor=\"middle\" font-family=\"system-ui, -apple-system, 'Segoe UI', 'Noto Naskh Arabic', Tahoma, sans-serif\" font-size=\"14\" fill=\"#9AA0A8\" direction=\"rtl\">التخزين</text><line x1=\"70\" y1=\"300\" x2=\"70\" y2=\"20\" stroke=\"#0FE6DD\" stroke-width=\"2\" marker-end=\"url(#cf2-hier-ar)\"/><text x=\"70\" y=\"330\" text-anchor=\"middle\" font-family=\"system-ui, -apple-system, 'Segoe UI', 'Noto Naskh Arabic', Tahoma, sans-serif\" font-size=\"14\" font-weight=\"400\" fill=\"#0FE6DD\">Faster</text><text x=\"70\" y=\"350\" text-anchor=\"middle\" font-family=\"system-ui, -apple-system, 'Segoe UI', 'Noto Naskh Arabic', Tahoma, sans-serif\" font-size=\"14\" font-weight=\"400\" fill=\"#0FE6DD\" direction=\"rtl\">أسرع</text><line x1=\"610\" y1=\"20\" x2=\"610\" y2=\"300\" stroke=\"#D6D9DE\" stroke-width=\"2\" marker-end=\"url(#cf2-hier-ar)\"/><text x=\"610\" y=\"330\" text-anchor=\"middle\" font-family=\"system-ui, -apple-system, 'Segoe UI', 'Noto Naskh Arabic', Tahoma, sans-serif\" font-size=\"14\" font-weight=\"400\" fill=\"#D6D9DE\">Larger</text><text x=\"610\" y=\"350\" text-anchor=\"middle\" font-family=\"system-ui, -apple-system, 'Segoe UI', 'Noto Naskh Arabic', Tahoma, sans-serif\" font-size=\"14\" font-weight=\"400\" fill=\"#D6D9DE\" direction=\"rtl\">أكبر سعة</text></svg>",
+      "caption": {
+        "en": "Simplified memory hierarchy: from the fastest and smallest (registers) down to the largest, persistent storage.",
+        "ar": "هرمية ذاكرة مبسّطة: من الأسرع والأصغر (المسجلات) نزولاً إلى التخزين الدائم الأكبر."
+      }
+    },
+    {
+      "type": "heading",
+      "level": 3,
+      "text": {
+        "en": "Volatile and non-volatile memory",
+        "ar": "الذاكرة المتطايرة وغير المتطايرة"
+      }
+    },
+    {
+      "type": "definition",
+      "term": {
+        "en": "Volatile memory",
+        "ar": "الذاكرة المتطايرة"
+      },
+      "text": {
+        "en": "Needs electrical power to keep its contents.",
+        "ar": "تحتاج إلى الطاقة الكهربائية للاحتفاظ بمحتوياتها."
+      }
+    },
+    {
+      "type": "definition",
+      "term": {
+        "en": "Non-volatile memory",
+        "ar": "الذاكرة غير المتطايرة"
+      },
+      "text": {
+        "en": "Keeps the stored information after the power is removed.",
+        "ar": "تحافظ على المعلومات المخزّنة بعد فصل الطاقة."
+      }
+    },
+    {
+      "type": "svg",
+      "xml": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 660 165\" width=\"100%\" role=\"img\"><defs><marker id=\"cf2-vol-ar\" viewBox=\"0 0 10 10\" refX=\"9\" refY=\"5\" markerWidth=\"7\" markerHeight=\"7\" orient=\"auto-start-reverse\"><path d=\"M0,0 L10,5 L0,10 z\" fill=\"#0FE6DD\"/></marker></defs><rect x=\"20\" y=\"20\" width=\"280\" height=\"70\" rx=\"10\" fill=\"rgba(214,217,222,0.06)\" stroke=\"#D6D9DE\" stroke-width=\"1.5\"/><text x=\"160\" y=\"52\" text-anchor=\"middle\" font-family=\"system-ui, -apple-system, 'Segoe UI', 'Noto Naskh Arabic', Tahoma, sans-serif\" font-size=\"15\" font-weight=\"600\" fill=\"#D6D9DE\">Volatile (RAM)</text><text x=\"160\" y=\"72\" text-anchor=\"middle\" font-family=\"system-ui, -apple-system, 'Segoe UI', 'Noto Naskh Arabic', Tahoma, sans-serif\" font-size=\"14\" fill=\"#9AA0A8\" direction=\"rtl\">متطايرة</text><rect x=\"360\" y=\"20\" width=\"280\" height=\"70\" rx=\"10\" fill=\"rgba(15,230,221,0.08)\" stroke=\"#0FE6DD\" stroke-width=\"1.5\"/><text x=\"500\" y=\"52\" text-anchor=\"middle\" font-family=\"system-ui, -apple-system, 'Segoe UI', 'Noto Naskh Arabic', Tahoma, sans-serif\" font-size=\"15\" font-weight=\"600\" fill=\"#0FE6DD\">Non-volatile (ROM / flash / SSD)</text><text x=\"500\" y=\"72\" text-anchor=\"middle\" font-family=\"system-ui, -apple-system, 'Segoe UI', 'Noto Naskh Arabic', Tahoma, sans-serif\" font-size=\"14\" fill=\"#9AA0A8\" direction=\"rtl\">غير متطايرة</text><rect x=\"45\" y=\"115\" width=\"30\" height=\"30\" rx=\"4\" fill=\"none\" stroke=\"#9AA0A8\" stroke-width=\"1.2\" stroke-dasharray=\"4 3\"/><rect x=\"385\" y=\"115\" width=\"30\" height=\"30\" rx=\"4\" fill=\"rgba(15,230,221,0.3)\" stroke=\"#0FE6DD\" stroke-width=\"1.2\"/><rect x=\"85\" y=\"115\" width=\"30\" height=\"30\" rx=\"4\" fill=\"none\" stroke=\"#9AA0A8\" stroke-width=\"1.2\" stroke-dasharray=\"4 3\"/><rect x=\"425\" y=\"115\" width=\"30\" height=\"30\" rx=\"4\" fill=\"rgba(15,230,221,0.3)\" stroke=\"#0FE6DD\" stroke-width=\"1.2\"/><rect x=\"125\" y=\"115\" width=\"30\" height=\"30\" rx=\"4\" fill=\"none\" stroke=\"#9AA0A8\" stroke-width=\"1.2\" stroke-dasharray=\"4 3\"/><rect x=\"465\" y=\"115\" width=\"30\" height=\"30\" rx=\"4\" fill=\"rgba(15,230,221,0.3)\" stroke=\"#0FE6DD\" stroke-width=\"1.2\"/><rect x=\"165\" y=\"115\" width=\"30\" height=\"30\" rx=\"4\" fill=\"none\" stroke=\"#9AA0A8\" stroke-width=\"1.2\" stroke-dasharray=\"4 3\"/><rect x=\"505\" y=\"115\" width=\"30\" height=\"30\" rx=\"4\" fill=\"rgba(15,230,221,0.3)\" stroke=\"#0FE6DD\" stroke-width=\"1.2\"/><rect x=\"205\" y=\"115\" width=\"30\" height=\"30\" rx=\"4\" fill=\"none\" stroke=\"#9AA0A8\" stroke-width=\"1.2\" stroke-dasharray=\"4 3\"/><rect x=\"545\" y=\"115\" width=\"30\" height=\"30\" rx=\"4\" fill=\"rgba(15,230,221,0.3)\" stroke=\"#0FE6DD\" stroke-width=\"1.2\"/><rect x=\"245\" y=\"115\" width=\"30\" height=\"30\" rx=\"4\" fill=\"none\" stroke=\"#9AA0A8\" stroke-width=\"1.2\" stroke-dasharray=\"4 3\"/><rect x=\"585\" y=\"115\" width=\"30\" height=\"30\" rx=\"4\" fill=\"rgba(15,230,221,0.3)\" stroke=\"#0FE6DD\" stroke-width=\"1.2\"/><circle cx=\"330\" cy=\"130\" r=\"16\" fill=\"none\" stroke=\"#FF6B6B\" stroke-width=\"2\"/><line x1=\"330\" y1=\"108\" x2=\"330\" y2=\"128\" stroke=\"#FF6B6B\" stroke-width=\"2\"/></svg>",
+      "caption": {
+        "en": "When the power is cut, data in volatile memory is erased, while data in non-volatile memory remains.",
+        "ar": "عند فصل الطاقة تُمحى بيانات الذاكرة المتطايرة، وتبقى بيانات الذاكرة غير المتطايرة."
+      }
+    },
+    {
+      "type": "example",
+      "title": {
+        "en": "A sudden power cut",
+        "ar": "انقطاع مفاجئ للكهرباء"
+      },
+      "text": {
+        "en": "If the electricity goes off while you are typing an unsaved document, the text in RAM (volatile) is lost. The files you saved earlier on the SSD (non-volatile) are still there when you turn the computer on again.",
+        "ar": "إذا انقطعت الكهرباء وأنت تكتب مستنداً لم تحفظه، يضيع النص الموجود في الذاكرة RAM (متطايرة). أما الملفات التي حفظتها سابقاً على قرص SSD (غير متطاير) فتبقى موجودة عند تشغيل الحاسوب من جديد."
+      }
+    },
+    {
+      "type": "heading",
+      "level": 3,
+      "text": {
+        "en": "Random access memory (RAM)",
+        "ar": "ذاكرة الوصول العشوائي (RAM)"
+      }
+    },
+    {
+      "type": "definition",
+      "term": {
+        "en": "RAM",
+        "ar": "الذاكرة العشوائية RAM"
+      },
+      "text": {
+        "en": "The main working memory, used to hold active programs and data.",
+        "ar": "ذاكرة العمل الرئيسية، وتُستخدم للاحتفاظ بالبرامج والبيانات النشطة."
+      }
+    },
+    {
+      "type": "table",
+      "headers": [
+        {
+          "en": "Feature",
+          "ar": "الميزة"
+        },
+        {
+          "en": "Dynamic RAM (DRAM)",
+          "ar": "الذاكرة الديناميكية (DRAM)"
+        },
+        {
+          "en": "Static RAM (SRAM)",
+          "ar": "الذاكرة الساكنة (SRAM)"
+        }
+      ],
+      "rows": [
+        [
+          {
+            "en": "How it keeps bits",
+            "ar": "طريقة حفظ البتات"
+          },
+          {
+            "en": "An electrical charge that must be refreshed periodically",
+            "ar": "شحنة كهربائية يجب إنعاشها دورياً"
+          },
+          {
+            "en": "Keeps bits as long as power is supplied, without periodic refresh",
+            "ar": "تحتفظ بالبتات ما دامت الطاقة موصولة، من دون إنعاش دوري"
+          }
+        ],
+        [
+          {
+            "en": "Common use",
+            "ar": "الاستخدام الشائع"
+          },
+          {
+            "en": "Main working memory",
+            "ar": "ذاكرة العمل الرئيسية"
+          },
+          {
+            "en": "Cache memory",
+            "ar": "الذاكرة المخبئية"
+          }
+        ],
+        [
+          {
+            "en": "Volatile?",
+            "ar": "متطايرة؟"
+          },
+          {
+            "en": "Yes (conventional DRAM)",
+            "ar": "نعم (DRAM التقليدية)"
+          },
+          {
+            "en": "Yes (conventional SRAM)",
+            "ar": "نعم (SRAM التقليدية)"
+          }
+        ]
+      ]
+    },
+    {
+      "type": "callout",
+      "variant": "tip",
+      "text": {
+        "en": "Memory trick: **D**RAM = **D**ynamic = needs refreshing; **S**RAM = **S**tatic = stays still without refreshing, and it is the one used in **cache**.",
+        "ar": "للتذكّر: **D**RAM = ديناميكية = تحتاج إلى إنعاش؛ و**S**RAM = ساكنة = تبقى ثابتة دون إنعاش، وهي المستخدمة في **الذاكرة المخبئية**."
+      }
+    },
+    {
+      "type": "heading",
+      "level": 3,
+      "text": {
+        "en": "Read-only memory (ROM)",
+        "ar": "ذاكرة القراءة فقط (ROM)"
+      }
+    },
+    {
+      "type": "definition",
+      "term": {
+        "en": "ROM",
+        "ar": "ذاكرة ROM"
+      },
+      "text": {
+        "en": "Non-volatile memory intended mainly for reading.",
+        "ar": "ذاكرة غير متطايرة مخصّصة أساساً للقراءة."
+      }
+    },
+    {
+      "type": "list",
+      "ordered": false,
+      "items": [
+        {
+          "en": "**Traditional ROM** is fixed at manufacture.",
+          "ar": "ذاكرة **ROM التقليدية** ثابتة منذ التصنيع."
+        },
+        {
+          "en": "**Programmable variants** allow writing under specific conditions.",
+          "ar": "**الأنواع القابلة للبرمجة** تسمح بالكتابة عليها ضمن شروط محدّدة."
+        },
+        {
+          "en": "**Modern firmware** is usually stored in **rewritable, non-volatile flash memory**.",
+          "ar": "تُخزَّن **البرامج الثابتة الحديثة** عادةً في **ذاكرة فلاش غير متطايرة قابلة لإعادة الكتابة**."
+        }
+      ]
+    },
+    {
+      "type": "heading",
+      "level": 3,
+      "text": {
+        "en": "Cache memory and registers",
+        "ar": "الذاكرة المخبئية والمسجلات"
+      }
+    },
+    {
+      "type": "definition",
+      "term": {
+        "en": "Cache memory",
+        "ar": "الذاكرة المخبئية"
+      },
+      "text": {
+        "en": "A small, fast memory that keeps copies of recently or frequently accessed instructions and data, to reduce the average memory access time. Modern processors usually use several levels of cache: **L1, L2 and L3** (level one, two and three).",
+        "ar": "ذاكرة صغيرة وسريعة تحتفظ بنسخ من التعليمات والبيانات التي جرى الوصول إليها مؤخراً أو بشكل متكرر، لتقليل متوسط زمن الوصول إلى الذاكرة. وتستخدم المعالجات الحديثة عادةً عدة مستويات منها: **L1 وL2 وL3** (المستوى الأول والثاني والثالث)."
+      }
+    },
+    {
+      "type": "definition",
+      "term": {
+        "en": "Registers",
+        "ar": "المسجلات"
+      },
+      "text": {
+        "en": "Very small storage locations inside the processor that hold operands, addresses, instructions or status information during execution.",
+        "ar": "مواقع تخزين صغيرة جداً داخل المعالج، تحتفظ بالمعاملات أو العناوين أو التعليمات أو معلومات الحالة أثناء التنفيذ."
+      }
+    },
+    {
+      "type": "example",
+      "title": {
+        "en": "Cache in daily life",
+        "ar": "الذاكرة المخبئية في الحياة اليومية"
+      },
+      "text": {
+        "en": "Cache is like keeping the books you use every day on your desk instead of walking to the library each time: the desk is small, but reaching what you need is much faster.",
+        "ar": "الذاكرة المخبئية تشبه إبقاء الكتب التي تستعملها كل يوم على مكتبك بدلاً من الذهاب إلى المكتبة في كل مرة: فالمكتب صغير، لكن الوصول إلى ما تحتاجه أسرع بكثير."
+      }
+    },
+    {
+      "type": "heading",
+      "level": 3,
+      "text": {
+        "en": "Secondary storage",
+        "ar": "التخزين الثانوي"
+      }
+    },
+    {
+      "type": "definition",
+      "term": {
+        "en": "Secondary storage",
+        "ar": "التخزين الثانوي"
+      },
+      "text": {
+        "en": "Provides long-term retention of programs and files.",
+        "ar": "يوفّر احتفاظاً طويل الأمد بالبرامج والملفات."
+      }
+    },
+    {
+      "type": "list",
+      "ordered": false,
+      "items": [
+        {
+          "en": "It generally offers **greater capacity** but **higher access latency** (slower access) than main memory.",
+          "ar": "يقدّم عموماً **سعة أكبر** لكن مع **زمن تأخير أعلى في الوصول** (وصول أبطأ) مقارنةً بالذاكرة الرئيسية."
+        },
+        {
+          "en": "Usually, data must be **moved into working memory** before ordinary processor instructions can operate on it.",
+          "ar": "عادةً يجب **نقل البيانات إلى ذاكرة العمل** قبل أن تعمل عليها تعليمات المعالج الاعتيادية."
+        }
+      ]
+    },
+    {
+      "type": "svg",
+      "xml": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 660 150\" width=\"100%\" role=\"img\"><defs><marker id=\"cf2-flow-ar\" viewBox=\"0 0 10 10\" refX=\"9\" refY=\"5\" markerWidth=\"7\" markerHeight=\"7\" orient=\"auto-start-reverse\"><path d=\"M0,0 L10,5 L0,10 z\" fill=\"#0FE6DD\"/></marker></defs><rect x=\"10\" y=\"30\" width=\"200\" height=\"76\" rx=\"10\" fill=\"rgba(214,217,222,0.06)\" stroke=\"#D6D9DE\" stroke-width=\"1.5\"/><text x=\"110\" y=\"65\" text-anchor=\"middle\" font-family=\"system-ui, -apple-system, 'Segoe UI', 'Noto Naskh Arabic', Tahoma, sans-serif\" font-size=\"15\" font-weight=\"600\" fill=\"#D6D9DE\">Secondary storage</text><text x=\"110\" y=\"85\" text-anchor=\"middle\" font-family=\"system-ui, -apple-system, 'Segoe UI', 'Noto Naskh Arabic', Tahoma, sans-serif\" font-size=\"14\" fill=\"#9AA0A8\" direction=\"rtl\">التخزين الثانوي</text><rect x=\"250\" y=\"30\" width=\"180\" height=\"76\" rx=\"10\" fill=\"rgba(15,230,221,0.08)\" stroke=\"#0FE6DD\" stroke-width=\"1.5\"/><text x=\"340\" y=\"65\" text-anchor=\"middle\" font-family=\"system-ui, -apple-system, 'Segoe UI', 'Noto Naskh Arabic', Tahoma, sans-serif\" font-size=\"15\" font-weight=\"600\" fill=\"#0FE6DD\">Main memory (RAM)</text><text x=\"340\" y=\"85\" text-anchor=\"middle\" font-family=\"system-ui, -apple-system, 'Segoe UI', 'Noto Naskh Arabic', Tahoma, sans-serif\" font-size=\"14\" fill=\"#9AA0A8\" direction=\"rtl\">الذاكرة الرئيسية</text><rect x=\"470\" y=\"30\" width=\"180\" height=\"76\" rx=\"10\" fill=\"rgba(214,217,222,0.06)\" stroke=\"#D6D9DE\" stroke-width=\"1.5\"/><text x=\"560\" y=\"65\" text-anchor=\"middle\" font-family=\"system-ui, -apple-system, 'Segoe UI', 'Noto Naskh Arabic', Tahoma, sans-serif\" font-size=\"15\" font-weight=\"600\" fill=\"#D6D9DE\">CPU</text><text x=\"560\" y=\"85\" text-anchor=\"middle\" font-family=\"system-ui, -apple-system, 'Segoe UI', 'Noto Naskh Arabic', Tahoma, sans-serif\" font-size=\"14\" fill=\"#9AA0A8\" direction=\"rtl\">المعالج</text><line x1=\"212\" y1=\"68\" x2=\"246\" y2=\"68\" stroke=\"#0FE6DD\" stroke-width=\"2\" marker-end=\"url(#cf2-flow-ar)\"/><line x1=\"432\" y1=\"68\" x2=\"466\" y2=\"68\" stroke=\"#0FE6DD\" stroke-width=\"2\" marker-end=\"url(#cf2-flow-ar)\" marker-start=\"url(#cf2-flow-ar)\"/><text x=\"110\" y=\"135\" text-anchor=\"middle\" font-family=\"system-ui, -apple-system, 'Segoe UI', 'Noto Naskh Arabic', Tahoma, sans-serif\" font-size=\"18\" font-weight=\"700\" fill=\"#0FE6DD\">1</text><text x=\"340\" y=\"135\" text-anchor=\"middle\" font-family=\"system-ui, -apple-system, 'Segoe UI', 'Noto Naskh Arabic', Tahoma, sans-serif\" font-size=\"18\" font-weight=\"700\" fill=\"#0FE6DD\">2</text><text x=\"560\" y=\"135\" text-anchor=\"middle\" font-family=\"system-ui, -apple-system, 'Segoe UI', 'Noto Naskh Arabic', Tahoma, sans-serif\" font-size=\"18\" font-weight=\"700\" fill=\"#0FE6DD\">3</text></svg>",
+      "caption": {
+        "en": "Opening a file: (1) it is read from secondary storage, (2) moved into main memory, (3) then the processor works on it.",
+        "ar": "فتح ملف: (1) يُقرأ من التخزين الثانوي، (2) ويُنقل إلى الذاكرة الرئيسية، (3) ثم يعمل عليه المعالج."
+      }
+    },
+    {
+      "type": "heading",
+      "level": 3,
+      "text": {
+        "en": "Memory types — summary table",
+        "ar": "أنواع الذاكرة — جدول مقارنة"
+      }
+    },
+    {
+      "type": "table",
+      "headers": [
+        {
+          "en": "Type",
+          "ar": "النوع"
+        },
+        {
+          "en": "Volatility",
+          "ar": "التطاير"
+        },
+        {
+          "en": "Main role",
+          "ar": "الدور الرئيسي"
+        }
+      ],
+      "rows": [
+        [
+          {
+            "en": "Registers",
+            "ar": "المسجلات"
+          },
+          {
+            "en": "Volatile",
+            "ar": "متطايرة"
+          },
+          {
+            "en": "The processor’s immediate operands and state",
+            "ar": "المعاملات الفورية للمعالج وحالته"
+          }
+        ],
+        [
+          {
+            "en": "Cache",
+            "ar": "الذاكرة المخبئية"
+          },
+          {
+            "en": "Volatile",
+            "ar": "متطايرة"
+          },
+          {
+            "en": "Reduces memory access latency",
+            "ar": "تقلّل زمن تأخير الوصول إلى الذاكرة"
+          }
+        ],
+        [
+          {
+            "en": "RAM",
+            "ar": "الذاكرة العشوائية"
+          },
+          {
+            "en": "Volatile",
+            "ar": "متطايرة"
+          },
+          {
+            "en": "Holds active programs and data",
+            "ar": "تحمل البرامج والبيانات النشطة"
+          }
+        ],
+        [
+          {
+            "en": "ROM / flash firmware",
+            "ar": "البرنامج الثابت على ROM أو فلاش"
+          },
+          {
+            "en": "Non-volatile",
+            "ar": "غير متطايرة"
+          },
+          {
+            "en": "Keeps the firmware",
+            "ar": "تحتفظ بالبرنامج الثابت"
+          }
+        ],
+        [
+          {
+            "en": "HDD / SSD",
+            "ar": "القرص الصلب / قرص الحالة الصلبة"
+          },
+          {
+            "en": "Non-volatile",
+            "ar": "غير متطايرة"
+          },
+          {
+            "en": "Long-term file storage",
+            "ar": "تخزين الملفات طويل الأمد"
+          }
+        ]
+      ]
+    },
+    {
+      "type": "heading",
+      "level": 2,
+      "text": {
+        "en": "3. Basic components of the CPU",
+        "ar": "3. المكونات الأساسية لوحدة المعالجة المركزية"
+      }
+    },
+    {
+      "type": "paragraph",
+      "text": {
+        "en": "The CPU is responsible for **interpreting and executing machine instructions**. Its basic functional organization includes the **control unit**, the **arithmetic logic unit** and the **registers**, together with the **memory interface**. Modern processors also contain additional execution units, caches, and mechanisms to coordinate instruction execution.",
+        "ar": "وحدة المعالجة المركزية مسؤولة عن **تفسير تعليمات الآلة وتنفيذها**. ويتضمن تنظيمها الوظيفي الأساسي **وحدة التحكم**، و**وحدة الحساب والمنطق**، و**المسجلات**، مع **واجهة الذاكرة**. كما تحتوي المعالجات الحديثة على وحدات تنفيذ إضافية، وذاكرات مخبئية، وآليات لتنسيق تنفيذ التعليمات."
+      }
+    },
+    {
+      "type": "svg",
+      "xml": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 680 300\" width=\"100%\" role=\"img\"><defs><marker id=\"cf2-cpu-ar\" viewBox=\"0 0 10 10\" refX=\"9\" refY=\"5\" markerWidth=\"7\" markerHeight=\"7\" orient=\"auto-start-reverse\"><path d=\"M0,0 L10,5 L0,10 z\" fill=\"#0FE6DD\"/></marker></defs><line x1=\"340\" y1=\"77\" x2=\"175\" y2=\"120\" stroke=\"#D6D9DE\" stroke-width=\"1.5\"/><line x1=\"340\" y1=\"77\" x2=\"505\" y2=\"120\" stroke=\"#D6D9DE\" stroke-width=\"1.5\"/><line x1=\"175\" y1=\"182\" x2=\"340\" y2=\"225\" stroke=\"#D6D9DE\" stroke-width=\"1.5\"/><line x1=\"505\" y1=\"182\" x2=\"340\" y2=\"225\" stroke=\"#D6D9DE\" stroke-width=\"1.5\"/><line x1=\"270\" y1=\"151\" x2=\"410\" y2=\"151\" stroke=\"#D6D9DE\" stroke-width=\"1.5\"/><rect x=\"230\" y=\"15\" width=\"220\" height=\"62\" rx=\"10\" fill=\"rgba(15,230,221,0.08)\" stroke=\"#0FE6DD\" stroke-width=\"1.5\"/><text x=\"340\" y=\"43\" text-anchor=\"middle\" font-family=\"system-ui, -apple-system, 'Segoe UI', 'Noto Naskh Arabic', Tahoma, sans-serif\" font-size=\"15\" font-weight=\"600\" fill=\"#0FE6DD\">Control unit (CU)</text><text x=\"340\" y=\"63\" text-anchor=\"middle\" font-family=\"system-ui, -apple-system, 'Segoe UI', 'Noto Naskh Arabic', Tahoma, sans-serif\" font-size=\"14\" fill=\"#9AA0A8\" direction=\"rtl\">وحدة التحكم</text><rect x=\"60\" y=\"120\" width=\"210\" height=\"62\" rx=\"10\" fill=\"rgba(214,217,222,0.06)\" stroke=\"#D6D9DE\" stroke-width=\"1.5\"/><text x=\"165\" y=\"148\" text-anchor=\"middle\" font-family=\"system-ui, -apple-system, 'Segoe UI', 'Noto Naskh Arabic', Tahoma, sans-serif\" font-size=\"15\" font-weight=\"600\" fill=\"#D6D9DE\">ALU</text><text x=\"165\" y=\"168\" text-anchor=\"middle\" font-family=\"system-ui, -apple-system, 'Segoe UI', 'Noto Naskh Arabic', Tahoma, sans-serif\" font-size=\"14\" fill=\"#9AA0A8\" direction=\"rtl\">وحدة الحساب والمنطق</text><rect x=\"410\" y=\"120\" width=\"210\" height=\"62\" rx=\"10\" fill=\"rgba(214,217,222,0.06)\" stroke=\"#D6D9DE\" stroke-width=\"1.5\"/><text x=\"515\" y=\"148\" text-anchor=\"middle\" font-family=\"system-ui, -apple-system, 'Segoe UI', 'Noto Naskh Arabic', Tahoma, sans-serif\" font-size=\"15\" font-weight=\"600\" fill=\"#D6D9DE\">Registers</text><text x=\"515\" y=\"168\" text-anchor=\"middle\" font-family=\"system-ui, -apple-system, 'Segoe UI', 'Noto Naskh Arabic', Tahoma, sans-serif\" font-size=\"14\" fill=\"#9AA0A8\" direction=\"rtl\">المسجلات</text><rect x=\"230\" y=\"225\" width=\"220\" height=\"62\" rx=\"10\" fill=\"rgba(214,217,222,0.06)\" stroke=\"#D6D9DE\" stroke-width=\"1.5\"/><text x=\"340\" y=\"253\" text-anchor=\"middle\" font-family=\"system-ui, -apple-system, 'Segoe UI', 'Noto Naskh Arabic', Tahoma, sans-serif\" font-size=\"15\" font-weight=\"600\" fill=\"#D6D9DE\">Memory interface</text><text x=\"340\" y=\"273\" text-anchor=\"middle\" font-family=\"system-ui, -apple-system, 'Segoe UI', 'Noto Naskh Arabic', Tahoma, sans-serif\" font-size=\"14\" fill=\"#9AA0A8\" direction=\"rtl\">واجهة الذاكرة</text></svg>",
+      "caption": {
+        "en": "Basic functional components of the CPU.",
+        "ar": "المكونات الوظيفية الأساسية لوحدة المعالجة المركزية."
+      }
+    },
+    {
+      "type": "heading",
+      "level": 3,
+      "text": {
+        "en": "Control unit (CU)",
+        "ar": "وحدة التحكم (CU)"
+      }
+    },
+    {
+      "type": "definition",
+      "term": {
+        "en": "Control unit (CU)",
+        "ar": "وحدة التحكم (CU)"
+      },
+      "text": {
+        "en": "Coordinates instruction execution. It interprets instruction encodings and generates the control signals that direct data movement and operations inside the processor. It also coordinates interactions with memory and other system resources.",
+        "ar": "تنسّق تنفيذ التعليمات؛ فهي تفسّر ترميزات التعليمات، وتولّد إشارات التحكم التي توجّه حركة البيانات والعمليات داخل المعالج، كما تنسّق التفاعل مع الذاكرة وموارد النظام الأخرى."
+      }
+    },
+    {
+      "type": "callout",
+      "variant": "tip",
+      "text": {
+        "en": "The control unit is like a **team leader**: it does not do the calculations itself, but it gives the orders and organizes everyone’s work.",
+        "ar": "وحدة التحكم مثل **قائد الفريق**: لا تُجري الحسابات بنفسها، لكنها توزّع الأوامر وتنظّم عمل الجميع."
+      }
+    },
+    {
+      "type": "heading",
+      "level": 3,
+      "text": {
+        "en": "Arithmetic logic unit (ALU)",
+        "ar": "وحدة الحساب والمنطق (ALU)"
+      }
+    },
+    {
+      "type": "definition",
+      "term": {
+        "en": "Arithmetic logic unit (ALU)",
+        "ar": "وحدة الحساب والمنطق (ALU)"
+      },
+      "text": {
+        "en": "Performs integer arithmetic and logical operations, including addition, subtraction, comparisons and the bitwise operations AND, OR and NOT.",
+        "ar": "تُجري العمليات الحسابية على الأعداد الصحيحة والعمليات المنطقية، بما فيها الجمع والطرح والمقارنات وعمليات البت AND وOR وNOT."
+      }
+    },
+    {
+      "type": "list",
+      "ordered": false,
+      "items": [
+        {
+          "en": "Other execution units may handle **floating-point** calculations (numbers with fractions) or specialized operations.",
+          "ar": "قد تتولّى وحدات تنفيذ أخرى الحسابات ذات **الفاصلة العائمة** (الأعداد الكسرية) أو العمليات المتخصصة."
+        },
+        {
+          "en": "The results of operations may update the processor’s **status flags**.",
+          "ar": "قد تؤدي نتائج العمليات إلى تحديث **أعلام الحالة** في المعالج."
+        }
+      ]
+    },
+    {
+      "type": "example",
+      "title": {
+        "en": "Illustrative ALU operations",
+        "ar": "أمثلة توضيحية على عمليات الوحدة"
+      },
+      "text": {
+        "en": "Addition: 5 + 3 = 8. Subtraction: 9 − 4 = 5. Comparison: is 5 > 3? → yes. Bitwise: 1 AND 0 = 0, 1 OR 0 = 1, NOT 1 = 0.",
+        "ar": "الجمع: 5 + 3 = 8. الطرح: 9 − 4 = 5. المقارنة: هل 5 > 3؟ ← نعم. عمليات البت: 1 AND 0 = 0، و1 OR 0 = 1، وNOT 1 = 0."
+      }
+    },
+    {
+      "type": "heading",
+      "level": 3,
+      "text": {
+        "en": "Registers",
+        "ar": "المسجلات"
+      }
+    },
+    {
+      "type": "paragraph",
+      "text": {
+        "en": "Registers hold the information that the processor needs **immediately**.",
+        "ar": "تحتفظ المسجلات بالمعلومات التي يحتاجها المعالج **فوراً**."
+      }
+    },
+    {
+      "type": "table",
+      "headers": [
+        {
+          "en": "Register",
+          "ar": "المسجل"
+        },
+        {
+          "en": "What it holds",
+          "ar": "ما يحتفظ به"
+        }
+      ],
+      "rows": [
+        [
+          {
+            "en": "General-purpose registers",
+            "ar": "المسجلات العامة الغرض"
+          },
+          {
+            "en": "Operands and intermediate results",
+            "ar": "المعاملات والنتائج الوسيطة"
+          }
+        ],
+        [
+          {
+            "en": "Program counter (PC)",
+            "ar": "عدّاد البرنامج (PC)"
+          },
+          {
+            "en": "Identifies the next instruction, according to the processor architecture",
+            "ar": "يحدّد التعليمة التالية وفقاً لمعمارية المعالج"
+          }
+        ],
+        [
+          {
+            "en": "Status registers",
+            "ar": "مسجلات الحالة"
+          },
+          {
+            "en": "Condition or control information",
+            "ar": "معلومات الشروط أو التحكم"
+          }
+        ],
+        [
+          {
+            "en": "Instruction register (IR)",
+            "ar": "مسجل التعليمة (IR)"
+          },
+          {
+            "en": "A useful conceptual representation of the instruction being decoded",
+            "ar": "تمثيل مفاهيمي مفيد للتعليمة التي يجري فك ترميزها"
+          }
+        ]
+      ]
+    },
+    {
+      "type": "example",
+      "title": {
+        "en": "Registers at work",
+        "ar": "المسجلات أثناء العمل"
+      },
+      "text": {
+        "en": "While adding 5 + 3: the program counter (PC) moves on to the next instruction, the instruction register (IR) holds the instruction “ADD”, and two general-purpose registers (for example R0 and R1) hold the numbers 5 and 3.",
+        "ar": "أثناء جمع 5 + 3: يتقدّم عدّاد البرنامج (PC) إلى التعليمة التالية، ويحمل مسجل التعليمة (IR) تعليمة الجمع «ADD»، ويحمل مسجلان عامّا الغرض (مثل R0 وR1) العددين 5 و3."
+      }
+    },
+    {
+      "type": "heading",
+      "level": 3,
+      "text": {
+        "en": "The instruction cycle",
+        "ar": "دورة التعليمة"
+      }
+    },
+    {
+      "type": "paragraph",
+      "text": {
+        "en": "The instruction cycle describes the conceptual sequence the processor follows for each instruction:",
+        "ar": "تصف دورة التعليمة التسلسل المفاهيمي الذي يتّبعه المعالج مع كل تعليمة:"
+      }
+    },
+    {
+      "type": "svg",
+      "xml": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 680 324\" width=\"100%\" role=\"img\"><defs><marker id=\"cf2-icycle-ar\" viewBox=\"0 0 10 10\" refX=\"9\" refY=\"5\" markerWidth=\"7\" markerHeight=\"7\" orient=\"auto-start-reverse\"><path d=\"M0,0 L10,5 L0,10 z\" fill=\"#0FE6DD\"/></marker></defs><rect x=\"240\" y=\"10\" width=\"200\" height=\"64\" rx=\"10\" fill=\"rgba(15,230,221,0.08)\" stroke=\"#0FE6DD\" stroke-width=\"1.5\"/><text x=\"340\" y=\"39\" text-anchor=\"middle\" font-family=\"system-ui, -apple-system, 'Segoe UI', 'Noto Naskh Arabic', Tahoma, sans-serif\" font-size=\"15\" font-weight=\"600\" fill=\"#0FE6DD\">Fetch</text><text x=\"340\" y=\"59\" text-anchor=\"middle\" font-family=\"system-ui, -apple-system, 'Segoe UI', 'Noto Naskh Arabic', Tahoma, sans-serif\" font-size=\"14\" fill=\"#9AA0A8\" direction=\"rtl\">الجلب</text><rect x=\"470\" y=\"130\" width=\"200\" height=\"64\" rx=\"10\" fill=\"rgba(214,217,222,0.06)\" stroke=\"#D6D9DE\" stroke-width=\"1.5\"/><text x=\"570\" y=\"159\" text-anchor=\"middle\" font-family=\"system-ui, -apple-system, 'Segoe UI', 'Noto Naskh Arabic', Tahoma, sans-serif\" font-size=\"15\" font-weight=\"600\" fill=\"#D6D9DE\">Decode</text><text x=\"570\" y=\"179\" text-anchor=\"middle\" font-family=\"system-ui, -apple-system, 'Segoe UI', 'Noto Naskh Arabic', Tahoma, sans-serif\" font-size=\"14\" fill=\"#9AA0A8\" direction=\"rtl\">فك الترميز</text><rect x=\"240\" y=\"250\" width=\"200\" height=\"64\" rx=\"10\" fill=\"rgba(214,217,222,0.06)\" stroke=\"#D6D9DE\" stroke-width=\"1.5\"/><text x=\"340\" y=\"279\" text-anchor=\"middle\" font-family=\"system-ui, -apple-system, 'Segoe UI', 'Noto Naskh Arabic', Tahoma, sans-serif\" font-size=\"15\" font-weight=\"600\" fill=\"#D6D9DE\">Execute</text><text x=\"340\" y=\"299\" text-anchor=\"middle\" font-family=\"system-ui, -apple-system, 'Segoe UI', 'Noto Naskh Arabic', Tahoma, sans-serif\" font-size=\"14\" fill=\"#9AA0A8\" direction=\"rtl\">التنفيذ</text><rect x=\"10\" y=\"130\" width=\"200\" height=\"64\" rx=\"10\" fill=\"rgba(214,217,222,0.06)\" stroke=\"#D6D9DE\" stroke-width=\"1.5\"/><text x=\"110\" y=\"159\" text-anchor=\"middle\" font-family=\"system-ui, -apple-system, 'Segoe UI', 'Noto Naskh Arabic', Tahoma, sans-serif\" font-size=\"15\" font-weight=\"600\" fill=\"#D6D9DE\">Write back</text><text x=\"110\" y=\"179\" text-anchor=\"middle\" font-family=\"system-ui, -apple-system, 'Segoe UI', 'Noto Naskh Arabic', Tahoma, sans-serif\" font-size=\"14\" fill=\"#9AA0A8\" direction=\"rtl\">كتابة النتيجة</text><path d=\"M442,42 Q570,42 570,126\" fill=\"none\" stroke=\"#0FE6DD\" stroke-width=\"2\" marker-end=\"url(#cf2-icycle-ar)\"/><path d=\"M570,196 Q570,282 444,282\" fill=\"none\" stroke=\"#0FE6DD\" stroke-width=\"2\" marker-end=\"url(#cf2-icycle-ar)\"/><path d=\"M238,282 Q110,282 110,198\" fill=\"none\" stroke=\"#0FE6DD\" stroke-width=\"2\" marker-end=\"url(#cf2-icycle-ar)\"/><path d=\"M110,128 Q110,42 236,42\" fill=\"none\" stroke=\"#0FE6DD\" stroke-width=\"2\" stroke-dasharray=\"6 5\" marker-end=\"url(#cf2-icycle-ar)\"/></svg>",
+      "caption": {
+        "en": "The conceptual instruction cycle: fetch → decode → execute → write back, then repeat with the next instruction.",
+        "ar": "دورة التعليمة المفاهيمية: الجلب ← فك الترميز ← التنفيذ ← كتابة النتيجة، ثم التكرار مع التعليمة التالية."
+      }
+    },
+    {
+      "type": "list",
+      "ordered": true,
+      "items": [
+        {
+          "en": "**Fetch** the instruction from memory.",
+          "ar": "**الجلب**: جلب التعليمة من الذاكرة."
+        },
+        {
+          "en": "**Decode** its meaning.",
+          "ar": "**فك الترميز**: فهم معنى التعليمة."
+        },
+        {
+          "en": "**Execute** the specified operation.",
+          "ar": "**التنفيذ**: تنفيذ العملية المحدّدة."
+        },
+        {
+          "en": "**Write back** the result when needed. Then the cycle repeats with the next instruction.",
+          "ar": "**كتابة النتيجة** عند الحاجة، ثم تتكرّر الدورة مع التعليمة التالية."
+        }
+      ]
+    },
+    {
+      "type": "callout",
+      "variant": "note",
+      "text": {
+        "en": "Modern processors may overlap or reorder internal operations, while still preserving the required architectural behavior (the final result is the same).",
+        "ar": "قد تُداخل المعالجات الحديثة العمليات الداخلية أو تعيد ترتيبها، مع الحفاظ على السلوك المعماري المطلوب (فتبقى النتيجة النهائية نفسها)."
+      }
+    },
+    {
+      "type": "heading",
+      "level": 2,
+      "text": {
+        "en": "4. Computer ports",
+        "ar": "4. منافذ الحاسوب"
+      }
+    },
+    {
+      "type": "definition",
+      "term": {
+        "en": "Computer port",
+        "ar": "منفذ الحاسوب"
+      },
+      "text": {
+        "en": "A physical connection interface through which a device exchanges signals with the computer.",
+        "ar": "واجهة توصيل مادية يتبادل الجهاز من خلالها الإشارات مع الحاسوب."
+      }
+    },
+    {
+      "type": "callout",
+      "variant": "warning",
+      "text": {
+        "en": "The **connector shape alone** does not always determine the supported communication standard, speed or power-delivery capability. Example: two USB Type-C ports can look identical but support different features.",
+        "ar": "**شكل الموصل وحده** لا يحدّد دائماً معيار الاتصال المدعوم أو السرعة أو القدرة على نقل الطاقة. مثال: قد يبدو منفذا USB Type-C متطابقين، لكنهما يدعمان ميزات مختلفة."
+      }
+    },
+    {
+      "type": "table",
+      "headers": [
+        {
+          "en": "Port / interface",
+          "ar": "المنفذ / الواجهة"
+        },
+        {
+          "en": "Primary function",
+          "ar": "الوظيفة الأساسية"
+        }
+      ],
+      "rows": [
+        [
+          {
+            "en": "USB Type-A",
+            "ar": "USB Type-A"
+          },
+          {
+            "en": "Peripheral data transfer and power",
+            "ar": "نقل بيانات الأجهزة الطرفية وتزويدها بالطاقة"
+          }
+        ],
+        [
+          {
+            "en": "USB Type-C",
+            "ar": "USB Type-C"
+          },
+          {
+            "en": "Reversible connector; its capabilities depend on its implementation",
+            "ar": "موصل قابل للقلب، وقدراته تعتمد على طريقة تنفيذه"
+          }
+        ],
+        [
+          {
+            "en": "HDMI",
+            "ar": "HDMI"
+          },
+          {
+            "en": "Digital video and audio transmission",
+            "ar": "نقل الفيديو والصوت الرقمي"
+          }
+        ],
+        [
+          {
+            "en": "DisplayPort",
+            "ar": "DisplayPort"
+          },
+          {
+            "en": "Digital display connection",
+            "ar": "توصيل الشاشة رقمياً"
+          }
+        ],
+        [
+          {
+            "en": "VGA",
+            "ar": "VGA"
+          },
+          {
+            "en": "Analog video transmission",
+            "ar": "نقل الفيديو التناظري"
+          }
+        ],
+        [
+          {
+            "en": "Ethernet (RJ45-style)",
+            "ar": "منفذ الشبكة Ethernet (من نوع RJ45)"
+          },
+          {
+            "en": "Wired network connection",
+            "ar": "الاتصال بالشبكة السلكية"
+          }
+        ],
+        [
+          {
+            "en": "3.5 mm audio",
+            "ar": "منفذ الصوت 3.5 ملم"
+          },
+          {
+            "en": "Analog audio input or output",
+            "ar": "إدخال الصوت التناظري أو إخراجه"
+          }
+        ],
+        [
+          {
+            "en": "Thunderbolt",
+            "ar": "Thunderbolt"
+          },
+          {
+            "en": "High-speed data and display connections through compatible ports",
+            "ar": "اتصال عالي السرعة للبيانات والشاشات عبر المنافذ المتوافقة"
+          }
+        ],
+        [
+          {
+            "en": "SATA",
+            "ar": "SATA"
+          },
+          {
+            "en": "Connecting internal storage devices",
+            "ar": "توصيل أجهزة التخزين الداخلية"
+          }
+        ]
+      ]
+    },
+    {
+      "type": "callout",
+      "variant": "tip",
+      "text": {
+        "en": "Video ports: **VGA is the only analog one**; HDMI (video + audio) and DisplayPort are digital.",
+        "ar": "منافذ الفيديو: **VGA هو المنفذ التناظري الوحيد**، أما HDMI (فيديو وصوت) وDisplayPort فرقميّان."
+      }
+    },
+    {
+      "type": "heading",
+      "level": 2,
+      "text": {
+        "en": "5. The personal computer (PC)",
+        "ar": "5. الحاسوب الشخصي (PC)"
+      }
+    },
+    {
+      "type": "heading",
+      "level": 3,
+      "text": {
+        "en": "Features of personal computers",
+        "ar": "خصائص الحواسيب الشخصية"
+      }
+    },
+    {
+      "type": "table",
+      "headers": [
+        {
+          "en": "Feature",
+          "ar": "الخاصية"
+        },
+        {
+          "en": "What it depends on / affects",
+          "ar": "ما تعتمد عليه أو تؤثّر فيه"
+        }
+      ],
+      "rows": [
+        [
+          {
+            "en": "Processing performance",
+            "ar": "أداء المعالجة"
+          },
+          {
+            "en": "Depends on the processor architecture, the number of cores, the clock frequency and the workload characteristics",
+            "ar": "يعتمد على معمارية المعالج، وعدد الأنوية، وتردد الساعة، وخصائص حِمل العمل"
+          }
+        ],
+        [
+          {
+            "en": "Memory capacity",
+            "ar": "سعة الذاكرة"
+          },
+          {
+            "en": "Affects how much active data can be held",
+            "ar": "تؤثّر في كمية البيانات النشطة التي يمكن الاحتفاظ بها"
+          }
+        ],
+        [
+          {
+            "en": "Storage capacity and access speed",
+            "ar": "سعة التخزين وسرعة الوصول"
+          },
+          {
+            "en": "Affect file retention and loading performance",
+            "ar": "تؤثّران في الاحتفاظ بالملفات وأداء التحميل"
+          }
+        ],
+        [
+          {
+            "en": "Connectivity",
+            "ar": "قابلية الاتصال"
+          },
+          {
+            "en": "Determines the available peripheral and network interfaces",
+            "ar": "تحدّد واجهات الأجهزة الطرفية والشبكة المتاحة"
+          }
+        ],
+        [
+          {
+            "en": "Portability, power consumption, upgradeability, physical size",
+            "ar": "قابلية النقل، واستهلاك الطاقة، وقابلية الترقية، والحجم المادي"
+          },
+          {
+            "en": "Vary between personal computer designs",
+            "ar": "تختلف بين تصاميم الحواسيب الشخصية"
+          }
+        ]
+      ]
+    },
+    {
+      "type": "heading",
+      "level": 3,
+      "text": {
+        "en": "Types of personal computers",
+        "ar": "أنواع الحواسيب الشخصية"
+      }
+    },
+    {
+      "type": "table",
+      "headers": [
+        {
+          "en": "Type",
+          "ar": "النوع"
+        },
+        {
+          "en": "Description",
+          "ar": "الوصف"
+        }
+      ],
+      "rows": [
+        [
+          {
+            "en": "Desktop computer",
+            "ar": "الحاسوب المكتبي"
+          },
+          {
+            "en": "A stationary system, often with a separate monitor and peripherals",
+            "ar": "نظام ثابت، غالباً مع شاشة وأجهزة طرفية منفصلة"
+          }
+        ],
+        [
+          {
+            "en": "Laptop / notebook",
+            "ar": "الحاسوب المحمول / الدفتري"
+          },
+          {
+            "en": "A portable system with an integrated screen, keyboard and battery",
+            "ar": "نظام محمول تُدمج فيه الشاشة ولوحة المفاتيح والبطارية"
+          }
+        ],
+        [
+          {
+            "en": "All-in-one computer",
+            "ar": "الحاسوب المتكامل"
+          },
+          {
+            "en": "The computer components are built into the monitor housing",
+            "ar": "مكونات الحاسوب مدمجة داخل هيكل الشاشة"
+          }
+        ],
+        [
+          {
+            "en": "Mini PC",
+            "ar": "الحاسوب المصغّر"
+          },
+          {
+            "en": "A compact desktop system with reduced physical dimensions",
+            "ar": "نظام مكتبي مدمج بأبعاد مادية مصغّرة"
+          }
+        ],
+        [
+          {
+            "en": "Workstation",
+            "ar": "محطة العمل"
+          },
+          {
+            "en": "A personal system designed for heavy professional workloads",
+            "ar": "نظام شخصي مصمّم لأحمال العمل المهنية الثقيلة"
+          }
+        ],
+        [
+          {
+            "en": "Tablet PC",
+            "ar": "الحاسوب اللوحي"
+          },
+          {
+            "en": "A touch-based portable computer, sometimes with a detachable keyboard",
+            "ar": "حاسوب محمول يعتمد على اللمس، وأحياناً مع لوحة مفاتيح قابلة للفصل"
+          }
+        ]
+      ]
+    },
+    {
+      "type": "example",
+      "title": {
+        "en": "Choosing a PC",
+        "ar": "اختيار حاسوب شخصي"
+      },
+      "text": {
+        "en": "An engineering student who runs heavy 3D design or AI training software needs a **workstation**; a student who studies in the library and travels needs a **laptop**; a family that wants one screen with the computer inside it may choose an **all-in-one**.",
+        "ar": "طالب الهندسة الذي يشغّل برامج تصميم ثلاثي الأبعاد ثقيلة أو تدريب نماذج ذكاء اصطناعي يحتاج إلى **محطة عمل**؛ والطالب الذي يذاكر في المكتبة ويتنقّل يحتاج إلى **حاسوب محمول**؛ والعائلة التي تريد شاشة واحدة بداخلها الحاسوب قد تختار **حاسوباً متكاملاً**."
+      }
+    },
+    {
+      "type": "heading",
+      "level": 2,
+      "text": {
+        "en": "Summary",
+        "ar": "الخلاصة"
+      }
+    },
+    {
+      "type": "list",
+      "ordered": false,
+      "items": [
+        {
+          "en": "The **motherboard** connects the components; the **CPU** executes general instructions; the **GPU** handles parallel (especially graphics) operations; the **PSU** provides regulated direct current; the **cooling system** removes heat; **HDD/SSD** store data permanently.",
+          "ar": "**اللوحة الأم** تربط المكونات؛ و**المعالج** ينفّذ التعليمات العامة؛ و**معالج الرسوميات** للعمليات المتوازية (ولا سيّما الرسوميات)؛ و**وحدة الطاقة** تزوّد تياراً مستمراً منظّماً؛ و**نظام التبريد** يزيل الحرارة؛ و**HDD/SSD** للتخزين الدائم."
+        },
+        {
+          "en": "Memory is a **hierarchy**: registers → cache → main memory → storage. Registers, cache and RAM are **volatile**; ROM/flash and HDD/SSD are **non-volatile**.",
+          "ar": "الذاكرة **هرمية**: المسجلات ← المخبئية ← الرئيسية ← التخزين. والمسجلات والمخبئية وRAM **متطايرة**، أما ROM/فلاش وHDD/SSD **فغير متطايرة**."
+        },
+        {
+          "en": "DRAM needs periodic refresh; SRAM does not and is used in cache. Modern firmware is usually stored in flash.",
+          "ar": "DRAM تحتاج إلى إنعاش دوري، أما SRAM فلا تحتاج إليه وتُستخدم في المخبئية. وتُخزَّن البرامج الثابتة الحديثة عادةً في ذاكرة فلاش."
+        },
+        {
+          "en": "The CPU = **control unit + ALU + registers** (with a memory interface), working through the cycle **fetch → decode → execute → write back**.",
+          "ar": "المعالج = **وحدة التحكم + وحدة الحساب والمنطق + المسجلات** (مع واجهة الذاكرة)، ويعمل بدورة **الجلب ← فك الترميز ← التنفيذ ← كتابة النتيجة**."
+        },
+        {
+          "en": "A **port** is a physical connection interface; its shape alone does not always tell you its standard, speed or power capability.",
+          "ar": "**المنفذ** واجهة توصيل مادية، وشكله وحده لا يحدّد دائماً معياره أو سرعته أو قدرته على نقل الطاقة."
+        },
+        {
+          "en": "PC types: desktop, laptop, all-in-one, mini PC, workstation, tablet PC.",
+          "ar": "أنواع الحواسيب الشخصية: المكتبي، والمحمول، والمتكامل، والمصغّر، ومحطة العمل، واللوحي."
+        }
+      ]
+    }
+  ],
+  "quiz": [
+    {
+      "type": "mcq",
+      "prompt": {
+        "en": "What is the main printed circuit board of the computer that provides the connections, sockets and interfaces for the processor, memory, storage and expansion devices?",
+        "ar": "ما لوحة الدوائر المطبوعة الرئيسية في الحاسوب التي توفّر التوصيلات والمقابس والواجهات للمعالج والذاكرة والتخزين وأجهزة التوسعة؟"
+      },
+      "options": [
+        {
+          "en": "The central processing unit",
+          "ar": "وحدة المعالجة المركزية"
+        },
+        {
+          "en": "The motherboard",
+          "ar": "اللوحة الأم"
+        },
+        {
+          "en": "An expansion card",
+          "ar": "بطاقة التوسعة"
+        },
+        {
+          "en": "The power supply unit",
+          "ar": "وحدة تزويد الطاقة"
+        }
+      ],
+      "correct": 1,
+      "explanation": {
+        "en": "The motherboard is the main printed circuit board that connects the system components together.",
+        "ar": "اللوحة الأم هي لوحة الدوائر المطبوعة الرئيسية التي تربط مكونات النظام ببعضها."
+      },
+      "optionExplanations": [
+        {
+          "en": "The processor is mounted on the motherboard and executes instructions, but it is not the board that connects the components.",
+          "ar": "المعالج يُركَّب على اللوحة الأم وينفّذ التعليمات، لكنه ليس اللوحة التي تربط المكونات."
+        },
+        null,
+        {
+          "en": "An expansion card adds extra capabilities through the motherboard’s interfaces; it is not the main board.",
+          "ar": "بطاقة التوسعة تضيف قدرات إضافية عبر واجهات اللوحة الأم، وليست اللوحة الرئيسية."
+        },
+        {
+          "en": "The power supply unit supplies regulated electrical power; it does not provide sockets for the components.",
+          "ar": "وحدة تزويد الطاقة تزوّد طاقة كهربائية منظّمة، ولا توفّر المقابس للمكونات."
+        }
+      ]
+    },
+    {
+      "type": "mcq",
+      "prompt": {
+        "en": "What distinguishes the graphics processing unit (GPU) from the central processing unit (CPU)?",
+        "ar": "ما الذي يميّز وحدة معالجة الرسوميات (GPU) عن وحدة المعالجة المركزية (CPU)؟"
+      },
+      "options": [
+        {
+          "en": "It stores data permanently",
+          "ar": "تخزّن البيانات تخزيناً دائماً"
+        },
+        {
+          "en": "It can never be integrated inside the processor package",
+          "ar": "لا يمكن أبداً أن تكون مدمجة داخل حزمة المعالج"
+        },
+        {
+          "en": "It is designed to perform many operations in parallel, especially graphics-related operations",
+          "ar": "مصمّمة لتنفيذ عمليات كثيرة على التوازي، ولا سيّما العمليات المرتبطة بالرسوميات"
+        },
+        {
+          "en": "It dissipates the heat produced by the components",
+          "ar": "تبدّد الحرارة الناتجة عن المكونات"
+        }
+      ],
+      "correct": 2,
+      "explanation": {
+        "en": "The CPU executes general-purpose instructions, while the GPU is designed to run many operations in parallel, especially graphics.",
+        "ar": "المعالج ينفّذ تعليمات البرامج ذات الأغراض العامة، أما معالج الرسوميات فمصمّم لتنفيذ عمليات كثيرة على التوازي، ولا سيّما الرسوميات."
+      },
+      "optionExplanations": [
+        {
+          "en": "Permanent storage is the job of the HDD/SSD, not the GPU.",
+          "ar": "التخزين الدائم وظيفة HDD/SSD، لا وظيفة معالج الرسوميات."
+        },
+        {
+          "en": "Wrong: a GPU may be integrated inside the processor package or be a separate expansion device.",
+          "ar": "خطأ؛ فقد تكون وحدة معالجة الرسوميات مدمجة داخل حزمة المعالج أو جهاز توسعة منفصلاً."
+        },
+        null,
+        {
+          "en": "Dissipating heat is the job of the cooling system.",
+          "ar": "تبديد الحرارة وظيفة نظام التبريد."
+        }
+      ]
+    },
+    {
+      "type": "mcq",
+      "prompt": {
+        "en": "Volatile memory is memory that:",
+        "ar": "الذاكرة المتطايرة هي الذاكرة التي:"
+      },
+      "options": [
+        {
+          "en": "Keeps information after the power is removed",
+          "ar": "تحافظ على المعلومات بعد فصل الطاقة"
+        },
+        {
+          "en": "Can never be written to",
+          "ar": "لا يمكن الكتابة عليها أبداً"
+        },
+        {
+          "en": "Is used only for long-term storage",
+          "ar": "تُستخدم فقط للتخزين طويل الأمد"
+        },
+        {
+          "en": "Needs electrical power to keep its contents",
+          "ar": "تحتاج إلى الطاقة الكهربائية للاحتفاظ بمحتوياتها"
+        }
+      ],
+      "correct": 3,
+      "explanation": {
+        "en": "Volatile memory loses its contents when the power is removed, while non-volatile memory keeps them.",
+        "ar": "الذاكرة المتطايرة تفقد محتوياتها عند فصل الطاقة، أما غير المتطايرة فتحافظ عليها."
+      },
+      "optionExplanations": [
+        {
+          "en": "This is the definition of non-volatile memory.",
+          "ar": "هذا تعريف الذاكرة غير المتطايرة."
+        },
+        {
+          "en": "This does not define volatility; volatile RAM is written to all the time.",
+          "ar": "هذا لا يعرّف التطاير؛ فالذاكرة RAM المتطايرة تُكتب عليها البيانات باستمرار."
+        },
+        {
+          "en": "Long-term storage uses non-volatile memory such as an HDD or SSD.",
+          "ar": "التخزين طويل الأمد يكون في ذاكرة غير متطايرة مثل HDD أو SSD."
+        },
+        null
+      ]
+    },
+    {
+      "type": "mcq",
+      "prompt": {
+        "en": "In the memory hierarchy, which level is the fastest and smallest?",
+        "ar": "في هرمية الذاكرة، أيّ المستويات هو الأسرع والأصغر؟"
+      },
+      "options": [
+        {
+          "en": "Registers",
+          "ar": "المسجلات"
+        },
+        {
+          "en": "Storage",
+          "ar": "التخزين"
+        },
+        {
+          "en": "Main memory",
+          "ar": "الذاكرة الرئيسية"
+        },
+        {
+          "en": "Cache memory",
+          "ar": "الذاكرة المخبئية"
+        }
+      ],
+      "correct": 0,
+      "explanation": {
+        "en": "The hierarchy goes from the fastest and smallest (registers) down to the largest, permanent storage.",
+        "ar": "تبدأ الهرمية من الأسرع والأصغر (المسجلات) نزولاً إلى التخزين الدائم الأكبر."
+      },
+      "optionExplanations": [
+        null,
+        {
+          "en": "Storage is at the bottom of the hierarchy: the largest and permanent, not the fastest.",
+          "ar": "التخزين في أسفل الهرمية: الأكبر والدائم، وليس الأسرع."
+        },
+        {
+          "en": "Main memory comes after the registers and the cache in speed.",
+          "ar": "الذاكرة الرئيسية تأتي بعد المسجلات والذاكرة المخبئية من حيث السرعة."
+        },
+        {
+          "en": "Cache is fast, but the registers are above it in the hierarchy, so the registers are the fastest and smallest.",
+          "ar": "الذاكرة المخبئية سريعة، لكن المسجلات فوقها في الهرمية، فالمسجلات هي الأسرع والأصغر."
+        }
+      ]
+    },
+    {
+      "type": "mcq",
+      "prompt": {
+        "en": "Which type of RAM is commonly used in cache memory?",
+        "ar": "أيّ نوع من RAM يُستخدم عادةً في الذاكرة المخبئية؟"
+      },
+      "options": [
+        {
+          "en": "DRAM",
+          "ar": "DRAM"
+        },
+        {
+          "en": "ROM",
+          "ar": "ROM"
+        },
+        {
+          "en": "SRAM",
+          "ar": "SRAM"
+        },
+        {
+          "en": "HDD",
+          "ar": "HDD"
+        }
+      ],
+      "correct": 2,
+      "explanation": {
+        "en": "SRAM keeps its bits without periodic refresh and is commonly used in cache memory.",
+        "ar": "SRAM تحتفظ بالبتات دون إنعاش دوري، وتُستخدم عادةً في الذاكرة المخبئية."
+      },
+      "optionExplanations": [
+        {
+          "en": "DRAM needs periodic refresh and is used as the main working memory; the type used in cache is SRAM.",
+          "ar": "DRAM تحتاج إلى إنعاش دوري وتُستخدم ذاكرةَ عمل رئيسية، أما النوع المستخدم في المخبئية فهو SRAM."
+        },
+        {
+          "en": "ROM is non-volatile memory intended mainly for reading; it is not a type of RAM.",
+          "ar": "ROM ذاكرة غير متطايرة مخصّصة أساساً للقراءة، وليست نوعاً من RAM."
+        },
+        null,
+        {
+          "en": "An HDD is a secondary storage device, not RAM.",
+          "ar": "القرص الصلب HDD جهاز تخزين ثانوي، وليس ذاكرة RAM."
+        }
+      ]
+    },
+    {
+      "type": "truefalse",
+      "prompt": {
+        "en": "Ordinary processor instructions usually work on data directly on the hard disk, without moving it into main memory first.",
+        "ar": "تعمل تعليمات المعالج الاعتيادية عادةً على البيانات مباشرةً في القرص الصلب، دون نقلها أولاً إلى الذاكرة الرئيسية."
+      },
+      "options": [
+        {
+          "en": "True",
+          "ar": "صح"
+        },
+        {
+          "en": "False",
+          "ar": "خطأ"
+        }
+      ],
+      "correct": 1,
+      "explanation": {
+        "en": "Data in secondary storage usually must be moved into working memory (main memory) before ordinary processor instructions can operate on it.",
+        "ar": "يجب عادةً نقل البيانات الموجودة في التخزين الثانوي إلى ذاكرة العمل (الذاكرة الرئيسية) قبل أن تعمل عليها تعليمات المعالج الاعتيادية."
+      },
+      "optionExplanations": [
+        {
+          "en": "Secondary storage has higher access latency, and data is usually moved into working memory first; the processor does not normally work on it directly on the disk.",
+          "ar": "للتخزين الثانوي زمن تأخير أعلى في الوصول، والبيانات تُنقل عادةً إلى ذاكرة العمل أولاً؛ فالمعالج لا يعمل عليها مباشرةً في القرص في الحالة الاعتيادية."
+        },
+        null
+      ]
+    },
+    {
+      "type": "mcq",
+      "prompt": {
+        "en": "Which unit interprets instruction encodings and generates the control signals that direct data movement inside the processor?",
+        "ar": "أيّ وحدة تفسّر ترميزات التعليمات وتولّد إشارات التحكم التي توجّه حركة البيانات داخل المعالج؟"
+      },
+      "options": [
+        {
+          "en": "The arithmetic logic unit (ALU)",
+          "ar": "وحدة الحساب والمنطق (ALU)"
+        },
+        {
+          "en": "The registers",
+          "ar": "المسجلات"
+        },
+        {
+          "en": "The memory interface",
+          "ar": "واجهة الذاكرة"
+        },
+        {
+          "en": "The control unit (CU)",
+          "ar": "وحدة التحكم (CU)"
+        }
+      ],
+      "correct": 3,
+      "explanation": {
+        "en": "The control unit coordinates instruction execution: it interprets instruction encodings and generates control signals.",
+        "ar": "وحدة التحكم تنسّق تنفيذ التعليمات: فهي تفسّر ترميزاتها وتولّد إشارات التحكم."
+      },
+      "optionExplanations": [
+        {
+          "en": "The ALU performs arithmetic and logical operations, but it does not generate control signals.",
+          "ar": "وحدة الحساب والمنطق تُجري العمليات الحسابية والمنطقية، لكنها لا تولّد إشارات التحكم."
+        },
+        {
+          "en": "Registers hold the information the processor needs immediately; they do not coordinate execution.",
+          "ar": "المسجلات تحتفظ بالمعلومات التي يحتاجها المعالج فوراً، ولا تنسّق التنفيذ."
+        },
+        {
+          "en": "The memory interface connects the processor to memory; interpreting instructions is the control unit’s job.",
+          "ar": "واجهة الذاكرة تربط المعالج بالذاكرة، أما تفسير التعليمات فوظيفة وحدة التحكم."
+        },
+        null
+      ]
+    },
+    {
+      "type": "mcq",
+      "prompt": {
+        "en": "Which of the following are operations performed by the arithmetic logic unit (ALU)?",
+        "ar": "أيّ مما يلي من العمليات التي تُجريها وحدة الحساب والمنطق (ALU)؟"
+      },
+      "options": [
+        {
+          "en": "Supplying the components with regulated power",
+          "ar": "تزويد المكونات بطاقة منظّمة"
+        },
+        {
+          "en": "Addition, subtraction, comparisons and the bitwise operations AND, OR and NOT",
+          "ar": "الجمع والطرح والمقارنات وعمليات البت AND وOR وNOT"
+        },
+        {
+          "en": "Permanent storage of files",
+          "ar": "التخزين الدائم للملفات"
+        },
+        {
+          "en": "Identifying the next instruction",
+          "ar": "تحديد التعليمة التالية"
+        }
+      ],
+      "correct": 1,
+      "explanation": {
+        "en": "The ALU performs integer arithmetic and logical operations, such as addition, subtraction, comparisons, AND, OR and NOT.",
+        "ar": "تُجري وحدة الحساب والمنطق العمليات الحسابية على الأعداد الصحيحة والعمليات المنطقية، مثل الجمع والطرح والمقارنات وAND وOR وNOT."
+      },
+      "optionExplanations": [
+        {
+          "en": "This is the job of the power supply unit (PSU).",
+          "ar": "هذه وظيفة وحدة تزويد الطاقة (PSU)."
+        },
+        null,
+        {
+          "en": "This is the job of the HDD/SSD.",
+          "ar": "هذه وظيفة HDD/SSD."
+        },
+        {
+          "en": "This is the job of the program counter (PC).",
+          "ar": "هذه وظيفة عدّاد البرنامج (PC)."
+        }
+      ]
+    },
+    {
+      "type": "mcq",
+      "prompt": {
+        "en": "Which register identifies the next instruction, according to the processor architecture?",
+        "ar": "ما المسجل الذي يحدّد التعليمة التالية وفقاً لمعمارية المعالج؟"
+      },
+      "options": [
+        {
+          "en": "The instruction register (IR)",
+          "ar": "مسجل التعليمة (IR)"
+        },
+        {
+          "en": "The program counter (PC)",
+          "ar": "عدّاد البرنامج (PC)"
+        },
+        {
+          "en": "A status register",
+          "ar": "مسجل الحالة"
+        },
+        {
+          "en": "The general-purpose register R0",
+          "ar": "المسجل العام الغرض R0"
+        }
+      ],
+      "correct": 1,
+      "explanation": {
+        "en": "The program counter (PC) identifies the next instruction to be fetched.",
+        "ar": "عدّاد البرنامج (PC) يحدّد التعليمة التالية التي ستُجلب."
+      },
+      "optionExplanations": [
+        {
+          "en": "The IR represents the instruction being decoded now, not the next instruction.",
+          "ar": "مسجل التعليمة يمثّل التعليمة التي يجري فك ترميزها الآن، لا التعليمة التالية."
+        },
+        null,
+        {
+          "en": "Status registers hold condition or control information.",
+          "ar": "مسجلات الحالة تحتفظ بمعلومات الشروط أو التحكم."
+        },
+        {
+          "en": "General-purpose registers store operands and intermediate results.",
+          "ar": "المسجلات العامة الغرض تخزّن المعاملات والنتائج الوسيطة."
+        }
+      ]
+    },
+    {
+      "type": "mcq",
+      "prompt": {
+        "en": "What is the correct order of the instruction cycle?",
+        "ar": "ما الترتيب الصحيح لدورة التعليمة؟"
+      },
+      "options": [
+        {
+          "en": "Decode → fetch → execute → write back",
+          "ar": "فك الترميز ← الجلب ← التنفيذ ← كتابة النتيجة"
+        },
+        {
+          "en": "Execute → fetch → decode → write back",
+          "ar": "التنفيذ ← الجلب ← فك الترميز ← كتابة النتيجة"
+        },
+        {
+          "en": "Fetch → execute → decode → write back",
+          "ar": "الجلب ← التنفيذ ← فك الترميز ← كتابة النتيجة"
+        },
+        {
+          "en": "Fetch → decode → execute → write back",
+          "ar": "الجلب ← فك الترميز ← التنفيذ ← كتابة النتيجة"
+        }
+      ],
+      "correct": 3,
+      "explanation": {
+        "en": "The processor fetches the instruction from memory, decodes its meaning, executes the operation, then writes back the result when needed.",
+        "ar": "يجلب المعالج التعليمة من الذاكرة، ثم يفكّ ترميز معناها، ثم ينفّذ العملية، ثم يكتب النتيجة عند الحاجة."
+      },
+      "optionExplanations": [
+        {
+          "en": "An instruction cannot be decoded before it is fetched from memory.",
+          "ar": "لا يمكن فك ترميز تعليمة قبل جلبها من الذاكرة."
+        },
+        {
+          "en": "An instruction cannot be executed before it has been fetched and decoded.",
+          "ar": "لا يمكن تنفيذ تعليمة لم تُجلب ولم يُفكّ ترميزها بعد."
+        },
+        {
+          "en": "The meaning of the instruction must be understood (decoded) before it is executed.",
+          "ar": "يجب فهم معنى التعليمة (فك ترميزها) قبل تنفيذها."
+        },
+        null
+      ]
+    },
+    {
+      "type": "mcq",
+      "prompt": {
+        "en": "Which port is used for analog video?",
+        "ar": "أيّ منفذ يُستخدم لنقل الفيديو التناظري؟"
+      },
+      "options": [
+        {
+          "en": "HDMI",
+          "ar": "HDMI"
+        },
+        {
+          "en": "VGA",
+          "ar": "VGA"
+        },
+        {
+          "en": "DisplayPort",
+          "ar": "DisplayPort"
+        },
+        {
+          "en": "SATA",
+          "ar": "SATA"
+        }
+      ],
+      "correct": 1,
+      "explanation": {
+        "en": "VGA is the port used for analog video transmission.",
+        "ar": "VGA هو المنفذ المستخدم لنقل الفيديو التناظري."
+      },
+      "optionExplanations": [
+        {
+          "en": "HDMI carries digital video and audio, not analog.",
+          "ar": "منفذ HDMI ينقل الفيديو والصوت الرقميين، لا التناظريين."
+        },
+        null,
+        {
+          "en": "DisplayPort is for digital display connection.",
+          "ar": "منفذ DisplayPort لتوصيل الشاشة رقمياً."
+        },
+        {
+          "en": "SATA is for connecting internal storage devices, not video.",
+          "ar": "منفذ SATA لتوصيل أجهزة التخزين الداخلية، لا للفيديو."
+        }
+      ]
+    },
+    {
+      "type": "mcq",
+      "prompt": {
+        "en": "A computer whose components are built into the monitor housing is:",
+        "ar": "الحاسوب الذي تكون مكوناته مدمجة داخل هيكل الشاشة هو:"
+      },
+      "options": [
+        {
+          "en": "The workstation",
+          "ar": "محطة العمل"
+        },
+        {
+          "en": "The mini PC",
+          "ar": "الحاسوب المصغّر"
+        },
+        {
+          "en": "The desktop computer",
+          "ar": "الحاسوب المكتبي"
+        },
+        {
+          "en": "The all-in-one computer",
+          "ar": "الحاسوب المتكامل"
+        }
+      ],
+      "correct": 3,
+      "explanation": {
+        "en": "In an all-in-one computer, the computer components are built into the monitor housing.",
+        "ar": "في الحاسوب المتكامل تكون مكونات الحاسوب مدمجة داخل هيكل الشاشة."
+      },
+      "optionExplanations": [
+        {
+          "en": "A workstation is a personal system designed for heavy professional workloads.",
+          "ar": "محطة العمل نظام شخصي مصمّم لأحمال العمل المهنية الثقيلة."
+        },
+        {
+          "en": "A mini PC is a compact desktop system with reduced dimensions; its components are not inside the monitor.",
+          "ar": "الحاسوب المصغّر نظام مكتبي مدمج بأبعاد مصغّرة، ومكوناته ليست داخل الشاشة."
+        },
+        {
+          "en": "A desktop usually has a separate monitor and peripherals.",
+          "ar": "الحاسوب المكتبي يكون غالباً بشاشة وأجهزة طرفية منفصلة."
+        },
+        null
+      ]
+    }
+  ]
+}
