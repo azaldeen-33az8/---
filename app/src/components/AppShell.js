@@ -30,7 +30,7 @@ function MobileTopBar({ onMenu }) {
       style={[styles.topbar, { paddingTop: insets.top + 10, borderBottomColor: colors.glassLine }]}
     >
       <IconButton icon="menu" label={t('openMenu')} onPress={onMenu} />
-      <Logo size={36} />
+      <Logo size={36} variant="emblem" />
       <Txt variant="label" color="heading" numberOfLines={1} style={{ flex: 1 }}>
         {t('dept')}
       </Txt>

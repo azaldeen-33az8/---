@@ -2,7 +2,7 @@
 import fs from 'node:fs';
 import path from 'node:path';
 import { createRequire } from 'node:module';
-import { UI, DEPT, LETTERS, LOGO_PATH, escapeHtml, inlineHtml, plain, fileUrl, fontFaceCss, FONT_STACK, className } from './common.js';
+import { UI, DEPT, LETTERS, EMBLEM_PATH, escapeHtml, inlineHtml, plain, fileUrl, fontFaceCss, FONT_STACK, className } from './common.js';
 
 // SVG diagrams are drawn for the dark app; remap their palette for white paper.
 const PRINT_COLORS = [
@@ -166,7 +166,7 @@ export function chapterHtml(ch, lang, chapterDir) {
 <style>${CSS(lang)}</style></head>
 <body>
 <section class="cover">
-  <div class="band"><img src="${fileUrl(LOGO_PATH)}" alt=""><div class="dept">${deptName}<small>${uni}</small></div><div class="accent"></div></div>
+  <div class="band"><img src="${fileUrl(EMBLEM_PATH)}" alt=""><div class="dept">${deptName}<small>${uni}</small></div><div class="accent"></div></div>
   <div class="kicker">${escapeHtml(cls[lang])} · ${UI.chapter[lang]} ${ch.number}</div>
   <h1>${inlineHtml(t(ch.title, lang))}</h1>
   ${ch.summary ? `<p class="summary">${inlineHtml(t(ch.summary, lang))}</p>` : ''}

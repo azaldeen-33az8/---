@@ -16,7 +16,7 @@ Runs on web, iOS and Android from one Expo codebase.
 SPEC.md                 this contract
 README.md               how to run + instructions for Claude to process classes/
 docker-compose.yml      postgres + server + web (static export served)
-assets/logo.png         department logo (also assets/logo.webp) — dark background only
+assets/logo.png         department logo (+ logo-emblem.png, logo-512.png, logo.webp)
 classes/<class-slug>/   RAW lecture files dropped by the user (input only)
 content/<class-slug>/NN-<chapter-slug>.json   structured chapter content (source of truth)
 content/<class-slug>/files/                    generated downloads
@@ -114,7 +114,7 @@ A theme switch (sun/moon icon button next to the language toggle at the bottom o
 - **Light** — 60% cyan `#0FE6DD` background · 30% black: glass side panel `rgba(10,10,11,0.86)`, cards `rgba(10,10,11,0.84)`, top bar/drawer black, with light text inside them (`#D6D9DE`, muted `#A3A9B1`, headings `#FFFFFF`) · 10% light gray `#E6E8EB` accents (active nav, buttons, badges, icons, quiz states). Text placed directly on the cyan (page title, intro, eyebrow, call to action) is black `#0A0A0B` / `#0B3B39` for contrast — use separate `onBackground` tokens for it. Pattern layer opacity 0.2.
 - Error state: soft red `#FF6B6B` (dark) / `#B3261E` (light), sparingly.
 - **Background pattern**: the aperiodic "hat" monotile tiling over its kite grid (hexagons + spokes), as in the user's reference image. Use the generated asset `assets/pattern-hat.svg` (white strokes; made by `tools/pattern/generate-hat-pattern.mjs`, 2560×1600, slice-scaled) as a fixed full-screen layer behind everything, with the theme's pattern opacity so it is barely visible. On native render it with react-native-svg `SvgXml`/`SvgUri` (or a pre-rendered PNG if performance requires).
-- Logo `assets/logo.png` (its "UNIVERSITY" text is white, so always on a dark background/badge).
+- Logo: the AI & Robotics department emblem. `assets/logo.png` = full logo with the cream "AI & ROBOTICS" caption (use on dark/black surfaces only: side panel, slides); `assets/logo-emblem.png` = round emblem only (small sizes such as the phone top bar, app icon, favicon, and next to text on the PDF band). Both have real transparency. In Arabic the side panel shows the Arabic department name under the logo, since the caption is English.
 - Font: system; Arabic text uses a font with Arabic glyphs (e.g. `@expo-google-fonts/noto-naskh-arabic` or Cairo).
 
 ### Layout

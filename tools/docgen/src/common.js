@@ -11,7 +11,8 @@ export const USER_CWD = process.env.INIT_CWD || process.cwd();
 export const CONTENT_DIR = process.env.CONTENT_DIR
   ? path.resolve(USER_CWD, process.env.CONTENT_DIR)
   : path.join(ROOT_DIR, 'content');
-export const LOGO_PATH = path.join(ROOT_DIR, 'assets', 'logo.png');
+export const LOGO_PATH = path.join(ROOT_DIR, 'assets', 'logo.png'); // full logo with caption (dark slides)
+export const EMBLEM_PATH = path.join(ROOT_DIR, 'assets', 'logo-emblem.png'); // emblem only (PDF band next to the department name)
 
 // SPEC.md "The 7 classes".
 export const CLASSES = {

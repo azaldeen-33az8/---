@@ -8,11 +8,13 @@ import { Icon } from './Icon';
 import { Txt } from './Txt';
 import { focusRing } from './primitives';
 
-const LOGO = require('../../assets/logo.png');
+const LOGO = require('../../assets/logo.png'); // full logo incl. "AI & ROBOTICS" caption
+const EMBLEM = require('../../assets/logo-emblem.png'); // emblem only, for small sizes
 const isWeb = Platform.OS === 'web';
 
-/** Small logo; in the light theme it sits on a black rounded badge (logo text is white). */
-export function Logo({ size = 96 }) {
+/** Department logo. variant 'full' includes the cream "AI & ROBOTICS" caption (dark surfaces only);
+ *  'emblem' is the round badge alone, for small sizes. */
+export function Logo({ size = 96, variant = 'full' }) {
   const { colors } = useTheme();
   const { t } = useLang();
   const pad = Math.round(size * 0.08);
@@ -27,7 +29,7 @@ export function Logo({ size = 96 }) {
         justifyContent: 'center',
       }}
     >
-      <Image source={LOGO} style={{ width: size, height: size }} accessibilityLabel={t('logoAlt')} accessible />
+      <Image source={variant === 'emblem' ? EMBLEM : LOGO} style={{ width: size, height: size }} accessibilityLabel={t('logoAlt')} accessible />
     </View>
   );
 }
@@ -113,10 +115,13 @@ export function SidePanel({ onNavigate }) {
   return (
     <View style={styles.panel} role="navigation" aria-label={t('mainNav')}>
       <View style={[styles.brand, { borderBottomColor: colors.glassLine }]}>
-        <Logo size={96} />
-        <Txt variant="h3" align="center" size={19} style={{ marginTop: 2 }}>
-          {t('dept')}
-        </Txt>
+        <Logo size={150} />
+        {isRTL ? (
+          // the logo caption is English; show the Arabic department name under it
+          <Txt variant="h3" align="center" size={17}>
+            {t('dept')}
+          </Txt>
+        ) : null}
         <Txt variant="muted" align="center" size={12.5}>
           {t('uni')}
         </Txt>
