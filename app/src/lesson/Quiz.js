@@ -121,7 +121,7 @@ function Feedback({ result, chosenLabel, correctLabel }) {
 
 function Summary({ questions, results, onRetry }) {
   const { t } = useLang();
-  const { colors } = useTheme();
+  const { surfaceColors: colors } = useTheme(); // rendered inside its GlassCard
   const total = questions.length;
   const score = questions.filter((q) => results[q.id]?.correct).length;
   const pct = total ? Math.round((score / total) * 100) : 0;

@@ -1,5 +1,5 @@
 import { ActivityIndicator, Platform, Pressable, ScrollView, StyleSheet, View } from 'react-native';
-import { useTheme } from '../theme/ThemeProvider';
+import { OnBackground, Surface, useTheme } from '../theme/ThemeProvider';
 import { useLang } from '../i18n/LanguageProvider';
 import { useLayoutMode } from '../hooks/useLayoutMode';
 import { layout, radius, space } from '../theme/tokens';
@@ -25,7 +25,9 @@ export function focusRing(focused, colors, inset = false) {
  * Props: padding (default 20), radius (default 20), active (accent border), style, blur (default true on cards), children.
  */
 export function GlassCard({ children, onPress, padding = 20, radius: r = radius.xl, active = false, style, accessibilityLabel, ...rest }) {
-  const { colors } = useTheme();
+  // The card itself and its content use the SURFACE tokens (black cards with light text in the light theme);
+  // the focus ring sits outside the card, so it uses the surrounding context's accent.
+  const { colors: outer, surfaceColors: colors } = useTheme();
   const base = {
     borderRadius: r,
     borderWidth: 1,
@@ -35,7 +37,7 @@ export function GlassCard({ children, onPress, padding = 20, radius: r = radius.
   if (!onPress) {
     return (
       <Glass color={colors.card} intensity={20} style={[base, style]} {...rest}>
-        {children}
+        <Surface>{children}</Surface>
       </Glass>
     );
   }
@@ -43,18 +45,18 @@ export function GlassCard({ children, onPress, padding = 20, radius: r = radius.
     <Pressable onPress={onPress} accessibilityRole="button" accessibilityLabel={accessibilityLabel} {...rest}>
       {({ hovered, pressed, focused }) => (
         <Glass
-          color={hovered || pressed ? colors.hover : colors.card}
+          color={hovered || pressed ? colors.cardHover : colors.card}
           intensity={20}
           style={[
             base,
             (hovered || focused) && { borderColor: colors.accentLine },
             pressed && { opacity: 0.85 },
             isWeb && { transitionProperty: 'background-color, border-color', transitionDuration: '150ms', cursor: 'pointer' },
-            focusRing(focused, colors),
+            focusRing(focused, outer),
             style,
           ]}
         >
-          {children}
+          <Surface>{children}</Surface>
         </Glass>
       )}
     </Pressable>
@@ -189,7 +191,9 @@ export function ScreenContainer({ children, scroll = true, center = false, maxWi
   const padH = !padded ? 0 : isDesktop ? Math.min(56, Math.max(24, width * 0.035)) : 16;
   const padV = !padded ? 0 : isDesktop ? 32 : 20;
   const inner = (
-    <View style={[{ width: '100%', maxWidth, alignSelf: 'center' }, contentStyle]}>{children}</View>
+    <View style={[{ width: '100%', maxWidth, alignSelf: 'center' }, contentStyle]}>
+      <OnBackground>{children}</OnBackground>
+    </View>
   );
   if (!scroll) {
     return (
@@ -228,7 +232,7 @@ export function Loading({ label, style }) {
  *   <ErrorState error={error} onRetry={retry} />    <ErrorState title={t('notFoundTitle')} message="…" />
  */
 export function ErrorState({ error, title, message, onRetry, style }) {
-  const { colors } = useTheme();
+  const { surfaceColors: colors } = useTheme(); // content sits inside the GlassCard
   const { t } = useLang();
   const msg = message || (error?.network ? t('errorNetwork') : error?.message) || t('errorNetwork');
   return (
@@ -251,7 +255,7 @@ export function ErrorState({ error, title, message, onRetry, style }) {
 
 /** Empty state. <EmptyState icon="book" title={t('emptyTitle')} message={t('noChapters')} action={<Button …/>} /> */
 export function EmptyState({ icon = 'book', title, message, action, style }) {
-  const { colors } = useTheme();
+  const { surfaceColors: colors } = useTheme(); // content sits inside the GlassCard
   const { t } = useLang();
   return (
     <View style={[styles.state, style]}>

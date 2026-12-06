@@ -9,6 +9,16 @@ const server = app.listen(PORT, () => {
   console.log(`api: listening on http://localhost:${PORT} (content: ${CONTENT_DIR})`);
 });
 
+server.on('error', async (err) => {
+  if (err.code === 'EADDRINUSE') {
+    console.error(`api: port ${PORT} is already in use (another API instance?). Stop it, or start this one on a free port: PORT=4100 npm --workspace server start`);
+  } else {
+    console.error(`api: cannot listen on port ${PORT}: ${err.message}`);
+  }
+  await pool.end().catch(() => {});
+  process.exit(1);
+});
+
 let shuttingDown = false;
 function shutdown(signal) {
   if (shuttingDown) return;

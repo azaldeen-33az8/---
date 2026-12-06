@@ -8,7 +8,7 @@ function valid(mode) {
   return mode === 'dark' || mode === 'light' ? mode : null;
 }
 
-/** Provides { mode, colors, patternOpacity, blurTint, statusBar, isDark, setMode, toggleTheme, ready }. */
+/** Provides { mode, colors (surface tokens; on-background tokens inside <OnBackground>), surfaceColors, backgroundColors, patternOpacity, blurTint, statusBar, isDark, setMode, toggleTheme, ready }. */
 export function ThemeProvider({ children }) {
   const initial = valid(readSync(KEYS.theme));
   const [mode, setModeState] = useState(initial || 'dark');
@@ -40,10 +40,12 @@ export function ThemeProvider({ children }) {
     });
   }, []);
 
-  const value = useMemo(
-    () => ({ ...themes[mode], isDark: mode === 'dark', setMode, toggleTheme, ready }),
-    [mode, setMode, toggleTheme, ready],
-  );
+  const value = useMemo(() => {
+    const th = themes[mode];
+    const surfaceColors = th.colors;
+    const backgroundColors = { ...th.colors, ...th.onBackground };
+    return { ...th, surfaceColors, backgroundColors, isOnBackground: false, isDark: mode === 'dark', setMode, toggleTheme, ready };
+  }, [mode, setMode, toggleTheme, ready]);
   return <ThemeContext.Provider value={value}>{children}</ThemeContext.Provider>;
 }
 
@@ -51,4 +53,22 @@ export function useTheme() {
   const ctx = useContext(ThemeContext);
   if (!ctx) throw new Error('useTheme must be used inside <ThemeProvider>');
   return ctx;
+}
+
+/**
+ * Content drawn directly on the 60% page background: `useTheme().colors` become the theme's onBackground tokens
+ * (black / deep-teal text in the light theme). ScreenContainer wraps every screen in it.
+ */
+export function OnBackground({ children }) {
+  const ctx = useTheme();
+  const value = useMemo(() => ({ ...ctx, colors: ctx.backgroundColors, isOnBackground: true }), [ctx]);
+  return <ThemeContext.Provider value={value}>{children}</ThemeContext.Provider>;
+}
+
+/** Content inside a 30% surface (cards, panel): `useTheme().colors` are the surface tokens again. GlassCard uses it. */
+export function Surface({ children }) {
+  const ctx = useTheme();
+  const value = useMemo(() => ({ ...ctx, colors: ctx.surfaceColors, isOnBackground: false }), [ctx]);
+  if (!ctx.isOnBackground) return children;
+  return <ThemeContext.Provider value={value}>{children}</ThemeContext.Provider>;
 }

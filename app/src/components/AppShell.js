@@ -94,7 +94,7 @@ function Drawer({ open, onClose }) {
           ]}
         >
           <View style={[styles.drawerClose, { top: insets.top + 12 }]}>
-            <IconButton icon="close" label={t('closeMenu')} onPress={onClose} size={40} iconSize={20} />
+            <IconButton icon="close" label={t('closeMenu')} onPress={onClose} size={44} iconSize={20} />
           </View>
           <SidePanel onNavigate={onClose} />
         </Glass>

@@ -16,6 +16,10 @@ export const TRUEFALSE_OPTIONS = [
   { en: 'False', ar: 'خطأ' },
 ];
 
+// SPEC / README: every chapter has 8–12 quiz questions. Callers (tests) may relax this with
+// { quizRange: null }.
+export const QUIZ_RANGE = [8, 12];
+
 const BLOCK_FIELDS = {
   heading: { required: ['text', 'level'], optional: [] },
   paragraph: { required: ['text'], optional: [] },
@@ -37,8 +41,9 @@ const isObj = (v) => typeOf(v) === 'object';
 /**
  * Validate one parsed chapter object.
  * @param {any} doc parsed JSON
- * @param {{ fileName?: string, classSlug?: string, classDir?: string }} ctx
- *   fileName/classSlug: checked against doc.number/slug/class; classDir: used to check image src exists.
+ * @param {{ fileName?: string, classSlug?: string, classDir?: string, quizRange?: [number, number] | null }} ctx
+ *   fileName/classSlug: checked against doc.number/slug/class; classDir: used to check image src exists;
+ *   quizRange: allowed number of quiz questions (default QUIZ_RANGE = 8..12; null = no limit).
  * @returns {{ errors: {path:string,message:string}[], warnings: {path:string,message:string}[] }}
  */
 export function validateChapter(doc, ctx = {}) {
@@ -185,7 +190,13 @@ export function validateChapter(doc, ctx = {}) {
 
   // --- quiz ---
   if (arr(doc.quiz, '$.quiz')) {
-    if (doc.quiz.length === 0) warn('$.quiz', 'chapter has no quiz questions');
+    const range = ctx.quizRange === undefined ? QUIZ_RANGE : ctx.quizRange;
+    if (range) {
+      const [lo, hi] = range;
+      if (doc.quiz.length < lo || doc.quiz.length > hi) {
+        err('$.quiz', `must have ${lo}–${hi} questions, has ${doc.quiz.length}`);
+      }
+    } else if (doc.quiz.length === 0) warn('$.quiz', 'chapter has no quiz questions');
     doc.quiz.forEach((q, i) => validateQuestion(q, `$.quiz[${i}]`));
   }
 
@@ -229,7 +240,7 @@ export function validateChapter(doc, ctx = {}) {
 }
 
 /** Read + parse + validate one file. Returns { file, doc, errors, warnings }. */
-export function validateFile(file) {
+export function validateFile(file, { quizRange } = {}) {
   const abs = path.resolve(file);
   const classSlug = path.basename(path.dirname(abs));
   const res = { file: abs, doc: null, errors: [], warnings: [] };
@@ -250,6 +261,7 @@ export function validateFile(file) {
     fileName: path.basename(abs),
     classSlug,
     classDir: path.dirname(abs),
+    quizRange,
   });
   res.errors.push(...errors);
   res.warnings.push(...warnings);
@@ -261,7 +273,7 @@ export function validateFile(file) {
  * Also reports unknown class folders and duplicate chapter numbers within a class.
  * @returns {{ results: ReturnType<typeof validateFile>[], dirErrors: {file:string,path:string,message:string}[] }}
  */
-export function validateContentDir(contentDir = CONTENT_DIR) {
+export function validateContentDir(contentDir = CONTENT_DIR, { quizRange } = {}) {
   const results = [];
   const dirErrors = [];
   if (!fs.existsSync(contentDir) || !fs.statSync(contentDir).isDirectory()) {
@@ -278,7 +290,7 @@ export function validateContentDir(contentDir = CONTENT_DIR) {
     const files = fs.readdirSync(classDir).filter((f) => f.endsWith('.json')).sort();
     const seen = new Map();
     for (const f of files) {
-      const r = validateFile(path.join(classDir, f));
+      const r = validateFile(path.join(classDir, f), { quizRange });
       results.push(r);
       if (r.doc && Number.isInteger(r.doc.number)) {
         if (seen.has(r.doc.number)) {

@@ -75,6 +75,7 @@ Question:
   "explanation": T,                       // why the correct answer is correct
   "optionExplanations": [T|null] }        // per option: why it is wrong (null for the correct one)
 ```
+Each chapter has 8–12 quiz questions (`content:validate` fails otherwise).
 truefalse options are always `[{"en":"True","ar":"صح"},{"en":"False","ar":"خطأ"}]`.
 
 Generated downloads (by tools/docgen) for chapter `NN-slug`:
@@ -100,6 +101,7 @@ CORS open. JSON. Errors: `{ "error": { "code": "NOT_FOUND", "message": "..." } }
 - `GET /api/classes/:slug/chapters/:number/quiz` → `[{ id, type, prompt: T, options: [T] }]` (NO answers)
 - `POST /api/quiz/:questionId/check` body `{ choice: int }` → `{ correct: bool, correctIndex, explanation: T, chosenExplanation: T|null }`; 400 on bad choice.
 - `GET /files/<class>/<file>` → downloads from content/<class>/files with Content-Disposition attachment.
+- `GET /files/<class>/<path>` also serves `image` block sources inline: it looks in `content/<class>/files/<path>` first, then (images only: png/jpg/jpeg/gif/webp/svg) in `content/<class>/<path>`. So `src: "images/x.png"` → `/files/<class>/images/x.png`, `src: "files/x.png"` → `/files/<class>/x.png`. Chapter JSON is never served.
 `Files` = `{ pptx: url|null, pdfEn: url|null, pdfAr: url|null }` (absolute URLs built from request host, or relative `/files/...` — be consistent: use relative paths, client prefixes API base).
 Config via env: `DATABASE_URL`, `PORT` (4000), `CONTENT_DIR` (../content).
 

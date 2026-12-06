@@ -267,26 +267,58 @@ export function FormulaBlock({ block }) {
   );
 }
 
+// Smallest label size (px on screen) a scaled-down diagram may have; below that the figure keeps a minimum
+// width and scrolls sideways instead of shrinking further (phones).
+const SVG_MIN_LABEL_PX = 11;
+
+/** Smallest font-size used in the SVG markup (attribute or style), or null when none is set. */
+function svgMinFont(xml) {
+  let min = null;
+  const re = /font-size\s*[:=]\s*["']?\s*([\d.]+)/gi;
+  let m;
+  while ((m = re.exec(xml || ''))) {
+    const v = Number(m[1]);
+    if (v > 0 && (min == null || v < min)) min = v;
+  }
+  return min;
+}
+
 export function SvgBlock({ block }) {
-  const { tr } = useLang();
+  const { tr, t, isRTL } = useLang();
   const { colors } = useTheme();
   const [w, setW] = useState(0);
   const xml = useMemo(() => themeSvg(block.xml, colors), [block.xml, colors]);
   const ar = useMemo(() => svgAspect(block.xml), [block.xml]);
-  const maxW = Math.min(w, Math.max(ar.w * 1.15, 360), 760);
-  const width = Math.floor(maxW);
+  const minFont = useMemo(() => svgMinFont(block.xml) || 14, [block.xml]);
+  const ideal = Math.min(Math.max(ar.w * 1.15, 360), 760);
+  // Width at which the smallest label is still SVG_MIN_LABEL_PX on screen (never wider than the ideal).
+  const readable = Math.min(ideal, Math.ceil((ar.w * SVG_MIN_LABEL_PX) / minFont));
+  const width = w > 0 ? Math.floor(Math.max(Math.min(w, ideal), readable)) : 0;
   const height = width ? Math.round((width * ar.h) / ar.w) : 0;
+  const scrolls = width > w && w > 0;
   const caption = block.caption ? tr(block.caption) : '';
+  const svg = width > 0 ? <SvgXml xml={xml} width={width} height={height} /> : null;
   return (
     <View
       style={[styles.figure, { borderColor: colors.glassLine, backgroundColor: colors.card }]}
       onLayout={(e) => setW(Math.floor(e.nativeEvent.layout.width - 2 * space.lg))}
       accessibilityRole="image"
       accessibilityLabel={caption || undefined}
+      testID="svg-figure"
     >
-      <View style={{ alignItems: 'center', minHeight: height }}>
-        {width > 0 ? <SvgXml xml={xml} width={width} height={height} /> : null}
-      </View>
+      {scrolls ? (
+        <ScrollView horizontal showsHorizontalScrollIndicator style={LTR} contentContainerStyle={{ width }}>
+          {svg}
+        </ScrollView>
+      ) : (
+        <View style={{ alignItems: 'center', minHeight: height }}>{svg}</View>
+      )}
+      {scrolls ? (
+        <View style={[styles.scrollHint, { justifyContent: 'center' }]}>
+          <Icon name="arrowRight" size={14} color={colors.muted} mirror={isRTL} />
+          <Txt variant="caption">{t('scrollFigure')}</Txt>
+        </View>
+      ) : null}
       {caption ? (
         <Txt variant="muted" align="center" style={{ marginTop: space.md }}>
           {caption}

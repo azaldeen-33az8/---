@@ -2,10 +2,16 @@
 // Components must read colours from useTheme().colors, never hard-code them.
 //
 // Dark (default): 60% black background · 30% light-gray glass/text · 10% cyan accents.
-// Light:          60% cyan background  · 30% light-gray glass       · 10% black accents.
+// Light:          60% cyan background  · 30% black glass/cards/bars (light text inside) · 10% light-gray accents.
+//
+// `colors` are the SURFACE tokens (side panel, top bar, drawer, cards and everything inside them).
+// `onBackground` overrides them for content drawn directly on the 60% page background (page titles, intro,
+// eyebrow, call to action, breadcrumb, section headings, buttons outside cards). <OnBackground> applies them
+// to a subtree; every GlassCard switches back to the surface tokens for its children.
 
 export const BLACK = '#0A0A0B';
 export const CYAN = '#0FE6DD';
+export const LIGHT_GRAY = '#E6E8EB';
 
 export const themes = {
   dark: {
@@ -19,6 +25,7 @@ export const themes = {
       card: 'rgba(220,224,230,0.06)', // cards / tiles
       chip: 'rgba(220,224,230,0.06)', // small pills (counts, step chips)
       hover: 'rgba(220,224,230,0.08)',
+      cardHover: 'rgba(220,224,230,0.08)',
       text: '#D6D9DE',
       muted: '#9AA0A8',
       heading: '#FFFFFF',
@@ -39,6 +46,9 @@ export const themes = {
       logoBadge: 'transparent', // logo has white text: dark bg already
       pattern: '#FFFFFF',
     },
+    // Directly on the black background the surface tokens already read well (headings #FFFFFF,
+    // body #D6D9DE, cyan accents), so nothing is overridden.
+    onBackground: {},
     patternOpacity: 0.075,
     blurTint: 'dark',
     statusBar: 'light',
@@ -46,32 +56,54 @@ export const themes = {
   light: {
     mode: 'light',
     colors: {
+      // 60% cyan
       bg: CYAN,
-      glass: 'rgba(236,239,242,0.84)',
-      glassLine: 'rgba(255,255,255,0.95)',
-      card: 'rgba(236,239,242,0.80)',
-      chip: 'rgba(10,10,11,0.05)',
-      hover: 'rgba(10,10,11,0.06)',
-      text: '#0E2F2E',
-      muted: '#2F5553',
+      // 30% black surfaces with light text inside
+      glass: 'rgba(10,10,11,0.86)',
+      glassLine: 'rgba(230,232,235,0.16)', // dividers / borders on the black surfaces
+      card: 'rgba(10,10,11,0.84)',
+      cardHover: 'rgba(30,31,34,0.88)',
+      chip: 'rgba(220,224,230,0.08)',
+      hover: 'rgba(220,224,230,0.08)',
+      text: '#D6D9DE',
+      muted: '#A3A9B1',
+      heading: '#FFFFFF',
+      // 10% light-gray accent — active nav, buttons, badges, icons, quiz states
+      accent: LIGHT_GRAY,
+      accentSoft: 'rgba(230,232,235,0.12)',
+      accentLine: 'rgba(230,232,235,0.45)',
+      onAccent: BLACK,
+      // feedback inside the black surfaces uses the soft red for AA contrast; #B3261E is used on the cyan (onBackground)
+      danger: '#FF6B6B',
+      dangerSoft: 'rgba(255,107,107,0.12)',
+      dangerLine: 'rgba(255,107,107,0.5)',
+      success: LIGHT_GRAY,
+      drawer: 'rgba(10,10,11,0.94)',
+      topbar: 'rgba(10,10,11,0.88)',
+      backdrop: 'rgba(0,0,0,0.35)',
+      logoBadge: 'transparent', // logo has white text: it already sits on black surfaces
+      pattern: '#FFFFFF',
+    },
+    // Text/controls placed directly on the cyan background: black / deep teal for contrast.
+    onBackground: {
       heading: BLACK,
+      text: '#0B3B39',
+      muted: '#0B3B39',
       accent: BLACK,
       accentSoft: 'rgba(10,10,11,0.08)',
       accentLine: 'rgba(10,10,11,0.55)',
       onAccent: '#FFFFFF',
+      glassLine: 'rgba(10,10,11,0.35)',
+      chip: 'rgba(10,10,11,0.06)',
+      hover: 'rgba(10,10,11,0.07)',
       danger: '#B3261E',
       dangerSoft: 'rgba(179,38,30,0.08)',
       dangerLine: 'rgba(179,38,30,0.45)',
       success: BLACK,
-      drawer: 'rgba(236,239,242,0.95)',
-      topbar: 'rgba(15,230,221,0.85)',
-      backdrop: 'rgba(0,0,0,0.35)',
-      logoBadge: BLACK, // logo always sits on a black badge in light mode
-      pattern: '#FFFFFF',
     },
     patternOpacity: 0.2,
-    blurTint: 'light',
-    statusBar: 'dark',
+    blurTint: 'dark',
+    statusBar: 'light',
   },
 };
 

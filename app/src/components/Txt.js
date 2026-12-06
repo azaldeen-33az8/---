@@ -24,6 +24,20 @@ const VARIANTS = {
 
 const WEIGHT = { regular: '400', semibold: '600', bold: '700' };
 
+const ARABIC_RE = /[\u0600-\u06FF\u0750-\u077F\u08A0-\u08FF\uFB50-\uFDFF\uFE70-\uFEFF]/;
+
+/** true when `children` is plain text (strings/numbers) with no Arabic letters, e.g. 'English', 'PDF — English', 'PPTX'. */
+function isLatinOnly(children) {
+  const parts = Array.isArray(children) ? children : [children];
+  let text = '';
+  for (const p of parts) {
+    if (p == null || p === false) continue;
+    if (typeof p === 'string' || typeof p === 'number') text += p;
+    else return false; // nested elements: keep the Arabic font for the whole run
+  }
+  return text.length > 0 && !ARABIC_RE.test(text);
+}
+
 /**
  * Themed, direction-aware text. Use instead of <Text> everywhere.
  *   <Txt variant="h2">Title</Txt>
@@ -31,7 +45,8 @@ const WEIGHT = { regular: '400', semibold: '600', bold: '700' };
  * - variant: body | small | muted | caption | label | eyebrow | h1 | h2 | h3
  * - color: a theme colour key ('text','muted','heading','accent','danger','onAccent') or a raw colour string
  * - weight: regular | semibold | bold   - align: 'start' (default) | 'center' | 'end'
- * - Arabic automatically uses Noto Naskh Arabic, right alignment and a taller line height.
+ * - Arabic automatically uses Noto Naskh Arabic, right alignment and a taller line height; Latin-only strings
+ *   (e.g. 'English', 'PDF — English') keep the Latin UI font in the Arabic UI.
  */
 export function Txt({ variant = 'body', color, weight, align = 'start', size, style, children, ...rest }) {
   const { colors } = useTheme();
@@ -50,13 +65,13 @@ export function Txt({ variant = 'body', color, weight, align = 'start', size, st
     textAlign,
     writingDirection: isRTL ? 'rtl' : 'ltr',
   };
-  if (isRTL) {
+  if (isRTL && !isLatinOnly(children)) {
     base.fontFamily = AR_FONTS[w];
   } else {
     base.fontWeight = WEIGHT[w];
     if (Platform.OS === 'web') base.fontFamily = WEB_LATIN;
-    if (v.letterSpacing) base.letterSpacing = v.letterSpacing;
-    if (v.upper) base.textTransform = 'uppercase';
+    if (!isRTL && v.letterSpacing) base.letterSpacing = v.letterSpacing;
+    if (!isRTL && v.upper) base.textTransform = 'uppercase';
   }
   return (
     <Text style={[base, StyleSheet.flatten(style)]} {...rest}>

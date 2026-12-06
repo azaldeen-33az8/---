@@ -16,9 +16,10 @@ const FILE_KINDS = [
   ['pdf_ar', (base) => `${base}-ar.pdf`],
 ];
 
-export async function seed({ connectionString = DATABASE_URL, contentDir = CONTENT_DIR, log = console.log } = {}) {
+// quizRange: passed to the validator (default 8..12 questions per chapter; tests pass null).
+export async function seed({ connectionString = DATABASE_URL, contentDir = CONTENT_DIR, log = console.log, quizRange } = {}) {
   log(`seed: content dir ${contentDir}`);
-  const validation = validateContentDir(contentDir);
+  const validation = validateContentDir(contentDir, { quizRange });
   const nErr = report(validation, { log, base: USER_CWD });
   if (nErr > 0) throw new Error(`content validation failed with ${nErr} error(s); nothing was written to the database`);
 

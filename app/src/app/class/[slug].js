@@ -25,7 +25,7 @@ function ClassHeader({ icon, name, count }) {
           {name}
         </Txt>
         {count != null ? (
-          <Txt variant="muted">{count === 1 ? t('chapterCountOne') : t('chapterCount', { count })}</Txt>
+          <Txt variant="muted">{t('chapterCount', { count })}</Txt>
         ) : null}
       </View>
     </View>
@@ -34,7 +34,7 @@ function ClassHeader({ icon, name, count }) {
 
 function ChapterCard({ slug, chapter, width }) {
   const { t, tr, isRTL } = useLang();
-  const { colors } = useTheme();
+  const { surfaceColors: colors } = useTheme(); // everything below is inside the card
   const title = tr(chapter.title);
   const files = chapter.files || {};
   const fileBadges = [
@@ -107,7 +107,7 @@ export default function ClassScreen() {
   return (
     <ScreenContainer>
       {name ? <ClassHeader icon={icon} name={name} count={cls ? chapters.length : null} /> : null}
-      {error?.notFound ? (
+      {error?.notFound || error?.status === 400 ? (
         <EmptyState
           icon="alert"
           title={t('notFoundTitle')}

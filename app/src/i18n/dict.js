@@ -1,5 +1,7 @@
 // UI string dictionary. Content strings (class names, chapter text) come from the API as T = { en, ar }.
-// Keys are flat. Use {name} placeholders for interpolation: t('chapters', { count: 3 }).
+// Keys are flat. Use {name} placeholders for interpolation: t('chapter', { number: 3 }).
+// Count strings are plural objects keyed by plural category (zero/one/two/few/many/other — Arabic uses all six;
+// English one/other), picked by vars.count: t('chapterCount', { count: 2 }) -> 'فصلان'.
 // Add new keys to BOTH languages.
 
 export const LANGS = ['en', 'ar'];
@@ -19,8 +21,7 @@ export const dict = {
     switchLang: 'Switch language to Arabic',
     toLight: 'Switch to light theme',
     toDark: 'Switch to dark theme',
-    chapterCount: '{count} chapters',
-    chapterCountOne: '1 chapter',
+    chapterCount: { one: '1 chapter', other: '{count} chapters' },
 
     // landing
     eyebrow: 'Department of AI & Robotics',
@@ -62,7 +63,7 @@ export const dict = {
     // class page (used by the class/chapter screens)
     noChapters: 'No chapters have been added to this class yet.',
     chapter: 'Chapter {number}',
-    questions: '{count} questions',
+    questions: { one: '1 question', other: '{count} questions' },
     back: 'Back',
 
     // chapter page
@@ -108,6 +109,7 @@ export const dict = {
     correctAnswer: 'Correct answer',
     answerFailed: 'Could not check the answer. Try again.',
     scrollTable: 'Scroll sideways to see the whole table',
+    scrollFigure: 'Scroll sideways to see the whole diagram',
     imageUnavailable: 'Image not available',
     downloadStarted: 'Downloading…',
     questionNav: 'Question progress',
@@ -125,8 +127,14 @@ export const dict = {
     switchLang: 'تغيير اللغة إلى الإنجليزية',
     toLight: 'التبديل إلى الوضع الفاتح',
     toDark: 'التبديل إلى الوضع الداكن',
-    chapterCount: '{count} فصول',
-    chapterCountOne: 'فصل واحد',
+    chapterCount: {
+      zero: 'لا توجد فصول',
+      one: 'فصل واحد',
+      two: 'فصلان',
+      few: '{count} فصول',
+      many: '{count} فصلًا',
+      other: '{count} فصل',
+    },
 
     eyebrow: 'قسم الذكاء الاصطناعي والروبوتات',
     h1: 'ما هو الذكاء الاصطناعي والروبوتات؟',
@@ -165,7 +173,14 @@ export const dict = {
 
     noChapters: 'لم تُضف أي فصول إلى هذه المادة بعد.',
     chapter: 'الفصل {number}',
-    questions: '{count} أسئلة',
+    questions: {
+      zero: 'لا توجد أسئلة',
+      one: 'سؤال واحد',
+      two: 'سؤالان',
+      few: '{count} أسئلة',
+      many: '{count} سؤالًا',
+      other: '{count} سؤال',
+    },
     back: 'رجوع',
 
     downloads: 'التنزيلات',
@@ -210,6 +225,7 @@ export const dict = {
     correctAnswer: 'الإجابة الصحيحة',
     answerFailed: 'تعذّر التحقق من الإجابة. حاول مرة أخرى.',
     scrollTable: 'مرّر أفقيًا لرؤية الجدول كاملًا',
+    scrollFigure: 'مرّر أفقيًا لرؤية الرسم كاملًا',
     imageUnavailable: 'الصورة غير متوفرة',
     downloadStarted: 'جارٍ التنزيل…',
     questionNav: 'تقدّم الأسئلة',

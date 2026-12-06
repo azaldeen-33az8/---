@@ -81,8 +81,16 @@ before(async () => {
   // a file outside any files/ dir that traversal attempts will target
   fs.writeFileSync(path.join(tmp, 'secret.txt'), 'TOP SECRET');
   fs.writeFileSync(path.join(physics, 'secret.json.bak'), 'NOT DOWNLOADABLE');
+  // images for `image` blocks: src is relative to content/<class>/ (images/…, files/…, or plain)
+  const PNG = Buffer.from('89504e470d0a1a0a0000000d49484452000000010000000108060000001f15c4890000000d4944415478da63f8ffff3f0005fe02fea7d6a5c80000000049454e44ae426082', 'hex');
+  fs.mkdirSync(path.join(physics, 'images', 'sub'), { recursive: true });
+  fs.writeFileSync(path.join(physics, 'images', 'd.png'), PNG);
+  fs.writeFileSync(path.join(physics, 'images', 'sub', 'e.svg'), '<svg xmlns="http://www.w3.org/2000/svg"/>');
+  fs.writeFileSync(path.join(physics, 'files', 'f.png'), PNG);
+  fs.writeFileSync(path.join(physics, 'top.jpg'), 'JPEG');
 
-  await seed({ connectionString: TEST_URL, contentDir, log: quiet });
+  // fixtures use 0–2 questions to test the API edge cases, so the 8–12 authoring rule is relaxed
+  await seed({ connectionString: TEST_URL, contentDir, log: quiet, quizRange: null });
 
   pool = createPool(TEST_URL);
   app = createApp(pool, { contentDir });
@@ -301,6 +309,30 @@ describe('files', () => {
     expectError(await request(app).get('/files/chemistry/x.pdf'), 404, 'NOT_FOUND');
   });
 
+  test('image block sources are served inline (images/x.png, files/x.png, x.png)', async () => {
+    for (const [url, type] of [
+      ['/files/physics/images/d.png', 'image/png'],
+      ['/files/physics/images%2Fd.png', 'image/png'],
+      ['/files/physics/images/sub/e.svg', 'image/svg+xml'],
+      ['/files/physics/f.png', 'image/png'],
+      ['/files/physics/top.jpg', 'image/jpeg'],
+    ]) {
+      const res = await request(app).get(url);
+      assert.equal(res.status, 200, url);
+      assert.equal(res.headers['content-type'].split(';')[0], type, url);
+      assert.match(res.headers['content-disposition'], /^inline/, url);
+      assert.equal(res.headers['access-control-allow-origin'], '*');
+    }
+    const svg = await request(app).get('/files/physics/images/sub/e.svg');
+    assert.match(svg.headers['content-security-policy'], /default-src 'none'/);
+    expectError(await request(app).get('/files/physics/images/nope.png'), 404, 'NOT_FOUND');
+    // only images fall back to content/<class>/: chapter JSON and other files are never served
+    expectError(await request(app).get('/files/physics/01-motion.json'), 404, 'NOT_FOUND');
+    expectError(await request(app).get('/files/physics/secret.json.bak'), 404, 'NOT_FOUND');
+    // nested downloads inside files/ are not images and other classes are not reachable
+    expectError(await request(app).get('/files/chemistry/images/d.png'), 404, 'NOT_FOUND');
+  });
+
   test('path traversal attempts never leak files', async () => {
     const attempts = [
       '/files/physics/..%2F..%2Fsecret.txt',
@@ -313,6 +345,10 @@ describe('files', () => {
       '/files/physics/files/../01-motion.json',
       '/files/physics/%2Fetc%2Fpasswd',
       '/files/physics/01-motion.pptx%00.txt',
+      '/files/physics/images/../../secret.txt',
+      '/files/physics/images/..%2F..%2Fsecret.txt',
+      '/files/physics/images/.hidden.png',
+      '/files/physics//d.png',
     ];
     for (const url of attempts) {
       const res = await request(app).get(url);
@@ -326,5 +362,10 @@ describe('files', () => {
     const link = await request(app).get('/files/physics/link.pdf');
     assert.equal(link.status, 404);
     assert.ok(!link.text.includes('TOP SECRET'));
+    // same for an image symlink outside files/
+    fs.symlinkSync(path.join(tmp, 'secret.txt'), path.join(contentDir, 'physics', 'images', 'link.png'));
+    const imgLink = await request(app).get('/files/physics/images/link.png');
+    assert.equal(imgLink.status, 404);
+    assert.ok(!(imgLink.text || '').includes('TOP SECRET'));
   });
 });

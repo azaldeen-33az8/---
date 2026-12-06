@@ -36,22 +36,28 @@ services:
       PORT: "4000"
       CONTENT_DIR: /repo/content
       NODE_ENV: production
-    # node_modules lives in the container layer (not a volume: npm ci can't rm a mount point).
-    # Install only the db + server workspaces (not tools/docgen), apply migrations,
-    # seed from ./content (generated files must already be built: npm run content:build), then start.
+    # The sources are mounted read-only at /src and copied (without any host node_modules) into a
+    # writable /repo inside the container, so `npm ci` never touches a read-only mount or the host's
+    # node_modules. Only package.json of tools/docgen is copied: the lockfile lists that workspace,
+    # but it is not installed (-w db -w server). Then: migrations, seed from ./content (downloads
+    # must already be built on the host with `npm run content:build`), start the API.
     command: >
-      sh -c "npm ci --omit=dev --no-audit --no-fund -w db -w server
+      sh -c "mkdir -p /repo/tools/docgen
+      && cd /src
+      && tar --exclude=node_modules -cf - package.json package-lock.json db server tools/docgen/package.json | tar -xf - -C /repo
+      && cd /repo
+      && npm ci --omit=dev --no-audit --no-fund -w db -w server
       && npm run db:migrate
       && npm run db:seed
       && exec npm -w server start"
     ports:
       - "4000:4000"
     volumes:
-      - ./package.json:/repo/package.json:ro
-      - ./package-lock.json:/repo/package-lock.json:ro
-      - ./db:/repo/db:ro
-      - ./server:/repo/server:ro
-      - ./tools:/repo/tools:ro
+      - ./package.json:/src/package.json:ro
+      - ./package-lock.json:/src/package-lock.json:ro
+      - ./db:/src/db:ro
+      - ./server:/src/server:ro
+      - ./tools/docgen/package.json:/src/tools/docgen/package.json:ro
       - ./content:/repo/content:ro
     healthcheck:
       test: ["CMD", "node", "-e", "fetch('http://localhost:4000/api/health').then(r=>process.exit(r.ok?0:1)).catch(()=>process.exit(1))"]

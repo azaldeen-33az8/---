@@ -58,7 +58,7 @@ function Breadcrumb({ items }) {
 
 function ChapterNavCard({ dir, item, slug }) {
   const { t, tr, isRTL } = useLang();
-  const { colors } = useTheme();
+  const { surfaceColors: colors } = useTheme(); // icons are inside the card
   const prev = dir === 'prev';
   if (!item) return <View style={styles.navCell} />;
   return (
@@ -89,13 +89,17 @@ function ChapterNavCard({ dir, item, slug }) {
 
 export default function ChapterScreen() {
   const { slug, chapter } = useLocalSearchParams();
-  const n = Number(chapter);
+  // Only positive integers are chapter numbers; anything else (abc, 0, 1.5) is a not-found page without a request.
+  const validNumber = typeof chapter === 'string' && /^[1-9]\d{0,5}$/.test(chapter);
+  const n = validNumber ? Number(chapter) : NaN;
   const { t, tr } = useLang();
   const { bySlug } = useClasses();
-  const { colors } = useTheme();
+  // This component renders the title block directly on the page background (inside ScreenContainer's
+  // <OnBackground>), but its own hook runs outside it — so take the on-background tokens explicitly.
+  const { backgroundColors: colors } = useTheme();
   const { isDesktop, width } = useLayoutMode();
   const { data, error, loading, retry } = useFetch(
-    slug && Number.isFinite(n) ? (signal) => getChapter(slug, n, { signal }) : null,
+    slug && validNumber ? (signal) => getChapter(slug, n, { signal }) : null,
     [slug, n],
   );
   const ch = data && data.number === n && data.class?.slug === slug ? data : null;
@@ -108,8 +112,11 @@ export default function ChapterScreen() {
     { label: t('chapter', { number: chapter }), current: true },
   ];
 
+  // 400 INVALID_PARAM (e.g. an upper-case slug) cannot be fixed by retrying: show it as not found too.
+  const notFound = !validNumber || error?.notFound || error?.status === 400;
+
   let body;
-  if (error?.notFound) {
+  if (notFound) {
     body = (
       <EmptyState
         icon="alert"
@@ -173,7 +180,7 @@ export default function ChapterScreen() {
 const styles = StyleSheet.create({
   breadcrumb: { flexDirection: 'row', flexWrap: 'wrap', alignItems: 'center', gap: 6, marginBottom: space.xl },
   crumbWrap: { flexDirection: 'row', alignItems: 'center', gap: 6, flexShrink: 1 },
-  crumb: { minHeight: 44, justifyContent: 'center', paddingHorizontal: 2, borderRadius: 6 },
+  crumb: { minHeight: 44, minWidth: 44, alignItems: 'center', justifyContent: 'center', paddingHorizontal: 2, borderRadius: 6 },
   titleBlock: { gap: space.sm },
   titleRow: { flexDirection: 'row', alignItems: 'center', gap: space.md },
   num: { minWidth: 40, height: 40, borderRadius: radius.md, alignItems: 'center', justifyContent: 'center', paddingHorizontal: 6 },

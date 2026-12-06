@@ -30,7 +30,12 @@ function fileFor(urlPath) {
 }
 
 createServer((req, res) => {
-  const f = fileFor(req.url) || (extname(req.url.split('?')[0]) ? null : join(root, 'index.html'));
+  // Same rules as the nginx config in app/Dockerfile: /_expo/ and /assets/ are static-only (404 when missing);
+  // every other unknown path — including client routes containing a dot, e.g. /class/x/1.5 — gets the app
+  // shell (try_files … /index.html), which renders its own not-found page.
+  const path = req.url.split('?')[0];
+  const staticOnly = path.startsWith('/_expo/') || path.startsWith('/assets/');
+  const f = fileFor(req.url) || (staticOnly ? null : join(root, 'index.html'));
   if (!f) {
     res.writeHead(404, { 'Content-Type': 'text/plain' });
     return res.end('Not found');

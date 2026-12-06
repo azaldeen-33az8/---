@@ -1,6 +1,6 @@
 import { useEffect, useMemo } from 'react';
 import { Platform, StyleSheet, View } from 'react-native';
-import { DarkTheme, DefaultTheme, Stack, ThemeProvider as NavThemeProvider } from 'expo-router';
+import { DarkTheme, DefaultTheme, Slot, Stack, ThemeProvider as NavThemeProvider } from 'expo-router';
 import { StatusBar } from 'expo-status-bar';
 import { SafeAreaProvider } from 'react-native-safe-area-context';
 import {
@@ -55,13 +55,19 @@ function Root() {
           <ClassesProvider>
             <AppShell>
               <NavThemeProvider value={navTheme}>
-                <Stack
-                  screenOptions={{
-                    headerShown: false,
-                    contentStyle: { backgroundColor: 'transparent' },
-                    animation: 'fade',
-                  }}
-                />
+                {Platform.OS === 'web' ? (
+                  // Web: render only the current route. A Stack keeps every pushed screen mounted (hidden),
+                  // which leaves several h1s and stale quiz states in the DOM; browser history still works.
+                  <Slot />
+                ) : (
+                  <Stack
+                    screenOptions={{
+                      headerShown: false,
+                      contentStyle: { backgroundColor: 'transparent' },
+                      animation: 'fade',
+                    }}
+                  />
+                )}
               </NavThemeProvider>
             </AppShell>
           </ClassesProvider>

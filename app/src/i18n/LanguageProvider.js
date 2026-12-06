@@ -14,6 +14,27 @@ export function pickT(obj, lang) {
   return obj[lang] ?? obj[lang === 'ar' ? 'en' : 'ar'] ?? '';
 }
 
+/** CLDR plural category for an integer count (Arabic: zero/one/two/few/many/other; English: one/other). */
+export function pluralCategory(n, lang) {
+  const i = Math.abs(Math.trunc(Number(n) || 0));
+  if (lang === 'ar') {
+    if (i === 0) return 'zero';
+    if (i === 1) return 'one';
+    if (i === 2) return 'two';
+    const m = i % 100;
+    if (m >= 3 && m <= 10) return 'few';
+    if (m >= 11 && m <= 99) return 'many';
+    return 'other';
+  }
+  return i === 1 ? 'one' : 'other';
+}
+
+function resolve(entry, vars, lang) {
+  if (entry == null || typeof entry === 'string') return entry;
+  // plural object
+  return entry[pluralCategory(vars?.count, lang)] ?? entry.other;
+}
+
 function interpolate(str, vars) {
   if (!vars) return str;
   return str.replace(/\{(\w+)\}/g, (m, k) => (vars[k] != null ? String(vars[k]) : m));
@@ -60,7 +81,10 @@ export function LanguageProvider({ children }) {
   const value = useMemo(() => {
     const isRTL = lang === 'ar';
     const strings = dict[lang];
-    const t = (key, vars) => interpolate(strings[key] ?? dict.en[key] ?? key, vars);
+    const t = (key, vars) => {
+      const own = resolve(strings[key], vars, lang);
+      return interpolate(own ?? resolve(dict.en[key], vars, 'en') ?? key, vars);
+    };
     const tr = (obj) => pickT(obj, lang);
     return {
       lang,
