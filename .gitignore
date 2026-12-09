@@ -2,3 +2,4 @@ node_modules
 app/.expo
 app/dist
 *.log
+app/dist-static

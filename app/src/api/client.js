@@ -2,7 +2,34 @@
 
 const DEFAULT_BASE = 'http://localhost:4000';
 
-export const API_BASE = String(process.env.EXPO_PUBLIC_API_URL || DEFAULT_BASE).replace(/\/+$/, '');
+/**
+ * Static mode (EXPO_PUBLIC_STATIC_API=1): no server. The data is pre-generated JSON beside the page
+ * (scripts/build-static.mjs) and quiz answers are checked in the browser. Used for the hosted test build.
+ * window.__AB is the page's own folder, captured by an inline script before the router rewrites the URL.
+ */
+export const STATIC = process.env.EXPO_PUBLIC_STATIC_API === '1';
+const STATIC_BASE = STATIC && typeof window !== 'undefined' && window.__AB ? window.__AB : '/';
+
+export const API_BASE = STATIC
+  ? STATIC_BASE.replace(/\/+$/, '')
+  : String(process.env.EXPO_PUBLIC_API_URL || DEFAULT_BASE).replace(/\/+$/, '');
+
+/** '/api/classes/x/chapters/1/quiz' -> '<base>api/classes/x/chapters/1/quiz.json' */
+const staticUrl = (path) => STATIC_BASE + path.replace(/^\/+/, '').replace(/\/+$/, '') + '.json';
+
+async function staticCheck(questionId, choice) {
+  const a = await request(`/api/answers/${encodeURIComponent(questionId)}`);
+  const c = Number(choice);
+  if (!Number.isInteger(c) || c < 0 || c >= a.optionCount) {
+    throw new ApiError('choice out of range', { status: 400, code: 'BAD_REQUEST' });
+  }
+  return {
+    correct: c === a.correct,
+    correctIndex: a.correct,
+    explanation: a.explanation,
+    chosenExplanation: c === a.correct ? null : a.optionExplanations[c] || null,
+  };
+}
 
 export class ApiError extends Error {
   /**
@@ -32,7 +59,7 @@ async function request(path, { method = 'GET', body, signal, timeoutMs = 15000 }
   }
   let res;
   try {
-    res = await fetch(API_BASE + path, {
+    res = await fetch(STATIC ? staticUrl(path) : API_BASE + path, {
       method,
       headers: body !== undefined ? { 'Content-Type': 'application/json', Accept: 'application/json' } : { Accept: 'application/json' },
       body: body !== undefined ? JSON.stringify(body) : undefined,
@@ -83,7 +110,9 @@ export const getQuiz = (slug, number, opts) => request(`/api/classes/${enc(slug)
  * `choice` must be a JSON number (the server rejects strings).
  */
 export const checkAnswer = (questionId, choice, opts) =>
-  request(`/api/quiz/${enc(questionId)}/check`, { ...opts, method: 'POST', body: { choice: Number(choice) } });
+  STATIC
+    ? staticCheck(questionId, choice)
+    : request(`/api/quiz/${enc(questionId)}/check`, { ...opts, method: 'POST', body: { choice: Number(choice) } });
 
 /** Turn a relative `/files/...` URL from a Files object into an absolute URL (null stays null). */
 export function fileUrl(relative) {
