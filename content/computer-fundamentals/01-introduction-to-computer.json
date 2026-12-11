@@ -1,0 +1,1562 @@
+{
+  "class": "computer-fundamentals",
+  "number": 1,
+  "slug": "introduction-to-computer",
+  "title": {
+    "en": "Introduction to Computer",
+    "ar": "مقدمة في الحاسوب"
+  },
+  "summary": {
+    "en": "What a computer is, the binary system, the data processing cycle, the six characteristics of a computer, hardware vs software and the three types of software, the concept and types of computing, and input/output devices.",
+    "ar": "ما الحاسوب، والنظام الثنائي، ودورة معالجة البيانات، وخصائص الحاسوب الست، والفرق بين العتاد والبرمجيات وأنواع البرمجيات الثلاثة، ومفهوم الحوسبة وأنواعها، وأجهزة الإدخال والإخراج."
+  },
+  "blocks": [
+    {
+      "type": "paragraph",
+      "text": {
+        "en": "In this chapter you will learn what a computer is, its **basic functions** and **characteristics**, the difference between **hardware** and **software**, the **concept of computing**, and the devices we use for **input** and **output**.",
+        "ar": "ستتعرّف في هذا الفصل على تعريف الحاسوب، و**وظائفه الأساسية** و**خصائصه**، والفرق بين **العتاد** و**البرمجيات**، و**مفهوم الحوسبة**، والأجهزة التي نستخدمها في **الإدخال** و**الإخراج**."
+      }
+    },
+    {
+      "type": "heading",
+      "level": 2,
+      "text": {
+        "en": "1. What is a computer?",
+        "ar": "1. ما هو الحاسوب؟"
+      }
+    },
+    {
+      "type": "definition",
+      "term": {
+        "en": "Computer",
+        "ar": "الحاسوب"
+      },
+      "text": {
+        "en": "A programmable, digital, electronic device that performs the data processing cycle.",
+        "ar": "جهاز إلكتروني رقمي قابل للبرمجة، يؤدي دورة معالجة البيانات."
+      }
+    },
+    {
+      "type": "list",
+      "ordered": false,
+      "items": [
+        {
+          "en": "**Electronic**: it works with electronic circuits.",
+          "ar": "**إلكتروني**: يعمل بدوائر إلكترونية."
+        },
+        {
+          "en": "**Digital**: it represents everything with the binary digits 0 and 1.",
+          "ar": "**رقمي**: يمثّل كل شيء بالرقمين الثنائيين 0 و1."
+        },
+        {
+          "en": "**Programmable**: we can give it different instructions, and it performs different tasks according to those instructions.",
+          "ar": "**قابل للبرمجة**: نستطيع أن نعطيه تعليمات مختلفة، فيؤدي أعمالاً مختلفة بحسب هذه التعليمات."
+        }
+      ]
+    },
+    {
+      "type": "heading",
+      "level": 3,
+      "text": {
+        "en": "The binary system",
+        "ar": "النظام الثنائي"
+      }
+    },
+    {
+      "type": "paragraph",
+      "text": {
+        "en": "Digital computers use the **binary system**, which is based on two basic values, **0** and **1**, to represent **data and instructions** inside the computer system.",
+        "ar": "تستخدم الحواسيب الرقمية **النظام الثنائي**، القائم على قيمتين أساسيتين هما **0** و**1**، لتمثيل **البيانات والتعليمات** داخل نظام الحاسوب."
+      }
+    },
+    {
+      "type": "definition",
+      "term": {
+        "en": "Bit",
+        "ar": "البِت"
+      },
+      "text": {
+        "en": "A single binary digit: one 0 or one 1.",
+        "ar": "رقم ثنائي واحد: صفر واحد أو واحد واحد."
+      }
+    },
+    {
+      "type": "svg",
+      "xml": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 620 140\" width=\"100%\" role=\"img\"><defs><marker id=\"cf1-bits-ar\" viewBox=\"0 0 10 10\" refX=\"9\" refY=\"5\" markerWidth=\"7\" markerHeight=\"7\" orient=\"auto-start-reverse\"><path d=\"M0,0 L10,5 L0,10 z\" fill=\"#0FE6DD\"/></marker></defs><circle cx=\"50\" cy=\"55\" r=\"24\" fill=\"rgba(15,230,221,0.18)\" stroke=\"#0FE6DD\" stroke-width=\"2\"/><circle cx=\"50\" cy=\"55\" r=\"10\" fill=\"#0FE6DD\"/><text x=\"50\" y=\"120\" text-anchor=\"middle\" font-family=\"system-ui, -apple-system, 'Segoe UI', 'Noto Naskh Arabic', Tahoma, sans-serif\" font-size=\"26\" font-weight=\"700\" fill=\"#0FE6DD\">1</text><circle cx=\"125\" cy=\"55\" r=\"24\" fill=\"none\" stroke=\"#D6D9DE\" stroke-width=\"2\"/><text x=\"125\" y=\"120\" text-anchor=\"middle\" font-family=\"system-ui, -apple-system, 'Segoe UI', 'Noto Naskh Arabic', Tahoma, sans-serif\" font-size=\"26\" font-weight=\"700\" fill=\"#9AA0A8\">0</text><circle cx=\"200\" cy=\"55\" r=\"24\" fill=\"rgba(15,230,221,0.18)\" stroke=\"#0FE6DD\" stroke-width=\"2\"/><circle cx=\"200\" cy=\"55\" r=\"10\" fill=\"#0FE6DD\"/><text x=\"200\" y=\"120\" text-anchor=\"middle\" font-family=\"system-ui, -apple-system, 'Segoe UI', 'Noto Naskh Arabic', Tahoma, sans-serif\" font-size=\"26\" font-weight=\"700\" fill=\"#0FE6DD\">1</text><circle cx=\"275\" cy=\"55\" r=\"24\" fill=\"none\" stroke=\"#D6D9DE\" stroke-width=\"2\"/><text x=\"275\" y=\"120\" text-anchor=\"middle\" font-family=\"system-ui, -apple-system, 'Segoe UI', 'Noto Naskh Arabic', Tahoma, sans-serif\" font-size=\"26\" font-weight=\"700\" fill=\"#9AA0A8\">0</text><circle cx=\"370\" cy=\"55\" r=\"24\" fill=\"none\" stroke=\"#D6D9DE\" stroke-width=\"2\"/><text x=\"370\" y=\"120\" text-anchor=\"middle\" font-family=\"system-ui, -apple-system, 'Segoe UI', 'Noto Naskh Arabic', Tahoma, sans-serif\" font-size=\"26\" font-weight=\"700\" fill=\"#9AA0A8\">0</text><circle cx=\"445\" cy=\"55\" r=\"24\" fill=\"none\" stroke=\"#D6D9DE\" stroke-width=\"2\"/><text x=\"445\" y=\"120\" text-anchor=\"middle\" font-family=\"system-ui, -apple-system, 'Segoe UI', 'Noto Naskh Arabic', Tahoma, sans-serif\" font-size=\"26\" font-weight=\"700\" fill=\"#9AA0A8\">0</text><circle cx=\"520\" cy=\"55\" r=\"24\" fill=\"rgba(15,230,221,0.18)\" stroke=\"#0FE6DD\" stroke-width=\"2\"/><circle cx=\"520\" cy=\"55\" r=\"10\" fill=\"#0FE6DD\"/><text x=\"520\" y=\"120\" text-anchor=\"middle\" font-family=\"system-ui, -apple-system, 'Segoe UI', 'Noto Naskh Arabic', Tahoma, sans-serif\" font-size=\"26\" font-weight=\"700\" fill=\"#0FE6DD\">1</text><circle cx=\"595\" cy=\"55\" r=\"24\" fill=\"rgba(15,230,221,0.18)\" stroke=\"#0FE6DD\" stroke-width=\"2\"/><circle cx=\"595\" cy=\"55\" r=\"10\" fill=\"#0FE6DD\"/><text x=\"595\" y=\"120\" text-anchor=\"middle\" font-family=\"system-ui, -apple-system, 'Segoe UI', 'Noto Naskh Arabic', Tahoma, sans-serif\" font-size=\"26\" font-weight=\"700\" fill=\"#0FE6DD\">1</text></svg>",
+      "caption": {
+        "en": "Eight bits shown as light bulbs: a lit bulb is 1, an unlit bulb is 0 (10100011).",
+        "ar": "ثمانية بتات على شكل مصابيح: المصباح المضاء يساوي 1، والمطفأ يساوي 0 (10100011)."
+      }
+    },
+    {
+      "type": "callout",
+      "variant": "tip",
+      "text": {
+        "en": "Imagine each binary digit as a light bulb: **on = 1** and **off = 0**. Even letters, images and sounds are stored inside the computer as long series of zeros and ones.",
+        "ar": "تخيّل كل رقم ثنائي مصباحاً: **مضاء = 1** و**مطفأ = 0**. وحتى الحروف والصور والأصوات تُخزَّن داخل الحاسوب سلاسلَ طويلة من الأصفار والآحاد."
+      }
+    },
+    {
+      "type": "heading",
+      "level": 2,
+      "text": {
+        "en": "2. Basic functions of a computer",
+        "ar": "2. الوظائف الأساسية للحاسوب"
+      }
+    },
+    {
+      "type": "paragraph",
+      "text": {
+        "en": "A computer has **four basic functions** that form the **data processing cycle**: input, then processing, then output. Storage is connected to processing in **both directions**: processing saves data in storage and retrieves data from it when needed.",
+        "ar": "للحاسوب **أربع وظائف أساسية** تشكّل **دورة معالجة البيانات**: الإدخال، ثم المعالجة، ثم الإخراج. أما التخزين فيرتبط بالمعالجة في **الاتجاهين**: فالمعالجة تحفظ البيانات فيه وتسترجعها منه عند الحاجة."
+      }
+    },
+    {
+      "type": "svg",
+      "xml": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 680 290\" width=\"100%\" role=\"img\"><defs><marker id=\"cf1-cycle-ar\" viewBox=\"0 0 10 10\" refX=\"9\" refY=\"5\" markerWidth=\"7\" markerHeight=\"7\" orient=\"auto-start-reverse\"><path d=\"M0,0 L10,5 L0,10 z\" fill=\"#0FE6DD\"/></marker></defs><rect x=\"10\" y=\"40\" width=\"190\" height=\"70\" rx=\"10\" fill=\"rgba(214,217,222,0.06)\" stroke=\"#D6D9DE\" stroke-width=\"1.5\"/><text x=\"105\" y=\"72\" text-anchor=\"middle\" font-family=\"system-ui, -apple-system, 'Segoe UI', 'Noto Naskh Arabic', Tahoma, sans-serif\" font-size=\"15\" font-weight=\"600\" fill=\"#D6D9DE\">Input</text><text x=\"105\" y=\"92\" text-anchor=\"middle\" font-family=\"system-ui, -apple-system, 'Segoe UI', 'Noto Naskh Arabic', Tahoma, sans-serif\" font-size=\"14\" fill=\"#9AA0A8\" direction=\"rtl\">الإدخال</text><rect x=\"245\" y=\"40\" width=\"190\" height=\"70\" rx=\"10\" fill=\"rgba(15,230,221,0.08)\" stroke=\"#0FE6DD\" stroke-width=\"1.5\"/><text x=\"340\" y=\"72\" text-anchor=\"middle\" font-family=\"system-ui, -apple-system, 'Segoe UI', 'Noto Naskh Arabic', Tahoma, sans-serif\" font-size=\"15\" font-weight=\"600\" fill=\"#0FE6DD\">Processing</text><text x=\"340\" y=\"92\" text-anchor=\"middle\" font-family=\"system-ui, -apple-system, 'Segoe UI', 'Noto Naskh Arabic', Tahoma, sans-serif\" font-size=\"14\" fill=\"#9AA0A8\" direction=\"rtl\">المعالجة</text><rect x=\"480\" y=\"40\" width=\"190\" height=\"70\" rx=\"10\" fill=\"rgba(214,217,222,0.06)\" stroke=\"#D6D9DE\" stroke-width=\"1.5\"/><text x=\"575\" y=\"72\" text-anchor=\"middle\" font-family=\"system-ui, -apple-system, 'Segoe UI', 'Noto Naskh Arabic', Tahoma, sans-serif\" font-size=\"15\" font-weight=\"600\" fill=\"#D6D9DE\">Output</text><text x=\"575\" y=\"92\" text-anchor=\"middle\" font-family=\"system-ui, -apple-system, 'Segoe UI', 'Noto Naskh Arabic', Tahoma, sans-serif\" font-size=\"14\" fill=\"#9AA0A8\" direction=\"rtl\">الإخراج</text><rect x=\"245\" y=\"200\" width=\"190\" height=\"70\" rx=\"10\" fill=\"rgba(214,217,222,0.06)\" stroke=\"#D6D9DE\" stroke-width=\"1.5\"/><text x=\"340\" y=\"232\" text-anchor=\"middle\" font-family=\"system-ui, -apple-system, 'Segoe UI', 'Noto Naskh Arabic', Tahoma, sans-serif\" font-size=\"15\" font-weight=\"600\" fill=\"#D6D9DE\">Storage</text><text x=\"340\" y=\"252\" text-anchor=\"middle\" font-family=\"system-ui, -apple-system, 'Segoe UI', 'Noto Naskh Arabic', Tahoma, sans-serif\" font-size=\"14\" fill=\"#9AA0A8\" direction=\"rtl\">التخزين</text><line x1=\"202\" y1=\"75\" x2=\"241\" y2=\"75\" stroke=\"#0FE6DD\" stroke-width=\"2\" marker-end=\"url(#cf1-cycle-ar)\"/><line x1=\"437\" y1=\"75\" x2=\"476\" y2=\"75\" stroke=\"#0FE6DD\" stroke-width=\"2\" marker-end=\"url(#cf1-cycle-ar)\"/><line x1=\"340\" y1=\"114\" x2=\"340\" y2=\"196\" stroke=\"#0FE6DD\" stroke-width=\"2\" marker-end=\"url(#cf1-cycle-ar)\" marker-start=\"url(#cf1-cycle-ar)\"/></svg>",
+      "caption": {
+        "en": "The data processing cycle: Input → Processing → Output, with Storage linked to Processing in both directions.",
+        "ar": "دورة معالجة البيانات: الإدخال ← المعالجة ← الإخراج، مع ارتباط التخزين بالمعالجة في الاتجاهين."
+      }
+    },
+    {
+      "type": "definition",
+      "term": {
+        "en": "Input",
+        "ar": "الإدخال"
+      },
+      "text": {
+        "en": "Entering data and instructions into the computer system through input devices. It provides the data needed for the intended operations.",
+        "ar": "إدخال البيانات والتعليمات إلى نظام الحاسوب عبر أجهزة الإدخال، وهو يوفّر البيانات اللازمة للعمليات المقصودة."
+      }
+    },
+    {
+      "type": "definition",
+      "term": {
+        "en": "Processing",
+        "ar": "المعالجة"
+      },
+      "text": {
+        "en": "The arithmetic, logical and organizational operations performed on the input data, following specific program instructions, to produce useful results.",
+        "ar": "العمليات الحسابية والمنطقية والتنظيمية التي تُجرى على البيانات المُدخلة وفق تعليمات برنامج محدّدة، لإنتاج نتائج مفيدة."
+      }
+    },
+    {
+      "type": "definition",
+      "term": {
+        "en": "Output",
+        "ar": "الإخراج"
+      },
+      "text": {
+        "en": "Presenting the results of processing in a form that users or other systems can understand and use: text, numbers, images, sound or digital signals.",
+        "ar": "عرض نتائج المعالجة بشكل يستطيع المستخدمون أو الأنظمة الأخرى فهمه واستخدامه: نصوص أو أرقام أو صور أو صوت أو إشارات رقمية."
+      }
+    },
+    {
+      "type": "definition",
+      "term": {
+        "en": "Storage",
+        "ar": "التخزين"
+      },
+      "text": {
+        "en": "Keeping data, instructions and information, temporarily or for a long time, so they can be used and retrieved when needed.",
+        "ar": "الاحتفاظ المؤقت أو طويل الأمد بالبيانات والتعليمات والمعلومات، بحيث يمكن استخدامها واسترجاعها عند الحاجة."
+      }
+    },
+    {
+      "type": "example",
+      "title": {
+        "en": "The cycle in action: 5 + 3",
+        "ar": "الدورة عملياً: 5 + 3"
+      },
+      "text": {
+        "en": "**Input**: you type 5 + 3 on the keyboard. **Processing**: the processor adds the two numbers. **Output**: the screen shows 8. **Storage**: if you save your work, the result is kept so you can open it again later.",
+        "ar": "**الإدخال**: تكتب 5 + 3 بلوحة المفاتيح. **المعالجة**: يجمع المعالج العددين. **الإخراج**: تعرض الشاشة 8. **التخزين**: إذا حفظت عملك، يُحتفظ بالنتيجة لتفتحها لاحقاً."
+      }
+    },
+    {
+      "type": "heading",
+      "level": 2,
+      "text": {
+        "en": "3. Characteristics of a computer",
+        "ar": "3. خصائص الحاسوب"
+      }
+    },
+    {
+      "type": "paragraph",
+      "text": {
+        "en": "A computer has **six** characteristics:",
+        "ar": "للحاسوب **ست** خصائص:"
+      }
+    },
+    {
+      "type": "table",
+      "headers": [
+        {
+          "en": "Characteristic",
+          "ar": "الخاصية"
+        },
+        {
+          "en": "Meaning",
+          "ar": "المعنى"
+        }
+      ],
+      "rows": [
+        [
+          {
+            "en": "Speed",
+            "ar": "السرعة"
+          },
+          {
+            "en": "Carrying out large numbers of operations and instructions in very short periods of time.",
+            "ar": "القدرة على تنفيذ أعداد كبيرة من العمليات والتعليمات خلال فترات قصيرة جداً."
+          }
+        ],
+        [
+          {
+            "en": "Accuracy",
+            "ar": "الدقة"
+          },
+          {
+            "en": "Performing operations with a high degree of precision, **provided that** the input data and program instructions are correct.",
+            "ar": "القدرة على إجراء العمليات بدرجة عالية من الضبط، **بشرط** أن تكون البيانات المُدخلة وتعليمات البرنامج صحيحة."
+          }
+        ],
+        [
+          {
+            "en": "Automation",
+            "ar": "الأتمتة"
+          },
+          {
+            "en": "Carrying out a series of operations automatically after receiving the necessary instructions, without the user intervening at every stage.",
+            "ar": "تنفيذ سلسلة من العمليات تلقائياً بعد تلقّي التعليمات اللازمة، دون تدخّل المستخدم في كل مرحلة."
+          }
+        ],
+        [
+          {
+            "en": "Reliability",
+            "ar": "الموثوقية"
+          },
+          {
+            "en": "Performing the required functions correctly and consistently under specified operating conditions.",
+            "ar": "أداء الوظائف المطلوبة بشكل صحيح وثابت ضمن ظروف تشغيل محدّدة."
+          }
+        ],
+        [
+          {
+            "en": "Consistency",
+            "ar": "الثبات"
+          },
+          {
+            "en": "Repeating operations and executing instructions steadily, without human fatigue.",
+            "ar": "تكرار العمليات وتنفيذ التعليمات بثبات، دون تعب بشري."
+          }
+        ],
+        [
+          {
+            "en": "Versatility",
+            "ar": "تعدد الاستخدامات"
+          },
+          {
+            "en": "Performing a wide range of functions depending on the software used.",
+            "ar": "أداء مجموعة واسعة من الوظائف بحسب البرمجيات المستخدمة."
+          }
+        ]
+      ]
+    },
+    {
+      "type": "callout",
+      "variant": "warning",
+      "text": {
+        "en": "Accuracy has a condition: **wrong inputs give wrong results**. If you enter wrong data or the program has wrong instructions, the computer will produce a wrong answer very fast and very precisely.",
+        "ar": "للدقة شرط: **المدخلات الخاطئة تعطي نتائج خاطئة**. فإذا أدخلت بيانات خاطئة أو كانت تعليمات البرنامج خاطئة، فسيُخرج الحاسوب إجابة خاطئة بسرعة وبضبط شديدين."
+      }
+    },
+    {
+      "type": "callout",
+      "variant": "tip",
+      "text": {
+        "en": "Do not mix up **automation** and **consistency**: automation = it runs a series of steps **by itself**; consistency = it repeats work **without getting tired**.",
+        "ar": "لا تخلط بين **الأتمتة** و**الثبات**: الأتمتة = ينفّذ سلسلة خطوات **من تلقاء نفسه**؛ والثبات = يكرّر العمل **دون أن يتعب**."
+      }
+    },
+    {
+      "type": "heading",
+      "level": 2,
+      "text": {
+        "en": "4. Hardware and software",
+        "ar": "4. العتاد والبرمجيات"
+      }
+    },
+    {
+      "type": "definition",
+      "term": {
+        "en": "Hardware",
+        "ar": "العتاد"
+      },
+      "text": {
+        "en": "The tangible, physical components of the computer.",
+        "ar": "المكونات المادية الملموسة للحاسوب."
+      }
+    },
+    {
+      "type": "definition",
+      "term": {
+        "en": "Software",
+        "ar": "البرمجيات"
+      },
+      "text": {
+        "en": "The digital programs and instructions that tell the hardware what to do.",
+        "ar": "البرامج والتعليمات الرقمية التي تخبر العتاد بما يجب أن يفعله."
+      }
+    },
+    {
+      "type": "heading",
+      "level": 3,
+      "text": {
+        "en": "Types of software",
+        "ar": "أنواع البرمجيات"
+      }
+    },
+    {
+      "type": "paragraph",
+      "text": {
+        "en": "Computer software is classified into **three types**.",
+        "ar": "تُصنَّف برمجيات الحاسوب إلى **ثلاثة أنواع**."
+      }
+    },
+    {
+      "type": "svg",
+      "xml": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 680 280\" width=\"100%\" role=\"img\"><defs><marker id=\"cf1-sw-ar\" viewBox=\"0 0 10 10\" refX=\"9\" refY=\"5\" markerWidth=\"7\" markerHeight=\"7\" orient=\"auto-start-reverse\"><path d=\"M0,0 L10,5 L0,10 z\" fill=\"#0FE6DD\"/></marker></defs><rect x=\"225\" y=\"15\" width=\"230\" height=\"70\" rx=\"10\" fill=\"rgba(15,230,221,0.08)\" stroke=\"#0FE6DD\" stroke-width=\"1.5\"/><text x=\"340\" y=\"47\" text-anchor=\"middle\" font-family=\"system-ui, -apple-system, 'Segoe UI', 'Noto Naskh Arabic', Tahoma, sans-serif\" font-size=\"15\" font-weight=\"600\" fill=\"#0FE6DD\">Software</text><text x=\"340\" y=\"67\" text-anchor=\"middle\" font-family=\"system-ui, -apple-system, 'Segoe UI', 'Noto Naskh Arabic', Tahoma, sans-serif\" font-size=\"14\" fill=\"#9AA0A8\" direction=\"rtl\">البرمجيات</text><line x1=\"300\" y1=\"87\" x2=\"120\" y2=\"186\" stroke=\"#0FE6DD\" stroke-width=\"2\" marker-end=\"url(#cf1-sw-ar)\"/><line x1=\"340\" y1=\"87\" x2=\"340\" y2=\"186\" stroke=\"#0FE6DD\" stroke-width=\"2\" marker-end=\"url(#cf1-sw-ar)\"/><line x1=\"380\" y1=\"87\" x2=\"560\" y2=\"186\" stroke=\"#0FE6DD\" stroke-width=\"2\" marker-end=\"url(#cf1-sw-ar)\"/><rect x=\"5\" y=\"190\" width=\"215\" height=\"76\" rx=\"10\" fill=\"rgba(214,217,222,0.06)\" stroke=\"#D6D9DE\" stroke-width=\"1.5\"/><text x=\"112.5\" y=\"225\" text-anchor=\"middle\" font-family=\"system-ui, -apple-system, 'Segoe UI', 'Noto Naskh Arabic', Tahoma, sans-serif\" font-size=\"15\" font-weight=\"600\" fill=\"#D6D9DE\">System Software</text><text x=\"112.5\" y=\"245\" text-anchor=\"middle\" font-family=\"system-ui, -apple-system, 'Segoe UI', 'Noto Naskh Arabic', Tahoma, sans-serif\" font-size=\"14\" fill=\"#9AA0A8\" direction=\"rtl\">برمجيات النظام</text><rect x=\"232\" y=\"190\" width=\"216\" height=\"76\" rx=\"10\" fill=\"rgba(214,217,222,0.06)\" stroke=\"#D6D9DE\" stroke-width=\"1.5\"/><text x=\"340\" y=\"225\" text-anchor=\"middle\" font-family=\"system-ui, -apple-system, 'Segoe UI', 'Noto Naskh Arabic', Tahoma, sans-serif\" font-size=\"15\" font-weight=\"600\" fill=\"#D6D9DE\">Application Software</text><text x=\"340\" y=\"245\" text-anchor=\"middle\" font-family=\"system-ui, -apple-system, 'Segoe UI', 'Noto Naskh Arabic', Tahoma, sans-serif\" font-size=\"14\" fill=\"#9AA0A8\" direction=\"rtl\">البرمجيات التطبيقية</text><rect x=\"460\" y=\"190\" width=\"215\" height=\"76\" rx=\"10\" fill=\"rgba(214,217,222,0.06)\" stroke=\"#D6D9DE\" stroke-width=\"1.5\"/><text x=\"567.5\" y=\"225\" text-anchor=\"middle\" font-family=\"system-ui, -apple-system, 'Segoe UI', 'Noto Naskh Arabic', Tahoma, sans-serif\" font-size=\"15\" font-weight=\"600\" fill=\"#D6D9DE\">Programming Software</text><text x=\"567.5\" y=\"245\" text-anchor=\"middle\" font-family=\"system-ui, -apple-system, 'Segoe UI', 'Noto Naskh Arabic', Tahoma, sans-serif\" font-size=\"14\" fill=\"#9AA0A8\" direction=\"rtl\">برمجيات البرمجة</text></svg>",
+      "caption": {
+        "en": "Classification of computer software into three types.",
+        "ar": "تصنيف برمجيات الحاسوب إلى ثلاثة أنواع."
+      }
+    },
+    {
+      "type": "table",
+      "headers": [
+        {
+          "en": "Type",
+          "ar": "النوع"
+        },
+        {
+          "en": "What it does",
+          "ar": "وظيفتها"
+        },
+        {
+          "en": "Includes",
+          "ar": "تشمل"
+        }
+      ],
+      "rows": [
+        [
+          {
+            "en": "System software",
+            "ar": "برمجيات النظام"
+          },
+          {
+            "en": "Manages computer resources, controls the hardware, and organizes the relationship between users, programs and physical components. It provides an organized operating environment in which other programs can use the computer resources.",
+            "ar": "تدير موارد الحاسوب، وتتحكم في العتاد، وتنظّم العلاقة بين المستخدمين والبرامج والمكونات المادية، وتوفّر بيئة تشغيل منظّمة تستخدم فيها البرامج الأخرى موارد الحاسوب."
+          },
+          {
+            "en": "Operating systems, device drivers, utility programs, firmware",
+            "ar": "أنظمة التشغيل، ومشغّلات الأجهزة، والبرامج الخدمية، والبرامج الثابتة"
+          }
+        ],
+        [
+          {
+            "en": "Application software",
+            "ar": "البرمجيات التطبيقية"
+          },
+          {
+            "en": "Designed to perform specific tasks that users need. It relies on operating system services to access hardware resources and carry out operations.",
+            "ar": "مصمّمة لأداء مهام محدّدة يحتاجها المستخدمون، وتعتمد على خدمات نظام التشغيل للوصول إلى موارد العتاد وتنفيذ العمليات."
+          },
+          {
+            "en": "Word processing, spreadsheets, database management, presentations, multimedia",
+            "ar": "معالجة النصوص، والجداول الإلكترونية، وإدارة قواعد البيانات، والعروض التقديمية، والوسائط المتعددة"
+          }
+        ],
+        [
+          {
+            "en": "Programming software",
+            "ar": "برمجيات البرمجة"
+          },
+          {
+            "en": "Tools used to create, develop, translate, test and debug computer programs.",
+            "ar": "أدوات تُستخدم لإنشاء برامج الحاسوب وتطويرها وترجمتها واختبارها وتصحيح أخطائها."
+          },
+          {
+            "en": "Code editors, compilers, interpreters, debuggers, integrated development environments (IDEs)",
+            "ar": "محرّرات الشيفرة، والمترجمات، والمفسّرات، ومنقّحات الأخطاء، وبيئات التطوير المتكاملة (IDE)"
+          }
+        ]
+      ]
+    },
+    {
+      "type": "callout",
+      "variant": "tip",
+      "text": {
+        "en": "Quick test: **Does it run the computer itself?** → system software. **Does it do a job for the user?** → application software. **Is it used to make programs?** → programming software.",
+        "ar": "اختبار سريع: **هل تشغّل الحاسوب نفسه؟** ← برمجيات النظام. **هل تؤدي مهمة للمستخدم؟** ← برمجيات تطبيقية. **هل تُستخدم لصنع البرامج؟** ← برمجيات البرمجة."
+      }
+    },
+    {
+      "type": "heading",
+      "level": 3,
+      "text": {
+        "en": "Relationship between hardware and software",
+        "ar": "العلاقة بين العتاد والبرمجيات"
+      }
+    },
+    {
+      "type": "paragraph",
+      "text": {
+        "en": "**System software acts as an intermediary** between application software and hardware, coordinating resource use, communication and data exchange.",
+        "ar": "**تعمل برمجيات النظام وسيطاً** بين البرمجيات التطبيقية والعتاد، فتنسّق استخدام الموارد والاتصال وتبادل البيانات."
+      }
+    },
+    {
+      "type": "svg",
+      "xml": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 680 396\" width=\"100%\" role=\"img\"><defs><marker id=\"cf1-layers-ar\" viewBox=\"0 0 10 10\" refX=\"9\" refY=\"5\" markerWidth=\"7\" markerHeight=\"7\" orient=\"auto-start-reverse\"><path d=\"M0,0 L10,5 L0,10 z\" fill=\"#0FE6DD\"/></marker></defs><rect x=\"170\" y=\"10\" width=\"340\" height=\"64\" rx=\"10\" fill=\"rgba(214,217,222,0.06)\" stroke=\"#D6D9DE\" stroke-width=\"1.5\"/><text x=\"340\" y=\"39\" text-anchor=\"middle\" font-family=\"system-ui, -apple-system, 'Segoe UI', 'Noto Naskh Arabic', Tahoma, sans-serif\" font-size=\"15\" font-weight=\"600\" fill=\"#D6D9DE\">User</text><text x=\"340\" y=\"59\" text-anchor=\"middle\" font-family=\"system-ui, -apple-system, 'Segoe UI', 'Noto Naskh Arabic', Tahoma, sans-serif\" font-size=\"14\" fill=\"#9AA0A8\" direction=\"rtl\">المستخدم</text><line x1=\"340\" y1=\"80\" x2=\"340\" y2=\"108\" stroke=\"#0FE6DD\" stroke-width=\"2\" marker-end=\"url(#cf1-layers-ar)\" marker-start=\"url(#cf1-layers-ar)\"/><rect x=\"170\" y=\"114\" width=\"340\" height=\"64\" rx=\"10\" fill=\"rgba(214,217,222,0.06)\" stroke=\"#D6D9DE\" stroke-width=\"1.5\"/><text x=\"340\" y=\"143\" text-anchor=\"middle\" font-family=\"system-ui, -apple-system, 'Segoe UI', 'Noto Naskh Arabic', Tahoma, sans-serif\" font-size=\"15\" font-weight=\"600\" fill=\"#D6D9DE\">Application Software</text><text x=\"340\" y=\"163\" text-anchor=\"middle\" font-family=\"system-ui, -apple-system, 'Segoe UI', 'Noto Naskh Arabic', Tahoma, sans-serif\" font-size=\"14\" fill=\"#9AA0A8\" direction=\"rtl\">البرمجيات التطبيقية</text><line x1=\"340\" y1=\"184\" x2=\"340\" y2=\"212\" stroke=\"#0FE6DD\" stroke-width=\"2\" marker-end=\"url(#cf1-layers-ar)\" marker-start=\"url(#cf1-layers-ar)\"/><rect x=\"170\" y=\"218\" width=\"340\" height=\"64\" rx=\"10\" fill=\"rgba(15,230,221,0.08)\" stroke=\"#0FE6DD\" stroke-width=\"1.5\"/><text x=\"340\" y=\"247\" text-anchor=\"middle\" font-family=\"system-ui, -apple-system, 'Segoe UI', 'Noto Naskh Arabic', Tahoma, sans-serif\" font-size=\"15\" font-weight=\"600\" fill=\"#0FE6DD\">System Software</text><text x=\"340\" y=\"267\" text-anchor=\"middle\" font-family=\"system-ui, -apple-system, 'Segoe UI', 'Noto Naskh Arabic', Tahoma, sans-serif\" font-size=\"14\" fill=\"#9AA0A8\" direction=\"rtl\">برمجيات النظام</text><line x1=\"340\" y1=\"288\" x2=\"340\" y2=\"316\" stroke=\"#0FE6DD\" stroke-width=\"2\" marker-end=\"url(#cf1-layers-ar)\" marker-start=\"url(#cf1-layers-ar)\"/><rect x=\"170\" y=\"322\" width=\"340\" height=\"64\" rx=\"10\" fill=\"rgba(214,217,222,0.06)\" stroke=\"#D6D9DE\" stroke-width=\"1.5\"/><text x=\"340\" y=\"351\" text-anchor=\"middle\" font-family=\"system-ui, -apple-system, 'Segoe UI', 'Noto Naskh Arabic', Tahoma, sans-serif\" font-size=\"15\" font-weight=\"600\" fill=\"#D6D9DE\">Hardware</text><text x=\"340\" y=\"371\" text-anchor=\"middle\" font-family=\"system-ui, -apple-system, 'Segoe UI', 'Noto Naskh Arabic', Tahoma, sans-serif\" font-size=\"14\" fill=\"#9AA0A8\" direction=\"rtl\">العتاد</text></svg>",
+      "caption": {
+        "en": "Functional relationship between the user, software and hardware. System software is the intermediary layer.",
+        "ar": "العلاقة الوظيفية بين المستخدم والبرمجيات والعتاد؛ وبرمجيات النظام هي الطبقة الوسيطة."
+      }
+    },
+    {
+      "type": "list",
+      "ordered": true,
+      "items": [
+        {
+          "en": "The user works with the application program.",
+          "ar": "يتعامل المستخدم مع البرنامج التطبيقي."
+        },
+        {
+          "en": "The application requests the service from the system software (the operating system).",
+          "ar": "يطلب البرنامج التطبيقي الخدمة من برمجيات النظام (نظام التشغيل)."
+        },
+        {
+          "en": "The system software deals with the hardware, which executes the operations.",
+          "ar": "تتعامل برمجيات النظام مع العتاد، فينفّذ العتاد العمليات."
+        },
+        {
+          "en": "The result returns the same way to the user.",
+          "ar": "تعود النتيجة بالطريق نفسه إلى المستخدم."
+        }
+      ]
+    },
+    {
+      "type": "example",
+      "title": {
+        "en": "Saving a document",
+        "ar": "حفظ مستند"
+      },
+      "text": {
+        "en": "When you click **Save** in a word processor (application software), the word processor asks the operating system (system software) to save the file, and the operating system writes it to the storage drive (hardware).",
+        "ar": "عندما تنقر **حفظ** في برنامج معالجة النصوص (برمجية تطبيقية)، يطلب البرنامج من نظام التشغيل (برمجيات النظام) حفظ الملف، فيكتبه نظام التشغيل على وحدة التخزين (العتاد)."
+      }
+    },
+    {
+      "type": "heading",
+      "level": 3,
+      "text": {
+        "en": "Difference between hardware and software",
+        "ar": "الفرق بين العتاد والبرمجيات"
+      }
+    },
+    {
+      "type": "table",
+      "headers": [
+        {
+          "en": "Aspect",
+          "ar": "الجانب"
+        },
+        {
+          "en": "Hardware",
+          "ar": "العتاد"
+        },
+        {
+          "en": "Software",
+          "ar": "البرمجيات"
+        }
+      ],
+      "rows": [
+        [
+          {
+            "en": "Nature",
+            "ar": "الطبيعة"
+          },
+          {
+            "en": "Tangible electronic and mechanical physical components",
+            "ar": "مكونات مادية ملموسة إلكترونية وميكانيكية"
+          },
+          {
+            "en": "Digital programs, procedures and instructions, and their related data",
+            "ar": "برامج وإجراءات وتعليمات رقمية والبيانات المرتبطة بها"
+          }
+        ],
+        [
+          {
+            "en": "Function",
+            "ar": "الوظيفة"
+          },
+          {
+            "en": "Executes operations",
+            "ar": "ينفّذ العمليات"
+          },
+          {
+            "en": "Directs and controls operations",
+            "ar": "توجّه العمليات وتتحكم فيها"
+          }
+        ],
+        [
+          {
+            "en": "Composition",
+            "ar": "التكوين"
+          },
+          {
+            "en": "Electronic and mechanical parts",
+            "ar": "أجزاء إلكترونية وميكانيكية"
+          },
+          {
+            "en": "Program instructions and commands",
+            "ar": "تعليمات البرامج والأوامر"
+          }
+        ],
+        [
+          {
+            "en": "Failure",
+            "ar": "العطل"
+          },
+          {
+            "en": "Subject to physical damage",
+            "ar": "معرّض للتلف المادي"
+          },
+          {
+            "en": "Subject to software bugs and file corruption",
+            "ar": "معرّضة للأخطاء البرمجية وتلف الملفات"
+          }
+        ],
+        [
+          {
+            "en": "Development",
+            "ar": "التطوير"
+          },
+          {
+            "en": "Manufacturing or replacement",
+            "ar": "التصنيع أو الاستبدال"
+          },
+          {
+            "en": "Modification and updates",
+            "ar": "التعديل والتحديثات"
+          }
+        ],
+        [
+          {
+            "en": "Dependency",
+            "ar": "الاعتمادية"
+          },
+          {
+            "en": "Needs instructions to define its functions",
+            "ar": "يحتاج إلى تعليمات لتحديد وظائفه"
+          },
+          {
+            "en": "Needs hardware to execute its instructions",
+            "ar": "تحتاج إلى عتاد لتنفيذ تعليماتها"
+          }
+        ]
+      ]
+    },
+    {
+      "type": "callout",
+      "variant": "note",
+      "text": {
+        "en": "Each one needs the other: hardware without software does not know what to do, and software without hardware has nothing to run on.",
+        "ar": "كلٌّ منهما يحتاج إلى الآخر: فالعتاد بلا برمجيات لا يعرف ماذا يفعل، والبرمجيات بلا عتاد لا تجد ما تعمل عليه."
+      }
+    },
+    {
+      "type": "heading",
+      "level": 2,
+      "text": {
+        "en": "5. The concept of computing",
+        "ar": "5. مفهوم الحوسبة"
+      }
+    },
+    {
+      "type": "definition",
+      "term": {
+        "en": "Computing",
+        "ar": "الحوسبة"
+      },
+      "text": {
+        "en": "Using computer systems and algorithms to solve problems through organized processes that can be represented as executable instructions. It also includes managing resources.",
+        "ar": "استخدام أنظمة الحاسوب والخوارزميات لحل المشكلات من خلال عمليات منظّمة يمكن تمثيلها تعليماتٍ قابلة للتنفيذ، وتشمل أيضاً إدارة الموارد."
+      }
+    },
+    {
+      "type": "heading",
+      "level": 3,
+      "text": {
+        "en": "Algorithms and programs",
+        "ar": "الخوارزميات والبرامج"
+      }
+    },
+    {
+      "type": "definition",
+      "term": {
+        "en": "Algorithm",
+        "ar": "الخوارزمية"
+      },
+      "text": {
+        "en": "Defined, organized steps followed to complete a task or solve a problem.",
+        "ar": "خطوات محدّدة ومنظّمة تُتّبع لإنجاز مهمة أو حل مشكلة."
+      }
+    },
+    {
+      "type": "definition",
+      "term": {
+        "en": "Program",
+        "ar": "البرنامج"
+      },
+      "text": {
+        "en": "Instructions written in a programming language to carry out the required operations.",
+        "ar": "تعليمات مكتوبة بلغة برمجة لتنفيذ العمليات المطلوبة."
+      }
+    },
+    {
+      "type": "svg",
+      "xml": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 600 412\" width=\"100%\" role=\"img\"><defs><marker id=\"cf1-algo-ar\" viewBox=\"0 0 10 10\" refX=\"9\" refY=\"5\" markerWidth=\"7\" markerHeight=\"7\" orient=\"auto-start-reverse\"><path d=\"M0,0 L10,5 L0,10 z\" fill=\"#0FE6DD\"/></marker></defs><rect x=\"150\" y=\"8\" width=\"300\" height=\"60\" rx=\"30\" fill=\"rgba(214,217,222,0.06)\" stroke=\"#D6D9DE\" stroke-width=\"1.5\"/><text x=\"300\" y=\"35\" text-anchor=\"middle\" font-family=\"system-ui, -apple-system, 'Segoe UI', 'Noto Naskh Arabic', Tahoma, sans-serif\" font-size=\"15\" font-weight=\"600\" fill=\"#D6D9DE\">Start</text><text x=\"300\" y=\"55\" text-anchor=\"middle\" font-family=\"system-ui, -apple-system, 'Segoe UI', 'Noto Naskh Arabic', Tahoma, sans-serif\" font-size=\"14\" fill=\"#9AA0A8\" direction=\"rtl\">ابدأ</text><line x1=\"300\" y1=\"70\" x2=\"300\" y2=\"90\" stroke=\"#0FE6DD\" stroke-width=\"2\" marker-end=\"url(#cf1-algo-ar)\"/><rect x=\"150\" y=\"92\" width=\"300\" height=\"60\" rx=\"10\" fill=\"rgba(214,217,222,0.06)\" stroke=\"#D6D9DE\" stroke-width=\"1.5\"/><text x=\"300\" y=\"119\" text-anchor=\"middle\" font-family=\"system-ui, -apple-system, 'Segoe UI', 'Noto Naskh Arabic', Tahoma, sans-serif\" font-size=\"15\" font-weight=\"600\" fill=\"#D6D9DE\">Input two numbers</text><text x=\"300\" y=\"139\" text-anchor=\"middle\" font-family=\"system-ui, -apple-system, 'Segoe UI', 'Noto Naskh Arabic', Tahoma, sans-serif\" font-size=\"14\" fill=\"#9AA0A8\" direction=\"rtl\">أدخل عددين</text><line x1=\"300\" y1=\"154\" x2=\"300\" y2=\"174\" stroke=\"#0FE6DD\" stroke-width=\"2\" marker-end=\"url(#cf1-algo-ar)\"/><rect x=\"150\" y=\"176\" width=\"300\" height=\"60\" rx=\"10\" fill=\"rgba(15,230,221,0.08)\" stroke=\"#0FE6DD\" stroke-width=\"1.5\"/><text x=\"300\" y=\"203\" text-anchor=\"middle\" font-family=\"system-ui, -apple-system, 'Segoe UI', 'Noto Naskh Arabic', Tahoma, sans-serif\" font-size=\"15\" font-weight=\"600\" fill=\"#0FE6DD\">Add the numbers</text><text x=\"300\" y=\"223\" text-anchor=\"middle\" font-family=\"system-ui, -apple-system, 'Segoe UI', 'Noto Naskh Arabic', Tahoma, sans-serif\" font-size=\"14\" fill=\"#9AA0A8\" direction=\"rtl\">اجمع العددين</text><line x1=\"300\" y1=\"238\" x2=\"300\" y2=\"258\" stroke=\"#0FE6DD\" stroke-width=\"2\" marker-end=\"url(#cf1-algo-ar)\"/><rect x=\"150\" y=\"260\" width=\"300\" height=\"60\" rx=\"10\" fill=\"rgba(214,217,222,0.06)\" stroke=\"#D6D9DE\" stroke-width=\"1.5\"/><text x=\"300\" y=\"287\" text-anchor=\"middle\" font-family=\"system-ui, -apple-system, 'Segoe UI', 'Noto Naskh Arabic', Tahoma, sans-serif\" font-size=\"15\" font-weight=\"600\" fill=\"#D6D9DE\">Show the result</text><text x=\"300\" y=\"307\" text-anchor=\"middle\" font-family=\"system-ui, -apple-system, 'Segoe UI', 'Noto Naskh Arabic', Tahoma, sans-serif\" font-size=\"14\" fill=\"#9AA0A8\" direction=\"rtl\">اعرض الناتج</text><line x1=\"300\" y1=\"322\" x2=\"300\" y2=\"342\" stroke=\"#0FE6DD\" stroke-width=\"2\" marker-end=\"url(#cf1-algo-ar)\"/><rect x=\"150\" y=\"344\" width=\"300\" height=\"60\" rx=\"30\" fill=\"rgba(214,217,222,0.06)\" stroke=\"#D6D9DE\" stroke-width=\"1.5\"/><text x=\"300\" y=\"371\" text-anchor=\"middle\" font-family=\"system-ui, -apple-system, 'Segoe UI', 'Noto Naskh Arabic', Tahoma, sans-serif\" font-size=\"15\" font-weight=\"600\" fill=\"#D6D9DE\">End</text><text x=\"300\" y=\"391\" text-anchor=\"middle\" font-family=\"system-ui, -apple-system, 'Segoe UI', 'Noto Naskh Arabic', Tahoma, sans-serif\" font-size=\"14\" fill=\"#9AA0A8\" direction=\"rtl\">انتهِ</text></svg>",
+      "caption": {
+        "en": "An algorithm for adding two numbers, drawn as a flowchart.",
+        "ar": "خوارزمية جمع عددين مرسومة على شكل مخطط انسيابي."
+      }
+    },
+    {
+      "type": "example",
+      "title": {
+        "en": "From algorithm to program",
+        "ar": "من الخوارزمية إلى البرنامج"
+      },
+      "text": {
+        "en": "The algorithm above (input two numbers, add them, show the result) can be written in the Python programming language as the short program below. The output is 8.",
+        "ar": "يمكن كتابة الخوارزمية السابقة (أدخل عددين، اجمعهما، اعرض الناتج) بلغة البرمجة بايثون على شكل البرنامج القصير الآتي، وناتجه 8."
+      }
+    },
+    {
+      "type": "code",
+      "language": "python",
+      "code": "a = 5\nb = 3\nprint(a + b)  # 8"
+    },
+    {
+      "type": "callout",
+      "variant": "tip",
+      "text": {
+        "en": "**Algorithm = the steps. Program = those steps written in a programming language.**",
+        "ar": "**الخوارزمية = الخطوات. البرنامج = هذه الخطوات مكتوبة بلغة برمجة.**"
+      }
+    },
+    {
+      "type": "heading",
+      "level": 3,
+      "text": {
+        "en": "Types of computing",
+        "ar": "أنواع الحوسبة"
+      }
+    },
+    {
+      "type": "table",
+      "headers": [
+        {
+          "en": "Type",
+          "ar": "النوع"
+        },
+        {
+          "en": "Definition",
+          "ar": "التعريف"
+        },
+        {
+          "en": "Everyday example",
+          "ar": "مثال من الحياة"
+        }
+      ],
+      "rows": [
+        [
+          {
+            "en": "Personal computing",
+            "ar": "الحوسبة الشخصية"
+          },
+          {
+            "en": "Using computer systems designed for individual users and general-purpose functions.",
+            "ar": "استخدام أنظمة حاسوب مصمّمة للمستخدمين الأفراد وللوظائف العامة الغرض."
+          },
+          {
+            "en": "Your own laptop for study, browsing and writing",
+            "ar": "حاسوبك المحمول للدراسة والتصفح والكتابة"
+          }
+        ],
+        [
+          {
+            "en": "Cloud computing",
+            "ar": "الحوسبة السحابية"
+          },
+          {
+            "en": "Providing computing resources and services over networks, including processing, storage and software.",
+            "ar": "توفير موارد الحوسبة وخدماتها عبر الشبكات، بما فيها المعالجة والتخزين والبرمجيات."
+          },
+          {
+            "en": "Saving your files in online storage and opening them from any device",
+            "ar": "حفظ ملفاتك في تخزين عبر الإنترنت وفتحها من أي جهاز"
+          }
+        ],
+        [
+          {
+            "en": "Distributed computing",
+            "ar": "الحوسبة الموزّعة"
+          },
+          {
+            "en": "Dividing computational tasks among connected computers that work in coordination toward a common goal.",
+            "ar": "توزيع المهام الحسابية بين حواسيب متصلة تعمل بتنسيق نحو هدف مشترك."
+          },
+          {
+            "en": "Many computers in a network sharing one big calculation",
+            "ar": "حواسيب كثيرة في شبكة تتقاسم عملية حسابية ضخمة واحدة"
+          }
+        ],
+        [
+          {
+            "en": "Parallel computing",
+            "ar": "الحوسبة المتوازية"
+          },
+          {
+            "en": "Dividing computations into parts that can be executed at the same time, to improve performance and reduce execution time.",
+            "ar": "تقسيم العمليات الحسابية إلى أجزاء يمكن تنفيذها في الوقت نفسه، لتحسين الأداء وتقليل زمن التنفيذ."
+          },
+          {
+            "en": "Several processor cores working on parts of the same task together",
+            "ar": "عدة أنوية معالج تعمل معاً على أجزاء من المهمة نفسها"
+          }
+        ],
+        [
+          {
+            "en": "Embedded computing",
+            "ar": "الحوسبة المضمّنة"
+          },
+          {
+            "en": "Integrating computer systems inside larger devices or systems to perform specific functions.",
+            "ar": "دمج أنظمة حاسوب داخل أجهزة أو أنظمة أكبر لأداء وظائف محدّدة."
+          },
+          {
+            "en": "The small computer that controls a washing machine or a car engine",
+            "ar": "الحاسوب الصغير الذي يتحكم في الغسالة أو في محرك السيارة"
+          }
+        ],
+        [
+          {
+            "en": "Mobile computing",
+            "ar": "الحوسبة المتنقلة"
+          },
+          {
+            "en": "Using portable computing systems and communication technologies to access data and services while on the move.",
+            "ar": "استخدام أنظمة حوسبة محمولة وتقنيات اتصال للوصول إلى البيانات والخدمات أثناء التنقل."
+          },
+          {
+            "en": "Checking your email on a smartphone on the bus",
+            "ar": "تصفّح بريدك الإلكتروني بالهاتف الذكي في الحافلة"
+          }
+        ]
+      ]
+    },
+    {
+      "type": "callout",
+      "variant": "note",
+      "text": {
+        "en": "**Distributed vs parallel**: distributed computing focuses on **many connected computers** cooperating toward a common goal; parallel computing focuses on running **parts at the same time** to reduce execution time.",
+        "ar": "**الموزّعة والمتوازية**: تركّز الحوسبة الموزّعة على **حواسيب متصلة متعددة** تتعاون نحو هدف مشترك، أما المتوازية فتركّز على تنفيذ **الأجزاء في الوقت نفسه** لتقليل زمن التنفيذ."
+      }
+    },
+    {
+      "type": "heading",
+      "level": 2,
+      "text": {
+        "en": "6. Input and output devices",
+        "ar": "6. أجهزة الإدخال والإخراج"
+      }
+    },
+    {
+      "type": "heading",
+      "level": 3,
+      "text": {
+        "en": "Input devices",
+        "ar": "أجهزة الإدخال"
+      }
+    },
+    {
+      "type": "table",
+      "headers": [
+        {
+          "en": "Device",
+          "ar": "الجهاز"
+        },
+        {
+          "en": "Function",
+          "ar": "الوظيفة"
+        }
+      ],
+      "rows": [
+        [
+          {
+            "en": "Keyboard",
+            "ar": "لوحة المفاتيح"
+          },
+          {
+            "en": "Enters text, numbers and commands.",
+            "ar": "تُدخل النصوص والأرقام والأوامر."
+          }
+        ],
+        [
+          {
+            "en": "Mouse",
+            "ar": "الفأرة"
+          },
+          {
+            "en": "Controls the pointer and selects items.",
+            "ar": "تتحكم في المؤشر وتحدّد العناصر."
+          }
+        ],
+        [
+          {
+            "en": "Scanner",
+            "ar": "الماسح الضوئي"
+          },
+          {
+            "en": "Converts paper documents and images into digital data.",
+            "ar": "يحوّل المستندات الورقية والصور إلى بيانات رقمية."
+          }
+        ],
+        [
+          {
+            "en": "Microphone",
+            "ar": "الميكروفون"
+          },
+          {
+            "en": "Receives audio (sound) signals.",
+            "ar": "يستقبل الإشارات الصوتية."
+          }
+        ],
+        [
+          {
+            "en": "Webcam",
+            "ar": "كاميرا الويب"
+          },
+          {
+            "en": "Captures images and video.",
+            "ar": "تلتقط الصور والفيديو."
+          }
+        ],
+        [
+          {
+            "en": "Joystick",
+            "ar": "عصا التحكم"
+          },
+          {
+            "en": "Enters direction and movement commands.",
+            "ar": "تُدخل أوامر الاتجاه والحركة."
+          }
+        ]
+      ]
+    },
+    {
+      "type": "heading",
+      "level": 3,
+      "text": {
+        "en": "Output devices",
+        "ar": "أجهزة الإخراج"
+      }
+    },
+    {
+      "type": "table",
+      "headers": [
+        {
+          "en": "Device",
+          "ar": "الجهاز"
+        },
+        {
+          "en": "Function",
+          "ar": "الوظيفة"
+        }
+      ],
+      "rows": [
+        [
+          {
+            "en": "Monitor",
+            "ar": "الشاشة"
+          },
+          {
+            "en": "Displays information visually.",
+            "ar": "تعرض المعلومات بصرياً."
+          }
+        ],
+        [
+          {
+            "en": "Printer",
+            "ar": "الطابعة"
+          },
+          {
+            "en": "Produces information in printed form.",
+            "ar": "تُنتج المعلومات مطبوعة."
+          }
+        ],
+        [
+          {
+            "en": "Speakers",
+            "ar": "السماعات"
+          },
+          {
+            "en": "Produce audio signals.",
+            "ar": "تُصدر الإشارات الصوتية."
+          }
+        ],
+        [
+          {
+            "en": "Projector",
+            "ar": "جهاز العرض"
+          },
+          {
+            "en": "Displays visual content on an external surface.",
+            "ar": "يعرض المحتوى المرئي على سطح خارجي."
+          }
+        ],
+        [
+          {
+            "en": "Plotter",
+            "ar": "الراسمة"
+          },
+          {
+            "en": "Produces drawings and diagrams with suitable precision.",
+            "ar": "تُنتج الرسوم والمخططات بدقة مناسبة."
+          }
+        ],
+        [
+          {
+            "en": "Headphones",
+            "ar": "سماعات الرأس"
+          },
+          {
+            "en": "Deliver audio output to the user.",
+            "ar": "تقدّم المخرجات الصوتية للمستخدم."
+          }
+        ]
+      ]
+    },
+    {
+      "type": "callout",
+      "variant": "tip",
+      "text": {
+        "en": "Ask: does the data go **into** the computer (input) or **come out** of it (output)? The scanner and the printer are opposites: the scanner turns paper into digital data, the printer turns digital data into paper.",
+        "ar": "اسأل نفسك: هل تدخل البيانات **إلى** الحاسوب (إدخال) أم **تخرج** منه (إخراج)؟ والماسح الضوئي والطابعة متعاكسان: الماسح يحوّل الورق إلى بيانات رقمية، والطابعة تحوّل البيانات الرقمية إلى ورق."
+      }
+    },
+    {
+      "type": "heading",
+      "level": 3,
+      "text": {
+        "en": "Input/output devices",
+        "ar": "أجهزة الإدخال/الإخراج"
+      }
+    },
+    {
+      "type": "paragraph",
+      "text": {
+        "en": "Input/output devices can **both send data to** the computer system **and receive data from** it. They include **touchscreens**, **network interfaces**, and **read/write storage devices**.",
+        "ar": "أجهزة الإدخال/الإخراج قادرة على **إرسال البيانات إلى** نظام الحاسوب **واستقبال البيانات منه** معاً، وتشمل **شاشات اللمس**، و**واجهات الشبكة**، و**أجهزة التخزين القابلة للقراءة والكتابة**."
+      }
+    },
+    {
+      "type": "svg",
+      "xml": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 640 230\" width=\"100%\" role=\"img\"><defs><marker id=\"cf1-io-ar\" viewBox=\"0 0 10 10\" refX=\"9\" refY=\"5\" markerWidth=\"7\" markerHeight=\"7\" orient=\"auto-start-reverse\"><path d=\"M0,0 L10,5 L0,10 z\" fill=\"#0FE6DD\"/></marker></defs><rect x=\"30\" y=\"20\" width=\"130\" height=\"190\" rx=\"16\" fill=\"rgba(214,217,222,0.06)\" stroke=\"#D6D9DE\" stroke-width=\"2\"/><rect x=\"44\" y=\"38\" width=\"102\" height=\"146\" rx=\"6\" fill=\"none\" stroke=\"#9AA0A8\" stroke-width=\"1.2\"/><circle cx=\"95\" cy=\"197\" r=\"5\" fill=\"none\" stroke=\"#9AA0A8\" stroke-width=\"1.2\"/><circle cx=\"95\" cy=\"110\" r=\"14\" fill=\"rgba(15,230,221,0.2)\" stroke=\"#0FE6DD\" stroke-width=\"2\"/><rect x=\"480\" y=\"65\" width=\"110\" height=\"110\" rx=\"10\" fill=\"rgba(214,217,222,0.06)\" stroke=\"#D6D9DE\" stroke-width=\"2\"/><line x1=\"480\" y1=\"55\" x2=\"480\" y2=\"65\" stroke=\"#D6D9DE\" stroke-width=\"1.5\"/><line x1=\"480\" y1=\"175\" x2=\"480\" y2=\"185\" stroke=\"#D6D9DE\" stroke-width=\"1.5\"/><line x1=\"470\" y1=\"80\" x2=\"480\" y2=\"80\" stroke=\"#D6D9DE\" stroke-width=\"1.5\"/><line x1=\"590\" y1=\"80\" x2=\"600\" y2=\"80\" stroke=\"#D6D9DE\" stroke-width=\"1.5\"/><line x1=\"505\" y1=\"55\" x2=\"505\" y2=\"65\" stroke=\"#D6D9DE\" stroke-width=\"1.5\"/><line x1=\"505\" y1=\"175\" x2=\"505\" y2=\"185\" stroke=\"#D6D9DE\" stroke-width=\"1.5\"/><line x1=\"470\" y1=\"105\" x2=\"480\" y2=\"105\" stroke=\"#D6D9DE\" stroke-width=\"1.5\"/><line x1=\"590\" y1=\"105\" x2=\"600\" y2=\"105\" stroke=\"#D6D9DE\" stroke-width=\"1.5\"/><line x1=\"530\" y1=\"55\" x2=\"530\" y2=\"65\" stroke=\"#D6D9DE\" stroke-width=\"1.5\"/><line x1=\"530\" y1=\"175\" x2=\"530\" y2=\"185\" stroke=\"#D6D9DE\" stroke-width=\"1.5\"/><line x1=\"470\" y1=\"130\" x2=\"480\" y2=\"130\" stroke=\"#D6D9DE\" stroke-width=\"1.5\"/><line x1=\"590\" y1=\"130\" x2=\"600\" y2=\"130\" stroke=\"#D6D9DE\" stroke-width=\"1.5\"/><line x1=\"555\" y1=\"55\" x2=\"555\" y2=\"65\" stroke=\"#D6D9DE\" stroke-width=\"1.5\"/><line x1=\"555\" y1=\"175\" x2=\"555\" y2=\"185\" stroke=\"#D6D9DE\" stroke-width=\"1.5\"/><line x1=\"470\" y1=\"155\" x2=\"480\" y2=\"155\" stroke=\"#D6D9DE\" stroke-width=\"1.5\"/><line x1=\"590\" y1=\"155\" x2=\"600\" y2=\"155\" stroke=\"#D6D9DE\" stroke-width=\"1.5\"/><text x=\"535\" y=\"127\" text-anchor=\"middle\" font-family=\"system-ui, -apple-system, 'Segoe UI', 'Noto Naskh Arabic', Tahoma, sans-serif\" font-size=\"22\" font-weight=\"700\" fill=\"#0FE6DD\">CPU</text><line x1=\"175\" y1=\"90\" x2=\"465\" y2=\"90\" stroke=\"#0FE6DD\" stroke-width=\"2\" marker-end=\"url(#cf1-io-ar)\"/><text x=\"320\" y=\"76\" text-anchor=\"middle\" font-family=\"system-ui, -apple-system, 'Segoe UI', 'Noto Naskh Arabic', Tahoma, sans-serif\" font-size=\"14\" font-weight=\"400\" fill=\"#0FE6DD\">Input (touch) · إدخال (لمس)</text><line x1=\"465\" y1=\"150\" x2=\"175\" y2=\"150\" stroke=\"#D6D9DE\" stroke-width=\"2\" marker-end=\"url(#cf1-io-ar)\"/><text x=\"320\" y=\"178\" text-anchor=\"middle\" font-family=\"system-ui, -apple-system, 'Segoe UI', 'Noto Naskh Arabic', Tahoma, sans-serif\" font-size=\"14\" font-weight=\"400\" fill=\"#D6D9DE\">Output (display) · إخراج (عرض)</text></svg>",
+      "caption": {
+        "en": "A touchscreen is an input/output device: your touch goes in as input, and the result comes back as output on the same screen.",
+        "ar": "شاشة اللمس جهاز إدخال/إخراج: تدخل لمستك إدخالاً، وتعود النتيجة إخراجاً على الشاشة نفسها."
+      }
+    },
+    {
+      "type": "example",
+      "title": {
+        "en": "Touchscreen",
+        "ar": "شاشة اللمس"
+      },
+      "text": {
+        "en": "When you tap an icon on a phone, the touchscreen sends your touch to the computer (input), and then shows you the app that opened (output).",
+        "ar": "عندما تلمس أيقونة على الهاتف، ترسل شاشة اللمس لمستك إلى الحاسوب (إدخال)، ثم تعرض لك التطبيق الذي فُتح (إخراج)."
+      }
+    },
+    {
+      "type": "heading",
+      "level": 2,
+      "text": {
+        "en": "Summary",
+        "ar": "الخلاصة"
+      }
+    },
+    {
+      "type": "list",
+      "ordered": false,
+      "items": [
+        {
+          "en": "**Computer**: a programmable, digital, electronic device that works with the binary system (0 and 1); each 0 or 1 is a bit.",
+          "ar": "**الحاسوب**: جهاز إلكتروني رقمي قابل للبرمجة يعمل بالنظام الثنائي (0 و1)، وكل 0 أو 1 يسمّى بِتاً."
+        },
+        {
+          "en": "**Functions**: input → processing → output, with storage linked to processing.",
+          "ar": "**الوظائف**: الإدخال ← المعالجة ← الإخراج، مع ارتباط التخزين بالمعالجة."
+        },
+        {
+          "en": "**Characteristics**: speed, accuracy, automation, reliability, consistency, versatility.",
+          "ar": "**الخصائص**: السرعة، والدقة، والأتمتة، والموثوقية، والثبات، وتعدد الاستخدامات."
+        },
+        {
+          "en": "**Software**: system, application, programming. System software is the intermediary between applications and hardware.",
+          "ar": "**البرمجيات**: برمجيات النظام، والتطبيقية، وبرمجيات البرمجة؛ وبرمجيات النظام هي الوسيط بين التطبيقات والعتاد."
+        },
+        {
+          "en": "**Computing**: algorithm = steps, program = steps in a programming language. Types: personal, cloud, distributed, parallel, embedded, mobile.",
+          "ar": "**الحوسبة**: الخوارزمية = خطوات، والبرنامج = خطوات بلغة برمجة. أنواعها: الشخصية، والسحابية، والموزّعة، والمتوازية، والمضمّنة، والمتنقلة."
+        },
+        {
+          "en": "**Devices**: input, output, or both (input/output) such as the touchscreen.",
+          "ar": "**الأجهزة**: للإدخال، أو للإخراج، أو للاثنين معاً (إدخال/إخراج) مثل شاشة اللمس."
+        }
+      ]
+    }
+  ],
+  "quiz": [
+    {
+      "type": "mcq",
+      "prompt": {
+        "en": "What is the definition of a computer given in this chapter?",
+        "ar": "ما تعريف الحاسوب الوارد في هذا الفصل؟"
+      },
+      "options": [
+        {
+          "en": "A mechanical device that only performs calculations",
+          "ar": "جهاز ميكانيكي يجري العمليات الحسابية فقط"
+        },
+        {
+          "en": "A programmable, digital, electronic device that performs the data processing cycle",
+          "ar": "جهاز إلكتروني رقمي قابل للبرمجة يؤدي دورة معالجة البيانات"
+        },
+        {
+          "en": "A program installed on a device to manage files",
+          "ar": "برنامج يُثبَّت على الجهاز لإدارة الملفات"
+        },
+        {
+          "en": "An analog device that works with unlimited continuous values",
+          "ar": "جهاز تناظري يعمل بقيم مستمرة غير محدودة"
+        }
+      ],
+      "correct": 1,
+      "explanation": {
+        "en": "This is the exact definition: electronic, digital, programmable, and it performs the data processing cycle.",
+        "ar": "هذا هو التعريف بعينه: إلكتروني، رقمي، قابل للبرمجة، ويؤدي دورة معالجة البيانات."
+      },
+      "optionExplanations": [
+        {
+          "en": "A computer is a digital electronic device, not a mechanical one, and its functions are not limited to calculation: they include input, processing, output and storage.",
+          "ar": "الحاسوب جهاز إلكتروني رقمي وليس ميكانيكياً، ووظائفه لا تقتصر على الحساب، بل تشمل الإدخال والمعالجة والإخراج والتخزين."
+        },
+        null,
+        {
+          "en": "This describes a piece of software, not the computer itself; the computer is a device (hardware) that software runs on.",
+          "ar": "هذا وصف لبرمجية وليس للحاسوب نفسه؛ فالحاسوب جهاز (عتاد) تعمل عليه البرمجيات."
+        },
+        {
+          "en": "The computer described here is digital: it uses the binary system with only two values (0 and 1), not continuous values.",
+          "ar": "الحاسوب الموصوف هنا رقمي، يستخدم النظام الثنائي بقيمتين فقط (0 و1)، لا قيماً مستمرة."
+        }
+      ]
+    },
+    {
+      "type": "mcq",
+      "prompt": {
+        "en": "The binary system used by digital computers is based on which two values?",
+        "ar": "على أيّ قيمتين يقوم النظام الثنائي الذي تستخدمه الحواسيب الرقمية؟"
+      },
+      "options": [
+        {
+          "en": "1 and 2",
+          "ar": "1 و2"
+        },
+        {
+          "en": "0 and 9",
+          "ar": "0 و9"
+        },
+        {
+          "en": "A and B",
+          "ar": "A وB"
+        },
+        {
+          "en": "0 and 1",
+          "ar": "0 و1"
+        }
+      ],
+      "correct": 3,
+      "explanation": {
+        "en": "The binary system is based on only two values, 0 and 1, which represent data and instructions inside the computer. Each one is called a bit.",
+        "ar": "يقوم النظام الثنائي على قيمتين فقط هما 0 و1، وبهما تُمثَّل البيانات والتعليمات داخل الحاسوب، وكل منهما يسمّى بِتاً."
+      },
+      "optionExplanations": [
+        {
+          "en": "The binary system does not contain the digit 2; its only values are 0 and 1.",
+          "ar": "النظام الثنائي لا يحتوي الرقم 2؛ قيمتاه 0 و1 فقط."
+        },
+        {
+          "en": "The digits 0 to 9 belong to the decimal system; binary has only 0 and 1.",
+          "ar": "الأرقام من 0 إلى 9 تخص النظام العشري، أما الثنائي فقيمتاه 0 و1 فقط."
+        },
+        {
+          "en": "Letters are not the basis of binary; even letters are represented inside the computer as zeros and ones.",
+          "ar": "الحروف ليست أساس النظام الثنائي؛ بل إن الحروف نفسها تُمثَّل داخل الحاسوب بأصفار وآحاد."
+        },
+        null
+      ]
+    },
+    {
+      "type": "mcq",
+      "prompt": {
+        "en": "What is the correct order of the data processing cycle?",
+        "ar": "ما الترتيب الصحيح لدورة معالجة البيانات؟"
+      },
+      "options": [
+        {
+          "en": "Processing → Input → Output",
+          "ar": "المعالجة ← الإدخال ← الإخراج"
+        },
+        {
+          "en": "Input → Processing → Output (storage is linked to processing)",
+          "ar": "الإدخال ← المعالجة ← الإخراج (والتخزين مرتبط بالمعالجة)"
+        },
+        {
+          "en": "Output → Processing → Input",
+          "ar": "الإخراج ← المعالجة ← الإدخال"
+        },
+        {
+          "en": "Storage → Output → Input",
+          "ar": "التخزين ← الإخراج ← الإدخال"
+        }
+      ],
+      "correct": 1,
+      "explanation": {
+        "en": "The cycle starts by entering data, then processing it, then presenting the results. Storage is linked to processing in both directions.",
+        "ar": "تبدأ الدورة بإدخال البيانات، ثم معالجتها، ثم عرض النتائج، والتخزين مرتبط بالمعالجة في الاتجاهين."
+      },
+      "optionExplanations": [
+        {
+          "en": "Data that has not been entered yet cannot be processed, so input must come first.",
+          "ar": "لا يمكن معالجة بيانات لم تُدخل بعد، فالإدخال يأتي أولاً."
+        },
+        null,
+        {
+          "en": "This is the cycle reversed; output presents the results of processing, so it comes after processing.",
+          "ar": "هذا عكس الدورة؛ فالإخراج عرضٌ لنتائج المعالجة، فيأتي بعدها."
+        },
+        {
+          "en": "Output cannot come before input, and storage is linked to processing, not placed at the start of the cycle.",
+          "ar": "لا يمكن أن يسبق الإخراجُ الإدخالَ، والتخزين مرتبط بالمعالجة لا في بداية الدورة."
+        }
+      ]
+    },
+    {
+      "type": "mcq",
+      "prompt": {
+        "en": "According to this chapter, when is a computer accurate in its results?",
+        "ar": "متى يكون الحاسوب دقيقاً في نتائجه بحسب هذا الفصل؟"
+      },
+      "options": [
+        {
+          "en": "When the computer is new",
+          "ar": "عندما يكون الحاسوب حديثاً"
+        },
+        {
+          "en": "When the user intervenes at every stage",
+          "ar": "عندما يتدخّل المستخدم في كل مرحلة"
+        },
+        {
+          "en": "When the input data and program instructions are correct",
+          "ar": "عندما تكون البيانات المُدخلة وتعليمات البرنامج صحيحة"
+        },
+        {
+          "en": "When it is connected to the internet",
+          "ar": "عندما يكون متصلاً بالإنترنت"
+        }
+      ],
+      "correct": 2,
+      "explanation": {
+        "en": "Accuracy depends on correct input data and correct program instructions: wrong inputs give wrong results.",
+        "ar": "الدقة مشروطة بصحة البيانات المُدخلة وتعليمات البرنامج؛ فالمدخلات الخاطئة تعطي نتائج خاطئة."
+      },
+      "optionExplanations": [
+        {
+          "en": "Being new is not the stated condition; the condition is correct input data and program instructions.",
+          "ar": "حداثة الجهاز ليست الشرط المذكور؛ الشرط هو صحة البيانات المُدخلة وتعليمات البرنامج."
+        },
+        {
+          "en": "User intervention at every stage is not a condition for accuracy; in fact, automation means working without such intervention.",
+          "ar": "تدخّل المستخدم في كل مرحلة ليس شرطاً للدقة، بل إن الأتمتة تعني العمل دون هذا التدخل."
+        },
+        null,
+        {
+          "en": "An internet connection has nothing to do with the accuracy condition.",
+          "ar": "الاتصال بالإنترنت لا علاقة له بشرط الدقة."
+        }
+      ]
+    },
+    {
+      "type": "mcq",
+      "prompt": {
+        "en": "Carrying out a series of operations automatically after receiving the necessary instructions, without user intervention at every stage, is called:",
+        "ar": "تنفيذ سلسلة من العمليات تلقائياً بعد تلقّي التعليمات اللازمة، دون تدخّل المستخدم في كل مرحلة، يسمّى:"
+      },
+      "options": [
+        {
+          "en": "Reliability",
+          "ar": "الموثوقية"
+        },
+        {
+          "en": "Accuracy",
+          "ar": "الدقة"
+        },
+        {
+          "en": "Consistency",
+          "ar": "الثبات"
+        },
+        {
+          "en": "Automation",
+          "ar": "الأتمتة"
+        }
+      ],
+      "correct": 3,
+      "explanation": {
+        "en": "Automation = automatically executing a series of operations without the user intervening at every stage.",
+        "ar": "الأتمتة = التنفيذ التلقائي لسلسلة من العمليات دون تدخّل المستخدم في كل مرحلة."
+      },
+      "optionExplanations": [
+        {
+          "en": "Reliability means performing functions correctly and consistently under specified operating conditions.",
+          "ar": "الموثوقية هي أداء الوظائف بشكل صحيح وثابت ضمن ظروف تشغيل محدّدة."
+        },
+        {
+          "en": "Accuracy means performing operations with a high degree of precision.",
+          "ar": "الدقة هي إجراء العمليات بدرجة عالية من الضبط."
+        },
+        {
+          "en": "Consistency means repeating work without human fatigue; running steps by itself is automation.",
+          "ar": "الثبات هو تكرار العمل دون تعب بشري، أما تنفيذ الخطوات تلقائياً فهو الأتمتة."
+        },
+        null
+      ]
+    },
+    {
+      "type": "mcq",
+      "prompt": {
+        "en": "Which of the following is system software?",
+        "ar": "أيّ مما يلي يُعدّ من برمجيات النظام؟"
+      },
+      "options": [
+        {
+          "en": "A word processing program",
+          "ar": "برنامج معالجة النصوص"
+        },
+        {
+          "en": "The operating system",
+          "ar": "نظام التشغيل"
+        },
+        {
+          "en": "A compiler",
+          "ar": "المترجم (Compiler)"
+        },
+        {
+          "en": "A spreadsheet program",
+          "ar": "برنامج الجداول الإلكترونية"
+        }
+      ],
+      "correct": 1,
+      "explanation": {
+        "en": "System software includes operating systems, device drivers, utility programs and firmware.",
+        "ar": "تشمل برمجيات النظام أنظمة التشغيل، ومشغّلات الأجهزة، والبرامج الخدمية، والبرامج الثابتة."
+      },
+      "optionExplanations": [
+        {
+          "en": "Word processing is application software, because it performs a task the user needs.",
+          "ar": "معالجة النصوص من البرمجيات التطبيقية، لأنها تؤدي مهمة يحتاجها المستخدم."
+        },
+        null,
+        {
+          "en": "Compilers are programming software, because they are tools for translating programs.",
+          "ar": "المترجمات من برمجيات البرمجة، لأنها أدوات لترجمة البرامج."
+        },
+        {
+          "en": "Spreadsheets are application software.",
+          "ar": "الجداول الإلكترونية من البرمجيات التطبيقية."
+        }
+      ]
+    },
+    {
+      "type": "mcq",
+      "prompt": {
+        "en": "What acts as the intermediary between application software and hardware?",
+        "ar": "ما الذي يعمل وسيطاً بين البرمجيات التطبيقية والعتاد؟"
+      },
+      "options": [
+        {
+          "en": "System software",
+          "ar": "برمجيات النظام"
+        },
+        {
+          "en": "The user",
+          "ar": "المستخدم"
+        },
+        {
+          "en": "Programming software",
+          "ar": "برمجيات البرمجة"
+        },
+        {
+          "en": "Input devices",
+          "ar": "أجهزة الإدخال"
+        }
+      ],
+      "correct": 0,
+      "explanation": {
+        "en": "System software is the intermediary between applications and hardware; it coordinates resource use, communication and data exchange.",
+        "ar": "برمجيات النظام هي الوسيط بين التطبيقات والعتاد، فتنسّق استخدام الموارد والاتصال وتبادل البيانات."
+      },
+      "optionExplanations": [
+        null,
+        {
+          "en": "The user is at the top layer and works with application software; the user is not the intermediary with the hardware.",
+          "ar": "المستخدم في الطبقة العليا ويتعامل مع البرمجيات التطبيقية، وليس هو الوسيط مع العتاد."
+        },
+        {
+          "en": "Programming software is used to create programs; it is not the intermediate layer between applications and hardware.",
+          "ar": "برمجيات البرمجة تُستخدم لإنشاء البرامج، وليست الطبقة الوسيطة بين التطبيقات والعتاد."
+        },
+        {
+          "en": "Input devices are part of the hardware itself.",
+          "ar": "أجهزة الإدخال جزء من العتاد نفسه."
+        }
+      ]
+    },
+    {
+      "type": "mcq",
+      "prompt": {
+        "en": "Which statement about hardware is correct?",
+        "ar": "أيّ عبارة صحيحة عن العتاد؟"
+      },
+      "options": [
+        {
+          "en": "It is subject to software bugs and is developed through updates",
+          "ar": "يتعرض للأخطاء البرمجية ويُطوَّر بالتحديثات"
+        },
+        {
+          "en": "It does not need any instructions to work",
+          "ar": "لا يحتاج إلى أي تعليمات ليعمل"
+        },
+        {
+          "en": "It is subject to physical damage and is developed by manufacturing or replacement",
+          "ar": "يتعرض للتلف المادي ويُطوَّر بالتصنيع أو الاستبدال"
+        },
+        {
+          "en": "It directs and controls operations",
+          "ar": "يوجّه العمليات ويتحكم فيها"
+        }
+      ],
+      "correct": 2,
+      "explanation": {
+        "en": "From the comparison table: hardware is subject to physical damage, and it is developed by manufacturing or replacement.",
+        "ar": "بحسب جدول المقارنة: العتاد معرّض للتلف المادي، ويُطوَّر بالتصنيع أو الاستبدال."
+      },
+      "optionExplanations": [
+        {
+          "en": "These are properties of software, not hardware.",
+          "ar": "هذه صفات البرمجيات، لا العتاد."
+        },
+        {
+          "en": "Wrong: hardware needs instructions to define its functions.",
+          "ar": "خطأ؛ فالعتاد يحتاج إلى تعليمات لتحديد وظائفه."
+        },
+        null,
+        {
+          "en": "Directing and controlling operations is the job of software; hardware executes the operations.",
+          "ar": "توجيه العمليات والتحكم فيها وظيفة البرمجيات، أما العتاد فينفّذ العمليات."
+        }
+      ]
+    },
+    {
+      "type": "mcq",
+      "prompt": {
+        "en": "An algorithm is:",
+        "ar": "الخوارزمية هي:"
+      },
+      "options": [
+        {
+          "en": "Instructions written in a programming language to carry out the required operations",
+          "ar": "تعليمات مكتوبة بلغة برمجة لتنفيذ العمليات المطلوبة"
+        },
+        {
+          "en": "An input device used to type commands",
+          "ar": "جهاز إدخال يُستخدم لكتابة الأوامر"
+        },
+        {
+          "en": "Defined, organized steps followed to complete a task or solve a problem",
+          "ar": "خطوات محدّدة ومنظّمة تُتّبع لإنجاز مهمة أو حل مشكلة"
+        },
+        {
+          "en": "A type of computing",
+          "ar": "نوع من أنواع الحوسبة"
+        }
+      ],
+      "correct": 2,
+      "explanation": {
+        "en": "The algorithm is the organized steps of the solution; writing those steps in a programming language gives a program.",
+        "ar": "الخوارزمية هي الخطوات المنظّمة للحل، وكتابتها بلغة برمجة تعطينا البرنامج."
+      },
+      "optionExplanations": [
+        {
+          "en": "This is the definition of a program, not an algorithm.",
+          "ar": "هذا تعريف البرنامج، لا الخوارزمية."
+        },
+        {
+          "en": "An algorithm is not a device; it is a set of solution steps.",
+          "ar": "الخوارزمية ليست جهازاً؛ بل هي خطوات حل."
+        },
+        null,
+        {
+          "en": "An algorithm is not a type of computing; the types are personal, cloud, distributed, parallel, embedded and mobile.",
+          "ar": "الخوارزمية ليست نوعاً من الحوسبة؛ فأنواعها: الشخصية والسحابية والموزّعة والمتوازية والمضمّنة والمتنقلة."
+        }
+      ]
+    },
+    {
+      "type": "mcq",
+      "prompt": {
+        "en": "Dividing computations into parts that can be executed at the same time, to improve performance and reduce execution time, is:",
+        "ar": "تقسيم العمليات الحسابية إلى أجزاء يمكن تنفيذها في الوقت نفسه لتحسين الأداء وتقليل زمن التنفيذ هو:"
+      },
+      "options": [
+        {
+          "en": "Distributed computing",
+          "ar": "الحوسبة الموزّعة"
+        },
+        {
+          "en": "Cloud computing",
+          "ar": "الحوسبة السحابية"
+        },
+        {
+          "en": "Embedded computing",
+          "ar": "الحوسبة المضمّنة"
+        },
+        {
+          "en": "Parallel computing",
+          "ar": "الحوسبة المتوازية"
+        }
+      ],
+      "correct": 3,
+      "explanation": {
+        "en": "Parallel computing divides the work into parts that run at the same time, which improves performance and reduces execution time.",
+        "ar": "الحوسبة المتوازية تقسّم العمل إلى أجزاء تُنفَّذ في الوقت نفسه، فتحسّن الأداء وتقلّل زمن التنفيذ."
+      },
+      "optionExplanations": [
+        {
+          "en": "Distributed computing divides tasks among connected computers working toward a common goal; its focus is many connected computers, while executing parts at the same time to reduce time is parallel computing.",
+          "ar": "الحوسبة الموزّعة توزّع المهام بين حواسيب متصلة تعمل نحو هدف مشترك؛ فتركيزها على تعدد الحواسيب المتصلة، أما تنفيذ الأجزاء في الوقت نفسه لتقليل الزمن فهو الحوسبة المتوازية."
+        },
+        {
+          "en": "Cloud computing provides computing resources and services over networks.",
+          "ar": "الحوسبة السحابية توفّر موارد الحوسبة وخدماتها عبر الشبكات."
+        },
+        {
+          "en": "Embedded computing integrates a computer inside a larger device for a specific function.",
+          "ar": "الحوسبة المضمّنة تدمج حاسوباً داخل جهاز أكبر لأداء وظيفة محدّدة."
+        },
+        null
+      ]
+    },
+    {
+      "type": "truefalse",
+      "prompt": {
+        "en": "The scanner is an output device because it produces images.",
+        "ar": "الماسح الضوئي جهاز إخراج لأنه يُنتج الصور."
+      },
+      "options": [
+        {
+          "en": "True",
+          "ar": "صح"
+        },
+        {
+          "en": "False",
+          "ar": "خطأ"
+        }
+      ],
+      "correct": 1,
+      "explanation": {
+        "en": "The scanner is an **input** device: it converts paper documents and images into digital data that goes into the computer. The printer does the opposite and is an output device.",
+        "ar": "الماسح الضوئي جهاز **إدخال**: يحوّل المستندات الورقية والصور إلى بيانات رقمية تدخل إلى الحاسوب. أما الطابعة فتفعل العكس، وهي جهاز إخراج."
+      },
+      "optionExplanations": [
+        {
+          "en": "The scanner sends data into the computer (paper → digital data), so it is an input device, not an output device.",
+          "ar": "الماسح الضوئي يُدخل البيانات إلى الحاسوب (ورق ← بيانات رقمية)، فهو جهاز إدخال لا جهاز إخراج."
+        },
+        null
+      ]
+    },
+    {
+      "type": "mcq",
+      "prompt": {
+        "en": "A touchscreen is classified as:",
+        "ar": "تُصنَّف شاشة اللمس ضمن:"
+      },
+      "options": [
+        {
+          "en": "An input device only",
+          "ar": "أجهزة الإدخال فقط"
+        },
+        {
+          "en": "An output device only",
+          "ar": "أجهزة الإخراج فقط"
+        },
+        {
+          "en": "An input/output device",
+          "ar": "أجهزة الإدخال/الإخراج"
+        },
+        {
+          "en": "System software",
+          "ar": "برمجيات النظام"
+        }
+      ],
+      "correct": 2,
+      "explanation": {
+        "en": "A touchscreen both sends data to the computer (your touch) and receives data from it (the display), so it is an input/output device.",
+        "ar": "شاشة اللمس ترسل البيانات إلى الحاسوب (لمستك) وتستقبلها منه (العرض)، فهي جهاز إدخال/إخراج."
+      },
+      "optionExplanations": [
+        {
+          "en": "A touchscreen also displays information, so it is not for input only.",
+          "ar": "شاشة اللمس تعرض المعلومات أيضاً، فليست للإدخال فقط."
+        },
+        {
+          "en": "A touchscreen also receives the user’s touches as input.",
+          "ar": "شاشة اللمس تستقبل لمسات المستخدم إدخالاً أيضاً."
+        },
+        null,
+        {
+          "en": "A touchscreen is a physical device (hardware), not software.",
+          "ar": "شاشة اللمس جهاز مادي (عتاد)، وليست برمجيات."
+        }
+      ]
+    }
+  ]
+}

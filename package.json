@@ -1,0 +1,20 @@
+{
+  "name": "alfarabi-ai-robotics",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "workspaces": [
+    "db",
+    "server",
+    "tools/docgen"
+  ],
+  "scripts": {
+    "db:migrate": "npm --workspace db run migrate",
+    "db:seed": "npm --workspace db run seed",
+    "content:validate": "npm --workspace db run validate",
+    "content:build": "npm --workspace tools/docgen run build"
+  },
+  "engines": {
+    "node": ">=20"
+  }
+}
