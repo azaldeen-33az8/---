@@ -1,0 +1,362 @@
+{
+  "class": "mathematics",
+  "number": 1,
+  "slug": "algebra-basics-and-equations",
+  "title": { "en": "Algebra Basics, Simultaneous and Quadratic Equations", "ar": "أساسيات الجبر والمعادلات الآنية والتربيعية" },
+  "summary": {
+    "en": "Algebraic identities and factoring by trial, the discriminant, types of equations, solving simultaneous equations by elimination, substitution and graphically, and solving quadratic equations by factoring, square roots, completing the square and the quadratic formula.",
+    "ar": "المتطابقات الجبرية والتحليل بالتجربة، والمميز، وأنواع المعادلات، وحل المعادلات الآنية بالحذف والتعويض وبيانياً، وحل المعادلات التربيعية بالتحليل وبالجذر وبإكمال المربع وبالدستور."
+  },
+  "blocks": [
+    { "type": "heading", "level": 2, "text": { "en": "1. Algebra basics", "ar": "1. أساسيات الجبر" } },
+    { "type": "formula", "text": "(a + b)² = a² + 2ab + b²", "caption": { "en": "Square of a sum (from middle school)", "ar": "مربع مجموع حدين (إعدادية)" } },
+    { "type": "formula", "text": "a² − b² = (a + b)(a − b)", "caption": { "en": "Difference of two squares", "ar": "فرق مربعين" } },
+    { "type": "formula", "text": "(x + b)(x + a) = x² + ax + bx + ab = x² + (a + b)x + ab", "caption": { "en": "Product of two brackets", "ar": "حاصل ضرب قوسين" } },
+    { "type": "formula", "text": "a³ + b³ = (a + b)(a² − ab + b²)", "caption": { "en": "Sum of two cubes", "ar": "مجموع مكعبين" } },
+    { "type": "formula", "text": "a³ − b³ = (a − b)(a² + ab + b²)", "caption": { "en": "Difference of two cubes", "ar": "فرق مكعبين" } },
+    { "type": "formula", "text": "x² + ax + b  →  (   +   )(   +   )", "caption": { "en": "Factoring a trinomial by trial", "ar": "تحليل المقدار الثلاثي بالتجربة" } },
+    { "type": "callout", "variant": "tip", "text": {
+      "en": "If the **last sign is positive**, the two brackets have the **same sign**: both positive or both negative.",
+      "ar": "إذا كانت **الإشارة الأخيرة موجب** معناها إشارة القوسين **متساوية**، إما الاثنين موجب أو سالب."
+    } },
+    { "type": "callout", "variant": "tip", "text": {
+      "en": "If the **last sign is negative**, the two brackets have **different signs**; and if the **middle sign is positive**, the larger number is positive (and the opposite if it is negative).",
+      "ar": "إذا كانت **الإشارة الأخيرة سالب** معناها إشارة القوسين **مختلفة**، والإشارة الوسط إذا كانت موجب معناها العدد الكبير موجب، والعكس."
+    } },
+
+    { "type": "heading", "level": 3, "text": { "en": "The quadratic formula and the discriminant", "ar": "الدستور والمميز" } },
+    { "type": "formula", "text": "x = (−b ± √(b² − 4ac)) / 2a", "caption": { "en": "The quadratic formula", "ar": "الدستور" } },
+    { "type": "definition", "term": { "en": "Discriminant (Δ)", "ar": "المميز (Δ)" }, "text": {
+      "en": "The expression under the square root in the formula: Δ = b² − 4ac.",
+      "ar": "المقدار الموجود داخل الجذر في الدستور: Δ = b² − 4ac."
+    } },
+    { "type": "table",
+      "headers": [ { "en": "Discriminant", "ar": "المميز" }, { "en": "Roots", "ar": "الجذور" } ],
+      "rows": [
+        [ { "en": "Δ > 0 and it comes out of the root (perfect square)", "ar": "المميز > 0 ويطلع من الجذر" }, { "en": "Two real rational roots", "ar": "جذران حقيقيان نسبيان" } ],
+        [ { "en": "Δ > 0 and it does not come out of the root", "ar": "المميز > 0 ولا يطلع من الجذر" }, { "en": "Two real irrational roots", "ar": "جذران حقيقيان غير نسبيين" } ],
+        [ { "en": "Δ = 0", "ar": "المميز = 0" }, { "en": "Two equal roots, each equal to −b / 2a", "ar": "جذران متساويان، كل منهما يساوي −b / 2a" } ]
+      ]
+    },
+
+    { "type": "heading", "level": 2, "text": { "en": "2. Equations and their types", "ar": "2. المعادلات وأنواعها" } },
+    { "type": "table",
+      "headers": [ { "en": "Example", "ar": "مثال" }, { "en": "Type", "ar": "النوع" } ],
+      "rows": [
+        [ { "en": "5 + 3 = 8", "ar": "5 + 3 = 8" }, { "en": "Arithmetic equation", "ar": "معادلة حسابية" } ],
+        [ { "en": "3x + 1 = 7", "ar": "3x + 1 = 7" }, { "en": "First-degree equation", "ar": "معادلة من الدرجة الأولى" } ]
+      ]
+    },
+    { "type": "paragraph", "text": {
+      "en": "**Simultaneous equations** are solved in **3 ways**:",
+      "ar": "**المعادلات الآنية** تُحل بـ **3 طرق**:"
+    } },
+    { "type": "list", "ordered": true, "items": [
+      { "en": "Elimination", "ar": "الحذف" },
+      { "en": "Substitution", "ar": "التعويض" },
+      { "en": "Graphically", "ar": "بيانياً" }
+    ] },
+
+    { "type": "heading", "level": 3, "text": { "en": "① The elimination method", "ar": "① طريقة الحذف" } },
+    { "type": "example", "title": { "en": "Example 1", "ar": "مثال 1" }, "text": {
+      "en": "2x + 3y = 10 …①\n5x − 3y = 4 …②\nBy adding: 7x = 14 ] ÷7 → x = 2, put in ①\n2(2) + 3y = 10 → 4 + 3y = 10\n3y = 6 ] ÷3 → y = 2\nS = {(2, 2)}",
+      "ar": "2x + 3y = 10 …①\n5x − 3y = 4 …②\nبالجمع: 7x = 14 ] ÷7 ← x = 2 ونعوض في ①\n2(2) + 3y = 10 ← 4 + 3y = 10\n3y = 6 ] ÷3 ← y = 2\nS = {(2, 2)}"
+    } },
+    { "type": "example", "title": { "en": "Example 2", "ar": "مثال 2" }, "text": {
+      "en": "2x + 5y = 6 …①\n2x + 9y = 22 …② ] ×(−1)\n2x + 5y = 6 and −2x − 9y = −22, by adding:\n−4y = −16 ] ÷(−4) → y = 4, put in ①\n2x + 5(4) = 6 → 2x + 20 = 6 → 2x = −14 ] ÷2 → x = −7\nS = {(−7, 4)}",
+      "ar": "2x + 5y = 6 …①\n2x + 9y = 22 …② ] ×(−1)\n2x + 5y = 6 و −2x − 9y = −22، بالجمع:\n−4y = −16 ] ÷(−4) ← y = 4 ونعوض في ①\n2x + 5(4) = 6 ← 2x + 20 = 6 ← 2x = −14 ] ÷2 ← x = −7\nS = {(−7, 4)}"
+    } },
+    { "type": "example", "title": { "en": "Example 3", "ar": "مثال 3" }, "text": {
+      "en": "3y = −4x + 27 …①\n5x − 2y − 5 = 0 …②\nRearranged: −4x − 3y = −27 …① ] ×(−2) and 5x − 2y = 5 …② ] ×3\n8x + 6y = 54 and 15x − 6y = 15, by adding:\n23x = 69 ] ÷23 → x = 3, put in ①\n8(3) + 6y = 54 → 24 + 6y = 54 → 6y = 30 ] ÷6 → y = 5\nS = {(3, 5)}",
+      "ar": "3y = −4x + 27 …①\n5x − 2y − 5 = 0 …②\nبعد الترتيب: −4x − 3y = −27 …① ] ×(−2) و 5x − 2y = 5 …② ] ×3\n8x + 6y = 54 و 15x − 6y = 15، بالجمع:\n23x = 69 ] ÷23 ← x = 3 ونعوض في ①\n8(3) + 6y = 54 ← 24 + 6y = 54 ← 6y = 30 ] ÷6 ← y = 5\nS = {(3, 5)}"
+    } },
+
+    { "type": "heading", "level": 3, "text": { "en": "② The substitution method", "ar": "② طريقة التعويض" } },
+    { "type": "example", "title": { "en": "Example 1", "ar": "مثال 1" }, "text": {
+      "en": "y = 4x …①\ny = x + 6 …②\nSubstitute ① into ②: 4x = x + 6\n3x = 6 ] ÷3 → x = 2, put in ①\ny = 4(2) → y = 8\nS = {(2, 8)}",
+      "ar": "y = 4x …①\ny = x + 6 …②\nنعوض ① في ②: 4x = x + 6\n3x = 6 ] ÷3 ← x = 2 ونعوض في ①\ny = 4(2) ← y = 8\nS = {(2, 8)}"
+    } },
+    { "type": "example", "title": { "en": "Example 2", "ar": "مثال 2" }, "text": {
+      "en": "y = x − 2 …①\ny = 3 − x …②\nPut ① in ②: x − 2 = 3 − x\n2x = 5 ] ÷2 → x = 5/2, put in ①\ny = 5/2 − 2 = (5 − 4)/2 → y = 1/2\nS = {(5/2, 1/2)}",
+      "ar": "y = x − 2 …①\ny = 3 − x …②\nنعوض ① في ②: x − 2 = 3 − x\n2x = 5 ] ÷2 ← x = 5/2 ونعوض في ①\ny = 5/2 − 2 = (5 − 4)/2 ← y = 1/2\nS = {(5/2, 1/2)}"
+    } },
+
+    { "type": "heading", "level": 3, "text": { "en": "③ The solution set of a system graphically", "ar": "③ مجموعة حل النظام بيانياً" } },
+    { "type": "paragraph", "text": {
+      "en": "For each line, find two points: put **x = 0** to find y, then put **y = 0** to find x. Draw both lines; the solution is their **intersection point**.",
+      "ar": "لكل مستقيم نجد نقطتين: **نجعل x = 0** فنجد y، ثم **نجعل y = 0** فنجد x. نرسم المستقيمين، والحل هو **نقطة تقاطعهما**."
+    } },
+    { "type": "example", "title": { "en": "Example 1", "ar": "مثال 1" }, "text": {
+      "en": "3x − y = 6 …①  and  x − y = 3 …②\nL₁: 3x − y = 6 → x = 0: −y = 6, y = −6 → (0, −6); y = 0: 3x = 6, x = 2 → (2, 0)\nL₂: x − y = 3 → x = 0: −y = 3, y = −3 → (0, −3); y = 0: x = 3 → (3, 0)",
+      "ar": "3x − y = 6 …①  و  x − y = 3 …②\nL₁: 3x − y = 6 ← نجعل x = 0: −y = 6، y = −6 ← (0, −6)؛ نجعل y = 0: 3x = 6، x = 2 ← (2, 0)\nL₂: x − y = 3 ← نجعل x = 0: −y = 3، y = −3 ← (0, −3)؛ نجعل y = 0: x = 3 ← (3, 0)"
+    } },
+    { "type": "example", "title": { "en": "Example 2", "ar": "مثال 2" }, "text": {
+      "en": "y = x − 2  and  y = 3 − x\nL₁: y = x − 2 → x = 0: y = −2 → (0, −2); y = 0: x = 2 → (2, 0)\nL₂: y = 3 − x → x = 0: y = 3 → (0, 3); y = 0: x = 3 → (3, 0)\nCheck by elimination: y = −2 + x …① and y = 3 − x …② → 2y = 1 → y = 1/2, put in ①: 1/2 = −2 + x → x = 2.5\nS = {(5/2, 1/2)}",
+      "ar": "y = x − 2  و  y = 3 − x\nL₁: y = x − 2 ← نجعل x = 0: y = −2 ← (0, −2)؛ نجعل y = 0: x = 2 ← (2, 0)\nL₂: y = 3 − x ← نجعل x = 0: y = 3 ← (0, 3)؛ نجعل y = 0: x = 3 ← (3, 0)\nبالحذف: y = −2 + x …① و y = 3 − x …② ← 2y = 1 ← y = 1/2 ونعوض في ①: 1/2 = −2 + x ← x = 2.5\nS = {(5/2, 1/2)}"
+    } },
+    { "type": "svg", "caption": { "en": "L₁: y = x − 2 and L₂: y = 3 − x meet at (5/2, 1/2)", "ar": "المستقيمان L₁: y = x − 2 و L₂: y = 3 − x يتقاطعان في (5/2, 1/2)" },
+      "xml": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 360 330\" width=\"360\" height=\"330\" font-family=\"serif\" direction=\"ltr\"><g stroke=\"#888\" stroke-opacity=\"0.25\"><line x1=\"64\" y1=\"18\" x2=\"64\" y2=\"322\"/><line x1=\"102\" y1=\"18\" x2=\"102\" y2=\"322\"/><line x1=\"178\" y1=\"18\" x2=\"178\" y2=\"322\"/><line x1=\"216\" y1=\"18\" x2=\"216\" y2=\"322\"/><line x1=\"254\" y1=\"18\" x2=\"254\" y2=\"322\"/><line x1=\"292\" y1=\"18\" x2=\"292\" y2=\"322\"/><line x1=\"10\" y1=\"56\" x2=\"350\" y2=\"56\"/><line x1=\"10\" y1=\"94\" x2=\"350\" y2=\"94\"/><line x1=\"10\" y1=\"132\" x2=\"350\" y2=\"132\"/><line x1=\"10\" y1=\"208\" x2=\"350\" y2=\"208\"/><line x1=\"10\" y1=\"246\" x2=\"350\" y2=\"246\"/><line x1=\"10\" y1=\"284\" x2=\"350\" y2=\"284\"/></g><line x1=\"10\" y1=\"170\" x2=\"350\" y2=\"170\" stroke=\"#9AA0A8\" stroke-width=\"1.6\"/><line x1=\"140\" y1=\"326\" x2=\"140\" y2=\"8\" stroke=\"#9AA0A8\" stroke-width=\"1.6\"/><g font-size=\"11\" fill=\"#9AA0A8\" text-anchor=\"middle\"><text x=\"64\" y=\"184\">−2</text><text x=\"102\" y=\"184\">−1</text><text x=\"178\" y=\"184\">1</text><text x=\"216\" y=\"184\">2</text><text x=\"254\" y=\"184\">3</text><text x=\"292\" y=\"184\">4</text><text x=\"130\" y=\"136\">1</text><text x=\"130\" y=\"98\">2</text><text x=\"130\" y=\"60\">3</text><text x=\"128\" y=\"212\">−1</text><text x=\"128\" y=\"250\">−2</text><text x=\"128\" y=\"288\">−3</text></g><text x=\"344\" y=\"162\" font-size=\"14\" fill=\"#9AA0A8\" font-style=\"italic\">x</text><text x=\"148\" y=\"16\" font-size=\"14\" fill=\"#9AA0A8\" font-style=\"italic\">y</text><line x1=\"64\" y1=\"322\" x2=\"330\" y2=\"56\" stroke=\"#3B82F6\" stroke-width=\"2.4\"/><line x1=\"102\" y1=\"18\" x2=\"345\" y2=\"261\" stroke=\"#22C55E\" stroke-width=\"2.4\"/><circle cx=\"140\" cy=\"246\" r=\"4\" fill=\"#3B82F6\"/><circle cx=\"216\" cy=\"170\" r=\"4\" fill=\"#3B82F6\"/><circle cx=\"140\" cy=\"56\" r=\"4\" fill=\"#22C55E\"/><circle cx=\"254\" cy=\"170\" r=\"4\" fill=\"#22C55E\"/><line x1=\"140\" y1=\"151\" x2=\"235\" y2=\"151\" stroke=\"#0FE6DD\" stroke-dasharray=\"4 3\"/><line x1=\"235\" y1=\"151\" x2=\"235\" y2=\"170\" stroke=\"#0FE6DD\" stroke-dasharray=\"4 3\"/><circle cx=\"235\" cy=\"151\" r=\"5.5\" fill=\"#0FE6DD\"/><text x=\"235\" y=\"113\" font-size=\"13\" fill=\"#0FE6DD\" font-weight=\"bold\" text-anchor=\"middle\">(5/2 , 1/2)</text><text x=\"300\" y=\"80\" font-size=\"14\" fill=\"#3B82F6\" font-style=\"italic\">L₁</text><text x=\"300\" y=\"236\" font-size=\"14\" fill=\"#22C55E\" font-style=\"italic\">L₂</text></svg>"
+    },
+
+    { "type": "heading", "level": 2, "text": { "en": "3. Quadratic equations", "ar": "3. المعادلات التربيعية" } },
+    { "type": "callout", "variant": "note", "text": {
+      "en": "Quiz 1 next Tuesday: quadratic equations.",
+      "ar": "الثلاثاء القادم الـ Quiz الأول: المعادلات التربيعية."
+    } },
+    { "type": "formula", "text": "ax² + bx + c = 0", "caption": { "en": "General form of a quadratic equation", "ar": "الصورة العامة للمعادلة التربيعية" } },
+
+    { "type": "heading", "level": 3, "text": { "en": "First: the zero product principle (factoring)", "ar": "أولاً: الضرب الصفري (التحليل)" } },
+    { "type": "example", "title": { "en": "Solve each quadratic equation by factoring", "ar": "حل كل معادلة تربيعية بالتحليل" }, "text": {
+      "en": "(a) x² + 2x − 15 = 0\n(x − 3)(x + 5) = 0\neither x = 3 or x = −5 → S = {3, −5}\n\n(b) 2x² − 5x = 12\n2x² − 5x − 12 = 0\n(2x + 3)(x − 4) = 0\neither 2x = −3 → x = −3/2, or x = 4",
+      "ar": "(أ) x² + 2x − 15 = 0\n(x − 3)(x + 5) = 0\nإما x = 3 أو x = −5 ← S = {3, −5}\n\n(ب) 2x² − 5x = 12\n2x² − 5x − 12 = 0\n(2x + 3)(x − 4) = 0\nإما 2x = −3 ← x = −3/2، أو x = 4"
+    } },
+    { "type": "example", "title": { "en": "A perfect square", "ar": "مربع كامل" }, "text": {
+      "en": "x² − 8x + 16 = 0 → (x − 4)²\n(x − 4)(x − 4) = 0 (by trial)\nx = 4 → S = {4}",
+      "ar": "x² − 8x + 16 = 0 ← (x − 4)²\n(x − 4)(x − 4) = 0 (تجربة)\nx = 4 ← S = {4}"
+    } },
+
+    { "type": "heading", "level": 3, "text": { "en": "Second: solving by taking square roots", "ar": "ثانياً: الحل بأخذ الجذر التربيعي" } },
+    { "type": "example", "title": { "en": "Examples", "ar": "أمثلة" }, "text": {
+      "en": "① x² = 25 → take the root of both sides: √x² = √25 → x = ±5 → S = {±5}\n② x² = 7 → x = ±√7 → S = {±√7}\n③ (x + 1)² = 48 → x + 1 = ±√48 = ±4√3\neither x = 4√3 − 1 or x = −4√3 − 1 → S = {4√3 − 1, −4√3 − 1}",
+      "ar": "① x² = 25 ← بجذر الطرفين: √x² = √25 ← x = ±5 ← S = {±5}\n② x² = 7 ← بالجذر: x = ±√7 ← S = {±√7}\n③ (x + 1)² = 48 ← بالجذر: x + 1 = ±√48 = ±4√3\nإما x = 4√3 − 1 أو x = −4√3 − 1 ← S = {4√3 − 1, −4√3 − 1}"
+    } },
+
+    { "type": "heading", "level": 3, "text": { "en": "Third: solving by completing the square", "ar": "ثالثاً: الحل بطريقة إكمال المربع" } },
+    { "type": "paragraph", "text": {
+      "en": "In ax² + bx + c = 0, **a** is the coefficient of x², **b** the coefficient of x, and **c** the constant term. Steps:",
+      "ar": "في ax² + bx + c = 0 يكون **a** معامل x²، و**b** معامل x، و**c** الحد المطلق. الخطوات:"
+    } },
+    { "type": "list", "ordered": true, "items": [
+      { "en": "The coefficient of x² must be 1 (divide if needed).", "ar": "يجب أن يكون معامل x² = 1 (نقسم إذا لزم)." },
+      { "en": "Move the constant term to the other side.", "ar": "ننقل الحد المطلق إلى الطرف الآخر." },
+      { "en": "Add (½ × b)² to both sides.", "ar": "نضيف للطرفين (½ × b)²." }
+    ] },
+    { "type": "example", "title": { "en": "Example 1", "ar": "مثال 1" }, "text": {
+      "en": "x² − 6x − 13 = 0\nx² − 6x = 13;  (½ × 6)² = 9\nx² − 6x + 9 = 13 + 9\n(x − 3)² = 22 → x − 3 = ±√22\neither x = 3 + √22 or x = 3 − √22",
+      "ar": "x² − 6x − 13 = 0\nx² − 6x = 13؛  (½ × 6)² = 9\nx² − 6x + 9 = 13 + 9\n(x − 3)² = 22 ← بالجذر: x − 3 = ±√22\nإما x = 3 + √22 أو x = 3 − √22"
+    } },
+    { "type": "example", "title": { "en": "Example 2", "ar": "مثال 2" }, "text": {
+      "en": "x² = 2x + 6\nx² − 2x = 6\nx² − 2x + 1 = 6 + 1\n(x − 1)² = 7 → x − 1 = ±√7\neither x = 1 + √7 or x = 1 − √7 → S = {1 + √7, 1 − √7}",
+      "ar": "x² = 2x + 6\nx² − 2x = 6\nx² − 2x + 1 = 6 + 1\n(x − 1)² = 7 ← بالجذر: x − 1 = ±√7\nإما x = 1 + √7 أو x = 1 − √7 ← S = {1 + √7, 1 − √7}"
+    } },
+    { "type": "example", "title": { "en": "Example 3", "ar": "مثال 3" }, "text": {
+      "en": "2x² + 8x − 1 = 0 ] ÷2\nx² + 4x − 1/2 = 0\nx² + 4x = 1/2\nx² + 4x + 4 = 1/2 + 4\n(x + 2)² = 9/2 → x + 2 = ±3/√2\neither x = −2 + 3/√2 or x = −2 − 3/√2 → S = {−2 + 3/√2, −2 − 3/√2}",
+      "ar": "2x² + 8x − 1 = 0 ] ÷2\nx² + 4x − 1/2 = 0\nx² + 4x = 1/2\nx² + 4x + 4 = 1/2 + 4\n(x + 2)² = 9/2 ← بالجذر: x + 2 = ±3/√2\nإما x = −2 + 3/√2 أو x = −2 − 3/√2 ← S = {−2 + 3/√2, −2 − 3/√2}"
+    } },
+
+    { "type": "heading", "level": 3, "text": { "en": "Fourth: the quadratic formula", "ar": "رابعاً: الدستور (قانون الحل العام)" } },
+    { "type": "formula", "text": "x = (−b ± √(b² − 4ac)) / 2a", "caption": { "en": "Solving a quadratic equation by the quadratic formula", "ar": "حل المعادلة التربيعية بالدستور" } },
+    { "type": "callout", "variant": "warning", "text": {
+      "en": "All terms of the equation must be on **one side** (= 0) before reading a, b and c.",
+      "ar": "يجب أن تكون جميع حدود المعادلة في **طرف واحد** (= 0) قبل تحديد a و b و c."
+    } },
+    { "type": "example", "title": { "en": "Example", "ar": "مثال" }, "text": {
+      "en": "x² = 3x + 5 → x² − 3x − 5 = 0\na = 1, b = −3, c = −5\nx = (−(−3) ± √((−3)² − 4(1)(−5))) / 2(1)\nx = (3 ± √(9 + 20)) / 2 = (3 ± √29) / 2\neither x = (3 + √29)/2 or x = (3 − √29)/2 → S = {(3 + √29)/2, (3 − √29)/2}",
+      "ar": "x² = 3x + 5 ← x² − 3x − 5 = 0\na = 1، b = −3، c = −5\nx = (−(−3) ± √((−3)² − 4(1)(−5))) / 2(1)\nx = (3 ± √(9 + 20)) / 2 = (3 ± √29) / 2\nإما x = (3 + √29)/2 أو x = (3 − √29)/2 ← S = {(3 + √29)/2, (3 − √29)/2}"
+    } }
+  ],
+  "quiz": [
+    {
+      "type": "mcq",
+      "prompt": { "en": "What is the expansion of (a + b)²?", "ar": "ما مفكوك (a + b)²؟" },
+      "options": [
+        { "en": "a² + b²", "ar": "a² + b²" },
+        { "en": "a² + 2ab + b²", "ar": "a² + 2ab + b²" },
+        { "en": "a² − 2ab + b²", "ar": "a² − 2ab + b²" },
+        { "en": "2a + 2b", "ar": "2a + 2b" }
+      ],
+      "correct": 1,
+      "explanation": { "en": "(a + b)(a + b) = a² + ab + ab + b² = a² + 2ab + b².", "ar": "(a + b)(a + b) = a² + ab + ab + b² = a² + 2ab + b²." },
+      "optionExplanations": [
+        { "en": "This forgets the middle term 2ab.", "ar": "هذا يُهمل الحد الأوسط 2ab." },
+        null,
+        { "en": "This is the expansion of (a − b)², not (a + b)².", "ar": "هذا مفكوك (a − b)² وليس (a + b)²." },
+        { "en": "Squaring is not multiplying by 2; (a + b)² means (a + b)(a + b).", "ar": "التربيع ليس ضرباً في 2؛ (a + b)² تعني (a + b)(a + b)." }
+      ]
+    },
+    {
+      "type": "mcq",
+      "prompt": { "en": "Which factorisation is the difference of two squares a² − b²?", "ar": "ما تحليل فرق المربعين a² − b²؟" },
+      "options": [
+        { "en": "(a + b)(a − b)", "ar": "(a + b)(a − b)" },
+        { "en": "(a − b)²", "ar": "(a − b)²" },
+        { "en": "(a + b)²", "ar": "(a + b)²" },
+        { "en": "(a − b)(a² + ab + b²)", "ar": "(a − b)(a² + ab + b²)" }
+      ],
+      "correct": 0,
+      "explanation": { "en": "(a + b)(a − b) = a² − ab + ab − b² = a² − b².", "ar": "(a + b)(a − b) = a² − ab + ab − b² = a² − b²." },
+      "optionExplanations": [
+        null,
+        { "en": "(a − b)² = a² − 2ab + b², which has a middle term.", "ar": "(a − b)² = a² − 2ab + b² وفيه حد أوسط." },
+        { "en": "(a + b)² = a² + 2ab + b², which is a sum, not a difference.", "ar": "(a + b)² = a² + 2ab + b² وهو ليس فرقاً." },
+        { "en": "This is the factorisation of a³ − b³ (difference of two cubes).", "ar": "هذا تحليل فرق مكعبين a³ − b³." }
+      ]
+    },
+    {
+      "type": "mcq",
+      "prompt": { "en": "a³ − b³ equals:", "ar": "a³ − b³ يساوي:" },
+      "options": [
+        { "en": "(a + b)(a² − ab + b²)", "ar": "(a + b)(a² − ab + b²)" },
+        { "en": "(a − b)³", "ar": "(a − b)³" },
+        { "en": "(a − b)(a² + ab + b²)", "ar": "(a − b)(a² + ab + b²)" },
+        { "en": "(a − b)(a² − ab + b²)", "ar": "(a − b)(a² − ab + b²)" }
+      ],
+      "correct": 2,
+      "explanation": { "en": "Difference of two cubes: a³ − b³ = (a − b)(a² + ab + b²).", "ar": "فرق مكعبين: a³ − b³ = (a − b)(a² + ab + b²)." },
+      "optionExplanations": [
+        { "en": "This is the sum of two cubes a³ + b³.", "ar": "هذا مجموع مكعبين a³ + b³." },
+        { "en": "(a − b)³ has extra terms −3a²b + 3ab².", "ar": "(a − b)³ فيه حدود إضافية −3a²b + 3ab²." },
+        null,
+        { "en": "The sign of ab in the second bracket must be + for a difference of cubes.", "ar": "إشارة ab في القوس الثاني يجب أن تكون + في فرق المكعبين." }
+      ]
+    },
+    {
+      "type": "mcq",
+      "prompt": { "en": "When factoring x² + ax + b by trial, if the last sign is negative, then:", "ar": "عند تحليل x² + ax + b بالتجربة، إذا كانت الإشارة الأخيرة سالب فإن:" },
+      "options": [
+        { "en": "Both brackets are positive", "ar": "القوسان موجبان" },
+        { "en": "Both brackets are negative", "ar": "القوسان سالبان" },
+        { "en": "The brackets have the same sign", "ar": "إشارة القوسين متساوية" },
+        { "en": "The brackets have different signs", "ar": "إشارة القوسين مختلفة" }
+      ],
+      "correct": 3,
+      "explanation": { "en": "A negative last term comes from multiplying a positive by a negative, so the signs differ; the middle sign then tells which number is larger.", "ar": "الحد الأخير السالب ناتج عن ضرب موجب في سالب، لذا الإشارتان مختلفتان، والإشارة الوسط تحدد العدد الكبير." },
+      "optionExplanations": [
+        { "en": "Two positives multiply to a positive last term.", "ar": "حاصل ضرب موجبين يعطي حداً أخيراً موجباً." },
+        { "en": "Two negatives also multiply to a positive last term.", "ar": "حاصل ضرب سالبين يعطي أيضاً حداً أخيراً موجباً." },
+        { "en": "Equal signs are the rule when the last sign is positive.", "ar": "تساوي الإشارتين هو القاعدة عندما تكون الإشارة الأخيرة موجب." },
+        null
+      ]
+    },
+    {
+      "type": "truefalse",
+      "prompt": { "en": "If the discriminant b² − 4ac = 0, the equation has two equal roots, each equal to −b/2a.", "ar": "إذا كان المميز b² − 4ac = 0 فللمعادلة جذران متساويان، كل منهما يساوي −b/2a." },
+      "options": [ { "en": "True", "ar": "صح" }, { "en": "False", "ar": "خطأ" } ],
+      "correct": 0,
+      "explanation": { "en": "With Δ = 0 the ± part vanishes, so x = −b/2a twice.", "ar": "عندما يكون المميز = 0 يختفي الجزء ± فيكون x = −b/2a مرتين." },
+      "optionExplanations": [
+        null,
+        { "en": "It is true: the square root of 0 is 0, leaving only −b/2a.", "ar": "العبارة صحيحة: جذر الصفر صفر، فيبقى −b/2a فقط." }
+      ]
+    },
+    {
+      "type": "mcq",
+      "prompt": { "en": "Solve by elimination: 2x + 3y = 10 and 5x − 3y = 4.", "ar": "حل بالحذف: 2x + 3y = 10 و 5x − 3y = 4." },
+      "options": [
+        { "en": "S = {(2, 1)}", "ar": "S = {(2, 1)}" },
+        { "en": "S = {(2, 2)}", "ar": "S = {(2, 2)}" },
+        { "en": "S = {(1, 2)}", "ar": "S = {(1, 2)}" },
+        { "en": "S = {(−7, 4)}", "ar": "S = {(−7, 4)}" }
+      ],
+      "correct": 1,
+      "explanation": { "en": "Adding gives 7x = 14, so x = 2; then 4 + 3y = 10, so y = 2.", "ar": "بالجمع 7x = 14 فيكون x = 2، ثم 4 + 3y = 10 فيكون y = 2." },
+      "optionExplanations": [
+        { "en": "With y = 1, 2(2) + 3(1) = 7, not 10.", "ar": "إذا كان y = 1 فإن 2(2) + 3(1) = 7 وليس 10." },
+        null,
+        { "en": "x and y are swapped: 2(1) + 3(2) = 8, not 10.", "ar": "تم تبديل x و y: 2(1) + 3(2) = 8 وليس 10." },
+        { "en": "This is the solution of a different example (2x + 5y = 6, 2x + 9y = 22).", "ar": "هذا حل مثال آخر (2x + 5y = 6 و 2x + 9y = 22)." }
+      ]
+    },
+    {
+      "type": "mcq",
+      "prompt": { "en": "Solve: 2x + 5y = 6 and 2x + 9y = 22.", "ar": "حل: 2x + 5y = 6 و 2x + 9y = 22." },
+      "options": [
+        { "en": "S = {(3, 5)}", "ar": "S = {(3, 5)}" },
+        { "en": "S = {(2, 2)}", "ar": "S = {(2, 2)}" },
+        { "en": "S = {(−7, 4)}", "ar": "S = {(−7, 4)}" },
+        { "en": "S = {(4, −7)}", "ar": "S = {(4, −7)}" }
+      ],
+      "correct": 2,
+      "explanation": { "en": "Multiply the second by −1 and add: −4y = −16, y = 4; then 2x + 20 = 6, x = −7.", "ar": "نضرب الثانية في −1 ونجمع: −4y = −16 فيكون y = 4، ثم 2x + 20 = 6 فيكون x = −7." },
+      "optionExplanations": [
+        { "en": "2(3) + 5(5) = 31, not 6.", "ar": "2(3) + 5(5) = 31 وليس 6." },
+        { "en": "2(2) + 5(2) = 14, not 6.", "ar": "2(2) + 5(2) = 14 وليس 6." },
+        null,
+        { "en": "x and y are swapped: the ordered pair is (x, y) = (−7, 4).", "ar": "تم تبديل x و y: الزوج المرتب (x, y) = (−7, 4)." }
+      ]
+    },
+    {
+      "type": "mcq",
+      "prompt": { "en": "Solve by substitution: y = 4x and y = x + 6.", "ar": "حل بالتعويض: y = 4x و y = x + 6." },
+      "options": [
+        { "en": "S = {(6, 2)}", "ar": "S = {(6, 2)}" },
+        { "en": "S = {(2, 6)}", "ar": "S = {(2, 6)}" },
+        { "en": "S = {(8, 2)}", "ar": "S = {(8, 2)}" },
+        { "en": "S = {(2, 8)}", "ar": "S = {(2, 8)}" }
+      ],
+      "correct": 3,
+      "explanation": { "en": "4x = x + 6 → 3x = 6 → x = 2; y = 4(2) = 8.", "ar": "4x = x + 6 ← 3x = 6 ← x = 2؛ y = 4(2) = 8." },
+      "optionExplanations": [
+        { "en": "With x = 6, y = 4x = 24, not 2.", "ar": "إذا كان x = 6 فإن y = 4x = 24 وليس 2." },
+        { "en": "x = 2 is right, but y = 4(2) = 8, not 6.", "ar": "x = 2 صحيح، لكن y = 4(2) = 8 وليس 6." },
+        { "en": "x and y are swapped.", "ar": "تم تبديل x و y." },
+        null
+      ]
+    },
+    {
+      "type": "mcq",
+      "prompt": { "en": "Solve by factoring: x² + 2x − 15 = 0.", "ar": "حل بالتحليل: x² + 2x − 15 = 0." },
+      "options": [
+        { "en": "S = {3, −5}", "ar": "S = {3, −5}" },
+        { "en": "S = {−3, 5}", "ar": "S = {−3, 5}" },
+        { "en": "S = {3, 5}", "ar": "S = {3, 5}" },
+        { "en": "S = {−3, −5}", "ar": "S = {−3, −5}" }
+      ],
+      "correct": 0,
+      "explanation": { "en": "x² + 2x − 15 = (x − 3)(x + 5) = 0, so x = 3 or x = −5.", "ar": "x² + 2x − 15 = (x − 3)(x + 5) = 0، إذن x = 3 أو x = −5." },
+      "optionExplanations": [
+        null,
+        { "en": "(x + 3)(x − 5) = x² − 2x − 15: the middle sign is wrong.", "ar": "(x + 3)(x − 5) = x² − 2x − 15: إشارة الحد الأوسط خاطئة." },
+        { "en": "The last sign is negative, so the roots must have different signs.", "ar": "الإشارة الأخيرة سالب، لذا يجب أن تختلف إشارتا الجذرين." },
+        { "en": "Two negative roots would give a positive last term (+15).", "ar": "جذران سالبان يعطيان حداً أخيراً موجباً (+15)." }
+      ]
+    },
+    {
+      "type": "mcq",
+      "prompt": { "en": "To complete the square in x² − 6x = 13, what do we add to both sides?", "ar": "لإكمال المربع في x² − 6x = 13، ماذا نضيف للطرفين؟" },
+      "options": [
+        { "en": "6", "ar": "6" },
+        { "en": "9", "ar": "9" },
+        { "en": "36", "ar": "36" },
+        { "en": "3", "ar": "3" }
+      ],
+      "correct": 1,
+      "explanation": { "en": "We add (½ × b)² = (½ × 6)² = 9, giving (x − 3)² = 22.", "ar": "نضيف (½ × b)² = (½ × 6)² = 9 فتصبح (x − 3)² = 22." },
+      "optionExplanations": [
+        { "en": "6 is b itself; we need (½ × b)².", "ar": "6 هو b نفسه، والمطلوب (½ × b)²." },
+        null,
+        { "en": "36 is b², but we must halve b before squaring.", "ar": "36 هو b²، لكن يجب أخذ نصف b قبل التربيع." },
+        { "en": "3 is ½ × b, but it still has to be squared.", "ar": "3 هو ½ × b، لكن يجب تربيعه." }
+      ]
+    },
+    {
+      "type": "truefalse",
+      "prompt": { "en": "Before using the quadratic formula on x² = 3x + 5, we can read a = 1, b = 3, c = 5 directly.", "ar": "قبل استخدام الدستور في x² = 3x + 5 يمكن أخذ a = 1 و b = 3 و c = 5 مباشرة." },
+      "options": [ { "en": "True", "ar": "صح" }, { "en": "False", "ar": "خطأ" } ],
+      "correct": 1,
+      "explanation": { "en": "All terms must first be on one side: x² − 3x − 5 = 0, so a = 1, b = −3, c = −5.", "ar": "يجب أولاً جعل جميع الحدود في طرف واحد: x² − 3x − 5 = 0، فيكون a = 1 و b = −3 و c = −5." },
+      "optionExplanations": [
+        { "en": "The equation is not yet in the form ax² + bx + c = 0, so the signs of b and c would be wrong.", "ar": "المعادلة ليست بعد بالصورة ax² + bx + c = 0، فتكون إشارتا b و c خاطئتين." },
+        null
+      ]
+    },
+    {
+      "type": "mcq",
+      "prompt": { "en": "Using the quadratic formula, the solutions of x² − 3x − 5 = 0 are:", "ar": "باستخدام الدستور، حلول x² − 3x − 5 = 0 هي:" },
+      "options": [
+        { "en": "x = (−3 ± √29) / 2", "ar": "x = (−3 ± √29) / 2" },
+        { "en": "x = (3 ± √11) / 2", "ar": "x = (3 ± √11) / 2" },
+        { "en": "x = (3 ± √29) / 2", "ar": "x = (3 ± √29) / 2" },
+        { "en": "x = 3 ± √29", "ar": "x = 3 ± √29" }
+      ],
+      "correct": 2,
+      "explanation": { "en": "a = 1, b = −3, c = −5: x = (3 ± √(9 + 20)) / 2 = (3 ± √29) / 2.", "ar": "a = 1، b = −3، c = −5: x = (3 ± √(9 + 20)) / 2 = (3 ± √29) / 2." },
+      "optionExplanations": [
+        { "en": "−b = −(−3) = +3, not −3.", "ar": "−b = −(−3) = +3 وليس −3." },
+        { "en": "−4ac = −4(1)(−5) = +20, so the root is √(9 + 20), not √(9 − 20) or √11.", "ar": "−4ac = −4(1)(−5) = +20، فالجذر √(9 + 20) وليس √11." },
+        null,
+        { "en": "The whole numerator must be divided by 2a = 2.", "ar": "يجب قسمة البسط كله على 2a = 2." }
+      ]
+    }
+  ]
+}
