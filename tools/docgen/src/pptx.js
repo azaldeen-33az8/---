@@ -555,8 +555,8 @@ export async function buildPptx(ch, outPath, ctx) {
   const cls = className(ch.class);
   const pptx = new PptxGenJS();
   pptx.layout = 'LAYOUT_WIDE';
-  pptx.author = 'AI & Robotics Department, Al-Farabi University';
-  pptx.company = 'Al-Farabi University';
+  pptx.author = 'AI & Robotics Department, Al-Farahidi University';
+  pptx.company = 'Al-Farahidi University';
   pptx.title = `${ch.title.en} — ${ch.title.ar}`;
   pptx.subject = `${cls.en} · ${UI.chapter.en} ${ch.number}`;
   pptx.theme = { headFontFace: 'Arial', bodyFontFace: 'Arial' };

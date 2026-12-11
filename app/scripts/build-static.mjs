@@ -98,10 +98,10 @@ let html = readFileSync(htmlFile, 'utf8')
 const boot = '<script>window.__AB=new URL(".",location.href).href;' +
   'try{history.replaceState(null,"","/"+location.hash)}catch(e){}</script>';
 html = html.replace('</body>', boot + '</body>');
-const meta = '<meta name="claude:search" content="A bilingual English and Arabic study app for the AI and Robotics department at Al-Farabi University. ' +
+const meta = '<meta name="claude:search" content="A bilingual English and Arabic study app for the AI and Robotics department at Al-Farahidi University. ' +
   'Students read a simple explanation of AI and robotics, open each class and chapter, read the lesson, download slides and PDFs, ' +
   'and test themselves with chapter quizzes that explain wrong answers. Dark and light themes with a glassy side panel.">';
-html = html.replace(/<title>[^<]*<\/title>/, '<title>AI &amp; Robotics — Al-Farabi University</title>' + meta);
+html = html.replace(/<title>[^<]*<\/title>/, '<title>AI &amp; Robotics — Al-Farahidi University</title>' + meta);
 writeFileSync(htmlFile, html);
 const jsDir = path.join(OUT, '_expo', 'static', 'js', 'web');
 let rewrites = 0;

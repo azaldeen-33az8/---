@@ -10,8 +10,8 @@ export const dict = {
   en: {
     // brand / chrome
     dept: 'AI & Robotics',
-    uni: 'Al-Farabi University',
-    logoAlt: 'Al-Farabi University logo',
+    uni: 'Al-Farahidi University',
+    logoAlt: 'Al-Farahidi University logo',
     home: 'Home',
     classes: 'Classes',
     mainNav: 'Main navigation',
@@ -118,8 +118,8 @@ export const dict = {
   },
   ar: {
     dept: 'الذكاء الاصطناعي والروبوتات',
-    uni: 'جامعة الفارابي',
-    logoAlt: 'شعار جامعة الفارابي',
+    uni: 'جامعة الفراهيدي',
+    logoAlt: 'شعار جامعة الفراهيدي',
     home: 'الرئيسية',
     classes: 'المواد',
     mainNav: 'القائمة الرئيسية',

@@ -30,8 +30,8 @@ export function className(slug) {
 }
 
 export const DEPT = {
-  en: 'AI & Robotics · Al-Farabi University',
-  ar: 'الذكاء الاصطناعي والروبوتات · جامعة الفارابي',
+  en: 'AI & Robotics · Al-Farahidi University',
+  ar: 'الذكاء الاصطناعي والروبوتات · جامعة الفراهيدي',
 };
 
 // Theme (SPEC: 60% black / 30% light gray / 10% cyan).

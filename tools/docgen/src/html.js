@@ -159,7 +159,7 @@ export function chapterHtml(ch, lang, chapterDir) {
   const dir = lang === 'ar' ? 'rtl' : 'ltr';
   const toc = ch.blocks.filter((b) => b.type === 'heading' && b.level <= 2).map((b) => `<div>${inlineHtml(t(b.text, lang))}</div>`).join('');
   const deptName = lang === 'ar' ? 'قسم الذكاء الاصطناعي والروبوتات' : 'AI & Robotics Department';
-  const uni = lang === 'ar' ? 'جامعة الفارابي' : 'Al-Farabi University';
+  const uni = lang === 'ar' ? 'جامعة الفراهيدي' : 'Al-Farahidi University';
   return `<!doctype html>
 <html lang="${lang}" dir="${dir}"><head><meta charset="utf-8">
 <title>${escapeHtml(t(ch.title, lang))}</title>

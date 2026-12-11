@@ -1,6 +1,6 @@
 {
   "expo": {
-    "name": "AI & Robotics — Al-Farabi",
+    "name": "AI & Robotics — Al-Farahidi",
     "slug": "alfarabi-ai-robotics",
     "scheme": "alfarabi",
     "version": "1.0.0",
@@ -28,7 +28,7 @@
       "bundler": "metro",
       "output": "single",
       "favicon": "./assets/favicon.png",
-      "name": "AI & Robotics — Al-Farabi University",
+      "name": "AI & Robotics — Al-Farahidi University",
       "backgroundColor": "#0A0A0B",
       "themeColor": "#0A0A0B"
     },

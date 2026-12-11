@@ -1,9 +1,9 @@
-# Al-Farabi University — AI & Robotics Learning App: Build Spec
+# Al-Farahidi University — AI & Robotics Learning App: Build Spec
 
 This file is the contract between departments. If you must deviate, update this file and say so in your report.
 
 ## Goal
-A learning app for students of the AI & Robotics department, Al-Farabi University:
+A learning app for students of the AI & Robotics department, Al-Farahidi University:
 1. Explain simply what AI and robotics are (landing page).
 2. Let students study their classes chapter by chapter and test themselves with chapter quizzes.
 3. Simplify lectures and reinforce learning.

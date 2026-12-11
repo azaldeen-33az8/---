@@ -1,4 +1,4 @@
-# Al-Farabi University — AI & Robotics Learning App
+# Al-Farahidi University — AI & Robotics Learning App
 
 A bilingual (English / العربية) study app for first-year students of the AI & Robotics department.
 It explains what AI and robotics are, then lets students study each class chapter by chapter, download
