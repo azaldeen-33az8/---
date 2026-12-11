@@ -1,0 +1,10 @@
+{
+  "$schema": "https://openapi.vercel.sh/vercel.json",
+  "framework": null,
+  "installCommand": "cd app && npm ci",
+  "buildCommand": "node app/scripts/build-vercel.mjs",
+  "outputDirectory": "app/dist",
+  "rewrites": [
+    { "source": "/((?!api/|files/|_expo/|assets/).*)", "destination": "/index.html" }
+  ]
+}
