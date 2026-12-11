@@ -1,0 +1,371 @@
+{
+  "class": "human-rights",
+  "number": 1,
+  "slug": "right-and-legal-personality",
+  "title": { "en": "Right, the Human Being and Legal Personality", "ar": "الحق والإنسان والشخصية القانونية" },
+  "summary": {
+    "en": "What a right means in language and in law, its definition, limits and three elements; the human being as a social being and the need for social order; legal personality, its types, beginning and end; and the six features of natural personality: name, domicile, family, nationality, capacity and financial patrimony.",
+    "ar": "معنى الحق في اللغة وفي الاصطلاح، وتعريفه وحدود استعماله وعناصره الثلاثة؛ والإنسان كائن اجتماعي وضرورة التنظيم الاجتماعي؛ والشخصية القانونية وأنواعها وبدايتها ونهايتها؛ ومميزات الشخصية الطبيعية الست: الاسم والموطن والأسرة والجنسية والأهلية والذمة المالية."
+  },
+  "blocks": [
+    { "type": "paragraph", "text": {
+      "en": "In this chapter you will learn what a **right** is, why rights are linked to **life in society**, and what **legal personality** is, with its six features.",
+      "ar": "ستتعرّف في هذا الفصل على معنى **الحق**، ولماذا ترتبط الحقوق **بالحياة في المجتمع**، وما هي **الشخصية القانونية** بمميزاتها الست." } },
+
+    { "type": "heading", "level": 2, "text": { "en": "1. The concept of right", "ar": "1. مفهوم الحق" } },
+    { "type": "heading", "level": 3, "text": { "en": "First: Right in language", "ar": "أولاً: مفهوم الحق في اللغة" } },
+    { "type": "paragraph", "text": {
+      "en": "The meanings of right in the Arabic language are many: it means **firmness, obligation and necessity**, and it also comes as the **opposite of falsehood**. There is a linguistic link between right and duty: saying “a right for him” means it is due to him, and saying “a right on him” means it is due from him or established against him.",
+      "ar": "تتعدد معاني الحق في اللغة العربية، فيأتي بمعنى **الثبوت والوجوب واللزوم**، كما يأتي **نقيضاً للباطل**. وتوجد علاقة لغوية بين الحق والواجب؛ فقولنا «حق له» يعني وجب له، وقولنا «حق عليه» يعني وجب عليه أو ثبت عليه." } },
+    { "type": "table",
+      "headers": [ { "en": "Meaning of right", "ar": "معنى الحق" }, { "en": "Where it appears in the Holy Quran", "ar": "موضعه في القرآن الكريم" } ],
+      "rows": [
+        [ { "en": "What is firm and established", "ar": "الثابت" }, { "en": "Surat Al-Qasas, verse 63", "ar": "سورة القصص، الآية 63" } ],
+        [ { "en": "The opposite of falsehood", "ar": "نقيض الباطل" }, { "en": "Al-Baqarah 42 and Al-Anbiya 18", "ar": "البقرة 42، والأنبياء 18" } ],
+        [ { "en": "Obligation", "ar": "الوجوب" }, { "en": "As-Sajdah 13 and Ar-Rum 47", "ar": "السجدة 13، والروم 47" } ]
+      ] },
+    { "type": "callout", "variant": "tip", "text": {
+      "en": "Every right of one person is a duty on another: if you are owed money, someone else must pay it.",
+      "ar": "كل حق لشخص يقابله واجب على شخص آخر: إذا كان لك دين، فعلى غيرك أن يؤديه." } },
+
+    { "type": "heading", "level": 3, "text": { "en": "Second: Right as a legal term", "ar": "ثانياً: مفهوم الحق في الاصطلاح" } },
+    { "type": "paragraph", "text": {
+      "en": "Jurists differed in defining the concept of right because of the differences between legal schools: some denied the idea of right, and some supported it and raised its status.",
+      "ar": "اختلف الفقهاء في تحديد مفهوم الحق نتيجة اختلاف المدارس والمذاهب القانونية؛ فمنهم من أنكر فكرة الحق، ومنهم من أيدها وأعلى من شأنها." } },
+    { "type": "table",
+      "headers": [ { "en": "School", "ar": "المذهب" }, { "en": "Its view", "ar": "رأيه" } ],
+      "rows": [
+        [ { "en": "Natural-law school and individualist doctrine", "ar": "مدرسة القانون الطبيعي والمذهب الفردي" }, { "en": "Right is an authority or power recognised by law for the individual, or an interest protected by law.", "ar": "الحق سلطة أو مكنة يعترف بها القانون للفرد، أو مصلحة يحميها القانون." } ],
+        [ { "en": "Realist and social schools", "ar": "المدارس الواقعية والاجتماعية" }, { "en": "Opposed individualism and sought to replace exclusivity and individual domination with the idea of the legal position.", "ar": "عارضت النزعة الفردية وسعت إلى إحلال فكرة المركز القانوني محل الاستئثار والتسلط الفردي." } ]
+      ] },
+    { "type": "paragraph", "text": {
+      "en": "The social schools helped limit the extremism of the individualist doctrine **without abolishing the idea of right**, which is still a basic legal fact. Supporters of right also differed between widening and narrowing its definition.",
+      "ar": "وأسهمت المدارس الاجتماعية في الحد من تطرف المذهب الفردي **دون القضاء على فكرة الحق** التي لا تزال حقيقة قانونية أساسية. كما اختلف مؤيدو الحق بين التوسع في تعريفه والتضييق فيه." } },
+    { "type": "example", "title": { "en": "Two views in one case", "ar": "الرأيان في مثال واحد" }, "text": {
+      "en": "Owning a house is your right (individual view). But you may not use it in a way that harms your neighbours, because you live inside a society (social view).",
+      "ar": "امتلاكك لبيت حق لك، وهذا هو الرأي الفردي. لكن لا يجوز لك استعماله بطريقة تضر جيرانك لأنك تعيش داخل مجتمع، وهذا هو الرأي الاجتماعي." } },
+
+    { "type": "heading", "level": 3, "text": { "en": "Third: Definition of right and limits of its use", "ar": "ثالثاً: تعريف الحق وحدود استعماله" } },
+    { "type": "definition", "term": { "en": "Right", "ar": "الحق" }, "text": {
+      "en": "An authority or power that the law grants to a person to achieve a legitimate interest, which it recognises and protects.",
+      "ar": "سلطة أو مكنة يمنحها القانون لشخص تحقيقاً لمصلحة مشروعة يعترف له بها ويحميها." } },
+    { "type": "list", "ordered": false, "items": [
+      { "en": "Legal protection takes the form of the possibility of **going to court**.", "ar": "تتمثل الحماية القانونية في إمكانية **اللجوء إلى القضاء**." },
+      { "en": "Protection is tied to the **lawful use** of the right: its limits may not be exceeded and it may not conflict with the interest of the group.", "ar": "ترتبط الحماية **بالاستعمال المشروع** للحق، فلا يجوز تجاوز حدوده أو التعارض مع مصلحة الجماعة." },
+      { "en": "Unlawful excess gives rise to **legal liability**.", "ar": "يترتب على التجاوز غير المشروع قيام **المسؤولية القانونية**." },
+      { "en": "So a right is **relative**, restricted by not abusing it.", "ar": "فالحق **نسبي** ومقيد بعدم التعسف في استعماله." }
+    ] },
+    { "type": "example", "title": { "en": "Abuse of a right", "ar": "التعسف في استعمال الحق" }, "text": {
+      "en": "Building a fence on your land is your right, but not to block your neighbour’s light on purpose.",
+      "ar": "بناء سور في أرضك حق لك، لكن ليس بقصد حجب الضوء عن جارك." } },
+
+    { "type": "heading", "level": 3, "text": { "en": "Fourth: Elements of the right", "ar": "رابعاً: عناصر الحق" } },
+    { "type": "table",
+      "headers": [ { "en": "Element", "ar": "العنصر" }, { "en": "Meaning", "ar": "معناه" }, { "en": "Example: you own a car", "ar": "مثال: تملك سيارة" } ],
+      "rows": [
+        [ { "en": "Person of the right", "ar": "شخص الحق" }, { "en": "Its holder", "ar": "صاحبه" }, { "en": "You", "ar": "أنت" } ],
+        [ { "en": "Subject of the right", "ar": "محل الحق" }, { "en": "The thing or act it applies to", "ar": "الشيء أو العمل الذي يرد عليه" }, { "en": "The car", "ar": "السيارة" } ],
+        [ { "en": "Legal protection", "ar": "الحماية القانونية" }, { "en": "Embodied in the lawsuit", "ar": "المتمثلة في الدعوى القضائية" }, { "en": "The court case if it is stolen", "ar": "الدعوى إن سُرقت" } ]
+      ] },
+
+    { "type": "heading", "level": 2, "text": { "en": "2. The concept of the human being", "ar": "2. مفهوم الإنسان" } },
+    { "type": "heading", "level": 3, "text": { "en": "First: The human being is a social being", "ar": "أولاً: الإنسان كائن اجتماعي" } },
+    { "type": "paragraph", "text": {
+      "en": "The human being has **self-awareness** and the ability to **control himself**, and is therefore **responsible for his actions**. In language, the word human applies to male and female members of the human race, and *uns* (companionship) is the opposite of loneliness. He is open to others like him, part of a group of people, and directed towards higher ideals.",
+      "ar": "الإنسان كائن يتمتع **بالوعي الذاتي** و**القدرة على التحكم بنفسه**، ومن ثم يكون **مسؤولاً عن أفعاله**. ويطلق لفظ الإنسان في اللغة على الذكر والأنثى من أفراد الجنس البشري، والأنس ضد الوحشة. وهو كائن منفتح على أمثاله، مندمج في جماعة من الأشخاص ومتجه نحو مثل أعلى." } },
+    { "type": "heading", "level": 3, "text": { "en": "Second: Rights are linked to social life", "ar": "ثانياً: ارتباط الحقوق بالحياة الاجتماعية" } },
+    { "type": "paragraph", "text": {
+      "en": "A person isolated from the group does not need anyone to organise his rights, since nobody disputes them. But this is hard to imagine, because the human being is social by nature, as **Aristotle** stressed by describing man as a **social animal**. Rights show their practical importance within relations between individuals.",
+      "ar": "الإنسان المنعزل عن الجماعة لا يحتاج إلى من ينظم حقوقه لعدم وجود من ينازعه عليها. غير أن هذا الافتراض يصعب تحققه لأن الإنسان اجتماعي بطبيعته، وهو ما أكده **أرسطو** بوصف الإنسان **حيواناً اجتماعياً**. فالحقوق تظهر أهميتها العملية في إطار العلاقات بين الأفراد." } },
+    { "type": "heading", "level": 3, "text": { "en": "Third: The many sides of human life", "ar": "ثالثاً: تعدد جوانب الحياة الإنسانية" } },
+    { "type": "list", "ordered": false, "items": [
+      { "en": "**Economic**: work and money.", "ar": "**اقتصادي**: العمل والمال." },
+      { "en": "**Legal**: contracts and rights.", "ar": "**قانوني**: العقود والحقوق." },
+      { "en": "**Social**: mixed with all the other sides.", "ar": "**اجتماعي**: يمتزج بكل الجوانب الأخرى." },
+      { "en": "**Religious**: belief and worship.", "ar": "**ديني**: العقيدة والعبادة." }
+    ] },
+    { "type": "paragraph", "text": {
+      "en": "Society is the result of the many, complex and changing relations between people, and human nature grows through taking part in shared life.",
+      "ar": "والمجتمع هو محصلة العلاقات المتعددة والمعقدة والمتغيرة التي تنشأ بين الناس، وتنمو الطبيعة الإنسانية من خلال المشاركة في الحياة المشتركة." } },
+    { "type": "heading", "level": 3, "text": { "en": "Fourth: The need for social organisation", "ar": "رابعاً: ضرورة التنظيم الاجتماعي" } },
+    { "type": "paragraph", "text": {
+      "en": "A person who feels only himself and ignores the rights of others becomes selfish and cruel, so people established a **social order** to guide and control behaviour. Society has two functions: to **allow human activity**, and to **set limits and standards** for behaviour. Even if the order has defects or tyranny, it is a necessary condition for shared life. Society is a fabric of relations marked by change.",
+      "ar": "الإنسان المنعزل الذي لا يشعر إلا بذاته ولا يعترف بحقوق الآخرين ينتهي إلى الأنانية والقسوة، ولذلك أقام الناس **نظاماً اجتماعياً** يوجه سلوكهم ويضبطه. وللمجتمع وظيفتان: **إتاحة النشاط الإنساني**، و**وضع حدود ومعايير** للسلوك. وعلى الرغم مما قد يشوب النظام من نقص أو استبداد، فإنه شرط ضروري للحياة المشتركة. والمجتمع نسيج من العلاقات يتسم بالتغير وعدم الثبات." } },
+    { "type": "example", "title": { "en": "Traffic rules", "ar": "قانون المرور" }, "text": {
+      "en": "Traffic law lets everyone drive (activity) but with limits such as speed and signals (standards) so that nobody is harmed.",
+      "ar": "قانون المرور يسمح للجميع بالقيادة وهذا إتاحة للنشاط، لكن ضمن حدود كالسرعة والإشارات وهذه معايير، حتى لا يتضرر أحد." } },
+
+    { "type": "heading", "level": 2, "text": { "en": "3. The legal personality of the human being", "ar": "3. الشخصية القانونية للإنسان" } },
+    { "type": "paragraph", "text": {
+      "en": "Positive law is a social phenomenon that organises relations between people, protects their interests and rights, and establishes justice, even though the justice it achieves is relative.",
+      "ar": "القانون الوضعي ظاهرة اجتماعية تهدف إلى تنظيم العلاقات بين الناس وحماية مصالحهم وحقوقهم القانونية، وإرساء مبادئ العدالة، وإن كانت العدالة التي يحققها نسبية." } },
+    { "type": "definition", "term": { "en": "Legal personality", "ar": "الشخصية القانونية" }, "text": {
+      "en": "The ability to acquire rights and bear duties.",
+      "ar": "القدرة على اكتساب الحقوق وتحمل الواجبات." } },
+    { "type": "table",
+      "headers": [ { "en": "Type", "ar": "النوع" }, { "en": "Given to", "ar": "تثبت لـ" }, { "en": "Example", "ar": "مثال" } ],
+      "rows": [
+        [ { "en": "Natural personality", "ar": "الشخصية الطبيعية" }, { "en": "The human being as an individual", "ar": "الإنسان بوصفه فرداً" }, { "en": "Any person", "ar": "أي إنسان" } ],
+        [ { "en": "Juristic (moral) personality", "ar": "الشخصية الاعتبارية أو المعنوية" }, { "en": "Bodies, organisations or groups of funds, when practical needs require it", "ar": "الهيئات والمنظمات أو مجموعات الأموال عندما تقتضي الاعتبارات العملية" }, { "en": "A university, a company", "ar": "جامعة، شركة" } ]
+      ] },
+    { "type": "heading", "level": 3, "text": { "en": "Beginning and end of legal personality", "ar": "بداية الشخصية القانونية ونهايتها" } },
+    { "type": "list", "ordered": true, "items": [
+      { "en": "Under **Article 34 of the Iraqi Civil Code**, personality begins when the person is **fully born alive** and ends with his **death**.", "ar": "وفقاً **للمادة 34 من القانون المدني العراقي** تبدأ شخصية الإنسان **بتمام ولادته حياً** وتنتهي **بموته**." },
+      { "en": "The legislator recognised a **limited and restricted personality for the fetus**, setting its rights by reference to the Personal Status Law.", "ar": "اعترف المشرع **للجنين بشخصية محدودة ومقيدة**، وحدد حقوق الحمل بالإحالة إلى قانون الأحوال الشخصية." },
+      { "en": "The fetus’s rights are suspended on full live birth: if it dies in the womb or during birth before being fully born alive, what was established for it is treated as if it never existed.", "ar": "تظل حقوق الجنين معلقة على شرط تمام ولادته حياً؛ فإذا مات في بطن أمه أو أثناء الولادة قبل تمامها حياً، عُدّ ما ثبت له كأن لم يكن." }
+    ] },
+    { "type": "heading", "level": 3, "text": { "en": "Features of natural personality: the name", "ar": "مميزات الشخصية الطبيعية: اسم الشخص" } },
+    { "type": "paragraph", "text": {
+      "en": "The name distinguishes a person from others; the family chooses it at birth and it is recorded in the civil status records.",
+      "ar": "الاسم وسيلة لتمييز الشخص عن غيره، تختاره الأسرة للطفل عند ولادته ويسجل في سجلات الأحوال المدنية." } },
+    { "type": "table",
+      "headers": [ { "en": "Source", "ar": "المصدر" }, { "en": "Rule", "ar": "الحكم" } ],
+      "rows": [
+        [ { "en": "Art. 40, Iraqi Civil Code", "ar": "المادة 40 من القانون المدني العراقي" }, { "en": "Every person must have a name and a surname; the surname passes to the children by law.", "ar": "يجب أن يكون لكل شخص اسم ولقب، ويلحق لقب الشخص بأولاده بحكم القانون." } ],
+        [ { "en": "Nature of the right", "ar": "طبيعة الحق" }, { "en": "Attached to personality, not financial: it may not be disposed of and is not lost by prescription.", "ar": "من الحقوق اللصيقة بالشخصية وليس حقاً مالياً: لا يجوز التصرف فيه ولا يسقط بالتقادم." } ],
+        [ { "en": "Art. 41, Iraqi Civil Code", "ar": "المادة 41 من القانون المدني العراقي" }, { "en": "Protects the surname from unjustified dispute or impersonation; allows a request to stop the infringement and compensation for harm.", "ar": "تحمي اللقب من المنازعة غير المبررة أو الانتحال، وتجيز طلب وقف التعرض والتعويض عند وقوع الضرر." } ],
+        [ { "en": "Double nature", "ar": "الطبيعة المزدوجة" }, { "en": "A duty that may not be abandoned except by law, and a right protected by law from attack.", "ar": "واجب لا يجوز التخلي عنه إلا وفق القانون، وحق يحميه القانون من الاعتداء." } ],
+        [ { "en": "Art. 6, Universal Declaration of Human Rights (1948)", "ar": "المادة السادسة من الإعلان العالمي لحقوق الإنسان 1948" }, { "en": "Everyone has the right to recognition everywhere as a person before the law.", "ar": "حق كل إنسان في الاعتراف بشخصيته القانونية في كل مكان." } ]
+      ] },
+
+    { "type": "heading", "level": 2, "text": { "en": "4. Domicile, family and nationality", "ar": "4. الموطن والأسرة والجنسية" } },
+    { "type": "definition", "term": { "en": "Domicile", "ar": "الموطن" }, "text": {
+      "en": "The place where a person usually resides. It requires a material element (actual residence) and a moral element (the intention to settle).",
+      "ar": "المكان الذي يقيم فيه الشخص عادة، ويتطلب عنصراً مادياً هو الإقامة الفعلية، وعنصراً معنوياً هو نية الاستقرار." } },
+    { "type": "list", "ordered": false, "items": [
+      { "en": "Material residence alone is not enough without the intention to settle.", "ar": "لا تكفي الإقامة المادية وحدها عند انتفاء نية الاستقرار." },
+      { "en": "Continuous presence is not required as long as the intention to return remains.", "ar": "لا يشترط استمرار الوجود دون انقطاع ما دامت نية العودة قائمة." },
+      { "en": "Some people, like nomadic Bedouins, may have no usual domicile; one person may have several.", "ar": "قد لا يكون لبعض الأشخاص موطن معتاد كالبدو الرحل، ويمكن أن تتعدد المواطن للشخص الواحد." },
+      { "en": "**Art. 42** of the Iraqi Civil Code: the domicile is the place of usual residence, permanent or temporary, and may be multiple.", "ar": "**المادة 42** من القانون المدني العراقي: الموطن مكان الإقامة المعتادة بصفة دائمة أو مؤقتة، ويجوز تعدده." },
+      { "en": "The Egyptian and Syrian laws expressly allow having no domicile; the Iraqi law allows an **elected domicile** for a specific legal act (**Art. 45**).", "ar": "أجاز القانونان المصري والسوري صراحة عدم وجود موطن، بخلاف النص العراقي الذي أجاز اتخاذ **موطن مختار** لتنفيذ عمل قانوني معين (**المادة 45**)." }
+    ] },
+    { "type": "definition", "term": { "en": "Family (marital) status", "ar": "الأسرة أو الحالة العائلية" }, "text": {
+      "en": "A person’s position in relation to a particular family. The family is his relatives who share a common origin (Art. 38, Iraqi Civil Code). Kinship arises by lineage or by marriage.",
+      "ar": "تحديد مركز الشخص بالنسبة إلى أسرة معينة. وتتكون الأسرة من ذوي قرباه الذين يجمعهم أصل مشترك (المادة 38 من القانون المدني العراقي). وتنشأ القرابة بطريق النسب أو المصاهرة." } },
+    { "type": "example", "title": { "en": "Two kinds of kinship", "ar": "نوعا القرابة" }, "text": {
+      "en": "By lineage: father, brother, uncle. By marriage: the wife’s father, the husband’s brother.",
+      "ar": "قرابة نسب: الأب والأخ والعم. قرابة مصاهرة: والد الزوجة وأخو الزوج." } },
+    { "type": "definition", "term": { "en": "Nationality", "ar": "الجنسية" }, "text": {
+      "en": "A bond between the person and the state that makes him belong to it.",
+      "ar": "رابطة بين الشخص والدولة تجعله تابعاً لها." } },
+    { "type": "list", "ordered": false, "items": [
+      { "en": "The rule is one nationality per person, but in reality there may be statelessness or multiple nationalities.", "ar": "الأصل أن تكون لكل فرد جنسية واحدة، إلا أن الواقع قد يشهد انعدام الجنسية أو تعددها." },
+      { "en": "The **Iraqi Constitution of 2005** allows multiple nationality, but anyone taking a high sovereign or security post must give up the other acquired nationality (**Art. 18, clause Fourth**).", "ar": "أجاز **دستور العراق لسنة 2005** تعدد الجنسية، مع اشتراط التخلي عن الجنسية الأخرى المكتسبة لمن يتولى منصباً سيادياً أو أمنياً رفيعاً (**المادة 18، البند رابعاً**)." },
+      { "en": "Acquired **originally by birth**, or **exceptionally by naturalisation**.", "ar": "تكتسب **بصورة أصلية بحكم الولادة** أو **استثنائية بطريق التجنس**." },
+      { "en": "**Political side**: voting, standing for election, holding public office.", "ar": "**الوجه السياسي**: الانتخاب والترشيح وتولي الوظائف العامة." },
+      { "en": "**Legal side**: rights reserved for citizens, such as owning some real estate and practising trade, and its effect on conflict of laws, especially personal status.", "ar": "**الوجه القانوني**: الحقوق التي يخصصها القانون للمواطنين كبعض حقوق تملك العقارات ومزاولة التجارة، وأثر الجنسية في تنازع القوانين مكانياً ولا سيما الأحوال الشخصية." }
+    ] },
+
+    { "type": "heading", "level": 2, "text": { "en": "5. Legal capacity and financial patrimony", "ar": "5. الأهلية والذمة المالية" } },
+    { "type": "definition", "term": { "en": "Capacity of obligation", "ar": "أهلية الوجوب" }, "text": {
+      "en": "The person’s fitness to acquire rights and commit to duties; it is established for every human merely by being human.",
+      "ar": "صلاحية الشخص لاكتساب الحقوق والالتزام بالواجبات، وتثبت للإنسان لمجرد كونه إنساناً." } },
+    { "type": "definition", "term": { "en": "Capacity of performance", "ar": "أهلية الأداء" }, "text": {
+      "en": "The person’s fitness to carry out acts and dispositions himself in a legally recognised way; it is linked to awareness and discernment.",
+      "ar": "صلاحية الشخص لمباشرة الأعمال والتصرفات بنفسه على وجه يعتد به قانوناً، وترتبط بالإدراك والتمييز." } },
+    { "type": "example", "title": { "en": "A baby and a house", "ar": "الرضيع والبيت" }, "text": {
+      "en": "A baby can own a house (capacity of obligation) but cannot sell it himself (no capacity of performance).",
+      "ar": "الطفل الرضيع يملك بيتاً وهذه أهلية وجوب، لكنه لا يستطيع بيعه بنفسه لانعدام أهلية الأداء." } },
+    { "type": "table",
+      "headers": [ { "en": "Age", "ar": "السن" }, { "en": "Discernment", "ar": "التمييز" }, { "en": "Capacity", "ar": "الأهلية" } ],
+      "rows": [
+        [ { "en": "Birth until before 7", "ar": "من الولادة إلى ما قبل السابعة" }, { "en": "None", "ar": "انعدام التمييز" }, { "en": "No capacity", "ar": "عديم الأهلية" } ],
+        [ { "en": "7 until before 18", "ar": "من السابعة إلى ما قبل الثامنة عشرة" }, { "en": "Reduced", "ar": "نقص التمييز" }, { "en": "Reduced capacity", "ar": "ناقص الأهلية" } ],
+        [ { "en": "18", "ar": "الثامنة عشرة" }, { "en": "Full discernment presumed", "ar": "يفترض اكتمال التمييز" }, { "en": "Full capacity", "ar": "كامل الأهلية" } ]
+      ] },
+    { "type": "paragraph", "text": {
+      "en": "Discernment depends on two factors, **age** and **health**; the legislator took age as the standard. Reaching majority does not make capacity untouchable: a defect may remove or reduce it, or an obstacle may prevent exercising it.",
+      "ar": "يتوقف التمييز على عاملين هما **السن** و**الحالة الصحية**، وقد اتخذ المشرع السن معياراً. ولا يعني بلوغ سن الرشد امتناع المساس بالأهلية، فقد يطرأ عارض يعدمها أو ينقصها، أو مانع يحول دون مباشرتها." } },
+    { "type": "table",
+      "headers": [ { "en": "Obstacle", "ar": "المانع" }, { "en": "Example from the lecture", "ar": "مثاله في المحاضرة" } ],
+      "rows": [
+        [ { "en": "Natural", "ar": "طبيعي" }, { "en": "Double disability or severe physical weakness", "ar": "العاهة المزدوجة أو الضعف الجسماني الشديد" } ],
+        [ { "en": "Material", "ar": "مادي" }, { "en": "Absence", "ar": "الغيبة" } ],
+        [ { "en": "Legal", "ar": "قانوني" }, { "en": "A sentence to a criminal penalty", "ar": "الحكم بعقوبة جنائية" } ]
+      ] },
+    { "type": "callout", "variant": "note", "text": {
+      "en": "The rule is **full capacity**; lacking or reduced capacity exists only by a text of law. **Art. 93** of the Iraqi Civil Code: every person is capable of contracting unless the law declares him incapable or limits his capacity. Capacity is **public order**: nobody may give it up or change its rules.",
+      "ar": "الأصل **كمال الأهلية**، أما انعدامها أو نقصانها فحالات استثنائية لا تقوم إلا بنص القانون. **المادة 93** من القانون المدني العراقي: كل شخص أهل للتعاقد ما لم يقرر القانون عدم أهليته أو يحد منها. والأهلية من **النظام العام** فلا يجوز التنازل عنها أو تعديل أحكامها." } },
+    { "type": "definition", "term": { "en": "Financial patrimony", "ar": "الذمة المالية" }, "text": {
+      "en": "The total of what a person has and owes in financial rights and obligations: a **positive element** (all his financial rights) and a **negative element** (all his financial obligations). Only what has money value enters it, and every person has one because it is tied to legal personality.",
+      "ar": "مجموع ما للشخص وما عليه من حقوق والتزامات مالية: **عنصر إيجابي** يمثل مجموع حقوقه المالية، و**عنصر سلبي** يمثل مجموع التزاماته المالية. ولا يدخل فيها إلا ما له قيمة مالية، والأصل أن لكل شخص ذمة مالية لارتباطها بالشخصية القانونية." } },
+    { "type": "example", "title": { "en": "Your patrimony", "ar": "ذمتك المالية" }, "text": {
+      "en": "Your car and savings are the positive element; a loan you owe is the negative element. Your name is not in it, because it has no money value.",
+      "ar": "سيارتك ومدخراتك عنصر إيجابي، والدين الذي عليك عنصر سلبي. واسمك لا يدخل فيها لأنه ليس له قيمة مالية." } },
+
+    { "type": "heading", "level": 2, "text": { "en": "Summary", "ar": "خلاصة المبحث" } },
+    { "type": "paragraph", "text": {
+      "en": "Natural personality is defined by six elements: **name, domicile, family, nationality, capacity and financial patrimony**. They distinguish the individual and define his legal position in society.",
+      "ar": "تتمثل محددات الشخصية الطبيعية في ستة عناصر: **الاسم، والموطن، والأسرة، والجنسية، والأهلية، والذمة المالية**. وهي عناصر تميز الفرد وتحدد مركزه القانوني في المجتمع." } }
+  ],
+  "quiz": [
+    { "type": "mcq",
+      "prompt": { "en": "In Arabic, the word right (al-haqq) means:", "ar": "يأتي الحق في اللغة العربية بمعنى:" },
+      "options": [
+        { "en": "Only money and property", "ar": "المال والملكية فقط" },
+        { "en": "Firmness, obligation and necessity, and the opposite of falsehood", "ar": "الثبوت والوجوب واللزوم، ونقيض الباطل" },
+        { "en": "Freedom without limits", "ar": "الحرية بلا حدود" },
+        { "en": "Only the opposite of duty", "ar": "نقيض الواجب فقط" } ],
+      "correct": 1,
+      "explanation": { "en": "The lecture lists firmness, obligation and necessity, and says right also comes as the opposite of falsehood.", "ar": "ذكرت المحاضرة الثبوت والوجوب واللزوم، وأن الحق يأتي نقيضاً للباطل." },
+      "optionExplanations": [
+        { "en": "Money is not one of the linguistic meanings given in the lecture.", "ar": "المال ليس من المعاني اللغوية الواردة في المحاضرة." },
+        null,
+        { "en": "The lecture stresses that a right is limited and must not be abused.", "ar": "تؤكد المحاضرة أن الحق مقيد ولا يجوز التعسف فيه." },
+        { "en": "Right is linked to duty, not opposed to it: a right for one is a duty on another.", "ar": "الحق مرتبط بالواجب لا نقيضه: حق لشخص واجب على غيره." } ] },
+    { "type": "mcq",
+      "prompt": { "en": "Saying “a right on him” (haqq alayh) means:", "ar": "قولنا «حق عليه» يعني:" },
+      "options": [
+        { "en": "It is due to him", "ar": "وجب له" },
+        { "en": "He has no rights", "ar": "ليس له حقوق" },
+        { "en": "It is due from him or established against him", "ar": "وجب عليه أو ثبت عليه" },
+        { "en": "He is a juristic person", "ar": "هو شخص اعتباري" } ],
+      "correct": 2,
+      "explanation": { "en": "“A right for him” = due to him; “a right on him” = due from him.", "ar": "«حق له» = وجب له؛ «حق عليه» = وجب عليه أو ثبت عليه." },
+      "optionExplanations": [
+        { "en": "That is the meaning of “a right for him”.", "ar": "هذا معنى «حق له»." },
+        { "en": "The phrase describes a duty, not the absence of rights.", "ar": "العبارة تصف واجباً لا انعدام الحقوق." },
+        null,
+        { "en": "Juristic personality is a different topic.", "ar": "الشخصية الاعتبارية موضوع مختلف." } ] },
+    { "type": "mcq",
+      "prompt": { "en": "Which school saw right as a power or interest of the individual?", "ar": "أي مذهب رأى الحق سلطة أو مصلحة للفرد؟" },
+      "options": [
+        { "en": "The natural-law school and the individualist doctrine", "ar": "مدرسة القانون الطبيعي والمذهب الفردي" },
+        { "en": "The realist and social schools", "ar": "المدارس الواقعية والاجتماعية" },
+        { "en": "Schools that denied the idea of right", "ar": "المذاهب التي أنكرت فكرة الحق" },
+        { "en": "The Personal Status Law", "ar": "قانون الأحوال الشخصية" } ],
+      "correct": 0,
+      "explanation": { "en": "They adopted right as a power recognised by law for the individual, or an interest protected by law.", "ar": "تبنتا فكرة الحق بوصفه سلطة يعترف بها القانون للفرد، أو مصلحة يحميها القانون." },
+      "optionExplanations": [
+        null,
+        { "en": "These opposed individualism and replaced it with the legal position.", "ar": "هذه عارضت النزعة الفردية وأحلت محلها فكرة المركز القانوني." },
+        { "en": "Denying right is the opposite of defining it as a power.", "ar": "إنكار الحق عكس تعريفه بأنه سلطة." },
+        { "en": "That is a law, not a school of thought.", "ar": "هذا قانون وليس مذهباً فكرياً." } ] },
+    { "type": "mcq",
+      "prompt": { "en": "What are the three elements of a right?", "ar": "ما عناصر الحق الثلاثة؟" },
+      "options": [
+        { "en": "Name, domicile, nationality", "ar": "الاسم والموطن والجنسية" },
+        { "en": "Material element, moral element, protection", "ar": "عنصر مادي ومعنوي وحماية" },
+        { "en": "Power, freedom, money", "ar": "السلطة والحرية والمال" },
+        { "en": "Person of the right, subject of the right, legal protection", "ar": "شخص الحق، ومحل الحق، والحماية القانونية" } ],
+      "correct": 3,
+      "explanation": { "en": "Holder + the thing or act + protection through a lawsuit.", "ar": "صاحب الحق + الشيء أو العمل + الحماية عبر الدعوى القضائية." },
+      "optionExplanations": [
+        { "en": "These are features of natural personality, not elements of a right.", "ar": "هذه من مميزات الشخصية الطبيعية وليست عناصر الحق." },
+        { "en": "Material and moral elements belong to the domicile.", "ar": "العنصران المادي والمعنوي خاصان بالموطن." },
+        { "en": "These are not the three elements listed in the lecture.", "ar": "هذه ليست العناصر الثلاثة الواردة في المحاضرة." },
+        null ] },
+    { "type": "mcq",
+      "prompt": { "en": "Exceeding the limits of a right unlawfully leads to:", "ar": "التجاوز غير المشروع لحدود الحق يرتب:" },
+      "options": [
+        { "en": "More protection for the holder", "ar": "حماية أكبر لصاحب الحق" },
+        { "en": "Legal liability", "ar": "قيام المسؤولية القانونية" },
+        { "en": "Nothing, because the right is absolute", "ar": "لا شيء، لأن الحق مطلق" },
+        { "en": "Loss of nationality", "ar": "فقدان الجنسية" } ],
+      "correct": 1,
+      "explanation": { "en": "A right is relative and restricted by not abusing it; abuse creates liability.", "ar": "الحق نسبي ومقيد بعدم التعسف؛ والتعسف يرتب المسؤولية." },
+      "optionExplanations": [
+        { "en": "Protection is tied to lawful use only.", "ar": "الحماية مرتبطة بالاستعمال المشروع فقط." },
+        null,
+        { "en": "The lecture says the right is relative, not absolute.", "ar": "المحاضرة تقول إن الحق نسبي لا مطلق." },
+        { "en": "Nationality has nothing to do with abusing a right.", "ar": "الجنسية لا علاقة لها بالتعسف في الحق." } ] },
+    { "type": "mcq",
+      "prompt": { "en": "A company or a university has:", "ar": "الشركة أو الجامعة لها:" },
+      "options": [
+        { "en": "A natural personality", "ar": "شخصية طبيعية" },
+        { "en": "No personality at all", "ar": "لا شخصية لها أبداً" },
+        { "en": "The personality of the fetus", "ar": "شخصية الجنين" },
+        { "en": "A juristic (moral) personality", "ar": "شخصية اعتبارية أو معنوية" } ],
+      "correct": 3,
+      "explanation": { "en": "Juristic personality is given to bodies, organisations or groups of funds when practical needs require it.", "ar": "تمنح الشخصية الاعتبارية للهيئات والمنظمات ومجموعات الأموال عندما تقتضي الاعتبارات العملية." },
+      "optionExplanations": [
+        { "en": "Natural personality belongs to the human being as an individual.", "ar": "الشخصية الطبيعية تثبت للإنسان بوصفه فرداً." },
+        { "en": "The law recognises them as legal persons.", "ar": "القانون يعترف لها بالشخصية القانونية." },
+        { "en": "The fetus has a limited personality; that is unrelated.", "ar": "للجنين شخصية محدودة وهذا أمر مختلف." },
+        null ] },
+    { "type": "mcq",
+      "prompt": { "en": "Under Article 34 of the Iraqi Civil Code, personality begins:", "ar": "وفق المادة 34 من القانون المدني العراقي تبدأ الشخصية:" },
+      "options": [
+        { "en": "When the person is fully born alive", "ar": "بتمام ولادة الإنسان حياً" },
+        { "en": "At age 18", "ar": "عند سن 18" },
+        { "en": "At age 7", "ar": "عند سن 7" },
+        { "en": "When the name is registered", "ar": "عند تسجيل الاسم" } ],
+      "correct": 0,
+      "explanation": { "en": "It begins with full live birth and ends with death; the fetus has only a limited personality.", "ar": "تبدأ بتمام الولادة حياً وتنتهي بالموت؛ وللجنين شخصية محدودة فقط." },
+      "optionExplanations": [
+        null,
+        { "en": "18 is the age of full capacity of performance, not the start of personality.", "ar": "18 سن كمال أهلية الأداء لا بداية الشخصية." },
+        { "en": "7 ends the stage of no discernment.", "ar": "سن 7 تنهي مرحلة انعدام التمييز." },
+        { "en": "Registration does not start personality; live birth does.", "ar": "التسجيل لا يبدأ الشخصية، بل الولادة حياً." } ] },
+    { "type": "mcq",
+      "prompt": { "en": "The right to a name is:", "ar": "الحق في الاسم:" },
+      "options": [
+        { "en": "A financial right that can be sold", "ar": "حق مالي يجوز بيعه" },
+        { "en": "Lost after 15 years", "ar": "يسقط بعد 15 سنة" },
+        { "en": "Attached to personality, not financial, and not lost by prescription", "ar": "لصيق بالشخصية، ليس مالياً، ولا يسقط بالتقادم" },
+        { "en": "Only a duty, not a right", "ar": "واجب فقط وليس حقاً" } ],
+      "correct": 2,
+      "explanation": { "en": "It may not be disposed of and is not lost with time (Articles 40 and 41).", "ar": "لا يجوز التصرف فيه ولا يسقط بالتقادم (المادتان 40 و41)." },
+      "optionExplanations": [
+        { "en": "The lecture says it is not a financial right.", "ar": "المحاضرة تقول إنه ليس حقاً مالياً." },
+        { "en": "It is not lost by prescription.", "ar": "لا يسقط بالتقادم." },
+        null,
+        { "en": "The name has a double nature: a duty and a right.", "ar": "للاسم طبيعة مزدوجة: واجب وحق." } ] },
+    { "type": "mcq",
+      "prompt": { "en": "The two elements of domicile are:", "ar": "عنصرا الموطن هما:" },
+      "options": [
+        { "en": "Nationality and family", "ar": "الجنسية والأسرة" },
+        { "en": "Actual residence and the intention to settle", "ar": "الإقامة الفعلية ونية الاستقرار" },
+        { "en": "Birth and death", "ar": "الولادة والموت" },
+        { "en": "Residence only, without intention", "ar": "الإقامة فقط دون نية" } ],
+      "correct": 1,
+      "explanation": { "en": "A material element (residence) plus a moral element (intention to settle).", "ar": "عنصر مادي هو الإقامة، وعنصر معنوي هو نية الاستقرار." },
+      "optionExplanations": [
+        { "en": "These are separate features of personality.", "ar": "هذه مميزات مستقلة للشخصية." },
+        null,
+        { "en": "These mark the start and end of personality.", "ar": "هذه بداية الشخصية ونهايتها." },
+        { "en": "Material residence alone is not enough without the intention to settle.", "ar": "الإقامة المادية وحدها لا تكفي دون نية الاستقرار." } ] },
+    { "type": "mcq",
+      "prompt": { "en": "A 12-year-old has which capacity of performance?", "ar": "ما أهلية الأداء لشخص عمره 12 سنة؟" },
+      "options": [
+        { "en": "No capacity", "ar": "عديم الأهلية" },
+        { "en": "Full capacity", "ar": "كامل الأهلية" },
+        { "en": "No capacity of obligation", "ar": "لا أهلية وجوب له" },
+        { "en": "Reduced capacity", "ar": "ناقص الأهلية" } ],
+      "correct": 3,
+      "explanation": { "en": "From 7 until before 18 is the stage of reduced discernment.", "ar": "من السابعة إلى ما قبل الثامنة عشرة مرحلة نقص التمييز." },
+      "optionExplanations": [
+        { "en": "No capacity is from birth until before 7.", "ar": "عدم الأهلية من الولادة إلى ما قبل السابعة." },
+        { "en": "Full capacity is presumed at 18.", "ar": "يفترض كمال الأهلية عند 18." },
+        { "en": "Every human has capacity of obligation just by being human.", "ar": "كل إنسان له أهلية وجوب لمجرد كونه إنساناً." },
+        null ] },
+    { "type": "mcq",
+      "prompt": { "en": "Iraqi nationality under the 2005 Constitution:", "ar": "الجنسية العراقية وفق دستور 2005:" },
+      "options": [
+        { "en": "May be multiple, but high sovereign or security posts require giving up the other", "ar": "يجوز تعددها، مع التخلي عن الأخرى لمن يتولى منصباً سيادياً أو أمنياً رفيعاً" },
+        { "en": "Must always be only one", "ar": "يجب أن تكون واحدة دائماً" },
+        { "en": "Is acquired only by naturalisation", "ar": "تكتسب بالتجنس فقط" },
+        { "en": "Has no political side", "ar": "ليس لها وجه سياسي" } ],
+      "correct": 0,
+      "explanation": { "en": "Article 18, clause Fourth.", "ar": "المادة 18، البند رابعاً." },
+      "optionExplanations": [
+        null,
+        { "en": "One nationality is the general rule, but the constitution allows multiple.", "ar": "الأصل جنسية واحدة، لكن الدستور أجاز التعدد." },
+        { "en": "It is mainly acquired by birth; naturalisation is the exception.", "ar": "تكتسب أصلاً بالولادة، والتجنس استثناء." },
+        { "en": "Its political side covers voting, standing for election and public jobs.", "ar": "وجهها السياسي يشمل الانتخاب والترشيح والوظائف العامة." } ] },
+    { "type": "mcq",
+      "prompt": { "en": "The negative element of the financial patrimony is:", "ar": "العنصر السلبي في الذمة المالية هو:" },
+      "options": [
+        { "en": "All his financial rights", "ar": "مجموع حقوقه المالية" },
+        { "en": "His name and surname", "ar": "اسمه ولقبه" },
+        { "en": "All the person’s financial obligations", "ar": "مجموع التزامات الشخص المالية" },
+        { "en": "His family relations", "ar": "علاقاته العائلية" } ],
+      "correct": 2,
+      "explanation": { "en": "Positive = financial rights; negative = financial obligations; only things with money value enter.", "ar": "الإيجابي = الحقوق المالية؛ السلبي = الالتزامات المالية؛ ولا يدخل إلا ما له قيمة مالية." },
+      "optionExplanations": [
+        { "en": "That is the positive element.", "ar": "هذا هو العنصر الإيجابي." },
+        { "en": "The name has no money value, so it is not in the patrimony.", "ar": "الاسم ليس له قيمة مالية فلا يدخل في الذمة." },
+        null,
+        { "en": "Family status is a different feature of personality.", "ar": "الحالة العائلية ميزة أخرى للشخصية." } ] }
+  ]
+}

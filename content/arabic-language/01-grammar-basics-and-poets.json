@@ -1,0 +1,222 @@
+{
+  "class": "arabic-language",
+  "number": 1,
+  "slug": "grammar-basics-and-poets",
+  "title": { "en": "Grammar Basics and Two Great Poets", "ar": "أساسيات النحو وشاعران كبيران" },
+  "summary": {
+    "en": "The meaningful sentence and the five signs of the noun, the kinds of the verb, the mubtada and khabar, the six nouns, the five verbs, and two poets: Al-Mutanabbi and Badr Shakir Al-Sayyab.",
+    "ar": "الجملة المفيدة وعلامات الاسم الخمس، وأقسام الفعل، والمبتدأ والخبر، والأسماء الستة، والأفعال الخمسة، وشاعران: المتنبي وبدر شاكر السياب."
+  },
+  "blocks": [
+    { "type": "paragraph", "text": {
+      "en": "This booklet covers the **meaningful sentence**, the **noun** and its signs, the **verb** and its kinds, the **mubtada and khabar**, the **six nouns**, the **five verbs**, and two great poets. Arabic examples stay in Arabic; the English side gives a transliteration and meaning.",
+      "ar": "تتناول هذه الملزمة **الجملة المفيدة**، و**الاسم** وعلاماته، و**الفعل** وأقسامه، و**المبتدأ والخبر**، و**الأسماء الستة**، و**الأفعال الخمسة**، وشاعرين كبيرين." } },
+
+    { "type": "heading", "level": 2, "text": { "en": "1. The meaningful sentence", "ar": "1. الجملة المفيدة" } },
+    { "type": "definition", "term": { "en": "Meaningful sentence (al-jumla al-mufida)", "ar": "الجملة المفيدة" },
+      "text": { "en": "The complete sentence that gives a full meaning, e.g. al-Iraqu mahdu al-hadarat (Iraq is the cradle of civilizations).", "ar": "هي الجملة التامة التي تعطي معنىً تاماً، نحو: العراق مهد الحضارات." } },
+    { "type": "definition", "term": { "en": "Nominal sentence (jumla ismiyya)", "ar": "الجملة الاسمية" },
+      "text": { "en": "Every sentence that begins with a noun, e.g. Allahu nuru as-samawati wa-l-ard (Allah is the light of the heavens and the earth).", "ar": "كل جملة تبدأ باسم، نحو: الله نور السماوات والأرض." } },
+    { "type": "definition", "term": { "en": "Verbal sentence (jumla filiyya)", "ar": "الجملة الفعلية" },
+      "text": { "en": "Every sentence that begins with a verb, e.g. yaghfiru Allahu li-l-mustaghfirin (Allah forgives those who seek forgiveness).", "ar": "كل جملة تبدأ بفعل، نحو: يغفر الله للمستغفرين." } },
+
+    { "type": "heading", "level": 2, "text": { "en": "2. The noun and its five signs", "ar": "2. الاسم وعلاماته الخمس" } },
+    { "type": "definition", "term": { "en": "Noun (ism)", "ar": "الاسم" },
+      "text": { "en": "What indicates a meaning in itself, not tied to a time, e.g. Ahmad, rajul (man), madina (city).", "ar": "ما دلَّ على معنى في نفسه غير مقترن بزمن، نحو: أحمد، رجل، مدينة." } },
+    { "type": "example", "title": { "en": "Ibn Malik’s line that gathers the signs", "ar": "بيت ابن مالك الجامع للعلامات" },
+      "text": { "en": "بالجرّ والتنوين والنّدا وأل ... ومسند للاسم تمييز حصل — “By the genitive, nunation, the vocative, al- and being predicated upon, the noun is distinguished.”", "ar": "بالجرّ والتنوين والنّدا وأل ... ومسند للاسم تمييز حصل" } },
+    { "type": "table",
+      "headers": [ { "en": "Sign", "ar": "العلامة" }, { "en": "Meaning", "ar": "معناها" }, { "en": "Example", "ar": "مثال" } ],
+      "rows": [
+        [ { "en": "1. Genitive (jarr)", "ar": "1- الجر" }, { "en": "By a preposition, by annexation (idafa) or by following", "ar": "بحرف الجر أو بالإضافة أو بالتبعية" }, { "en": "مررتُ بغلامِ زيدٍ الفاضلِ (I passed by the servant of Zayd the virtuous)", "ar": "مررتُ بغلامِ زيدٍ الفاضلِ" } ],
+        [ { "en": "2. Nunation (tanwin)", "ar": "2- التنوين" }, { "en": "An extra silent n at the end, pronounced but not written", "ar": "نون ساكنة زائدة تلحق آخر الكلمة لفظاً لا خطاً" }, { "en": "زيدٌ، رجلٌ (Zaydun, rajulun)", "ar": "زيدٌ، رجلٌ" } ],
+        [ { "en": "3. Vocative (nida)", "ar": "3- النداء" }, { "en": "It can be called with ya", "ar": "يصح نداؤه بـ«يا»" }, { "en": "﴿يا أيها النبي حسبك الله﴾ (O Prophet, Allah is sufficient for you) Al-Anfal 64", "ar": "﴿يا أيها النبي حسبك الله﴾ الأنفال 64" } ],
+        [ { "en": "4. The definite article al-", "ar": "4- أل التعريف" }, { "en": "It accepts al-; its hamza is a connecting hamza", "ar": "يقبل أل، وهمزتها همزة وصل" }, { "en": "السماء، الأرض (the sky, the earth)", "ar": "السماء، الأرض" } ],
+        [ { "en": "5. Being predicated upon (isnad)", "ar": "5- الإسناد إليه" }, { "en": "Something that completes the meaning is said about it", "ar": "يسند إليه ما تتم به الفائدة" }, { "en": "قام زيدٌ (Zayd stood)", "ar": "قام زيدٌ" } ]
+      ] },
+    { "type": "example", "title": { "en": "The genitive in one sentence", "ar": "الجر في جملة واحدة" },
+      "text": { "en": "In مررتُ بغلامِ زيدٍ الفاضلِ: ghulam is genitive by the preposition bi, Zayd by annexation, and al-fadil (an adjective) by following.", "ar": "في «مررتُ بغلامِ زيدٍ الفاضلِ»: غلام مجرور بالباء، وزيدٍ مجرور بالإضافة، والفاضل صفة مجرور بالتبعية." } },
+
+    { "type": "heading", "level": 3, "text": { "en": "The four kinds of nunation", "ar": "أقسام التنوين الأربعة" } },
+    { "type": "table",
+      "headers": [ { "en": "Kind", "ar": "النوع" }, { "en": "Definition", "ar": "تعريفه" }, { "en": "Example", "ar": "مثاله" } ],
+      "rows": [
+        [ { "en": "Tanwin at-tamkin", "ar": "تنوين التمكين" }, { "en": "Joins declinable (murab) nouns", "ar": "اللاحق للأسماء المعربة" }, { "en": "زيدٍ ورجلٍ", "ar": "زيدٍ ورجلٍ" } ],
+        [ { "en": "Tanwin at-tankir", "ar": "تنوين التنكير" }, { "en": "Joins some fixed (mabni) nouns to separate their definite from indefinite use", "ar": "اللاحق لبعض الأسماء المبنية للتفريق بين معرفتها ونكرتها" }, { "en": "مررتُ بسيبويهِ وسيبويهٍ آخر (Sibawayh, and another Sibawayh)", "ar": "مررتُ بسيبويهِ وسيبويهٍ آخر" } ],
+        [ { "en": "Tanwin al-muqabala", "ar": "تنوين المقابلة" }, { "en": "Joins the sound feminine plural, matching the n of the masculine plural", "ar": "اللاحق لجمع المؤنث السالم في مقابلة النون في جمع المذكر السالم" }, { "en": "مسلماتٍ vs. مسلمين", "ar": "مسلماتٍ في مقابلة مسلمين" } ],
+        [ { "en": "Tanwin al-iwad", "ar": "تنوين العوض" }, { "en": "A replacement for a sentence, a noun or a letter", "ar": "عوض عن جملة أو اسم أو حرف" }, { "en": "حينئذٍ، كلٌّ، جوارٍ", "ar": "حينئذٍ، كلٌّ، جوارٍ" } ]
+      ] },
+    { "type": "list", "ordered": false, "items": [
+      { "en": "**For a sentence**: after idh, e.g. ﴿وأنتم حينئذٍ تنظرون﴾ (Al-Waqia 84) — at the time when the soul reached the throat; the sentence was deleted and tanwin replaced it.", "ar": "**عوض عن جملة**: بعد «إذ»، نحو: ﴿وأنتم حينئذٍ تنظرون﴾ الواقعة 84، أي حين إذ بلغت الروح الحلقوم، فحذفت الجملة وجيء بالتنوين عوضاً عنها." },
+      { "en": "**For a noun**: after kull, e.g. ﴿كلٌّ له قانتون﴾ (Al-Baqara 116) — everyone in the heavens and the earth.", "ar": "**عوض عن اسم**: بعد «كل»، نحو: ﴿كلٌّ له قانتون﴾ البقرة 116، أي كل من في السماوات والأرض." },
+      { "en": "**For a letter**: in jawarin and ghawashin, where the ya is deleted, e.g. ﴿ومن فوقهم غواشٍ﴾ (Al-Araf 41).", "ar": "**عوض عن حرف**: في «جوارٍ» و«غواشٍ» بعد حذف الياء، نحو: ﴿ومن فوقهم غواشٍ﴾ الأعراف 41." }
+    ] },
+    { "type": "heading", "level": 3, "text": { "en": "Musnad and musnad ilayh", "ar": "المسند والمسند إليه" } },
+    { "type": "table",
+      "headers": [ { "en": "Isnad of", "ar": "إسناد" }, { "en": "Example", "ar": "مثال" }, { "en": "Musnad / musnad ilayh", "ar": "المسند / المسند إليه" } ],
+      "rows": [
+        [ { "en": "A verb", "ar": "الفعل" }, { "en": "قام زيدٌ (Zayd stood)", "ar": "قام زيدٌ" }, { "en": "قام / زيد", "ar": "قام / زيد" } ],
+        [ { "en": "A noun", "ar": "الاسم" }, { "en": "زيدٌ أخوك (Zayd is your brother)", "ar": "زيدٌ أخوك" }, { "en": "أخوك / زيد", "ar": "أخوك / زيد" } ],
+        [ { "en": "A sentence", "ar": "الجملة" }, { "en": "أنا قمتُ (I stood)", "ar": "أنا قمتُ" }, { "en": "قمتُ / أنا", "ar": "قمتُ / أنا" } ]
+      ] },
+    { "type": "callout", "variant": "note", "text": { "en": "The musnad ilayh must be a noun; the musnad may be a verb, a noun or a sentence.", "ar": "المسند إليه يجب أن يكون اسماً، أما المسند فقد يكون فعلاً أو اسماً أو جملة." } },
+
+    { "type": "heading", "level": 2, "text": { "en": "3. The verb", "ar": "3. الفعل" } },
+    { "type": "definition", "term": { "en": "Verb (fil)", "ar": "الفعل" }, "text": { "en": "What indicates a meaning in itself, tied to a time.", "ar": "ما دلَّ على معنى في نفسه مقترن بزمن." } },
+    { "type": "table",
+      "headers": [ { "en": "By time", "ar": "من حيث الزمن" }, { "en": "Sign", "ar": "العلامة" }, { "en": "Example", "ar": "مثال" } ],
+      "rows": [
+        [ { "en": "Past (madi)", "ar": "الماضي" }, { "en": "Accepts the silent feminine ta; so nima, bisa, asa and laysa are past verbs", "ar": "يقبل تاء التأنيث الساكنة، ومنه نعم وبئس وعسى وليس" }, { "en": "قامتْ، حضرتْ", "ar": "قامتْ، حضرتْ" } ],
+        [ { "en": "Present (mudari)", "ar": "المضارع" }, { "en": "Starts with a letter of «أنيت» and accepts lam", "ar": "يبدأ بحرف من «أنيت» ويقبل «لم»" }, { "en": "لم يكتبْ", "ar": "لم يكتبْ" } ],
+        [ { "en": "Imperative (amr)", "ar": "الأمر" }, { "en": "Indicates a request and accepts the ya of the addressed female", "ar": "يدل على الطلب ويقبل ياء المخاطبة" }, { "en": "هاتِ، تعالَ، كُلي، اشربي", "ar": "هاتِ، تعالَ، كُلي، اشربي" } ]
+      ] },
+    { "type": "heading", "level": 3, "text": { "en": "Sound (sahih) and weak (mutall)", "ar": "الصحيح والمعتل" } },
+    { "type": "paragraph", "text": { "en": "The weak letters are alif, waw and ya. A **sound** verb has none of them among its root letters (كتب، جلس); a **weak** verb has at least one (وجد، قال، سعى).", "ar": "أحرف العلة: الألف والواو والياء. فالفعل **الصحيح** ما خلت أصوله منها (كتب، جلس)، و**المعتل** ما كان أحد أصوله حرف علة (وجد، قال، سعى)." } },
+    { "type": "table",
+      "headers": [ { "en": "Kind", "ar": "القسم" }, { "en": "Definition", "ar": "تعريفه" }, { "en": "Example", "ar": "مثال" } ],
+      "rows": [
+        [ { "en": "Salim", "ar": "السالم" }, { "en": "Root free of weak letters, hamza and doubling (every salim is sahih, not the reverse)", "ar": "سلمت أصوله من أحرف العلة والهمزة والتضعيف، فكل سالم صحيح ولا عكس" }, { "en": "ضرب، نصر، قعد", "ar": "ضرب، نصر، قعد" } ],
+        [ { "en": "Mudaaf (doubled)", "ar": "المضعّف" }, { "en": "Three-letter: middle and last the same; four-letter: 1st = 3rd and 2nd = 4th", "ar": "الثلاثي: عينه ولامه من جنس واحد؛ الرباعي: فاؤه ولامه الأولى من جنس، وعينه ولامه الثانية من جنس" }, { "en": "فرّ، مدّ؛ زلزل، قلقل", "ar": "فرّ، مدّ؛ زلزل، قلقل" } ],
+        [ { "en": "Mahmuz", "ar": "المهموز" }, { "en": "A root letter is a hamza", "ar": "أحد أصوله همزة" }, { "en": "أخذ، سأل، قرأ", "ar": "أخذ، سأل، قرأ" } ],
+        [ { "en": "Mithal", "ar": "المثال" }, { "en": "First letter weak; like the sound verb, its past is unchanged", "ar": "اعتلت فاؤه، ويماثل الصحيح في عدم إعلال ماضيه" }, { "en": "وعد، يسر", "ar": "وعد، يسر" } ],
+        [ { "en": "Ajwaf (hollow)", "ar": "الأجوف" }, { "en": "Middle letter weak; with the subject ta it has three letters", "ar": "اعتلت عينه، ويصير مع تاء الفاعل ثلاثة أحرف" }, { "en": "قال، باع ← قُلتُ، بِعتُ", "ar": "قال، باع ← قُلتُ، بِعتُ" } ],
+        [ { "en": "Naqis (defective)", "ar": "الناقص" }, { "en": "Last letter weak; with the subject ta it has four letters", "ar": "اعتلت لامه، ويصير مع تاء الفاعل أربعة أحرف" }, { "en": "غزا، رمى ← غزوتُ، رميتُ", "ar": "غزا، رمى ← غزوتُ، رميتُ" } ],
+        [ { "en": "Lafif mafruq / maqrun", "ar": "اللفيف المفروق / المقرون" }, { "en": "First and last weak (separated) / middle and last weak (joined)", "ar": "اعتلت فاؤه ولامه / اعتلت عينه ولامه" }, { "en": "وفى، وقى / طوى، روى", "ar": "وفى، وقى / طوى، روى" } ]
+      ] },
+    { "type": "heading", "level": 3, "text": { "en": "Bare (mujarrad) and augmented (mazid)", "ar": "المجرد والمزيد" } },
+    { "type": "list", "ordered": false, "items": [
+      { "en": "**Bare**: all letters of the past are root letters — three-letter (ذهب، قرأ، كتب) or four-letter (دحرج، وسوس، زلزل).", "ar": "**المجرد**: كل أحرف ماضيه أصلية — ثلاثي (ذهب، قرأ، كتب) أو رباعي (دحرج، وسوس، زلزل)." },
+      { "en": "**Augmented three-letter**: +1 أكرم, +2 انطلق, +3 استغفر. **Augmented four-letter**: +1 تزلزل, +2 احرنجم.", "ar": "**مزيد الثلاثي**: بحرف أكرم، بحرفين انطلق، بثلاثة استغفر. **مزيد الرباعي**: بحرف تزلزل، بحرفين احرنجم." },
+      { "en": "The ten added letters are gathered in «سألتمونيها»; other letters are added only by repeating a root letter (عظّم، احمرّ).", "ar": "حروف الزيادة عشرة يجمعها «سألتمونيها»، ولا يزاد غيرها إلا من جنس أحرف الكلمة (عظّم، احمرّ)." },
+      { "en": "A bare verb has 3 or 4 letters; with additions it reaches at most 6.", "ar": "أقل المجرد ثلاثة أحرف وأكثره أربعة، وأكثر ما يصل إليه بالزيادة ستة أحرف." }
+    ] },
+    { "type": "heading", "level": 3, "text": { "en": "Fixed / conjugated and transitive / intransitive", "ar": "الجامد والمتصرف، والمتعدي واللازم" } },
+    { "type": "table",
+      "headers": [ { "en": "Kind", "ar": "النوع" }, { "en": "Meaning", "ar": "معناه" }, { "en": "Example", "ar": "مثال" } ],
+      "rows": [
+        [ { "en": "Jamid (fixed)", "ar": "الجامد" }, { "en": "Keeps one form: always past, or always imperative", "ar": "يلازم صورة واحدة: الماضي أو الأمر" }, { "en": "ليس، عسى، نعم، بئس؛ هبْ، تعلّمْ", "ar": "ليس، عسى، نعم، بئس؛ هبْ، تعلّمْ" } ],
+        [ { "en": "Fully conjugated", "ar": "تام التصرف" }, { "en": "Past, present and imperative", "ar": "ماضٍ ومضارع وأمر" }, { "en": "نصر، دحرج", "ar": "نصر، دحرج" } ],
+        [ { "en": "Partly conjugated", "ar": "ناقص التصرف" }, { "en": "Past and present only", "ar": "ماضٍ ومضارع فقط" }, { "en": "كاد يكاد، زال يزال", "ar": "كاد يكاد، زال يزال" } ],
+        [ { "en": "Transitive (mutaaddi)", "ar": "المتعدي" }, { "en": "Passes to an object by itself (one, two or three objects)", "ar": "يجاوز الفاعل إلى المفعول به بنفسه (مفعول أو اثنين أو ثلاثة)" }, { "en": "حفظ محمد الدرس (Muhammad memorized the lesson)", "ar": "حفظ محمد الدرس" } ],
+        [ { "en": "Intransitive (lazim)", "ar": "اللازم" }, { "en": "Does not pass to an object", "ar": "لا يجاوز الفاعل إلى المفعول به" }, { "en": "قعد محمد (Muhammad sat)", "ar": "قعد محمد" } ]
+      ] },
+
+    { "type": "heading", "level": 2, "text": { "en": "4. The mubtada and the khabar", "ar": "4. المبتدأ والخبر" } },
+    { "type": "definition", "term": { "en": "Mubtada", "ar": "المبتدأ" }, "text": { "en": "The nominative noun free of verbal governors. It is explicit or one of twelve pronouns (أنا، نحن، أنتَ ...).", "ar": "الاسم المرفوع العاري عن العوامل اللفظية، وهو ظاهر أو مضمر، والمضمر اثنا عشر (أنا، نحن، أنتَ ...)." } },
+    { "type": "definition", "term": { "en": "Khabar", "ar": "الخبر" }, "text": { "en": "The nominative noun predicated of the mubtada; the part that completes the meaning, e.g. زيدٌ قائمٌ (Zayd is standing).", "ar": "الاسم المرفوع المسند، وهو الجزء المتم للفائدة، نحو: زيدٌ قائمٌ." } },
+    { "type": "table",
+      "headers": [ { "en": "Khabar", "ar": "الخبر" }, { "en": "Example", "ar": "مثال" } ],
+      "rows": [
+        [ { "en": "Single", "ar": "مفرد" }, { "en": "زيدٌ قائمٌ", "ar": "زيدٌ قائمٌ" } ],
+        [ { "en": "Preposition + noun", "ar": "جار ومجرور" }, { "en": "زيدٌ في الدار (Zayd is in the house)", "ar": "زيدٌ في الدار" } ],
+        [ { "en": "Adverb (zarf)", "ar": "ظرف" }, { "en": "زيدٌ عندك (Zayd is with you)", "ar": "زيدٌ عندك" } ],
+        [ { "en": "Verb + its subject", "ar": "فعل مع فاعله" }, { "en": "زيدٌ قام أبوه (Zayd, his father stood)", "ar": "زيدٌ قام أبوه" } ],
+        [ { "en": "Mubtada + its khabar", "ar": "مبتدأ مع خبره" }, { "en": "زيدٌ جاريتُه ذاهبةٌ", "ar": "زيدٌ جاريتُه ذاهبةٌ" } ]
+      ] },
+    { "type": "callout", "variant": "tip", "text": { "en": "Ibn Malik: ورفعوا مبتدأ بالابتدا ... كذاك رفع خبر بالمبتدا. The mubtada is raised by an abstract governor (ibtida); the khabar by a verbal governor, the mubtada itself — the view of Sibawayh, the fairest view.", "ar": "قال ابن مالك: ورفعوا مبتدأ بالابتدا ... كذاك رفع خبر بالمبتدا. فعامل المبتدأ معنوي هو الابتداء، وعامل الخبر لفظي هو المبتدأ، وهذا مذهب سيبويه وهو أعدل المذاهب." } },
+    { "type": "list", "ordered": false, "items": [
+      { "en": "**Kinds of mubtada**: explicit noun (أحمد طالب نجيب), detached pronoun (أنت مجتهد), interpreted masdar (أن تتحدوا أرهب لعدوكم = unity frightens your enemy more).", "ar": "**أنواع المبتدأ**: اسم صريح (أحمد طالب نجيب)، ضمير منفصل (أنت مجتهد)، مصدر مؤول (أن تتحدوا أرهب لعدوكم = الاتحاد أرهب)." },
+      { "en": "**Signs of its nominative**: damma; alif in the dual (الطالبان مجتهدان); waw in the sound masculine plural (المعلمون حاضرون) and the six nouns (فوك خالٍ ...).", "ar": "**علامات رفعه**: الضمة؛ والألف في المثنى (الطالبان مجتهدان)؛ والواو في جمع المذكر السالم (المعلمون حاضرون) والأسماء الستة (فوك خالٍ ...)." },
+      { "en": "**Starting with an indefinite**: normally the mubtada is definite, but an indefinite is allowed by generality (ما رجلٌ في الدار) or specification (﴿ولعبدٌ مؤمنٌ خيرٌ من مشرك﴾ Al-Baqara 221).", "ar": "**الابتداء بالنكرة**: الأصل أن يكون المبتدأ معرفة، ويجوز بالنكرة للعموم (ما رجلٌ في الدار) أو للخصوص (﴿ولعبدٌ مؤمنٌ خيرٌ من مشرك﴾ البقرة 221)." }
+    ] },
+
+    { "type": "heading", "level": 2, "text": { "en": "5. The six nouns", "ar": "5. الأسماء الستة" } },
+    { "type": "paragraph", "text": { "en": "أب، أخ، حم، فم، هن، ذو (father, brother, father-in-law, mouth, thing, owner of) are marked by **letters**: waw, alif, ya.", "ar": "أب، أخ، حم، فم، هن، ذو تعرب **بالحروف**: الواو والألف والياء." } },
+    { "type": "table",
+      "headers": [ { "en": "Case", "ar": "الحالة" }, { "en": "Letter", "ar": "العلامة" }, { "en": "Example", "ar": "مثال" } ],
+      "rows": [
+        [ { "en": "Nominative", "ar": "الرفع" }, { "en": "Waw", "ar": "الواو" }, { "en": "أبوك فاضل؛ ﴿اذهب أنت وأخوك﴾ Taha 42", "ar": "أبوك فاضل؛ ﴿اذهب أنت وأخوك﴾ طه 42" } ],
+        [ { "en": "Accusative", "ar": "النصب" }, { "en": "Alif", "ar": "الألف" }, { "en": "إن أخاك متفوق؛ ﴿وجاؤوا أباهم﴾ Yusuf 16", "ar": "إن أخاك متفوق؛ ﴿وجاؤوا أباهم﴾ يوسف 16" } ],
+        [ { "en": "Genitive", "ar": "الجر" }, { "en": "Ya", "ar": "الياء" }, { "en": "سلمت على حميك؛ ﴿وإذ قال إبراهيم لأبيه﴾ Al-Anam 74", "ar": "سلمت على حميك؛ ﴿وإذ قال إبراهيم لأبيه﴾ الأنعام 74" } ]
+      ] },
+    { "type": "list", "ordered": true, "items": [
+      { "en": "Annexed, but not to the ya of the speaker (otherwise: visible vowels, e.g. هذا أبٌ حليم; or estimated vowels, e.g. أبي رجل فاضل).", "ar": "أن تكون مضافة لغير ياء المتكلم (وإلا أعربت بالحركات الظاهرة نحو: هذا أبٌ حليم، أو المقدرة نحو: أبي رجل فاضل)." },
+      { "en": "Singular (a dual is marked like the dual: أبواك; a broken plural by vowels: الإخوانُ; a sound plural like the sound plural: ذوو الفضل).", "ar": "أن تكون مفردة (فإن ثنيت أعربت إعراب المثنى: أبواك، وإن جمعت جمع تكسير فبالحركات: الإخوانُ، وإن جمعت جمع مذكر سالم أعربت إعرابه: ذوو الفضل)." },
+      { "en": "Not diminutive (هذا أُخيٌّ takes vowels).", "ar": "أن تكون مكبرة (فإن صغرت أعربت بالحركات: هذا أُخيٌّ)." },
+      { "en": "فم must be without the mim (فمُك نظيف takes vowels).", "ar": "أن تخلو «فم» من الميم (فإن اتصلت بها أعربت بالحركات: فمُك نظيف)." }
+    ] },
+    { "type": "callout", "variant": "note", "text": { "en": "Lughat al-qasr: إنّ أباها وأبا أباها ... قد بلغا في المجد غايتاها — the alif stays in all cases with estimated vowels; this dialect is more famous than lughat an-naqs.", "ar": "لغة القصر: إنّ أباها وأبا أباها ... قد بلغا في المجد غايتاها، فالعلامة حركة مقدرة على الألف، وهي أشهر من لغة النقص." } },
+
+    { "type": "heading", "level": 2, "text": { "en": "6. The five verbs", "ar": "6. الأفعال الخمسة" } },
+    { "type": "paragraph", "text": { "en": "Every present verb joined by the alif of two, the waw of the group or the ya of the addressed female: يفعلان، تفعلان، يفعلون، تفعلون، تفعلين. Counting them gives five, hence the name.", "ar": "كل فعل مضارع اتصلت به ألف الاثنين أو واو الجماعة أو ياء المخاطبة: يفعلان، تفعلان، يفعلون، تفعلون، تفعلين. فإذا عددناها وجدناها خمسة، ولهذا سميت الأفعال الخمسة." } },
+    { "type": "table",
+      "headers": [ { "en": "Case", "ar": "الحالة" }, { "en": "Sign", "ar": "العلامة" }, { "en": "Example", "ar": "مثال" } ],
+      "rows": [
+        [ { "en": "Nominative", "ar": "الرفع" }, { "en": "Keeping the nun (instead of damma)", "ar": "ثبوت النون نيابة عن الضمة" }, { "en": "﴿والله يعلم ما تسرون وما تعلنون﴾", "ar": "﴿والله يعلم ما تسرون وما تعلنون﴾" } ],
+        [ { "en": "Accusative", "ar": "النصب" }, { "en": "Dropping the nun (after lan, hatta)", "ar": "حذف النون (بعد لن وحتى)" }, { "en": "﴿لن تنالوا البر حتى تنفقوا مما تحبون﴾", "ar": "﴿لن تنالوا البر حتى تنفقوا مما تحبون﴾" } ],
+        [ { "en": "Jussive", "ar": "الجزم" }, { "en": "Dropping the nun (after in)", "ar": "حذف النون (بعد إن)" }, { "en": "﴿وإن تصلحوا وتتقوا فإن الله كان غفوراً رحيماً﴾", "ar": "﴿وإن تصلحوا وتتقوا فإن الله كان غفوراً رحيماً﴾" } ]
+      ] },
+
+    { "type": "heading", "level": 2, "text": { "en": "7. Literature: two poets", "ar": "7. الأدب: شاعران" } },
+    { "type": "heading", "level": 3, "text": { "en": "Abu at-Tayyib Al-Mutanabbi (303–354 AH / 915–965 AD)", "ar": "أبو الطيّب المتنبي (303–354هـ / 915–965م)" } },
+    { "type": "paragraph", "text": { "en": "Ahmad ibn al-Husayn al-Jufi; his Kinda is a quarter of Kufa, not the tribe. He lived his best years at the court of Sayf ad-Dawla in Aleppo, was one of the greatest and most skilled Arab poets, a wise poet whose poems mostly praise kings, and he composed his first poem at age 9.", "ar": "أحمد بن الحسين الجعفي، وكندة التي ينسب إليها محلة بالكوفة وليست القبيلة. عاش أفضل أيامه في بلاط سيف الدولة الحمداني في حلب، وكان من أعظم شعراء العرب وأكثرهم تمكناً من اللغة، شاعر حكيم تدور معظم قصائده حول مدح الملوك، ونظم أول شعره وعمره 9 سنوات." } },
+    { "type": "example", "title": { "en": "From his poetry", "ar": "من شعره" },
+      "text": { "en": "الخَيْلُ وَاللّيْلُ وَالبَيْداءُ تَعرِفُني ... وَالسّيفُ وَالرّمحُ والقرْطاسُ وَالقَلَمُ — “Horses, the night and the desert know me, and the sword, the spear, paper and pen.” He is both a knight and a man of letters.", "ar": "الخَيْلُ وَاللّيْلُ وَالبَيْداءُ تَعرِفُني ... وَالسّيفُ وَالرّمحُ والقرْطاسُ وَالقَلَمُ\nصَحِبْتُ في الفَلَواتِ الوَحشَ منفَرِداً ... حتى تَعَجّبَ مني القُورُ وَالأكَمُ" } },
+    { "type": "heading", "level": 3, "text": { "en": "Badr Shakir Al-Sayyab (1926–1964)", "ar": "بدر شاكر السياب (1926–1964)" } },
+    { "type": "paragraph", "text": { "en": "Born in Basra, southern Iraq; one of the famous Arab poets of the twentieth century and one of the founders of **free verse** in Arabic literature. Famous poems: Rain Song (أنشودة المطر), Was it love (هل كان حباً), I will go (سوف أمضي).", "ar": "ولد في البصرة جنوب العراق، من أشهر الشعراء العرب في القرن العشرين، ويعد أحد مؤسسي **الشعر الحر** في الأدب العربي. من أشهر قصائده: أنشودة المطر، هل كان حباً، سوف أمضي." } },
+    { "type": "example", "title": { "en": "Rain Song — opening", "ar": "أنشودة المطر — المطلع" },
+      "text": { "en": "عيناكِ غابتا نخيلٍ ساعةَ السحَرْ ، أو شُرفتان راح ينأى عنهما القمر — “Your eyes are two palm forests at the hour of dawn, or two balconies the moon is drifting away from.”", "ar": "عيناكِ غابتا نخيلٍ ساعةَ السحَرْ ،\nأو شُرفتان راح ينأى عنهما القمر." } }
+  ],
+  "quiz": [
+    { "type": "mcq", "prompt": { "en": "A nominal sentence is a sentence that:", "ar": "الجملة الاسمية هي الجملة التي:" },
+      "options": [ { "en": "Begins with a verb", "ar": "تبدأ بفعل" }, { "en": "Begins with a noun", "ar": "تبدأ باسم" }, { "en": "Has no complete meaning", "ar": "لا تعطي معنى تاماً" }, { "en": "Always ends with a verb", "ar": "تنتهي دائماً بفعل" } ],
+      "correct": 1,
+      "explanation": { "en": "Example from the booklet: الله نور السماوات والأرض.", "ar": "مثال الملزمة: الله نور السماوات والأرض." },
+      "optionExplanations": [ { "en": "That is the verbal sentence.", "ar": "هذه هي الجملة الفعلية." }, null, { "en": "A meaningful sentence gives a full meaning.", "ar": "الجملة المفيدة تعطي معنى تاماً." }, { "en": "The kind depends on the first word, not the last.", "ar": "نوع الجملة يحدده أولها لا آخرها." } ] },
+    { "type": "mcq", "prompt": { "en": "Which is NOT one of the signs of the noun?", "ar": "أي مما يأتي ليس من علامات الاسم؟" },
+      "options": [ { "en": "The genitive", "ar": "الجر" }, { "en": "The vocative", "ar": "النداء" }, { "en": "Accepting the silent feminine ta", "ar": "قبول تاء التأنيث الساكنة" }, { "en": "The definite article al-", "ar": "أل التعريف" } ],
+      "correct": 2,
+      "explanation": { "en": "The silent feminine ta is the sign of the past verb.", "ar": "تاء التأنيث الساكنة علامة الفعل الماضي." },
+      "optionExplanations": [ { "en": "The genitive is the first sign in Ibn Malik’s line.", "ar": "الجر أول علامة في بيت ابن مالك." }, { "en": "The vocative is a sign of the noun.", "ar": "النداء من علامات الاسم." }, null, { "en": "Al- is a sign of the noun.", "ar": "أل من علامات الاسم." } ] },
+    { "type": "mcq", "prompt": { "en": "In «مررتُ بغلامِ زيدٍ الفاضلِ», الفاضلِ is genitive by:", "ar": "في «مررتُ بغلامِ زيدٍ الفاضلِ» الفاضلِ مجرور بـ:" },
+      "options": [ { "en": "The preposition bi", "ar": "حرف الجر الباء" }, { "en": "Annexation (idafa)", "ar": "الإضافة" }, { "en": "Nunation", "ar": "التنوين" }, { "en": "Following, because it is an adjective", "ar": "التبعية لأنه صفة" } ],
+      "correct": 3,
+      "explanation": { "en": "غلام is genitive by the preposition, زيد by annexation, and الفاضل by following.", "ar": "غلام مجرور بالباء، وزيد بالإضافة، والفاضل بالتبعية." },
+      "optionExplanations": [ { "en": "Bi acts on غلام.", "ar": "الباء عملت في غلام." }, { "en": "زيد is the one genitive by annexation.", "ar": "زيد هو المجرور بالإضافة." }, { "en": "Nunation is not a cause of the genitive.", "ar": "التنوين ليس سبباً للجر." }, null ] },
+    { "type": "mcq", "prompt": { "en": "The tanwin in «مسلماتٌ» (sound feminine plural) is called:", "ar": "التنوين في «مسلماتٌ» يسمى:" },
+      "options": [ { "en": "Tanwin al-muqabala", "ar": "تنوين المقابلة" }, { "en": "Tanwin at-tamkin", "ar": "تنوين التمكين" }, { "en": "Tanwin at-tankir", "ar": "تنوين التنكير" }, { "en": "Tanwin al-iwad", "ar": "تنوين العوض" } ],
+      "correct": 0,
+      "explanation": { "en": "It matches the nun of the sound masculine plural (مسلمين).", "ar": "لأنه في مقابلة النون في جمع المذكر السالم." },
+      "optionExplanations": [ null, { "en": "That joins declinable nouns like زيد.", "ar": "ذلك يلحق الأسماء المعربة كزيد." }, { "en": "That joins some fixed nouns like سيبويهٍ.", "ar": "ذلك يلحق بعض المبنيات كسيبويهٍ." }, { "en": "That replaces a sentence, a noun or a letter.", "ar": "ذلك عوض عن جملة أو اسم أو حرف." } ] },
+    { "type": "mcq", "prompt": { "en": "The tanwin in «حينئذٍ» (Al-Waqia 84) replaces:", "ar": "التنوين في «حينئذٍ» عوض عن:" },
+      "options": [ { "en": "A noun", "ar": "اسم" }, { "en": "A sentence", "ar": "جملة" }, { "en": "A letter", "ar": "حرف" }, { "en": "Nothing; it is tanwin at-tamkin", "ar": "لا شيء، هو تنوين تمكين" } ],
+      "correct": 1,
+      "explanation": { "en": "حين إذ بلغت الروح الحلقوم — the sentence was deleted and tanwin came in its place.", "ar": "أي حين إذ بلغت الروح الحلقوم، فحذفت الجملة وجيء بالتنوين عوضاً عنها." },
+      "optionExplanations": [ { "en": "Replacing a noun happens with كل.", "ar": "العوض عن اسم يكون مع كل." }, null, { "en": "Replacing a letter happens in جوارٍ and غواشٍ.", "ar": "العوض عن حرف في جوارٍ وغواشٍ." }, { "en": "إذ is a fixed word, not a declinable noun.", "ar": "إذ مبنية وليست اسماً معرباً." } ] },
+    { "type": "mcq", "prompt": { "en": "In «أنا قمتُ», the musnad is:", "ar": "في «أنا قمتُ» المسند هو:" },
+      "options": [ { "en": "أنا", "ar": "أنا" }, { "en": "There is no musnad", "ar": "لا يوجد مسند" }, { "en": "The sentence قمتُ", "ar": "جملة قمتُ" }, { "en": "The letter ta alone", "ar": "التاء وحدها" } ],
+      "correct": 2,
+      "explanation": { "en": "أنا is the musnad ilayh (a noun), and the sentence قمتُ (verb + subject) is the musnad.", "ar": "أنا مسند إليه، وجملة قمت المكونة من الفعل والفاعل مسند." },
+      "optionExplanations": [ { "en": "أنا is the musnad ilayh; it must be a noun.", "ar": "أنا هي المسند إليه، ويجب أن يكون اسماً." }, { "en": "Every complete sentence has a musnad.", "ar": "كل جملة تامة فيها مسند." }, null, { "en": "The ta is only part of the sentence قمتُ.", "ar": "التاء جزء من جملة قمت فقط." } ] },
+    { "type": "mcq", "prompt": { "en": "The verb «قال» is:", "ar": "الفعل «قال»:" },
+      "options": [ { "en": "Sound, salim", "ar": "صحيح سالم" }, { "en": "Weak, mithal", "ar": "معتل مثال" }, { "en": "Weak, naqis", "ar": "معتل ناقص" }, { "en": "Weak, ajwaf (middle letter weak)", "ar": "معتل أجوف لأن عينه حرف علة" } ],
+      "correct": 3,
+      "explanation": { "en": "Ajwaf = middle letter weak; with the subject ta it becomes قُلتُ (three letters).", "ar": "الأجوف ما اعتلت عينه، ومع تاء الفاعل يصير قُلتُ." },
+      "optionExplanations": [ { "en": "It contains a weak letter.", "ar": "فيه حرف علة." }, { "en": "Mithal has a weak FIRST letter, like وعد.", "ar": "المثال ما اعتلت فاؤه كوعد." }, { "en": "Naqis has a weak LAST letter, like رمى.", "ar": "الناقص ما اعتلت لامه كرمى." }, null ] },
+    { "type": "mcq", "prompt": { "en": "The ten added letters are gathered in the word:", "ar": "حروف الزيادة العشرة يجمعها قولك:" },
+      "options": [ { "en": "سألتمونيها", "ar": "سألتمونيها" }, { "en": "أنيت", "ar": "أنيت" }, { "en": "وفى", "ar": "وفى" }, { "en": "كتب", "ar": "كتب" } ],
+      "correct": 0,
+      "explanation": { "en": "Other letters are added only by repeating a root letter, like عظّم.", "ar": "ولا يزاد من غيرها إلا ما كان من جنس أحرف الكلمة كعظّم." },
+      "optionExplanations": [ null, { "en": "أنيت are the letters that start the present verb.", "ar": "أنيت حروف أول المضارع." }, { "en": "وفى is an example of lafif mafruq.", "ar": "وفى مثال للفيف المفروق." }, { "en": "كتب is a bare sound verb.", "ar": "كتب فعل صحيح مجرد." } ] },
+    { "type": "mcq", "prompt": { "en": "A verb with only past and present forms, like كاد يكاد, is:", "ar": "الفعل الذي يأتي منه الماضي والمضارع فقط مثل كاد يكاد هو:" },
+      "options": [ { "en": "Jamid", "ar": "جامد" }, { "en": "Partly conjugated (naqis at-tasarruf)", "ar": "متصرف ناقص التصرف" }, { "en": "Fully conjugated", "ar": "تام التصرف" }, { "en": "Intransitive", "ar": "لازم" } ],
+      "correct": 1,
+      "explanation": { "en": "Fully conjugated verbs have all three forms; jamid verbs have only one.", "ar": "تام التصرف له الصور الثلاث، والجامد له صورة واحدة." },
+      "optionExplanations": [ { "en": "Jamid keeps one form only.", "ar": "الجامد يلازم صورة واحدة." }, null, { "en": "That also has an imperative.", "ar": "ذلك يأتي منه الأمر أيضاً." }, { "en": "Intransitivity is about objects, not forms.", "ar": "اللزوم يتعلق بالمفعول لا بالصور." } ] },
+    { "type": "mcq", "prompt": { "en": "According to Sibawayh, the governor of the khabar is:", "ar": "عامل رفع الخبر عند سيبويه هو:" },
+      "options": [ { "en": "Ibtida alone", "ar": "الابتداء وحده" }, { "en": "A preposition", "ar": "حرف الجر" }, { "en": "The mubtada (a verbal governor)", "ar": "المبتدأ، وهو عامل لفظي" }, { "en": "The verb", "ar": "الفعل" } ],
+      "correct": 2,
+      "explanation": { "en": "The mubtada is raised by ibtida (abstract), and the khabar by the mubtada.", "ar": "المبتدأ مرفوع بالابتداء وهو معنوي، والخبر مرفوع بالمبتدأ." },
+      "optionExplanations": [ { "en": "That is another view, not Sibawayh’s.", "ar": "هذا رأي آخر غير مذهب سيبويه." }, { "en": "A preposition makes a word genitive, not nominative.", "ar": "حرف الجر يجر ولا يرفع." }, null, { "en": "No verb governs the khabar here.", "ar": "لا فعل يعمل في الخبر هنا." } ] },
+    { "type": "mcq", "prompt": { "en": "In «هذا أخي», the word أخ is marked by:", "ar": "في «هذا أخي» يعرب «أخ» بـ:" },
+      "options": [ { "en": "Waw", "ar": "الواو" }, { "en": "Alif", "ar": "الألف" }, { "en": "Ya", "ar": "الياء" }, { "en": "Estimated vowels, because it is annexed to the ya of the speaker", "ar": "حركات مقدرة لأنه مضاف إلى ياء المتكلم" } ],
+      "correct": 3,
+      "explanation": { "en": "Condition 1: annexed to something other than the ya of the speaker.", "ar": "الشرط الأول: أن يضاف لغير ياء المتكلم." },
+      "optionExplanations": [ { "en": "Waw is used only when the conditions are complete.", "ar": "الواو حين تكتمل الشروط." }, { "en": "Alif is for the accusative with complete conditions.", "ar": "الألف للنصب مع اكتمال الشروط." }, { "en": "Ya is for the genitive with complete conditions.", "ar": "الياء للجر مع اكتمال الشروط." }, null ] },
+    { "type": "mcq", "prompt": { "en": "In ﴿لن تنالوا البر حتى تنفقوا﴾, «تنفقوا» is:", "ar": "في ﴿لن تنالوا البر حتى تنفقوا﴾ الفعل «تنفقوا»:" },
+      "options": [ { "en": "Accusative by dropping the nun", "ar": "منصوب بحذف النون" }, { "en": "Nominative by keeping the nun", "ar": "مرفوع بثبوت النون" }, { "en": "Jussive by dropping the nun", "ar": "مجزوم بحذف النون" }, { "en": "A past verb", "ar": "فعل ماضٍ" } ],
+      "correct": 0,
+      "explanation": { "en": "حتى makes the present verb accusative; the waw is the subject.", "ar": "حتى من أدوات النصب، والواو ضمير في محل رفع فاعل." },
+      "optionExplanations": [ null, { "en": "The nun is dropped here.", "ar": "النون محذوفة هنا." }, { "en": "No jussive particle comes before it.", "ar": "لم يسبقه جازم." }, { "en": "It starts with ta, a present-tense letter.", "ar": "يبدأ بالتاء من حروف المضارع." } ] }
+  ]
+}
