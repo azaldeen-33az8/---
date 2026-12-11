@@ -72,6 +72,12 @@ const ICONS = {
     </>
   ),
   file: <Path d="M14 3H7a2 2 0 0 0-2 2v14a2 2 0 0 0 2 2h10a2 2 0 0 0 2-2V8zM14 3v5h5" />,
+  video: (
+    <>
+      <Rect x="3" y="5" width="18" height="14" rx="2" />
+      <Path d="M10 9.5v5l4.5-2.5z" />
+    </>
+  ),
   slides: (
     <>
       <Rect x="3" y="4" width="18" height="13" rx="2" />

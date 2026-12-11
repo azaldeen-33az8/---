@@ -9,6 +9,7 @@ import { useLayoutMode } from '../../../hooks/useLayoutMode';
 import { radius, space } from '../../../theme/tokens';
 import { Lesson } from '../../../lesson/Blocks';
 import { Downloads } from '../../../lesson/Downloads';
+import { Video } from '../../../lesson/Video';
 import { Quiz } from '../../../lesson/Quiz';
 
 const isWeb = Platform.OS === 'web';
@@ -150,6 +151,8 @@ export default function ChapterScreen() {
             </Txt>
           ) : null}
         </View>
+
+        <Video video={ch.video} />
 
         <GlassCard padding={narrow ? 16 : 32} radius={radius.xl} testID="lesson">
           <Lesson blocks={ch.blocks} classSlug={slug} />

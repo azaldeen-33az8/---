@@ -45,7 +45,10 @@ for (const c of [...CLASSES].sort((a, b) => a.sort - b.sort)) {
       if (existsSync(path.join(dir, 'files', fn(base)))) files[key] = `/files/${enc(c.slug)}/${enc(fn(base))}`;
     }
     const quiz = (doc.quiz || []).map((q) => ({ ...q, id: ++qid }));
-    return { base, doc, files, quiz };
+    // explainer video: content/<class>/video/NN.html (built by study-hub/build-videos.ps1) -> /video/<class>/NN.html
+    const vName = `${String(doc.number).padStart(2, '0')}.html`;
+    const video = existsSync(path.join(dir, 'video', vName)) ? `/video/${enc(c.slug)}/${vName}` : null;
+    return { base, doc, files, quiz, video };
   });
 
   save(`api/classes/${c.slug}.json`, {
@@ -55,12 +58,12 @@ for (const c of [...CLASSES].sort((a, b) => a.sort - b.sort)) {
       questionCount: quiz.length, files,
     })),
   });
-  chapters.forEach(({ doc, files, quiz }, i) => {
+  chapters.forEach(({ doc, files, quiz, video }, i) => {
     const nav = (x) => (x ? { number: x.doc.number, title: x.doc.title } : null);
     const base = `api/classes/${c.slug}/chapters/${doc.number}`;
     save(`${base}.json`, {
       class: { slug: c.slug, name }, number: doc.number, slug: doc.slug, title: doc.title,
-      summary: doc.summary || { en: '', ar: '' }, blocks: doc.blocks, files,
+      summary: doc.summary || { en: '', ar: '' }, blocks: doc.blocks, files, video,
       prev: nav(chapters[i - 1]), next: nav(chapters[i + 1]),
     });
     save(`${base}/quiz.json`, quiz.map((q) => ({ id: q.id, type: q.type, prompt: q.prompt, options: q.options })));
@@ -81,9 +84,11 @@ for (const c of [...CLASSES].sort((a, b) => a.sort - b.sort)) {
       cpSync(filesDir, path.join(OUT, 'files', c.slug), { recursive: true });
       nFiles += readdirSync(filesDir).length;
     }
+    const videoDir = path.join(dir, 'video');
+    if (existsSync(videoDir)) cpSync(videoDir, path.join(OUT, 'video', c.slug), { recursive: true });
     for (const e of readdirSync(dir)) {
       const p = path.join(dir, e);
-      if (e === 'files' || e.startsWith('.') || !statSync(p).isDirectory()) continue;
+      if (e === 'files' || e === 'video' || e.startsWith('.') || !statSync(p).isDirectory()) continue;
       cpSync(p, path.join(OUT, 'files', c.slug, e), {
         recursive: true, filter: (src) => statSync(src).isDirectory() || /\.(png|jpe?g|gif|webp|svg)$/i.test(src),
       });
