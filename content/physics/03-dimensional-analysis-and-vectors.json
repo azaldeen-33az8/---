@@ -1,0 +1,1561 @@
+{
+  "class": "physics",
+  "number": 3,
+  "slug": "dimensional-analysis-and-vectors",
+  "title": {
+    "en": "Lecture 2: Dimensional Analysis and Vectors",
+    "ar": "المحاضرة 2: التحليل البُعدي والمتجهات"
+  },
+  "summary": {
+    "en": "Dimensional analysis, fundamental and derived dimensions, dimensional homogeneity, scalar and vector quantities, distance and displacement, vector components and their signs, addition of vectors, and applications in AI and robotics.",
+    "ar": "التحليل البُعدي، والأبعاد الأساسية والمشتقة، والتجانس البُعدي، والكميات القياسية والمتجهة، والمسافة والإزاحة، ومركبات المتجه وإشاراتها، وجمع المتجهات، وتطبيقاتها في الذكاء الاصطناعي والروبوتات."
+  },
+  "blocks": [
+    {
+      "type": "paragraph",
+      "text": {
+        "en": "In the previous lecture, we studied physical quantities, fundamental and derived units, and unit conversions. In this lecture, we will study **dimensional analysis** and **vectors**, which are essential mathematical tools for understanding physical quantities and solving engineering problems.",
+        "ar": "في المحاضرة السابقة درسنا الكميات الفيزيائية، والوحدات الأساسية والمشتقة، وتحويل الوحدات. في هذه المحاضرة سندرس **التحليل البُعدي** و**المتجهات**، وهما أداتان رياضيتان أساسيتان لفهم الكميات الفيزيائية وحل المسائل الهندسية."
+      }
+    },
+    {
+      "type": "paragraph",
+      "text": {
+        "en": "Dimensional analysis helps engineers verify physical equations, while vectors are used to describe quantities that have both magnitude and direction, such as force, velocity, and displacement.",
+        "ar": "يساعد التحليل البُعدي المهندسين على التحقق من المعادلات الفيزيائية، بينما تُستخدم المتجهات لوصف الكميات التي لها مقدار واتجاه معاً، مثل القوة والسرعة المتجهة والإزاحة."
+      }
+    },
+    {
+      "type": "heading",
+      "level": 2,
+      "text": {
+        "en": "1. Dimensional analysis",
+        "ar": "1. التحليل البُعدي"
+      }
+    },
+    {
+      "type": "definition",
+      "term": {
+        "en": "Dimensional analysis",
+        "ar": "التحليل البُعدي"
+      },
+      "text": {
+        "en": "A mathematical method used to express physical quantities in terms of fundamental dimensions.",
+        "ar": "طريقة رياضية تُستخدم للتعبير عن الكميات الفيزيائية بدلالة الأبعاد الأساسية."
+      }
+    },
+    {
+      "type": "paragraph",
+      "text": {
+        "en": "It is commonly used to:",
+        "ar": "ويُستخدم عادةً من أجل:"
+      }
+    },
+    {
+      "type": "list",
+      "ordered": false,
+      "items": [
+        {
+          "en": "Check the dimensional consistency of physical equations.",
+          "ar": "التحقق من الاتساق البُعدي للمعادلات الفيزيائية."
+        },
+        {
+          "en": "Determine the dimensions of derived quantities.",
+          "ar": "تحديد أبعاد الكميات المشتقة."
+        },
+        {
+          "en": "Determine the units of unknown physical quantities.",
+          "ar": "تحديد وحدات الكميات الفيزيائية المجهولة."
+        },
+        {
+          "en": "Establish possible relationships between physical variables.",
+          "ar": "إيجاد العلاقات الممكنة بين المتغيرات الفيزيائية."
+        }
+      ]
+    },
+    {
+      "type": "heading",
+      "level": 3,
+      "text": {
+        "en": "Fundamental dimensions",
+        "ar": "الأبعاد الأساسية"
+      }
+    },
+    {
+      "type": "paragraph",
+      "text": {
+        "en": "In mechanics, most physical quantities can be expressed using three fundamental dimensions: **mass, length, and time**.",
+        "ar": "في الميكانيك يمكن التعبير عن معظم الكميات الفيزيائية باستخدام ثلاثة أبعاد أساسية: **الكتلة والطول والزمن**."
+      }
+    },
+    {
+      "type": "table",
+      "headers": [
+        {
+          "en": "Physical quantity",
+          "ar": "الكمية الفيزيائية"
+        },
+        {
+          "en": "SI unit",
+          "ar": "وحدة SI"
+        },
+        {
+          "en": "Symbol",
+          "ar": "الرمز"
+        },
+        {
+          "en": "Dimension",
+          "ar": "البُعد"
+        }
+      ],
+      "rows": [
+        [
+          {
+            "en": "Mass",
+            "ar": "الكتلة"
+          },
+          {
+            "en": "Kilogram",
+            "ar": "كيلوغرام"
+          },
+          {
+            "en": "kg",
+            "ar": "kg"
+          },
+          {
+            "en": "M",
+            "ar": "M"
+          }
+        ],
+        [
+          {
+            "en": "Length",
+            "ar": "الطول"
+          },
+          {
+            "en": "Meter",
+            "ar": "متر"
+          },
+          {
+            "en": "m",
+            "ar": "m"
+          },
+          {
+            "en": "L",
+            "ar": "L"
+          }
+        ],
+        [
+          {
+            "en": "Time",
+            "ar": "الزمن"
+          },
+          {
+            "en": "Second",
+            "ar": "ثانية"
+          },
+          {
+            "en": "s",
+            "ar": "s"
+          },
+          {
+            "en": "T",
+            "ar": "T"
+          }
+        ],
+        [
+          {
+            "en": "Electric current",
+            "ar": "التيار الكهربائي"
+          },
+          {
+            "en": "Ampere",
+            "ar": "أمبير"
+          },
+          {
+            "en": "A",
+            "ar": "A"
+          },
+          {
+            "en": "I",
+            "ar": "I"
+          }
+        ],
+        [
+          {
+            "en": "Temperature",
+            "ar": "درجة الحرارة"
+          },
+          {
+            "en": "Kelvin",
+            "ar": "كلفن"
+          },
+          {
+            "en": "K",
+            "ar": "K"
+          },
+          {
+            "en": "Θ",
+            "ar": "Θ"
+          }
+        ],
+        [
+          {
+            "en": "Amount of substance",
+            "ar": "كمية المادة"
+          },
+          {
+            "en": "Mole",
+            "ar": "مول"
+          },
+          {
+            "en": "mol",
+            "ar": "mol"
+          },
+          {
+            "en": "N",
+            "ar": "N"
+          }
+        ],
+        [
+          {
+            "en": "Luminous intensity",
+            "ar": "شدة الإضاءة"
+          },
+          {
+            "en": "Candela",
+            "ar": "شمعة (كانديلا)"
+          },
+          {
+            "en": "cd",
+            "ar": "cd"
+          },
+          {
+            "en": "J",
+            "ar": "J"
+          }
+        ]
+      ]
+    },
+    {
+      "type": "heading",
+      "level": 3,
+      "text": {
+        "en": "Dimensions of derived quantities",
+        "ar": "أبعاد الكميات المشتقة"
+      }
+    },
+    {
+      "type": "paragraph",
+      "text": {
+        "en": "Derived physical quantities can be expressed in terms of fundamental dimensions.",
+        "ar": "يمكن التعبير عن الكميات الفيزيائية المشتقة بدلالة الأبعاد الأساسية."
+      }
+    },
+    {
+      "type": "table",
+      "headers": [
+        {
+          "en": "Quantity",
+          "ar": "الكمية"
+        },
+        {
+          "en": "Formula",
+          "ar": "الصيغة"
+        },
+        {
+          "en": "SI unit",
+          "ar": "وحدة SI"
+        },
+        {
+          "en": "Dimension",
+          "ar": "البُعد"
+        }
+      ],
+      "rows": [
+        [
+          {
+            "en": "Area",
+            "ar": "المساحة"
+          },
+          {
+            "en": "length × width",
+            "ar": "الطول × العرض"
+          },
+          {
+            "en": "m²",
+            "ar": "m²"
+          },
+          {
+            "en": "L²",
+            "ar": "L²"
+          }
+        ],
+        [
+          {
+            "en": "Volume",
+            "ar": "الحجم"
+          },
+          {
+            "en": "length × width × height",
+            "ar": "الطول × العرض × الارتفاع"
+          },
+          {
+            "en": "m³",
+            "ar": "m³"
+          },
+          {
+            "en": "L³",
+            "ar": "L³"
+          }
+        ],
+        [
+          {
+            "en": "Velocity",
+            "ar": "السرعة المتجهة"
+          },
+          {
+            "en": "displacement / time",
+            "ar": "الإزاحة / الزمن"
+          },
+          {
+            "en": "m/s",
+            "ar": "m/s"
+          },
+          {
+            "en": "LT⁻¹",
+            "ar": "LT⁻¹"
+          }
+        ],
+        [
+          {
+            "en": "Acceleration",
+            "ar": "التسارع"
+          },
+          {
+            "en": "Δv/Δt",
+            "ar": "Δv/Δt"
+          },
+          {
+            "en": "m/s²",
+            "ar": "m/s²"
+          },
+          {
+            "en": "LT⁻²",
+            "ar": "LT⁻²"
+          }
+        ],
+        [
+          {
+            "en": "Force",
+            "ar": "القوة"
+          },
+          {
+            "en": "ma",
+            "ar": "ma"
+          },
+          {
+            "en": "N",
+            "ar": "N"
+          },
+          {
+            "en": "MLT⁻²",
+            "ar": "MLT⁻²"
+          }
+        ],
+        [
+          {
+            "en": "Pressure",
+            "ar": "الضغط"
+          },
+          {
+            "en": "F/A",
+            "ar": "F/A"
+          },
+          {
+            "en": "Pa",
+            "ar": "Pa"
+          },
+          {
+            "en": "ML⁻¹T⁻²",
+            "ar": "ML⁻¹T⁻²"
+          }
+        ],
+        [
+          {
+            "en": "Moment",
+            "ar": "العزم"
+          },
+          {
+            "en": "Fd",
+            "ar": "Fd"
+          },
+          {
+            "en": "N·m",
+            "ar": "N·m"
+          },
+          {
+            "en": "ML²T⁻²",
+            "ar": "ML²T⁻²"
+          }
+        ],
+        [
+          {
+            "en": "Density",
+            "ar": "الكثافة"
+          },
+          {
+            "en": "m/V",
+            "ar": "m/V"
+          },
+          {
+            "en": "kg/m³",
+            "ar": "kg/m³"
+          },
+          {
+            "en": "ML⁻³",
+            "ar": "ML⁻³"
+          }
+        ],
+        [
+          {
+            "en": "Energy",
+            "ar": "الطاقة"
+          },
+          {
+            "en": "work = force × parallel displacement",
+            "ar": "الشغل = القوة × الإزاحة الموازية لها"
+          },
+          {
+            "en": "J",
+            "ar": "J"
+          },
+          {
+            "en": "ML²T⁻²",
+            "ar": "ML²T⁻²"
+          }
+        ],
+        [
+          {
+            "en": "Power",
+            "ar": "القدرة"
+          },
+          {
+            "en": "E/t",
+            "ar": "E/t"
+          },
+          {
+            "en": "W",
+            "ar": "W"
+          },
+          {
+            "en": "ML²T⁻³",
+            "ar": "ML²T⁻³"
+          }
+        ]
+      ]
+    },
+    {
+      "type": "heading",
+      "level": 3,
+      "text": {
+        "en": "Examples of dimensional analysis",
+        "ar": "أمثلة على التحليل البُعدي"
+      }
+    },
+    {
+      "type": "example",
+      "title": {
+        "en": "Example 1: Determine the dimensions of force",
+        "ar": "مثال 1: حدّد أبعاد القوة"
+      },
+      "text": {
+        "en": "Mass has the dimension M and acceleration LT⁻².",
+        "ar": "بُعد الكتلة M وبُعد التسارع LT⁻²."
+      }
+    },
+    {
+      "type": "formula",
+      "text": "F = ma"
+    },
+    {
+      "type": "formula",
+      "text": "[m] = M ; [a] = LT⁻²"
+    },
+    {
+      "type": "formula",
+      "text": "[F] = M(LT⁻²) = MLT⁻²"
+    },
+    {
+      "type": "example",
+      "title": {
+        "en": "Example 2: Determine the dimensions of pressure",
+        "ar": "مثال 2: حدّد أبعاد الضغط"
+      },
+      "text": {
+        "en": "Pressure is force divided by area.",
+        "ar": "الضغط قوة مقسومة على مساحة."
+      }
+    },
+    {
+      "type": "formula",
+      "text": "P = F/A"
+    },
+    {
+      "type": "formula",
+      "text": "[P] = MLT⁻² / L² = ML⁻¹T⁻²"
+    },
+    {
+      "type": "example",
+      "title": {
+        "en": "Example 3: Determine the dimensions of density",
+        "ar": "مثال 3: حدّد أبعاد الكثافة"
+      },
+      "text": {
+        "en": "Density is mass divided by volume.",
+        "ar": "الكثافة كتلة مقسومة على حجم."
+      }
+    },
+    {
+      "type": "formula",
+      "text": "ρ = m/V"
+    },
+    {
+      "type": "formula",
+      "text": "[ρ] = M / L³ = ML⁻³"
+    },
+    {
+      "type": "heading",
+      "level": 2,
+      "text": {
+        "en": "2. Principle of dimensional homogeneity",
+        "ar": "2. مبدأ التجانس البُعدي"
+      }
+    },
+    {
+      "type": "definition",
+      "term": {
+        "en": "Dimensionally homogeneous equation",
+        "ar": "المعادلة المتجانسة بُعدياً"
+      },
+      "text": {
+        "en": "A physical equation in which all terms that are added or equated have the same dimensions.",
+        "ar": "معادلة فيزيائية تكون لجميع حدودها المجموعة أو المتساوية الأبعاد نفسها."
+      }
+    },
+    {
+      "type": "formula",
+      "text": "v = u + at"
+    },
+    {
+      "type": "paragraph",
+      "text": {
+        "en": "v: final velocity; u: initial velocity; a: acceleration; t: time.",
+        "ar": "v: السرعة النهائية؛ u: السرعة الابتدائية؛ a: التسارع؛ t: الزمن."
+      }
+    },
+    {
+      "type": "formula",
+      "text": "LHS: [v] = LT⁻¹"
+    },
+    {
+      "type": "formula",
+      "text": "RHS: [u] = LT⁻¹ ; [at] = (LT⁻²)(T) = LT⁻¹"
+    },
+    {
+      "type": "paragraph",
+      "text": {
+        "en": "**Therefore, LHS and RHS have the same dimensions. The equation is dimensionally consistent.**",
+        "ar": "**إذن للطرفين الأيسر (LHS) والأيمن (RHS) الأبعاد نفسها، والمعادلة متسقة بُعدياً.**"
+      }
+    },
+    {
+      "type": "example",
+      "title": {
+        "en": "Example 1: Check the dimensional consistency of s = ut + ½at²",
+        "ar": "مثال 1: تحقق من الاتساق البُعدي للمعادلة s = ut + ½at²"
+      },
+      "text": {
+        "en": "The numerical constant ½ is dimensionless. The equation is dimensionally consistent.",
+        "ar": "الثابت العددي ½ عديم الأبعاد. المعادلة متسقة بُعدياً."
+      }
+    },
+    {
+      "type": "formula",
+      "text": "[s] = L"
+    },
+    {
+      "type": "formula",
+      "text": "[ut] = (LT⁻¹)(T) = L"
+    },
+    {
+      "type": "formula",
+      "text": "[at²] = (LT⁻²)(T²) = L"
+    },
+    {
+      "type": "example",
+      "title": {
+        "en": "Example 2: Check F = mv",
+        "ar": "مثال 2: تحقق من المعادلة F = mv"
+      },
+      "text": {
+        "en": "The equation is dimensionally inconsistent.",
+        "ar": "المعادلة غير متسقة بُعدياً."
+      }
+    },
+    {
+      "type": "formula",
+      "text": "[F] = MLT⁻²"
+    },
+    {
+      "type": "formula",
+      "text": "[mv] = MLT⁻¹"
+    },
+    {
+      "type": "heading",
+      "level": 2,
+      "text": {
+        "en": "3. Scalar and vector quantities",
+        "ar": "3. الكميات القياسية والكميات المتجهة"
+      }
+    },
+    {
+      "type": "definition",
+      "term": {
+        "en": "Scalar quantity",
+        "ar": "الكمية القياسية"
+      },
+      "text": {
+        "en": "A physical quantity that has magnitude only and does not require a direction. Example: mass = 5 kg.",
+        "ar": "كمية فيزيائية لها مقدار فقط ولا تحتاج إلى اتجاه. مثال: الكتلة = 5 kg."
+      }
+    },
+    {
+      "type": "definition",
+      "term": {
+        "en": "Vector quantity",
+        "ar": "الكمية المتجهة"
+      },
+      "text": {
+        "en": "A physical quantity that has both magnitude and direction. Example: force = 20 N to the right.",
+        "ar": "كمية فيزيائية لها مقدار واتجاه معاً. مثال: القوة = 20 N نحو اليمين."
+      }
+    },
+    {
+      "type": "table",
+      "headers": [
+        {
+          "en": "Scalar quantities",
+          "ar": "الكميات القياسية"
+        },
+        {
+          "en": "Vector quantities",
+          "ar": "الكميات المتجهة"
+        }
+      ],
+      "rows": [
+        [
+          {
+            "en": "Mass",
+            "ar": "الكتلة"
+          },
+          {
+            "en": "Force",
+            "ar": "القوة"
+          }
+        ],
+        [
+          {
+            "en": "Time",
+            "ar": "الزمن"
+          },
+          {
+            "en": "Displacement",
+            "ar": "الإزاحة"
+          }
+        ],
+        [
+          {
+            "en": "Distance",
+            "ar": "المسافة"
+          },
+          {
+            "en": "Velocity",
+            "ar": "السرعة المتجهة"
+          }
+        ],
+        [
+          {
+            "en": "Speed",
+            "ar": "السرعة (القياسية)"
+          },
+          {
+            "en": "Acceleration",
+            "ar": "التسارع"
+          }
+        ],
+        [
+          {
+            "en": "Temperature",
+            "ar": "درجة الحرارة"
+          },
+          {
+            "en": "Weight",
+            "ar": "الوزن"
+          }
+        ],
+        [
+          {
+            "en": "Energy",
+            "ar": "الطاقة"
+          },
+          {
+            "en": "Momentum",
+            "ar": "الزخم"
+          }
+        ],
+        [
+          {
+            "en": "Volume",
+            "ar": "الحجم"
+          },
+          {
+            "en": "Moment",
+            "ar": "العزم"
+          }
+        ]
+      ]
+    },
+    {
+      "type": "heading",
+      "level": 3,
+      "text": {
+        "en": "Distance and displacement",
+        "ar": "المسافة والإزاحة"
+      }
+    },
+    {
+      "type": "definition",
+      "term": {
+        "en": "Distance",
+        "ar": "المسافة"
+      },
+      "text": {
+        "en": "The total length of the path traveled by an object. It is a scalar quantity.",
+        "ar": "الطول الكلي للمسار الذي يقطعه الجسم. وهي كمية قياسية."
+      }
+    },
+    {
+      "type": "definition",
+      "term": {
+        "en": "Displacement",
+        "ar": "الإزاحة"
+      },
+      "text": {
+        "en": "The change in position from the initial to the final position. It is a vector quantity.",
+        "ar": "التغير في الموضع من الموضع الابتدائي إلى الموضع النهائي. وهي كمية متجهة."
+      }
+    },
+    {
+      "type": "example",
+      "title": {
+        "en": "Example: A robot moves 4 m east and then 3 m north",
+        "ar": "مثال: يتحرك روبوت 4 m شرقاً ثم 3 m شمالاً"
+      },
+      "text": {
+        "en": "Find the distance, the displacement magnitude and its direction (north of east).",
+        "ar": "أوجد المسافة ومقدار الإزاحة واتجاهها (شمال الشرق)."
+      }
+    },
+    {
+      "type": "formula",
+      "text": "d = 4 + 3 = 7 m"
+    },
+    {
+      "type": "formula",
+      "text": "R = √(4² + 3²) = 5 m"
+    },
+    {
+      "type": "formula",
+      "text": "tan⁻¹(3/4) = 36.87°"
+    },
+    {
+      "type": "svg",
+      "xml": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 400 210\" direction=\"ltr\"><defs><marker id=\"p3b\" viewBox=\"0 0 10 10\" refX=\"9\" refY=\"5\" markerWidth=\"5\" markerHeight=\"5\" orient=\"auto\"><path d=\"M0 0L10 5 0 10z\" fill=\"#5AA9E6\"/></marker><marker id=\"p3g\" viewBox=\"0 0 10 10\" refX=\"9\" refY=\"5\" markerWidth=\"5\" markerHeight=\"5\" orient=\"auto\"><path d=\"M0 0L10 5 0 10z\" fill=\"#3ECF8E\"/></marker><marker id=\"p3r\" viewBox=\"0 0 10 10\" refX=\"9\" refY=\"5\" markerWidth=\"5\" markerHeight=\"5\" orient=\"auto\"><path d=\"M0 0L10 5 0 10z\" fill=\"#FF6B6B\"/></marker></defs><path d=\"M50 170H370M90 10V200\" stroke=\"#9AA0A8\" stroke-width=\"1.6\" fill=\"none\"/><line x1=\"90\" y1=\"170\" x2=\"265\" y2=\"170\" stroke=\"#5AA9E6\" stroke-width=\"4\" marker-end=\"url(#p3b)\"/><line x1=\"265\" y1=\"170\" x2=\"265\" y2=\"45\" stroke=\"#5AA9E6\" stroke-width=\"4\" marker-end=\"url(#p3b)\"/><line x1=\"90\" y1=\"170\" x2=\"261\" y2=\"47\" stroke=\"#3ECF8E\" stroke-width=\"4\" marker-end=\"url(#p3g)\"/><text x=\"180\" y=\"192\" text-anchor=\"middle\" font-size=\"17\" font-weight=\"700\" fill=\"#5AA9E6\">4 m</text><text x=\"278\" y=\"115\" text-anchor=\"start\" font-size=\"17\" font-weight=\"700\" fill=\"#5AA9E6\">3 m</text><text x=\"155\" y=\"100\" text-anchor=\"end\" font-size=\"17\" font-weight=\"700\" fill=\"#3ECF8E\">5 m</text></svg>",
+      "caption": {
+        "en": "The displacement (5 m) goes straight from the start to the end.",
+        "ar": "الإزاحة (5 m) تمتد مباشرة من البداية إلى النهاية."
+      }
+    },
+    {
+      "type": "heading",
+      "level": 2,
+      "text": {
+        "en": "4. Representation of vectors",
+        "ar": "4. تمثيل المتجهات"
+      }
+    },
+    {
+      "type": "paragraph",
+      "text": {
+        "en": "A vector is represented graphically by an **arrow**. The **length** of the arrow represents the magnitude of the vector, while the **arrowhead** indicates its direction. The direction angle is commonly measured **counterclockwise from the positive x-axis**.",
+        "ar": "يُمثَّل المتجه بيانياً **بسهم**. يمثل **طول** السهم مقدار المتجه، بينما يشير **رأس السهم** إلى اتجاهه. وتُقاس زاوية الاتجاه عادةً **عكس اتجاه عقارب الساعة ابتداءً من محور x الموجب**."
+      }
+    },
+    {
+      "type": "formula",
+      "text": "|A| = A"
+    },
+    {
+      "type": "heading",
+      "level": 3,
+      "text": {
+        "en": "Components of a vector",
+        "ar": "مركبات المتجه"
+      }
+    },
+    {
+      "type": "paragraph",
+      "text": {
+        "en": "A two-dimensional vector can be resolved into two perpendicular components: **horizontal** (x-component) and **vertical** (y-component). These formulas apply when θ is measured from the positive x-axis.",
+        "ar": "يمكن تحليل المتجه ثنائي الأبعاد إلى مركبتين متعامدتين: **أفقية** (المركبة x) و**عمودية** (المركبة y). وتنطبق الصيغتان عندما تُقاس θ من محور x الموجب."
+      }
+    },
+    {
+      "type": "formula",
+      "text": "Ax = A cos θ"
+    },
+    {
+      "type": "formula",
+      "text": "Ay = A sin θ"
+    },
+    {
+      "type": "svg",
+      "xml": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 380 215\" direction=\"ltr\"><defs><marker id=\"p3b\" viewBox=\"0 0 10 10\" refX=\"9\" refY=\"5\" markerWidth=\"5\" markerHeight=\"5\" orient=\"auto\"><path d=\"M0 0L10 5 0 10z\" fill=\"#5AA9E6\"/></marker><marker id=\"p3g\" viewBox=\"0 0 10 10\" refX=\"9\" refY=\"5\" markerWidth=\"5\" markerHeight=\"5\" orient=\"auto\"><path d=\"M0 0L10 5 0 10z\" fill=\"#3ECF8E\"/></marker><marker id=\"p3r\" viewBox=\"0 0 10 10\" refX=\"9\" refY=\"5\" markerWidth=\"5\" markerHeight=\"5\" orient=\"auto\"><path d=\"M0 0L10 5 0 10z\" fill=\"#FF6B6B\"/></marker></defs><path d=\"M40 180H360M90 10V205\" stroke=\"#9AA0A8\" stroke-width=\"1.6\" fill=\"none\"/><path d=\"M90 60H280V180\" fill=\"none\" stroke=\"#9AA0A8\" stroke-width=\"1.6\" stroke-dasharray=\"6 4\"/><line x1=\"90\" y1=\"180\" x2=\"280\" y2=\"180\" stroke=\"#FF6B6B\" stroke-width=\"4\" marker-end=\"url(#p3r)\"/><line x1=\"90\" y1=\"180\" x2=\"90\" y2=\"60\" stroke=\"#3ECF8E\" stroke-width=\"4\" marker-end=\"url(#p3g)\"/><line x1=\"90\" y1=\"180\" x2=\"277\" y2=\"62\" stroke=\"#5AA9E6\" stroke-width=\"4\" marker-end=\"url(#p3b)\"/><text x=\"140\" y=\"174\" text-anchor=\"middle\" font-size=\"17\" font-weight=\"700\" fill=\"#9AA0A8\">θ</text><text x=\"170\" y=\"108\" text-anchor=\"middle\" font-size=\"17\" font-weight=\"700\" fill=\"#5AA9E6\">A</text><text x=\"82\" y=\"125\" text-anchor=\"end\" font-size=\"17\" font-weight=\"700\" fill=\"#3ECF8E\">Ay</text><text x=\"188\" y=\"203\" text-anchor=\"middle\" font-size=\"17\" font-weight=\"700\" fill=\"#FF6B6B\">Ax = A cos θ</text></svg>",
+      "caption": {
+        "en": "The vector A and its two perpendicular components.",
+        "ar": "المتجه A ومركبتاه المتعامدتان."
+      }
+    },
+    {
+      "type": "example",
+      "title": {
+        "en": "Solved example: A force of 100 N acts at 30° above the positive horizontal axis",
+        "ar": "مثال محلول: قوة مقدارها 100 N تؤثر بزاوية 30° فوق المحور الأفقي الموجب"
+      },
+      "text": {
+        "en": "Determine its horizontal and vertical components.",
+        "ar": "حدّد مركبتيها الأفقية والعمودية."
+      }
+    },
+    {
+      "type": "formula",
+      "text": "Fx = F cos θ = 100 cos 30° = 86.60 N"
+    },
+    {
+      "type": "formula",
+      "text": "Fy = F sin θ = 100 sin 30° = 50 N"
+    },
+    {
+      "type": "heading",
+      "level": 3,
+      "text": {
+        "en": "Signs of vector components",
+        "ar": "إشارات مركبات المتجه"
+      }
+    },
+    {
+      "type": "paragraph",
+      "text": {
+        "en": "The signs of vector components depend on the direction of the vector and its position in the Cartesian coordinate system.",
+        "ar": "تعتمد إشارات مركبات المتجه على اتجاه المتجه وموقعه في نظام الإحداثيات الديكارتي."
+      }
+    },
+    {
+      "type": "table",
+      "headers": [
+        {
+          "en": "Quadrant",
+          "ar": "الربع"
+        },
+        {
+          "en": "X-component",
+          "ar": "المركبة X"
+        },
+        {
+          "en": "Y-component",
+          "ar": "المركبة Y"
+        }
+      ],
+      "rows": [
+        [
+          {
+            "en": "First",
+            "ar": "الأول"
+          },
+          {
+            "en": "Positive",
+            "ar": "موجبة"
+          },
+          {
+            "en": "Positive",
+            "ar": "موجبة"
+          }
+        ],
+        [
+          {
+            "en": "Second",
+            "ar": "الثاني"
+          },
+          {
+            "en": "Negative",
+            "ar": "سالبة"
+          },
+          {
+            "en": "Positive",
+            "ar": "موجبة"
+          }
+        ],
+        [
+          {
+            "en": "Third",
+            "ar": "الثالث"
+          },
+          {
+            "en": "Negative",
+            "ar": "سالبة"
+          },
+          {
+            "en": "Negative",
+            "ar": "سالبة"
+          }
+        ],
+        [
+          {
+            "en": "Fourth",
+            "ar": "الرابع"
+          },
+          {
+            "en": "Positive",
+            "ar": "موجبة"
+          },
+          {
+            "en": "Negative",
+            "ar": "سالبة"
+          }
+        ]
+      ]
+    },
+    {
+      "type": "heading",
+      "level": 2,
+      "text": {
+        "en": "5. Addition of vectors",
+        "ar": "5. جمع المتجهات"
+      }
+    },
+    {
+      "type": "definition",
+      "term": {
+        "en": "Resultant vector",
+        "ar": "المتجه المحصل"
+      },
+      "text": {
+        "en": "The single vector obtained by adding vectors. It represents the combined effect of two or more vectors.",
+        "ar": "المتجه الواحد الناتج من جمع المتجهات. ويمثل التأثير المشترك لمتجهين أو أكثر."
+      }
+    },
+    {
+      "type": "paragraph",
+      "text": {
+        "en": "Vectors can be added using:",
+        "ar": "يمكن جمع المتجهات باستخدام:"
+      }
+    },
+    {
+      "type": "list",
+      "ordered": false,
+      "items": [
+        {
+          "en": "Triangle method.",
+          "ar": "طريقة المثلث."
+        },
+        {
+          "en": "Parallelogram method.",
+          "ar": "طريقة متوازي الأضلاع."
+        },
+        {
+          "en": "Component method.",
+          "ar": "طريقة المركبات."
+        }
+      ]
+    },
+    {
+      "type": "svg",
+      "xml": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 650 215\" direction=\"ltr\"><defs><marker id=\"p3b\" viewBox=\"0 0 10 10\" refX=\"9\" refY=\"5\" markerWidth=\"5\" markerHeight=\"5\" orient=\"auto\"><path d=\"M0 0L10 5 0 10z\" fill=\"#5AA9E6\"/></marker><marker id=\"p3g\" viewBox=\"0 0 10 10\" refX=\"9\" refY=\"5\" markerWidth=\"5\" markerHeight=\"5\" orient=\"auto\"><path d=\"M0 0L10 5 0 10z\" fill=\"#3ECF8E\"/></marker><marker id=\"p3r\" viewBox=\"0 0 10 10\" refX=\"9\" refY=\"5\" markerWidth=\"5\" markerHeight=\"5\" orient=\"auto\"><path d=\"M0 0L10 5 0 10z\" fill=\"#FF6B6B\"/></marker></defs><line x1=\"60\" y1=\"180\" x2=\"220\" y2=\"180\" stroke=\"#5AA9E6\" stroke-width=\"4\" marker-end=\"url(#p3b)\"/><line x1=\"60\" y1=\"180\" x2=\"115\" y2=\"30\" stroke=\"#3ECF8E\" stroke-width=\"4\" marker-end=\"url(#p3g)\"/><path d=\"M115 30H275L220 180\" fill=\"none\" stroke=\"#9AA0A8\" stroke-width=\"1.6\" stroke-dasharray=\"6 4\"/><line x1=\"60\" y1=\"180\" x2=\"273\" y2=\"32\" stroke=\"#FF6B6B\" stroke-width=\"4\" marker-end=\"url(#p3r)\"/><text x=\"140\" y=\"204\" text-anchor=\"middle\" font-size=\"17\" font-weight=\"700\" fill=\"#5AA9E6\">A</text><text x=\"72\" y=\"105\" text-anchor=\"middle\" font-size=\"17\" font-weight=\"700\" fill=\"#3ECF8E\">B</text><text x=\"185\" y=\"118\" text-anchor=\"middle\" font-size=\"17\" font-weight=\"700\" fill=\"#FF6B6B\">R</text><line x1=\"370\" y1=\"180\" x2=\"530\" y2=\"180\" stroke=\"#5AA9E6\" stroke-width=\"4\" marker-end=\"url(#p3b)\"/><line x1=\"530\" y1=\"180\" x2=\"585\" y2=\"32\" stroke=\"#3ECF8E\" stroke-width=\"4\" marker-end=\"url(#p3g)\"/><line x1=\"370\" y1=\"180\" x2=\"583\" y2=\"30\" stroke=\"#FF6B6B\" stroke-width=\"4\" marker-end=\"url(#p3r)\"/><text x=\"450\" y=\"204\" text-anchor=\"middle\" font-size=\"17\" font-weight=\"700\" fill=\"#5AA9E6\">A</text><text x=\"577\" y=\"118\" text-anchor=\"middle\" font-size=\"17\" font-weight=\"700\" fill=\"#3ECF8E\">B</text><text x=\"465\" y=\"92\" text-anchor=\"middle\" font-size=\"17\" font-weight=\"700\" fill=\"#FF6B6B\">R</text></svg>",
+      "caption": {
+        "en": "Left: parallelogram method. Right: triangle method.",
+        "ar": "يساراً: طريقة متوازي الأضلاع. يميناً: طريقة المثلث."
+      }
+    },
+    {
+      "type": "heading",
+      "level": 3,
+      "text": {
+        "en": "Component method",
+        "ar": "طريقة المركبات"
+      }
+    },
+    {
+      "type": "formula",
+      "text": "Rx = Ax + Bx"
+    },
+    {
+      "type": "formula",
+      "text": "Ry = Ay + By"
+    },
+    {
+      "type": "formula",
+      "text": "R = √(Rx² + Ry²)"
+    },
+    {
+      "type": "formula",
+      "text": "θ = tan⁻¹|Ry/Rx|   (Rx ≠ 0)"
+    },
+    {
+      "type": "paragraph",
+      "text": {
+        "en": "θ is the reference angle. Determine the actual direction from the quadrant.",
+        "ar": "θ هي زاوية الإسناد. حدّد الاتجاه الفعلي من الربع."
+      }
+    },
+    {
+      "type": "example",
+      "title": {
+        "en": "Comprehensive solved example: two forces act on a robotic system",
+        "ar": "مثال محلول شامل: قوتان تؤثران في منظومة روبوتية"
+      },
+      "text": {
+        "en": "F₁ = 100 N at 30° above the positive x-axis; F₂ = 60 N at 90° from the positive x-axis. Calculate the components, magnitude and direction of the resultant.",
+        "ar": "F₁ = 100 N بزاوية 30° فوق محور x الموجب؛ و F₂ = 60 N بزاوية 90° من محور x الموجب. احسب مركبات المحصلة ومقدارها واتجاهها."
+      }
+    },
+    {
+      "type": "formula",
+      "text": "F₁x = 100 cos 30° = 86.60 N ; F₁y = 100 sin 30° = 50 N"
+    },
+    {
+      "type": "formula",
+      "text": "F₂x = 60 cos 90° = 0 N ; F₂y = 60 sin 90° = 60 N"
+    },
+    {
+      "type": "formula",
+      "text": "Rx = 86.60 + 0 = 86.60 N ; Ry = 50 + 60 = 110 N"
+    },
+    {
+      "type": "formula",
+      "text": "R = √(86.60² + 110²) = 140 N"
+    },
+    {
+      "type": "formula",
+      "text": "θ = tan⁻¹(110/86.60) = 51.79°"
+    },
+    {
+      "type": "paragraph",
+      "text": {
+        "en": "The resultant is 51.79° above the positive x-axis.",
+        "ar": "تقع المحصلة بزاوية 51.79° فوق محور x الموجب."
+      }
+    },
+    {
+      "type": "svg",
+      "xml": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 400 235\" direction=\"ltr\"><defs><marker id=\"p3b\" viewBox=\"0 0 10 10\" refX=\"9\" refY=\"5\" markerWidth=\"5\" markerHeight=\"5\" orient=\"auto\"><path d=\"M0 0L10 5 0 10z\" fill=\"#5AA9E6\"/></marker><marker id=\"p3g\" viewBox=\"0 0 10 10\" refX=\"9\" refY=\"5\" markerWidth=\"5\" markerHeight=\"5\" orient=\"auto\"><path d=\"M0 0L10 5 0 10z\" fill=\"#3ECF8E\"/></marker><marker id=\"p3r\" viewBox=\"0 0 10 10\" refX=\"9\" refY=\"5\" markerWidth=\"5\" markerHeight=\"5\" orient=\"auto\"><path d=\"M0 0L10 5 0 10z\" fill=\"#FF6B6B\"/></marker></defs><path d=\"M50 200H380M120 10V228\" stroke=\"#9AA0A8\" stroke-width=\"1.6\" fill=\"none\"/><line x1=\"120\" y1=\"200\" x2=\"223\" y2=\"141\" stroke=\"#5AA9E6\" stroke-width=\"4\" marker-end=\"url(#p3b)\"/><line x1=\"120\" y1=\"200\" x2=\"120\" y2=\"130\" stroke=\"#3ECF8E\" stroke-width=\"4\" marker-end=\"url(#p3g)\"/><path d=\"M120 130L224 70V141\" fill=\"none\" stroke=\"#9AA0A8\" stroke-width=\"1.6\" stroke-dasharray=\"6 4\"/><line x1=\"120\" y1=\"200\" x2=\"222\" y2=\"72\" stroke=\"#FF6B6B\" stroke-width=\"4\" marker-end=\"url(#p3r)\"/><text x=\"234\" y=\"62\" text-anchor=\"start\" font-size=\"17\" font-weight=\"700\" fill=\"#FF6B6B\">R = 140 N</text><text x=\"234\" y=\"150\" text-anchor=\"start\" font-size=\"17\" font-weight=\"700\" fill=\"#5AA9E6\">F₁ = 100 N</text><text x=\"110\" y=\"165\" text-anchor=\"end\" font-size=\"17\" font-weight=\"700\" fill=\"#3ECF8E\">F₂ = 60 N</text></svg>",
+      "caption": {
+        "en": "The two forces and their resultant.",
+        "ar": "القوتان ومحصلتهما."
+      }
+    },
+    {
+      "type": "heading",
+      "level": 2,
+      "text": {
+        "en": "6. Applications of vectors in AI and robotics",
+        "ar": "6. تطبيقات المتجهات في الذكاء الاصطناعي والروبوتات"
+      }
+    },
+    {
+      "type": "list",
+      "ordered": false,
+      "items": [
+        {
+          "en": "**Robot navigation:** vectors are used to describe robot position, displacement, velocity, and direction of movement.",
+          "ar": "**ملاحة الروبوت:** تُستخدم المتجهات لوصف موضع الروبوت وإزاحته وسرعته المتجهة واتجاه حركته."
+        },
+        {
+          "en": "**Robotic arm control:** vector analysis helps determine the position and direction of robotic arm movements.",
+          "ar": "**التحكم بالذراع الروبوتية:** يساعد تحليل المتجهات على تحديد موضع حركات الذراع الروبوتية واتجاهها."
+        },
+        {
+          "en": "**Drone motion and stability:** vectors are used to represent thrust, weight, velocity, and acceleration.",
+          "ar": "**حركة الطائرة المسيّرة واستقرارها:** تُستخدم المتجهات لتمثيل قوة الدفع والوزن والسرعة المتجهة والتسارع."
+        },
+        {
+          "en": "**Autonomous vehicles:** vector quantities help intelligent vehicles estimate motion, direction, and relative positions of surrounding objects.",
+          "ar": "**المركبات ذاتية القيادة:** تساعد الكميات المتجهة المركبات الذكية على تقدير الحركة والاتجاه والمواقع النسبية للأجسام المحيطة بها."
+        }
+      ]
+    }
+  ],
+  "quiz": [
+    {
+      "type": "mcq",
+      "prompt": {
+        "en": "What is the dimension of force?",
+        "ar": "ما بُعد القوة؟"
+      },
+      "options": [
+        {
+          "en": "MLT⁻¹",
+          "ar": "MLT⁻¹"
+        },
+        {
+          "en": "MLT⁻²",
+          "ar": "MLT⁻²"
+        },
+        {
+          "en": "ML⁻¹T⁻²",
+          "ar": "ML⁻¹T⁻²"
+        },
+        {
+          "en": "ML²T⁻²",
+          "ar": "ML²T⁻²"
+        }
+      ],
+      "correct": 1,
+      "explanation": {
+        "en": "F = ma, [m] = M and [a] = LT⁻², so [F] = MLT⁻².",
+        "ar": "F = ma و [m] = M و [a] = LT⁻²، إذن [F] = MLT⁻²."
+      },
+      "optionExplanations": [
+        {
+          "en": "That is the dimension of mv, mass times velocity.",
+          "ar": "هذا بُعد mv، أي الكتلة في السرعة."
+        },
+        null,
+        {
+          "en": "That is the dimension of pressure, F/A.",
+          "ar": "هذا بُعد الضغط F/A."
+        },
+        {
+          "en": "That is the dimension of moment or energy.",
+          "ar": "هذا بُعد العزم أو الطاقة."
+        }
+      ]
+    },
+    {
+      "type": "mcq",
+      "prompt": {
+        "en": "Which symbol is the dimension of temperature?",
+        "ar": "أي رمز هو بُعد درجة الحرارة؟"
+      },
+      "options": [
+        {
+          "en": "T",
+          "ar": "T"
+        },
+        {
+          "en": "K",
+          "ar": "K"
+        },
+        {
+          "en": "J",
+          "ar": "J"
+        },
+        {
+          "en": "Θ",
+          "ar": "Θ"
+        }
+      ],
+      "correct": 3,
+      "explanation": {
+        "en": "In the table of fundamental dimensions, temperature (kelvin) has the dimension Θ.",
+        "ar": "في جدول الأبعاد الأساسية بُعد درجة الحرارة (كلفن) هو Θ."
+      },
+      "optionExplanations": [
+        {
+          "en": "T is the dimension of time.",
+          "ar": "T هو بُعد الزمن."
+        },
+        {
+          "en": "K is the symbol of the unit kelvin, not the dimension.",
+          "ar": "K رمز وحدة الكلفن وليس البُعد."
+        },
+        {
+          "en": "J is the dimension of luminous intensity.",
+          "ar": "J هو بُعد شدة الإضاءة."
+        },
+        null
+      ]
+    },
+    {
+      "type": "mcq",
+      "prompt": {
+        "en": "Is the equation F = mv dimensionally consistent?",
+        "ar": "هل المعادلة F = mv متسقة بُعدياً؟"
+      },
+      "options": [
+        {
+          "en": "No, because [F] = MLT⁻² but [mv] = MLT⁻¹",
+          "ar": "لا، لأن [F] = MLT⁻² بينما [mv] = MLT⁻¹"
+        },
+        {
+          "en": "Yes, both sides are MLT⁻²",
+          "ar": "نعم، الطرفان MLT⁻²"
+        },
+        {
+          "en": "Yes, both sides are MLT⁻¹",
+          "ar": "نعم، الطرفان MLT⁻¹"
+        },
+        {
+          "en": "No, because mass has no dimension",
+          "ar": "لا، لأن الكتلة بلا بُعد"
+        }
+      ],
+      "correct": 0,
+      "explanation": {
+        "en": "The two sides have different dimensions, so the equation is inconsistent.",
+        "ar": "للطرفين أبعاد مختلفة، فالمعادلة غير متسقة."
+      },
+      "optionExplanations": [
+        null,
+        {
+          "en": "Velocity is LT⁻¹, so mv is MLT⁻¹, not MLT⁻².",
+          "ar": "بُعد السرعة LT⁻¹، فبُعد mv هو MLT⁻¹ وليس MLT⁻²."
+        },
+        {
+          "en": "Force is MLT⁻², not MLT⁻¹.",
+          "ar": "بُعد القوة MLT⁻² وليس MLT⁻¹."
+        },
+        {
+          "en": "Mass has the dimension M; the difference is in the power of T.",
+          "ar": "للكتلة البُعد M؛ والاختلاف في أس T."
+        }
+      ]
+    },
+    {
+      "type": "mcq",
+      "prompt": {
+        "en": "In s = ut + ½at², what are the dimensions of the constant ½?",
+        "ar": "في المعادلة s = ut + ½at²، ما أبعاد الثابت ½؟"
+      },
+      "options": [
+        {
+          "en": "L",
+          "ar": "L"
+        },
+        {
+          "en": "LT⁻²",
+          "ar": "LT⁻²"
+        },
+        {
+          "en": "It is dimensionless",
+          "ar": "عديم الأبعاد"
+        },
+        {
+          "en": "T²",
+          "ar": "T²"
+        }
+      ],
+      "correct": 2,
+      "explanation": {
+        "en": "½ is a numerical constant, so it is dimensionless and does not affect the check.",
+        "ar": "½ ثابت عددي، فهو عديم الأبعاد ولا يؤثر في التحقق."
+      },
+      "optionExplanations": [
+        {
+          "en": "L is the dimension of s, ut and at², not of the number ½.",
+          "ar": "L هو بُعد s و ut و at²، وليس بُعد العدد ½."
+        },
+        {
+          "en": "That is the dimension of the acceleration a.",
+          "ar": "هذا بُعد التسارع a."
+        },
+        null,
+        {
+          "en": "That is the dimension of t².",
+          "ar": "هذا بُعد t²."
+        }
+      ]
+    },
+    {
+      "type": "mcq",
+      "prompt": {
+        "en": "Which of these is a vector quantity?",
+        "ar": "أي مما يأتي كمية متجهة؟"
+      },
+      "options": [
+        {
+          "en": "Distance",
+          "ar": "المسافة"
+        },
+        {
+          "en": "Displacement",
+          "ar": "الإزاحة"
+        },
+        {
+          "en": "Energy",
+          "ar": "الطاقة"
+        },
+        {
+          "en": "Temperature",
+          "ar": "درجة الحرارة"
+        }
+      ],
+      "correct": 1,
+      "explanation": {
+        "en": "Displacement has both magnitude and direction.",
+        "ar": "للإزاحة مقدار واتجاه معاً."
+      },
+      "optionExplanations": [
+        {
+          "en": "Distance is the length of the path; it has magnitude only.",
+          "ar": "المسافة هي طول المسار ولها مقدار فقط."
+        },
+        null,
+        {
+          "en": "Energy is in the list of scalar quantities.",
+          "ar": "الطاقة من الكميات القياسية."
+        },
+        {
+          "en": "Temperature has magnitude only.",
+          "ar": "لدرجة الحرارة مقدار فقط."
+        }
+      ]
+    },
+    {
+      "type": "mcq",
+      "prompt": {
+        "en": "A robot moves 4 m east and then 3 m north. What is the magnitude of its displacement?",
+        "ar": "يتحرك روبوت 4 m شرقاً ثم 3 m شمالاً. ما مقدار إزاحته؟"
+      },
+      "options": [
+        {
+          "en": "7 m",
+          "ar": "7 m"
+        },
+        {
+          "en": "1 m",
+          "ar": "1 m"
+        },
+        {
+          "en": "25 m",
+          "ar": "25 m"
+        },
+        {
+          "en": "5 m",
+          "ar": "5 m"
+        }
+      ],
+      "correct": 3,
+      "explanation": {
+        "en": "R = √(4² + 3²) = √25 = 5 m.",
+        "ar": "R = √(4² + 3²) = √25 = 5 m."
+      },
+      "optionExplanations": [
+        {
+          "en": "7 m is the distance, the total length of the path (4 + 3).",
+          "ar": "7 m هي المسافة، أي الطول الكلي للمسار (4 + 3)."
+        },
+        {
+          "en": "The movements are perpendicular, so we do not subtract them.",
+          "ar": "الحركتان متعامدتان، فلا نطرحهما."
+        },
+        {
+          "en": "That is R²; take the square root.",
+          "ar": "هذا R²؛ خذ الجذر التربيعي."
+        },
+        null
+      ]
+    },
+    {
+      "type": "mcq",
+      "prompt": {
+        "en": "What does the length of a vector’s arrow represent?",
+        "ar": "ماذا يمثل طول سهم المتجه؟"
+      },
+      "options": [
+        {
+          "en": "Its magnitude",
+          "ar": "مقداره"
+        },
+        {
+          "en": "Its direction",
+          "ar": "اتجاهه"
+        },
+        {
+          "en": "Its direction angle",
+          "ar": "زاوية اتجاهه"
+        },
+        {
+          "en": "Its tail",
+          "ar": "ذيله"
+        }
+      ],
+      "correct": 0,
+      "explanation": {
+        "en": "The length represents the magnitude, while the arrowhead indicates the direction.",
+        "ar": "الطول يمثل المقدار، ورأس السهم يشير إلى الاتجاه."
+      },
+      "optionExplanations": [
+        null,
+        {
+          "en": "The direction is shown by the arrowhead.",
+          "ar": "الاتجاه يبيّنه رأس السهم."
+        },
+        {
+          "en": "The angle is measured from the positive x-axis.",
+          "ar": "الزاوية تُقاس من محور x الموجب."
+        },
+        {
+          "en": "The tail is only the starting point of the arrow.",
+          "ar": "الذيل هو نقطة بداية السهم فقط."
+        }
+      ]
+    },
+    {
+      "type": "mcq",
+      "prompt": {
+        "en": "A 100 N force acts at 30° above the positive x-axis. What is its horizontal component?",
+        "ar": "قوة مقدارها 100 N تؤثر بزاوية 30° فوق محور x الموجب. ما مركبتها الأفقية؟"
+      },
+      "options": [
+        {
+          "en": "50 N",
+          "ar": "50 N"
+        },
+        {
+          "en": "100 N",
+          "ar": "100 N"
+        },
+        {
+          "en": "86.60 N",
+          "ar": "86.60 N"
+        },
+        {
+          "en": "30 N",
+          "ar": "30 N"
+        }
+      ],
+      "correct": 2,
+      "explanation": {
+        "en": "Fx = F cos θ = 100 cos 30° = 86.60 N.",
+        "ar": "Fx = F cos θ = 100 cos 30° = 86.60 N."
+      },
+      "optionExplanations": [
+        {
+          "en": "That is the vertical component, 100 sin 30°.",
+          "ar": "هذه المركبة العمودية 100 sin 30°."
+        },
+        {
+          "en": "That is the magnitude of the force itself.",
+          "ar": "هذا مقدار القوة نفسها."
+        },
+        null,
+        {
+          "en": "30 is the angle in degrees, not a force.",
+          "ar": "30 هي الزاوية بالدرجات وليست قوة."
+        }
+      ]
+    },
+    {
+      "type": "mcq",
+      "prompt": {
+        "en": "In the second quadrant, the signs of the components (x, y) are:",
+        "ar": "في الربع الثاني تكون إشارتا المركبتين (x, y):"
+      },
+      "options": [
+        {
+          "en": "Both positive",
+          "ar": "كلتاهما موجبة"
+        },
+        {
+          "en": "x negative, y positive",
+          "ar": "x سالبة و y موجبة"
+        },
+        {
+          "en": "Both negative",
+          "ar": "كلتاهما سالبة"
+        },
+        {
+          "en": "x positive, y negative",
+          "ar": "x موجبة و y سالبة"
+        }
+      ],
+      "correct": 1,
+      "explanation": {
+        "en": "In the second quadrant the vector points left and up: (−, +).",
+        "ar": "في الربع الثاني يتجه المتجه إلى اليسار والأعلى، فتكون x سالبة و y موجبة."
+      },
+      "optionExplanations": [
+        {
+          "en": "That is the first quadrant.",
+          "ar": "هذا الربع الأول."
+        },
+        null,
+        {
+          "en": "That is the third quadrant.",
+          "ar": "هذا الربع الثالث."
+        },
+        {
+          "en": "That is the fourth quadrant.",
+          "ar": "هذا الربع الرابع."
+        }
+      ]
+    },
+    {
+      "type": "mcq",
+      "prompt": {
+        "en": "If Rx = 86.60 N and Ry = 110 N, what is the magnitude of the resultant?",
+        "ar": "إذا كانت Rx = 86.60 N و Ry = 110 N، فما مقدار المحصلة؟"
+      },
+      "options": [
+        {
+          "en": "196.60 N",
+          "ar": "196.60 N"
+        },
+        {
+          "en": "23.40 N",
+          "ar": "23.40 N"
+        },
+        {
+          "en": "51.79 N",
+          "ar": "51.79 N"
+        },
+        {
+          "en": "140 N",
+          "ar": "140 N"
+        }
+      ],
+      "correct": 3,
+      "explanation": {
+        "en": "R = √(86.60² + 110²) = 140 N.",
+        "ar": "R = √(86.60² + 110²) = 140 N."
+      },
+      "optionExplanations": [
+        {
+          "en": "That adds the components directly; they are perpendicular, so use the square root of the sum of squares.",
+          "ar": "هذا جمع مباشر للمركبتين؛ وهما متعامدتان، فنستخدم جذر مجموع المربعين."
+        },
+        {
+          "en": "That subtracts the components.",
+          "ar": "هذا طرح للمركبتين."
+        },
+        {
+          "en": "51.79° is the direction angle of the resultant, not its magnitude.",
+          "ar": "51.79° هي زاوية اتجاه المحصلة وليست مقدارها."
+        },
+        null
+      ]
+    }
+  ]
+}
