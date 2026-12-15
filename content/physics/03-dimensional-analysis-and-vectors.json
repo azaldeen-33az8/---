@@ -466,12 +466,12 @@
     {
       "type": "example",
       "title": {
-        "en": "Example 1: Determine the dimensions of force",
-        "ar": "مثال 1: حدّد أبعاد القوة"
+        "en": "Example 1",
+        "ar": "مثال 1"
       },
       "text": {
-        "en": "Mass has the dimension M and acceleration LT⁻².",
-        "ar": "بُعد الكتلة M وبُعد التسارع LT⁻²."
+        "en": "Determine the dimensions of force.",
+        "ar": "حدّد أبعاد القوة."
       }
     },
     {
@@ -489,12 +489,12 @@
     {
       "type": "example",
       "title": {
-        "en": "Example 2: Determine the dimensions of pressure",
-        "ar": "مثال 2: حدّد أبعاد الضغط"
+        "en": "Example 2",
+        "ar": "مثال 2"
       },
       "text": {
-        "en": "Pressure is force divided by area.",
-        "ar": "الضغط قوة مقسومة على مساحة."
+        "en": "Determine the dimensions of pressure.",
+        "ar": "حدّد أبعاد الضغط."
       }
     },
     {
@@ -508,12 +508,12 @@
     {
       "type": "example",
       "title": {
-        "en": "Example 3: Determine the dimensions of density",
-        "ar": "مثال 3: حدّد أبعاد الكثافة"
+        "en": "Example 3",
+        "ar": "مثال 3"
       },
       "text": {
-        "en": "Density is mass divided by volume.",
-        "ar": "الكثافة كتلة مقسومة على حجم."
+        "en": "Determine the dimensions of density.",
+        "ar": "حدّد أبعاد الكثافة."
       }
     },
     {
@@ -759,12 +759,12 @@
     {
       "type": "example",
       "title": {
-        "en": "Example: A robot moves 4 m east and then 3 m north",
-        "ar": "مثال: يتحرك روبوت 4 m شرقاً ثم 3 m شمالاً"
+        "en": "Example",
+        "ar": "مثال"
       },
       "text": {
-        "en": "Find the distance, the displacement magnitude and its direction (north of east).",
-        "ar": "أوجد المسافة ومقدار الإزاحة واتجاهها (شمال الشرق)."
+        "en": "A robot moves 4 m east and then 3 m north.",
+        "ar": "يتحرك روبوت 4 m شرقاً ثم 3 m شمالاً."
       }
     },
     {
@@ -780,12 +780,15 @@
       "text": "tan⁻¹(3/4) = 36.87°"
     },
     {
-      "type": "svg",
-      "xml": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 400 210\" direction=\"ltr\"><defs><marker id=\"p3b\" viewBox=\"0 0 10 10\" refX=\"9\" refY=\"5\" markerWidth=\"5\" markerHeight=\"5\" orient=\"auto\"><path d=\"M0 0L10 5 0 10z\" fill=\"#5AA9E6\"/></marker><marker id=\"p3g\" viewBox=\"0 0 10 10\" refX=\"9\" refY=\"5\" markerWidth=\"5\" markerHeight=\"5\" orient=\"auto\"><path d=\"M0 0L10 5 0 10z\" fill=\"#3ECF8E\"/></marker><marker id=\"p3r\" viewBox=\"0 0 10 10\" refX=\"9\" refY=\"5\" markerWidth=\"5\" markerHeight=\"5\" orient=\"auto\"><path d=\"M0 0L10 5 0 10z\" fill=\"#FF6B6B\"/></marker></defs><path d=\"M50 170H370M90 10V200\" stroke=\"#9AA0A8\" stroke-width=\"1.6\" fill=\"none\"/><line x1=\"90\" y1=\"170\" x2=\"265\" y2=\"170\" stroke=\"#5AA9E6\" stroke-width=\"4\" marker-end=\"url(#p3b)\"/><line x1=\"265\" y1=\"170\" x2=\"265\" y2=\"45\" stroke=\"#5AA9E6\" stroke-width=\"4\" marker-end=\"url(#p3b)\"/><line x1=\"90\" y1=\"170\" x2=\"261\" y2=\"47\" stroke=\"#3ECF8E\" stroke-width=\"4\" marker-end=\"url(#p3g)\"/><text x=\"180\" y=\"192\" text-anchor=\"middle\" font-size=\"17\" font-weight=\"700\" fill=\"#5AA9E6\">4 m</text><text x=\"278\" y=\"115\" text-anchor=\"start\" font-size=\"17\" font-weight=\"700\" fill=\"#5AA9E6\">3 m</text><text x=\"155\" y=\"100\" text-anchor=\"end\" font-size=\"17\" font-weight=\"700\" fill=\"#3ECF8E\">5 m</text></svg>",
-      "caption": {
-        "en": "The displacement (5 m) goes straight from the start to the end.",
-        "ar": "الإزاحة (5 m) تمتد مباشرة من البداية إلى النهاية."
+      "type": "paragraph",
+      "text": {
+        "en": "Direction: north of east.",
+        "ar": "الاتجاه: شمال الشرق."
       }
+    },
+    {
+      "type": "svg",
+      "xml": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 400 210\" direction=\"ltr\"><defs><marker id=\"p3b\" viewBox=\"0 0 10 10\" refX=\"9\" refY=\"5\" markerWidth=\"5\" markerHeight=\"5\" orient=\"auto\"><path d=\"M0 0L10 5 0 10z\" fill=\"#5AA9E6\"/></marker><marker id=\"p3g\" viewBox=\"0 0 10 10\" refX=\"9\" refY=\"5\" markerWidth=\"5\" markerHeight=\"5\" orient=\"auto\"><path d=\"M0 0L10 5 0 10z\" fill=\"#3ECF8E\"/></marker><marker id=\"p3r\" viewBox=\"0 0 10 10\" refX=\"9\" refY=\"5\" markerWidth=\"5\" markerHeight=\"5\" orient=\"auto\"><path d=\"M0 0L10 5 0 10z\" fill=\"#FF6B6B\"/></marker></defs><path d=\"M50 170H370M90 10V200\" stroke=\"#9AA0A8\" stroke-width=\"1.6\" fill=\"none\"/><line x1=\"90\" y1=\"170\" x2=\"265\" y2=\"170\" stroke=\"#5AA9E6\" stroke-width=\"4\" marker-end=\"url(#p3b)\"/><line x1=\"265\" y1=\"170\" x2=\"265\" y2=\"45\" stroke=\"#5AA9E6\" stroke-width=\"4\" marker-end=\"url(#p3b)\"/><line x1=\"90\" y1=\"170\" x2=\"261\" y2=\"47\" stroke=\"#3ECF8E\" stroke-width=\"4\" marker-end=\"url(#p3g)\"/><text x=\"180\" y=\"192\" text-anchor=\"middle\" font-size=\"17\" font-weight=\"700\" fill=\"#5AA9E6\">4 m</text><text x=\"278\" y=\"115\" text-anchor=\"start\" font-size=\"17\" font-weight=\"700\" fill=\"#5AA9E6\">3 m</text><text x=\"155\" y=\"100\" text-anchor=\"end\" font-size=\"17\" font-weight=\"700\" fill=\"#3ECF8E\">5 m</text></svg>"
     },
     {
       "type": "heading",
@@ -831,11 +834,7 @@
     },
     {
       "type": "svg",
-      "xml": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 380 215\" direction=\"ltr\"><defs><marker id=\"p3b\" viewBox=\"0 0 10 10\" refX=\"9\" refY=\"5\" markerWidth=\"5\" markerHeight=\"5\" orient=\"auto\"><path d=\"M0 0L10 5 0 10z\" fill=\"#5AA9E6\"/></marker><marker id=\"p3g\" viewBox=\"0 0 10 10\" refX=\"9\" refY=\"5\" markerWidth=\"5\" markerHeight=\"5\" orient=\"auto\"><path d=\"M0 0L10 5 0 10z\" fill=\"#3ECF8E\"/></marker><marker id=\"p3r\" viewBox=\"0 0 10 10\" refX=\"9\" refY=\"5\" markerWidth=\"5\" markerHeight=\"5\" orient=\"auto\"><path d=\"M0 0L10 5 0 10z\" fill=\"#FF6B6B\"/></marker></defs><path d=\"M40 180H360M90 10V205\" stroke=\"#9AA0A8\" stroke-width=\"1.6\" fill=\"none\"/><path d=\"M90 60H280V180\" fill=\"none\" stroke=\"#9AA0A8\" stroke-width=\"1.6\" stroke-dasharray=\"6 4\"/><line x1=\"90\" y1=\"180\" x2=\"280\" y2=\"180\" stroke=\"#FF6B6B\" stroke-width=\"4\" marker-end=\"url(#p3r)\"/><line x1=\"90\" y1=\"180\" x2=\"90\" y2=\"60\" stroke=\"#3ECF8E\" stroke-width=\"4\" marker-end=\"url(#p3g)\"/><line x1=\"90\" y1=\"180\" x2=\"277\" y2=\"62\" stroke=\"#5AA9E6\" stroke-width=\"4\" marker-end=\"url(#p3b)\"/><text x=\"140\" y=\"174\" text-anchor=\"middle\" font-size=\"17\" font-weight=\"700\" fill=\"#9AA0A8\">θ</text><text x=\"170\" y=\"108\" text-anchor=\"middle\" font-size=\"17\" font-weight=\"700\" fill=\"#5AA9E6\">A</text><text x=\"82\" y=\"125\" text-anchor=\"end\" font-size=\"17\" font-weight=\"700\" fill=\"#3ECF8E\">Ay</text><text x=\"188\" y=\"203\" text-anchor=\"middle\" font-size=\"17\" font-weight=\"700\" fill=\"#FF6B6B\">Ax = A cos θ</text></svg>",
-      "caption": {
-        "en": "The vector A and its two perpendicular components.",
-        "ar": "المتجه A ومركبتاه المتعامدتان."
-      }
+      "xml": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 380 215\" direction=\"ltr\"><defs><marker id=\"p3b\" viewBox=\"0 0 10 10\" refX=\"9\" refY=\"5\" markerWidth=\"5\" markerHeight=\"5\" orient=\"auto\"><path d=\"M0 0L10 5 0 10z\" fill=\"#5AA9E6\"/></marker><marker id=\"p3g\" viewBox=\"0 0 10 10\" refX=\"9\" refY=\"5\" markerWidth=\"5\" markerHeight=\"5\" orient=\"auto\"><path d=\"M0 0L10 5 0 10z\" fill=\"#3ECF8E\"/></marker><marker id=\"p3r\" viewBox=\"0 0 10 10\" refX=\"9\" refY=\"5\" markerWidth=\"5\" markerHeight=\"5\" orient=\"auto\"><path d=\"M0 0L10 5 0 10z\" fill=\"#FF6B6B\"/></marker></defs><path d=\"M40 180H360M90 10V205\" stroke=\"#9AA0A8\" stroke-width=\"1.6\" fill=\"none\"/><path d=\"M90 60H280V180\" fill=\"none\" stroke=\"#9AA0A8\" stroke-width=\"1.6\" stroke-dasharray=\"6 4\"/><line x1=\"90\" y1=\"180\" x2=\"280\" y2=\"180\" stroke=\"#FF6B6B\" stroke-width=\"4\" marker-end=\"url(#p3r)\"/><line x1=\"90\" y1=\"180\" x2=\"90\" y2=\"60\" stroke=\"#3ECF8E\" stroke-width=\"4\" marker-end=\"url(#p3g)\"/><line x1=\"90\" y1=\"180\" x2=\"277\" y2=\"62\" stroke=\"#5AA9E6\" stroke-width=\"4\" marker-end=\"url(#p3b)\"/><text x=\"140\" y=\"174\" text-anchor=\"middle\" font-size=\"17\" font-weight=\"700\" fill=\"#9AA0A8\">θ</text><text x=\"170\" y=\"108\" text-anchor=\"middle\" font-size=\"17\" font-weight=\"700\" fill=\"#5AA9E6\">A</text><text x=\"82\" y=\"125\" text-anchor=\"end\" font-size=\"17\" font-weight=\"700\" fill=\"#3ECF8E\">Ay</text><text x=\"188\" y=\"203\" text-anchor=\"middle\" font-size=\"17\" font-weight=\"700\" fill=\"#FF6B6B\">Ax = A cos θ</text></svg>"
     },
     {
       "type": "example",
@@ -992,11 +991,7 @@
     },
     {
       "type": "svg",
-      "xml": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 650 215\" direction=\"ltr\"><defs><marker id=\"p3b\" viewBox=\"0 0 10 10\" refX=\"9\" refY=\"5\" markerWidth=\"5\" markerHeight=\"5\" orient=\"auto\"><path d=\"M0 0L10 5 0 10z\" fill=\"#5AA9E6\"/></marker><marker id=\"p3g\" viewBox=\"0 0 10 10\" refX=\"9\" refY=\"5\" markerWidth=\"5\" markerHeight=\"5\" orient=\"auto\"><path d=\"M0 0L10 5 0 10z\" fill=\"#3ECF8E\"/></marker><marker id=\"p3r\" viewBox=\"0 0 10 10\" refX=\"9\" refY=\"5\" markerWidth=\"5\" markerHeight=\"5\" orient=\"auto\"><path d=\"M0 0L10 5 0 10z\" fill=\"#FF6B6B\"/></marker></defs><line x1=\"60\" y1=\"180\" x2=\"220\" y2=\"180\" stroke=\"#5AA9E6\" stroke-width=\"4\" marker-end=\"url(#p3b)\"/><line x1=\"60\" y1=\"180\" x2=\"115\" y2=\"30\" stroke=\"#3ECF8E\" stroke-width=\"4\" marker-end=\"url(#p3g)\"/><path d=\"M115 30H275L220 180\" fill=\"none\" stroke=\"#9AA0A8\" stroke-width=\"1.6\" stroke-dasharray=\"6 4\"/><line x1=\"60\" y1=\"180\" x2=\"273\" y2=\"32\" stroke=\"#FF6B6B\" stroke-width=\"4\" marker-end=\"url(#p3r)\"/><text x=\"140\" y=\"204\" text-anchor=\"middle\" font-size=\"17\" font-weight=\"700\" fill=\"#5AA9E6\">A</text><text x=\"72\" y=\"105\" text-anchor=\"middle\" font-size=\"17\" font-weight=\"700\" fill=\"#3ECF8E\">B</text><text x=\"185\" y=\"118\" text-anchor=\"middle\" font-size=\"17\" font-weight=\"700\" fill=\"#FF6B6B\">R</text><line x1=\"370\" y1=\"180\" x2=\"530\" y2=\"180\" stroke=\"#5AA9E6\" stroke-width=\"4\" marker-end=\"url(#p3b)\"/><line x1=\"530\" y1=\"180\" x2=\"585\" y2=\"32\" stroke=\"#3ECF8E\" stroke-width=\"4\" marker-end=\"url(#p3g)\"/><line x1=\"370\" y1=\"180\" x2=\"583\" y2=\"30\" stroke=\"#FF6B6B\" stroke-width=\"4\" marker-end=\"url(#p3r)\"/><text x=\"450\" y=\"204\" text-anchor=\"middle\" font-size=\"17\" font-weight=\"700\" fill=\"#5AA9E6\">A</text><text x=\"577\" y=\"118\" text-anchor=\"middle\" font-size=\"17\" font-weight=\"700\" fill=\"#3ECF8E\">B</text><text x=\"465\" y=\"92\" text-anchor=\"middle\" font-size=\"17\" font-weight=\"700\" fill=\"#FF6B6B\">R</text></svg>",
-      "caption": {
-        "en": "Left: parallelogram method. Right: triangle method.",
-        "ar": "يساراً: طريقة متوازي الأضلاع. يميناً: طريقة المثلث."
-      }
+      "xml": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 650 215\" direction=\"ltr\"><defs><marker id=\"p3b\" viewBox=\"0 0 10 10\" refX=\"9\" refY=\"5\" markerWidth=\"5\" markerHeight=\"5\" orient=\"auto\"><path d=\"M0 0L10 5 0 10z\" fill=\"#5AA9E6\"/></marker><marker id=\"p3g\" viewBox=\"0 0 10 10\" refX=\"9\" refY=\"5\" markerWidth=\"5\" markerHeight=\"5\" orient=\"auto\"><path d=\"M0 0L10 5 0 10z\" fill=\"#3ECF8E\"/></marker><marker id=\"p3r\" viewBox=\"0 0 10 10\" refX=\"9\" refY=\"5\" markerWidth=\"5\" markerHeight=\"5\" orient=\"auto\"><path d=\"M0 0L10 5 0 10z\" fill=\"#FF6B6B\"/></marker></defs><line x1=\"60\" y1=\"180\" x2=\"220\" y2=\"180\" stroke=\"#5AA9E6\" stroke-width=\"4\" marker-end=\"url(#p3b)\"/><line x1=\"60\" y1=\"180\" x2=\"115\" y2=\"30\" stroke=\"#3ECF8E\" stroke-width=\"4\" marker-end=\"url(#p3g)\"/><path d=\"M115 30H275L220 180\" fill=\"none\" stroke=\"#9AA0A8\" stroke-width=\"1.6\" stroke-dasharray=\"6 4\"/><line x1=\"60\" y1=\"180\" x2=\"273\" y2=\"32\" stroke=\"#FF6B6B\" stroke-width=\"4\" marker-end=\"url(#p3r)\"/><text x=\"165\" y=\"16\" text-anchor=\"middle\" font-size=\"17\" font-weight=\"700\" fill=\"#9AA0A8\">Parallelogram Method</text><text x=\"475\" y=\"16\" text-anchor=\"middle\" font-size=\"17\" font-weight=\"700\" fill=\"#9AA0A8\">Triangle Method</text><text x=\"140\" y=\"204\" text-anchor=\"middle\" font-size=\"17\" font-weight=\"700\" fill=\"#5AA9E6\">A</text><text x=\"72\" y=\"105\" text-anchor=\"middle\" font-size=\"17\" font-weight=\"700\" fill=\"#3ECF8E\">B</text><text x=\"185\" y=\"118\" text-anchor=\"middle\" font-size=\"17\" font-weight=\"700\" fill=\"#FF6B6B\">R</text><line x1=\"370\" y1=\"180\" x2=\"530\" y2=\"180\" stroke=\"#5AA9E6\" stroke-width=\"4\" marker-end=\"url(#p3b)\"/><line x1=\"530\" y1=\"180\" x2=\"585\" y2=\"32\" stroke=\"#3ECF8E\" stroke-width=\"4\" marker-end=\"url(#p3g)\"/><line x1=\"370\" y1=\"180\" x2=\"583\" y2=\"30\" stroke=\"#FF6B6B\" stroke-width=\"4\" marker-end=\"url(#p3r)\"/><text x=\"450\" y=\"204\" text-anchor=\"middle\" font-size=\"17\" font-weight=\"700\" fill=\"#5AA9E6\">A</text><text x=\"577\" y=\"118\" text-anchor=\"middle\" font-size=\"17\" font-weight=\"700\" fill=\"#3ECF8E\">B</text><text x=\"465\" y=\"92\" text-anchor=\"middle\" font-size=\"17\" font-weight=\"700\" fill=\"#FF6B6B\">R</text></svg>"
     },
     {
       "type": "heading",
@@ -1069,11 +1064,7 @@
     },
     {
       "type": "svg",
-      "xml": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 400 235\" direction=\"ltr\"><defs><marker id=\"p3b\" viewBox=\"0 0 10 10\" refX=\"9\" refY=\"5\" markerWidth=\"5\" markerHeight=\"5\" orient=\"auto\"><path d=\"M0 0L10 5 0 10z\" fill=\"#5AA9E6\"/></marker><marker id=\"p3g\" viewBox=\"0 0 10 10\" refX=\"9\" refY=\"5\" markerWidth=\"5\" markerHeight=\"5\" orient=\"auto\"><path d=\"M0 0L10 5 0 10z\" fill=\"#3ECF8E\"/></marker><marker id=\"p3r\" viewBox=\"0 0 10 10\" refX=\"9\" refY=\"5\" markerWidth=\"5\" markerHeight=\"5\" orient=\"auto\"><path d=\"M0 0L10 5 0 10z\" fill=\"#FF6B6B\"/></marker></defs><path d=\"M50 200H380M120 10V228\" stroke=\"#9AA0A8\" stroke-width=\"1.6\" fill=\"none\"/><line x1=\"120\" y1=\"200\" x2=\"223\" y2=\"141\" stroke=\"#5AA9E6\" stroke-width=\"4\" marker-end=\"url(#p3b)\"/><line x1=\"120\" y1=\"200\" x2=\"120\" y2=\"130\" stroke=\"#3ECF8E\" stroke-width=\"4\" marker-end=\"url(#p3g)\"/><path d=\"M120 130L224 70V141\" fill=\"none\" stroke=\"#9AA0A8\" stroke-width=\"1.6\" stroke-dasharray=\"6 4\"/><line x1=\"120\" y1=\"200\" x2=\"222\" y2=\"72\" stroke=\"#FF6B6B\" stroke-width=\"4\" marker-end=\"url(#p3r)\"/><text x=\"234\" y=\"62\" text-anchor=\"start\" font-size=\"17\" font-weight=\"700\" fill=\"#FF6B6B\">R = 140 N</text><text x=\"234\" y=\"150\" text-anchor=\"start\" font-size=\"17\" font-weight=\"700\" fill=\"#5AA9E6\">F₁ = 100 N</text><text x=\"110\" y=\"165\" text-anchor=\"end\" font-size=\"17\" font-weight=\"700\" fill=\"#3ECF8E\">F₂ = 60 N</text></svg>",
-      "caption": {
-        "en": "The two forces and their resultant.",
-        "ar": "القوتان ومحصلتهما."
-      }
+      "xml": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 400 235\" direction=\"ltr\"><defs><marker id=\"p3b\" viewBox=\"0 0 10 10\" refX=\"9\" refY=\"5\" markerWidth=\"5\" markerHeight=\"5\" orient=\"auto\"><path d=\"M0 0L10 5 0 10z\" fill=\"#5AA9E6\"/></marker><marker id=\"p3g\" viewBox=\"0 0 10 10\" refX=\"9\" refY=\"5\" markerWidth=\"5\" markerHeight=\"5\" orient=\"auto\"><path d=\"M0 0L10 5 0 10z\" fill=\"#3ECF8E\"/></marker><marker id=\"p3r\" viewBox=\"0 0 10 10\" refX=\"9\" refY=\"5\" markerWidth=\"5\" markerHeight=\"5\" orient=\"auto\"><path d=\"M0 0L10 5 0 10z\" fill=\"#FF6B6B\"/></marker></defs><path d=\"M50 200H380M120 10V228\" stroke=\"#9AA0A8\" stroke-width=\"1.6\" fill=\"none\"/><line x1=\"120\" y1=\"200\" x2=\"223\" y2=\"141\" stroke=\"#5AA9E6\" stroke-width=\"4\" marker-end=\"url(#p3b)\"/><line x1=\"120\" y1=\"200\" x2=\"120\" y2=\"130\" stroke=\"#3ECF8E\" stroke-width=\"4\" marker-end=\"url(#p3g)\"/><path d=\"M120 130L224 70V141\" fill=\"none\" stroke=\"#9AA0A8\" stroke-width=\"1.6\" stroke-dasharray=\"6 4\"/><line x1=\"120\" y1=\"200\" x2=\"222\" y2=\"72\" stroke=\"#FF6B6B\" stroke-width=\"4\" marker-end=\"url(#p3r)\"/><text x=\"234\" y=\"62\" text-anchor=\"start\" font-size=\"17\" font-weight=\"700\" fill=\"#FF6B6B\">R = 140 N</text><text x=\"234\" y=\"150\" text-anchor=\"start\" font-size=\"17\" font-weight=\"700\" fill=\"#5AA9E6\">F₁ = 100 N</text><text x=\"110\" y=\"165\" text-anchor=\"end\" font-size=\"17\" font-weight=\"700\" fill=\"#3ECF8E\">F₂ = 60 N</text></svg>"
     },
     {
       "type": "heading",
