@@ -1,0 +1,1753 @@
+{
+  "class": "computer-fundamentals",
+  "number": 4,
+  "slug": "word-processing-microsoft-word",
+  "title": {
+    "en": "Word Processing: Microsoft Word",
+    "ar": "معالجة النصوص: Microsoft Word"
+  },
+  "summary": {
+    "en": "Microsoft Word step by step: the workspace, creating, saving and editing documents, character and paragraph formatting, lists and styles, page layout, headers and tables, pictures and shapes, references, review tools, mail merge, views, and exporting and printing.",
+    "ar": "Microsoft Word خطوة بخطوة: مساحة العمل، وإنشاء المستندات وحفظها وتحريرها، وتنسيق الأحرف والفقرات، والقوائم والأنماط، وتخطيط الصفحة، والرؤوس والجداول، والصور والأشكال، والمراجع، وأدوات المراجعة، ودمج المراسلات، وطرق العرض، والتصدير والطباعة."
+  },
+  "blocks": [
+    {
+      "type": "heading",
+      "level": 2,
+      "text": {
+        "en": "1. Word processing and document structure",
+        "ar": "1. معالجة النصوص وبنية المستند"
+      }
+    },
+    {
+      "type": "paragraph",
+      "text": {
+        "en": "Word processing combines writing, editing, formatting and publication. A document contains characters, paragraphs, sections and pages. Paragraph marks store paragraph formatting; section breaks allow independent page settings.",
+        "ar": "تجمع معالجة النصوص بين الكتابة والتحرير والتنسيق والنشر. يحتوي المستند على أحرف وفقرات وأقسام وصفحات. تخزّن علامات الفقرة تنسيق الفقرة، وتتيح فواصل الأقسام إعدادات صفحات مستقلة."
+      }
+    },
+    {
+      "type": "heading",
+      "level": 3,
+      "text": {
+        "en": "How to use the command",
+        "ar": "طريقة استخدام الأمر"
+      }
+    },
+    {
+      "type": "paragraph",
+      "text": {
+        "en": "Open a document; choose Home > Paragraph > Show/Hide ¶. Observe spaces, paragraph marks and breaks. Click again to hide them.",
+        "ar": "افتح مستنداً، ثم اختر Home > Paragraph > Show/Hide ¶. لاحظ المسافات وعلامات الفقرات والفواصل. انقر مرة أخرى لإخفائها."
+      }
+    },
+    {
+      "type": "svg",
+      "xml": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 640 270\"><rect width=\"640\" height=\"270\" fill=\"#8d969d\"/><rect width=\"640\" height=\"28\" fill=\"#2b2f33\"/><text x=\"12\" y=\"19\" font-family=\"Segoe UI,Arial,sans-serif\" fill=\"#fff\" font-size=\"13\" font-weight=\"700\">Document1 - Word  |  Annotated interface diagram / مخطط توضيحي للواجهة</text><rect y=\"28\" width=\"640\" height=\"26\" fill=\"#e9ecef\"/><text x=\"41\" y=\"46\" font-family=\"Segoe UI,Arial,sans-serif\" text-anchor=\"middle\" font-size=\"12\"  fill=\"#333\">File</text><rect x=\"78\" y=\"31\" width=\"62\" height=\"20\" fill=\"#fff\" stroke=\"#333\" stroke-width=\"1.5\"/><text x=\"109\" y=\"46\" font-family=\"Segoe UI,Arial,sans-serif\" text-anchor=\"middle\" font-size=\"12\" font-weight=\"700\" fill=\"#333\">Home</text><text x=\"177\" y=\"46\" font-family=\"Segoe UI,Arial,sans-serif\" text-anchor=\"middle\" font-size=\"12\"  fill=\"#333\">Insert</text><text x=\"245\" y=\"46\" font-family=\"Segoe UI,Arial,sans-serif\" text-anchor=\"middle\" font-size=\"12\"  fill=\"#333\">Design</text><text x=\"313\" y=\"46\" font-family=\"Segoe UI,Arial,sans-serif\" text-anchor=\"middle\" font-size=\"12\"  fill=\"#333\">Layout</text><text x=\"381\" y=\"46\" font-family=\"Segoe UI,Arial,sans-serif\" text-anchor=\"middle\" font-size=\"12\"  fill=\"#333\">References</text><text x=\"449\" y=\"46\" font-family=\"Segoe UI,Arial,sans-serif\" text-anchor=\"middle\" font-size=\"12\"  fill=\"#333\">Mailings</text><text x=\"517\" y=\"46\" font-family=\"Segoe UI,Arial,sans-serif\" text-anchor=\"middle\" font-size=\"12\"  fill=\"#333\">Review</text><text x=\"585\" y=\"46\" font-family=\"Segoe UI,Arial,sans-serif\" text-anchor=\"middle\" font-size=\"12\"  fill=\"#333\">View</text><rect y=\"54\" width=\"640\" height=\"36\" fill=\"#e9ecef\"/><rect x=\"10\" y=\"59\" width=\"330\" height=\"26\" fill=\"#c8ced3\" stroke=\"#333\" stroke-width=\"2\"/><text x=\"18\" y=\"77\" font-family=\"Segoe UI,Arial,sans-serif\" font-size=\"13\" font-weight=\"700\" fill=\"#1F2933\">Show/Hide ¶ — إظهار/إخفاء ¶</text><text x=\"355\" y=\"72\" font-family=\"Segoe UI,Arial,sans-serif\" font-size=\"11\" font-weight=\"700\" fill=\"#333\">Highlighted command or group</text><text x=\"355\" y=\"85\" font-family=\"Segoe UI,Arial,sans-serif\" font-size=\"11\" fill=\"#0B5D52\">الأمر أو المجموعة المميَّزة</text><rect x=\"110\" y=\"98\" width=\"420\" height=\"138\" fill=\"#fff\" stroke=\"#777\"/><text x=\"128\" y=\"120\" font-family=\"Segoe UI,Arial,sans-serif\" font-size=\"13\" font-weight=\"700\" fill=\"#222\">Title ¶</text><text x=\"512\" y=\"137\" font-family=\"Segoe UI,Arial,sans-serif\" text-anchor=\"end\" font-size=\"12\" fill=\"#0B5D52\" direction=\"rtl\">العنوان ¶</text><path d=\"M122 142H518\" stroke=\"#c9cfd4\" stroke-dasharray=\"2 3\"/><text x=\"128\" y=\"160\" font-family=\"Segoe UI,Arial,sans-serif\" font-size=\"13\" font-weight=\"700\" fill=\"#222\">First paragraph. ¶</text><text x=\"512\" y=\"177\" font-family=\"Segoe UI,Arial,sans-serif\" text-anchor=\"end\" font-size=\"12\" fill=\"#0B5D52\" direction=\"rtl\">الفقرة الأولى. ¶</text><path d=\"M122 182H518\" stroke=\"#c9cfd4\" stroke-dasharray=\"2 3\"/><text x=\"128\" y=\"200\" font-family=\"Segoe UI,Arial,sans-serif\" font-size=\"13\" font-weight=\"700\" fill=\"#222\">Second paragraph. ¶</text><text x=\"512\" y=\"217\" font-family=\"Segoe UI,Arial,sans-serif\" text-anchor=\"end\" font-size=\"12\" fill=\"#0B5D52\" direction=\"rtl\">الفقرة الثانية. ¶</text><path d=\"M122 222H518\" stroke=\"#c9cfd4\" stroke-dasharray=\"2 3\"/><rect y=\"248\" width=\"640\" height=\"22\" fill=\"#7d878e\"/><text x=\"10\" y=\"263\" font-family=\"Segoe UI,Arial,sans-serif\" font-size=\"11\" fill=\"#fff\">Illustrative schematic — exact appearance varies by Word version. / مخطط توضيحي — يختلف المظهر الفعلي حسب إصدار Word.</text></svg>",
+      "caption": {
+        "en": "Figure 1. Home tab — Show/Hide ¶. Annotated instructional schematic, not a captured screenshot.",
+        "ar": "الشكل 1. تبويب Home — Show/Hide ¶. مخطط تعليمي توضيحي، وليس لقطة شاشة حقيقية."
+      }
+    },
+    {
+      "type": "callout",
+      "variant": "tip",
+      "text": {
+        "en": "**Key point —** Command location: Home > Show/Hide ¶. The desktop Windows version is assumed; names and placement may vary by release.",
+        "ar": "**النقطة الأساسية —** موقع الأمر: Home > Show/Hide ¶. يُفترض إصدار سطح المكتب لنظام Windows، وقد تختلف الأسماء والمواضع حسب الإصدار."
+      }
+    },
+    {
+      "type": "heading",
+      "level": 2,
+      "text": {
+        "en": "2. The Word workspace",
+        "ar": "2. مساحة عمل Word"
+      }
+    },
+    {
+      "type": "paragraph",
+      "text": {
+        "en": "The title bar identifies the document. The ribbon organizes commands into tabs and groups. The editing area displays pages, the status bar reports page and word counts, and the zoom control changes display magnification without changing printed size.",
+        "ar": "يعرّف شريط العنوان بالمستند. وينظّم الشريط (Ribbon) الأوامر في تبويبات ومجموعات. وتعرض منطقة التحرير الصفحات، ويعرض شريط الحالة عدد الصفحات والكلمات، ويغيّر عنصر التحكم بالتكبير (Zoom) درجة تكبير العرض دون تغيير الحجم المطبوع."
+      }
+    },
+    {
+      "type": "heading",
+      "level": 3,
+      "text": {
+        "en": "How to use the command",
+        "ar": "طريقة استخدام الأمر"
+      }
+    },
+    {
+      "type": "paragraph",
+      "text": {
+        "en": "Identify File, Home, Insert, Design, Layout, References, Mailings, Review and View. Select a tab to reveal its commands.",
+        "ar": "تعرّف على التبويبات File وHome وInsert وDesign وLayout وReferences وMailings وReview وView. اختر تبويباً لإظهار أوامره."
+      }
+    },
+    {
+      "type": "svg",
+      "xml": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 640 310\"><rect width=\"640\" height=\"310\" fill=\"#8d969d\"/><rect width=\"640\" height=\"28\" fill=\"#2b2f33\"/><text x=\"12\" y=\"19\" font-family=\"Segoe UI,Arial,sans-serif\" fill=\"#fff\" font-size=\"13\" font-weight=\"700\">Document1 - Word  |  Annotated interface diagram / مخطط توضيحي للواجهة</text><rect y=\"28\" width=\"640\" height=\"26\" fill=\"#e9ecef\"/><text x=\"41\" y=\"46\" font-family=\"Segoe UI,Arial,sans-serif\" text-anchor=\"middle\" font-size=\"12\"  fill=\"#333\">File</text><rect x=\"78\" y=\"31\" width=\"62\" height=\"20\" fill=\"#fff\" stroke=\"#333\" stroke-width=\"1.5\"/><text x=\"109\" y=\"46\" font-family=\"Segoe UI,Arial,sans-serif\" text-anchor=\"middle\" font-size=\"12\" font-weight=\"700\" fill=\"#333\">Home</text><text x=\"177\" y=\"46\" font-family=\"Segoe UI,Arial,sans-serif\" text-anchor=\"middle\" font-size=\"12\"  fill=\"#333\">Insert</text><text x=\"245\" y=\"46\" font-family=\"Segoe UI,Arial,sans-serif\" text-anchor=\"middle\" font-size=\"12\"  fill=\"#333\">Design</text><text x=\"313\" y=\"46\" font-family=\"Segoe UI,Arial,sans-serif\" text-anchor=\"middle\" font-size=\"12\"  fill=\"#333\">Layout</text><text x=\"381\" y=\"46\" font-family=\"Segoe UI,Arial,sans-serif\" text-anchor=\"middle\" font-size=\"12\"  fill=\"#333\">References</text><text x=\"449\" y=\"46\" font-family=\"Segoe UI,Arial,sans-serif\" text-anchor=\"middle\" font-size=\"12\"  fill=\"#333\">Mailings</text><text x=\"517\" y=\"46\" font-family=\"Segoe UI,Arial,sans-serif\" text-anchor=\"middle\" font-size=\"12\"  fill=\"#333\">Review</text><text x=\"585\" y=\"46\" font-family=\"Segoe UI,Arial,sans-serif\" text-anchor=\"middle\" font-size=\"12\"  fill=\"#333\">View</text><rect y=\"54\" width=\"640\" height=\"36\" fill=\"#e9ecef\"/><rect x=\"10\" y=\"59\" width=\"330\" height=\"26\" fill=\"#c8ced3\" stroke=\"#333\" stroke-width=\"2\"/><text x=\"18\" y=\"77\" font-family=\"Segoe UI,Arial,sans-serif\" font-size=\"13\" font-weight=\"700\" fill=\"#1F2933\">Ribbon — الشريط</text><text x=\"355\" y=\"72\" font-family=\"Segoe UI,Arial,sans-serif\" font-size=\"11\" font-weight=\"700\" fill=\"#333\">Highlighted command or group</text><text x=\"355\" y=\"85\" font-family=\"Segoe UI,Arial,sans-serif\" font-size=\"11\" fill=\"#0B5D52\">الأمر أو المجموعة المميَّزة</text><rect x=\"110\" y=\"98\" width=\"420\" height=\"178\" fill=\"#fff\" stroke=\"#777\"/><text x=\"128\" y=\"120\" font-family=\"Segoe UI,Arial,sans-serif\" font-size=\"13\" font-weight=\"700\" fill=\"#222\">Title bar</text><text x=\"512\" y=\"137\" font-family=\"Segoe UI,Arial,sans-serif\" text-anchor=\"end\" font-size=\"12\" fill=\"#0B5D52\" direction=\"rtl\">شريط العنوان</text><path d=\"M122 142H518\" stroke=\"#c9cfd4\" stroke-dasharray=\"2 3\"/><text x=\"128\" y=\"160\" font-family=\"Segoe UI,Arial,sans-serif\" font-size=\"13\" font-weight=\"700\" fill=\"#222\">Ribbon and command groups</text><text x=\"512\" y=\"177\" font-family=\"Segoe UI,Arial,sans-serif\" text-anchor=\"end\" font-size=\"12\" fill=\"#0B5D52\" direction=\"rtl\">الشريط ومجموعات الأوامر</text><path d=\"M122 182H518\" stroke=\"#c9cfd4\" stroke-dasharray=\"2 3\"/><text x=\"128\" y=\"200\" font-family=\"Segoe UI,Arial,sans-serif\" font-size=\"13\" font-weight=\"700\" fill=\"#222\">Document editing area</text><text x=\"512\" y=\"217\" font-family=\"Segoe UI,Arial,sans-serif\" text-anchor=\"end\" font-size=\"12\" fill=\"#0B5D52\" direction=\"rtl\">منطقة تحرير المستند</text><path d=\"M122 222H518\" stroke=\"#c9cfd4\" stroke-dasharray=\"2 3\"/><text x=\"128\" y=\"240\" font-family=\"Segoe UI,Arial,sans-serif\" font-size=\"13\" font-weight=\"700\" fill=\"#222\">Status bar and zoom</text><text x=\"512\" y=\"257\" font-family=\"Segoe UI,Arial,sans-serif\" text-anchor=\"end\" font-size=\"12\" fill=\"#0B5D52\" direction=\"rtl\">شريط الحالة والتكبير</text><path d=\"M122 262H518\" stroke=\"#c9cfd4\" stroke-dasharray=\"2 3\"/><rect y=\"288\" width=\"640\" height=\"22\" fill=\"#7d878e\"/><text x=\"10\" y=\"303\" font-family=\"Segoe UI,Arial,sans-serif\" font-size=\"11\" fill=\"#fff\">Illustrative schematic — exact appearance varies by Word version. / مخطط توضيحي — يختلف المظهر الفعلي حسب إصدار Word.</text></svg>",
+      "caption": {
+        "en": "Figure 2. Home tab — Ribbon. Annotated instructional schematic, not a captured screenshot.",
+        "ar": "الشكل 2. تبويب Home — Ribbon. مخطط تعليمي توضيحي، وليس لقطة شاشة حقيقية."
+      }
+    },
+    {
+      "type": "callout",
+      "variant": "tip",
+      "text": {
+        "en": "**Key point —** Command location: Home > Ribbon. The desktop Windows version is assumed; names and placement may vary by release.",
+        "ar": "**النقطة الأساسية —** موقع الأمر: Home > Ribbon. يُفترض إصدار سطح المكتب لنظام Windows، وقد تختلف الأسماء والمواضع حسب الإصدار."
+      }
+    },
+    {
+      "type": "heading",
+      "level": 2,
+      "text": {
+        "en": "3. Creating and opening documents",
+        "ar": "3. إنشاء المستندات وفتحها"
+      }
+    },
+    {
+      "type": "paragraph",
+      "text": {
+        "en": "A blank document starts without predefined content. Templates contain reusable layouts and styles. Open retrieves an existing file for editing.",
+        "ar": "يبدأ المستند الفارغ دون محتوى معدّ مسبقاً. وتحتوي القوالب على تخطيطات وأنماط قابلة لإعادة الاستخدام. ويستعيد الأمر Open ملفاً موجوداً لتحريره."
+      }
+    },
+    {
+      "type": "heading",
+      "level": 3,
+      "text": {
+        "en": "How to use the command",
+        "ar": "طريقة استخدام الأمر"
+      }
+    },
+    {
+      "type": "paragraph",
+      "text": {
+        "en": "Choose File > New > Blank document. To open a file, choose File > Open > Browse and select the document. Ctrl+N creates a new document; Ctrl+O opens one.",
+        "ar": "اختر File > New > Blank document. ولفتح ملف، اختر File > Open > Browse وحدّد المستند. ينشئ Ctrl+N مستنداً جديداً، ويفتح Ctrl+O مستنداً."
+      }
+    },
+    {
+      "type": "svg",
+      "xml": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 640 270\"><rect width=\"640\" height=\"270\" fill=\"#8d969d\"/><rect width=\"640\" height=\"28\" fill=\"#2b2f33\"/><text x=\"12\" y=\"19\" font-family=\"Segoe UI,Arial,sans-serif\" fill=\"#fff\" font-size=\"13\" font-weight=\"700\">Document1 - Word  |  Annotated interface diagram / مخطط توضيحي للواجهة</text><rect y=\"28\" width=\"640\" height=\"26\" fill=\"#e9ecef\"/><rect x=\"10\" y=\"31\" width=\"62\" height=\"20\" fill=\"#fff\" stroke=\"#333\" stroke-width=\"1.5\"/><text x=\"41\" y=\"46\" font-family=\"Segoe UI,Arial,sans-serif\" text-anchor=\"middle\" font-size=\"12\" font-weight=\"700\" fill=\"#333\">File</text><text x=\"109\" y=\"46\" font-family=\"Segoe UI,Arial,sans-serif\" text-anchor=\"middle\" font-size=\"12\"  fill=\"#333\">Home</text><text x=\"177\" y=\"46\" font-family=\"Segoe UI,Arial,sans-serif\" text-anchor=\"middle\" font-size=\"12\"  fill=\"#333\">Insert</text><text x=\"245\" y=\"46\" font-family=\"Segoe UI,Arial,sans-serif\" text-anchor=\"middle\" font-size=\"12\"  fill=\"#333\">Design</text><text x=\"313\" y=\"46\" font-family=\"Segoe UI,Arial,sans-serif\" text-anchor=\"middle\" font-size=\"12\"  fill=\"#333\">Layout</text><text x=\"381\" y=\"46\" font-family=\"Segoe UI,Arial,sans-serif\" text-anchor=\"middle\" font-size=\"12\"  fill=\"#333\">References</text><text x=\"449\" y=\"46\" font-family=\"Segoe UI,Arial,sans-serif\" text-anchor=\"middle\" font-size=\"12\"  fill=\"#333\">Mailings</text><text x=\"517\" y=\"46\" font-family=\"Segoe UI,Arial,sans-serif\" text-anchor=\"middle\" font-size=\"12\"  fill=\"#333\">Review</text><text x=\"585\" y=\"46\" font-family=\"Segoe UI,Arial,sans-serif\" text-anchor=\"middle\" font-size=\"12\"  fill=\"#333\">View</text><rect y=\"54\" width=\"640\" height=\"36\" fill=\"#e9ecef\"/><rect x=\"10\" y=\"59\" width=\"330\" height=\"26\" fill=\"#c8ced3\" stroke=\"#333\" stroke-width=\"2\"/><text x=\"18\" y=\"77\" font-family=\"Segoe UI,Arial,sans-serif\" font-size=\"13\" font-weight=\"700\" fill=\"#1F2933\">New / Open — جديد / فتح</text><text x=\"355\" y=\"72\" font-family=\"Segoe UI,Arial,sans-serif\" font-size=\"11\" font-weight=\"700\" fill=\"#333\">Highlighted command or group</text><text x=\"355\" y=\"85\" font-family=\"Segoe UI,Arial,sans-serif\" font-size=\"11\" fill=\"#0B5D52\">الأمر أو المجموعة المميَّزة</text><rect x=\"110\" y=\"98\" width=\"420\" height=\"138\" fill=\"#fff\" stroke=\"#777\"/><text x=\"128\" y=\"120\" font-family=\"Segoe UI,Arial,sans-serif\" font-size=\"13\" font-weight=\"700\" fill=\"#222\">New: Blank document</text><text x=\"512\" y=\"137\" font-family=\"Segoe UI,Arial,sans-serif\" text-anchor=\"end\" font-size=\"12\" fill=\"#0B5D52\" direction=\"rtl\">جديد: مستند فارغ</text><path d=\"M122 142H518\" stroke=\"#c9cfd4\" stroke-dasharray=\"2 3\"/><text x=\"128\" y=\"160\" font-family=\"Segoe UI,Arial,sans-serif\" font-size=\"13\" font-weight=\"700\" fill=\"#222\">Open: Browse</text><text x=\"512\" y=\"177\" font-family=\"Segoe UI,Arial,sans-serif\" text-anchor=\"end\" font-size=\"12\" fill=\"#0B5D52\" direction=\"rtl\">فتح: استعراض</text><path d=\"M122 182H518\" stroke=\"#c9cfd4\" stroke-dasharray=\"2 3\"/><text x=\"128\" y=\"200\" font-family=\"Segoe UI,Arial,sans-serif\" font-size=\"13\" font-weight=\"700\" fill=\"#222\">Recent documents</text><text x=\"512\" y=\"217\" font-family=\"Segoe UI,Arial,sans-serif\" text-anchor=\"end\" font-size=\"12\" fill=\"#0B5D52\" direction=\"rtl\">المستندات الأخيرة</text><path d=\"M122 222H518\" stroke=\"#c9cfd4\" stroke-dasharray=\"2 3\"/><rect y=\"248\" width=\"640\" height=\"22\" fill=\"#7d878e\"/><text x=\"10\" y=\"263\" font-family=\"Segoe UI,Arial,sans-serif\" font-size=\"11\" fill=\"#fff\">Illustrative schematic — exact appearance varies by Word version. / مخطط توضيحي — يختلف المظهر الفعلي حسب إصدار Word.</text></svg>",
+      "caption": {
+        "en": "Figure 3. File tab — New / Open. Annotated instructional schematic, not a captured screenshot.",
+        "ar": "الشكل 3. تبويب File — New / Open. مخطط تعليمي توضيحي، وليس لقطة شاشة حقيقية."
+      }
+    },
+    {
+      "type": "callout",
+      "variant": "tip",
+      "text": {
+        "en": "**Key point —** Command location: File > New / Open. The desktop Windows version is assumed; names and placement may vary by release.",
+        "ar": "**النقطة الأساسية —** موقع الأمر: File > New / Open. يُفترض إصدار سطح المكتب لنظام Windows، وقد تختلف الأسماء والمواضع حسب الإصدار."
+      }
+    },
+    {
+      "type": "heading",
+      "level": 2,
+      "text": {
+        "en": "4. Saving and file formats",
+        "ar": "4. الحفظ وصيغ الملفات"
+      }
+    },
+    {
+      "type": "paragraph",
+      "text": {
+        "en": "DOCX is the standard editable Word format; DOC is a legacy format. PDF preserves page layout for distribution; RTF retains basic rich formatting; TXT stores plain text.",
+        "ar": "DOCX هي صيغة Word القياسية القابلة للتحرير، وDOC صيغة قديمة. تحافظ PDF على تخطيط الصفحة لأغراض التوزيع، وتحتفظ RTF بالتنسيق الغني الأساسي، وتخزّن TXT نصاً عادياً."
+      }
+    },
+    {
+      "type": "heading",
+      "level": 3,
+      "text": {
+        "en": "How to use the command",
+        "ar": "طريقة استخدام الأمر"
+      }
+    },
+    {
+      "type": "paragraph",
+      "text": {
+        "en": "Choose File > Save As > Browse. Select the folder, enter a file name and select Word Document (*.docx). Use Ctrl+S to save later changes.",
+        "ar": "اختر File > Save As > Browse. حدّد المجلد، وأدخل اسم الملف، واختر Word Document (*.docx). استخدم Ctrl+S لحفظ التغييرات اللاحقة."
+      }
+    },
+    {
+      "type": "svg",
+      "xml": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 640 270\"><rect width=\"640\" height=\"270\" fill=\"#8d969d\"/><rect width=\"640\" height=\"28\" fill=\"#2b2f33\"/><text x=\"12\" y=\"19\" font-family=\"Segoe UI,Arial,sans-serif\" fill=\"#fff\" font-size=\"13\" font-weight=\"700\">Document1 - Word  |  Annotated interface diagram / مخطط توضيحي للواجهة</text><rect y=\"28\" width=\"640\" height=\"26\" fill=\"#e9ecef\"/><rect x=\"10\" y=\"31\" width=\"62\" height=\"20\" fill=\"#fff\" stroke=\"#333\" stroke-width=\"1.5\"/><text x=\"41\" y=\"46\" font-family=\"Segoe UI,Arial,sans-serif\" text-anchor=\"middle\" font-size=\"12\" font-weight=\"700\" fill=\"#333\">File</text><text x=\"109\" y=\"46\" font-family=\"Segoe UI,Arial,sans-serif\" text-anchor=\"middle\" font-size=\"12\"  fill=\"#333\">Home</text><text x=\"177\" y=\"46\" font-family=\"Segoe UI,Arial,sans-serif\" text-anchor=\"middle\" font-size=\"12\"  fill=\"#333\">Insert</text><text x=\"245\" y=\"46\" font-family=\"Segoe UI,Arial,sans-serif\" text-anchor=\"middle\" font-size=\"12\"  fill=\"#333\">Design</text><text x=\"313\" y=\"46\" font-family=\"Segoe UI,Arial,sans-serif\" text-anchor=\"middle\" font-size=\"12\"  fill=\"#333\">Layout</text><text x=\"381\" y=\"46\" font-family=\"Segoe UI,Arial,sans-serif\" text-anchor=\"middle\" font-size=\"12\"  fill=\"#333\">References</text><text x=\"449\" y=\"46\" font-family=\"Segoe UI,Arial,sans-serif\" text-anchor=\"middle\" font-size=\"12\"  fill=\"#333\">Mailings</text><text x=\"517\" y=\"46\" font-family=\"Segoe UI,Arial,sans-serif\" text-anchor=\"middle\" font-size=\"12\"  fill=\"#333\">Review</text><text x=\"585\" y=\"46\" font-family=\"Segoe UI,Arial,sans-serif\" text-anchor=\"middle\" font-size=\"12\"  fill=\"#333\">View</text><rect y=\"54\" width=\"640\" height=\"36\" fill=\"#e9ecef\"/><rect x=\"10\" y=\"59\" width=\"330\" height=\"26\" fill=\"#c8ced3\" stroke=\"#333\" stroke-width=\"2\"/><text x=\"18\" y=\"77\" font-family=\"Segoe UI,Arial,sans-serif\" font-size=\"13\" font-weight=\"700\" fill=\"#1F2933\">Save As — حفظ باسم</text><text x=\"355\" y=\"72\" font-family=\"Segoe UI,Arial,sans-serif\" font-size=\"11\" font-weight=\"700\" fill=\"#333\">Highlighted command or group</text><text x=\"355\" y=\"85\" font-family=\"Segoe UI,Arial,sans-serif\" font-size=\"11\" fill=\"#0B5D52\">الأمر أو المجموعة المميَّزة</text><rect x=\"110\" y=\"98\" width=\"420\" height=\"138\" fill=\"#fff\" stroke=\"#777\"/><text x=\"128\" y=\"120\" font-family=\"Segoe UI,Arial,sans-serif\" font-size=\"13\" font-weight=\"700\" fill=\"#222\">File name: Lecture.docx</text><text x=\"512\" y=\"137\" font-family=\"Segoe UI,Arial,sans-serif\" text-anchor=\"end\" font-size=\"12\" fill=\"#0B5D52\" direction=\"rtl\">اسم الملف: Lecture.docx</text><path d=\"M122 142H518\" stroke=\"#c9cfd4\" stroke-dasharray=\"2 3\"/><text x=\"128\" y=\"160\" font-family=\"Segoe UI,Arial,sans-serif\" font-size=\"13\" font-weight=\"700\" fill=\"#222\">Save as type: Word Document (*.docx)</text><text x=\"512\" y=\"177\" font-family=\"Segoe UI,Arial,sans-serif\" text-anchor=\"end\" font-size=\"12\" fill=\"#0B5D52\" direction=\"rtl\">نوع الحفظ: Word Document (*.docx)</text><path d=\"M122 182H518\" stroke=\"#c9cfd4\" stroke-dasharray=\"2 3\"/><text x=\"128\" y=\"200\" font-family=\"Segoe UI,Arial,sans-serif\" font-size=\"13\" font-weight=\"700\" fill=\"#222\">Save</text><text x=\"512\" y=\"217\" font-family=\"Segoe UI,Arial,sans-serif\" text-anchor=\"end\" font-size=\"12\" fill=\"#0B5D52\" direction=\"rtl\">حفظ</text><path d=\"M122 222H518\" stroke=\"#c9cfd4\" stroke-dasharray=\"2 3\"/><rect y=\"248\" width=\"640\" height=\"22\" fill=\"#7d878e\"/><text x=\"10\" y=\"263\" font-family=\"Segoe UI,Arial,sans-serif\" font-size=\"11\" fill=\"#fff\">Illustrative schematic — exact appearance varies by Word version. / مخطط توضيحي — يختلف المظهر الفعلي حسب إصدار Word.</text></svg>",
+      "caption": {
+        "en": "Figure 4. File tab — Save As. Annotated instructional schematic, not a captured screenshot.",
+        "ar": "الشكل 4. تبويب File — Save As. مخطط تعليمي توضيحي، وليس لقطة شاشة حقيقية."
+      }
+    },
+    {
+      "type": "callout",
+      "variant": "tip",
+      "text": {
+        "en": "**Key point —** Command location: File > Save As. The desktop Windows version is assumed; names and placement may vary by release.",
+        "ar": "**النقطة الأساسية —** موقع الأمر: File > Save As. يُفترض إصدار سطح المكتب لنظام Windows، وقد تختلف الأسماء والمواضع حسب الإصدار."
+      }
+    },
+    {
+      "type": "heading",
+      "level": 2,
+      "text": {
+        "en": "5. Selecting, cutting, copying and pasting",
+        "ar": "5. التحديد والقص والنسخ واللصق"
+      }
+    },
+    {
+      "type": "paragraph",
+      "text": {
+        "en": "The insertion point determines where typing begins. Selection identifies the text affected by a command. Cut moves content, Copy duplicates it, and Paste inserts clipboard content.",
+        "ar": "تحدّد نقطة الإدراج موضع بدء الكتابة. ويحدّد التحديدُ النصَّ الذي يتأثر بالأمر. ينقل القصّ (Cut) المحتوى، وينسخه النسخ (Copy)، ويُدرج اللصق (Paste) محتوى الحافظة."
+      }
+    },
+    {
+      "type": "heading",
+      "level": 3,
+      "text": {
+        "en": "How to use the command",
+        "ar": "طريقة استخدام الأمر"
+      }
+    },
+    {
+      "type": "paragraph",
+      "text": {
+        "en": "Drag across text to select it. Use Ctrl+X, Ctrl+C or Ctrl+V. Paste Options can keep source formatting, merge formatting or keep text only. Ctrl+A selects the document; Ctrl+Z undoes an action.",
+        "ar": "اسحب فوق النص لتحديده. استخدم Ctrl+X أو Ctrl+C أو Ctrl+V. يمكن لخيارات اللصق (Paste Options) الاحتفاظ بتنسيق المصدر، أو دمج التنسيق، أو الاحتفاظ بالنص فقط. يحدّد Ctrl+A المستند، ويتراجع Ctrl+Z عن إجراء."
+      }
+    },
+    {
+      "type": "svg",
+      "xml": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 640 270\"><rect width=\"640\" height=\"270\" fill=\"#8d969d\"/><rect width=\"640\" height=\"28\" fill=\"#2b2f33\"/><text x=\"12\" y=\"19\" font-family=\"Segoe UI,Arial,sans-serif\" fill=\"#fff\" font-size=\"13\" font-weight=\"700\">Document1 - Word  |  Annotated interface diagram / مخطط توضيحي للواجهة</text><rect y=\"28\" width=\"640\" height=\"26\" fill=\"#e9ecef\"/><text x=\"41\" y=\"46\" font-family=\"Segoe UI,Arial,sans-serif\" text-anchor=\"middle\" font-size=\"12\"  fill=\"#333\">File</text><rect x=\"78\" y=\"31\" width=\"62\" height=\"20\" fill=\"#fff\" stroke=\"#333\" stroke-width=\"1.5\"/><text x=\"109\" y=\"46\" font-family=\"Segoe UI,Arial,sans-serif\" text-anchor=\"middle\" font-size=\"12\" font-weight=\"700\" fill=\"#333\">Home</text><text x=\"177\" y=\"46\" font-family=\"Segoe UI,Arial,sans-serif\" text-anchor=\"middle\" font-size=\"12\"  fill=\"#333\">Insert</text><text x=\"245\" y=\"46\" font-family=\"Segoe UI,Arial,sans-serif\" text-anchor=\"middle\" font-size=\"12\"  fill=\"#333\">Design</text><text x=\"313\" y=\"46\" font-family=\"Segoe UI,Arial,sans-serif\" text-anchor=\"middle\" font-size=\"12\"  fill=\"#333\">Layout</text><text x=\"381\" y=\"46\" font-family=\"Segoe UI,Arial,sans-serif\" text-anchor=\"middle\" font-size=\"12\"  fill=\"#333\">References</text><text x=\"449\" y=\"46\" font-family=\"Segoe UI,Arial,sans-serif\" text-anchor=\"middle\" font-size=\"12\"  fill=\"#333\">Mailings</text><text x=\"517\" y=\"46\" font-family=\"Segoe UI,Arial,sans-serif\" text-anchor=\"middle\" font-size=\"12\"  fill=\"#333\">Review</text><text x=\"585\" y=\"46\" font-family=\"Segoe UI,Arial,sans-serif\" text-anchor=\"middle\" font-size=\"12\"  fill=\"#333\">View</text><rect y=\"54\" width=\"640\" height=\"36\" fill=\"#e9ecef\"/><rect x=\"10\" y=\"59\" width=\"330\" height=\"26\" fill=\"#c8ced3\" stroke=\"#333\" stroke-width=\"2\"/><text x=\"18\" y=\"77\" font-family=\"Segoe UI,Arial,sans-serif\" font-size=\"13\" font-weight=\"700\" fill=\"#1F2933\">Clipboard — الحافظة</text><text x=\"355\" y=\"72\" font-family=\"Segoe UI,Arial,sans-serif\" font-size=\"11\" font-weight=\"700\" fill=\"#333\">Highlighted command or group</text><text x=\"355\" y=\"85\" font-family=\"Segoe UI,Arial,sans-serif\" font-size=\"11\" fill=\"#0B5D52\">الأمر أو المجموعة المميَّزة</text><rect x=\"110\" y=\"98\" width=\"420\" height=\"138\" fill=\"#fff\" stroke=\"#777\"/><text x=\"128\" y=\"120\" font-family=\"Segoe UI,Arial,sans-serif\" font-size=\"13\" font-weight=\"700\" fill=\"#222\">Selected text → Copy</text><text x=\"512\" y=\"137\" font-family=\"Segoe UI,Arial,sans-serif\" text-anchor=\"end\" font-size=\"12\" fill=\"#0B5D52\" direction=\"rtl\">النص المحدَّد ← نسخ</text><path d=\"M122 142H518\" stroke=\"#c9cfd4\" stroke-dasharray=\"2 3\"/><text x=\"128\" y=\"160\" font-family=\"Segoe UI,Arial,sans-serif\" font-size=\"13\" font-weight=\"700\" fill=\"#222\">Clipboard → Paste</text><text x=\"512\" y=\"177\" font-family=\"Segoe UI,Arial,sans-serif\" text-anchor=\"end\" font-size=\"12\" fill=\"#0B5D52\" direction=\"rtl\">الحافظة ← لصق</text><path d=\"M122 182H518\" stroke=\"#c9cfd4\" stroke-dasharray=\"2 3\"/><text x=\"128\" y=\"200\" font-family=\"Segoe UI,Arial,sans-serif\" font-size=\"13\" font-weight=\"700\" fill=\"#222\">Keep Text Only</text><text x=\"512\" y=\"217\" font-family=\"Segoe UI,Arial,sans-serif\" text-anchor=\"end\" font-size=\"12\" fill=\"#0B5D52\" direction=\"rtl\">الاحتفاظ بالنص فقط</text><path d=\"M122 222H518\" stroke=\"#c9cfd4\" stroke-dasharray=\"2 3\"/><rect y=\"248\" width=\"640\" height=\"22\" fill=\"#7d878e\"/><text x=\"10\" y=\"263\" font-family=\"Segoe UI,Arial,sans-serif\" font-size=\"11\" fill=\"#fff\">Illustrative schematic — exact appearance varies by Word version. / مخطط توضيحي — يختلف المظهر الفعلي حسب إصدار Word.</text></svg>",
+      "caption": {
+        "en": "Figure 5. Home tab — Clipboard. Annotated instructional schematic, not a captured screenshot.",
+        "ar": "الشكل 5. تبويب Home — Clipboard. مخطط تعليمي توضيحي، وليس لقطة شاشة حقيقية."
+      }
+    },
+    {
+      "type": "callout",
+      "variant": "tip",
+      "text": {
+        "en": "**Key point —** Command location: Home > Clipboard. The desktop Windows version is assumed; names and placement may vary by release.",
+        "ar": "**النقطة الأساسية —** موقع الأمر: Home > Clipboard. يُفترض إصدار سطح المكتب لنظام Windows، وقد تختلف الأسماء والمواضع حسب الإصدار."
+      }
+    },
+    {
+      "type": "heading",
+      "level": 2,
+      "text": {
+        "en": "6. Find and Replace",
+        "ar": "6. البحث والاستبدال"
+      }
+    },
+    {
+      "type": "paragraph",
+      "text": {
+        "en": "Find locates matching text without altering it. Replace substitutes text. Match case and whole-word options refine the search.",
+        "ar": "يحدّد البحث (Find) موضع النص المطابق دون تغييره. ويستبدل الاستبدال (Replace) النص. وتعمل خيارات مطابقة حالة الأحرف والكلمة الكاملة على تدقيق البحث."
+      }
+    },
+    {
+      "type": "heading",
+      "level": 3,
+      "text": {
+        "en": "How to use the command",
+        "ar": "طريقة استخدام الأمر"
+      }
+    },
+    {
+      "type": "paragraph",
+      "text": {
+        "en": "Press Ctrl+H. Enter the original text in Find what and the new text in Replace with. Use Find Next and Replace to inspect each occurrence before using Replace All.",
+        "ar": "اضغط Ctrl+H. أدخل النص الأصلي في Find what والنص الجديد في Replace with. استخدم Find Next وReplace لفحص كل موضع قبل استخدام Replace All."
+      }
+    },
+    {
+      "type": "svg",
+      "xml": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 640 270\"><rect width=\"640\" height=\"270\" fill=\"#8d969d\"/><rect width=\"640\" height=\"28\" fill=\"#2b2f33\"/><text x=\"12\" y=\"19\" font-family=\"Segoe UI,Arial,sans-serif\" fill=\"#fff\" font-size=\"13\" font-weight=\"700\">Document1 - Word  |  Annotated interface diagram / مخطط توضيحي للواجهة</text><rect y=\"28\" width=\"640\" height=\"26\" fill=\"#e9ecef\"/><text x=\"41\" y=\"46\" font-family=\"Segoe UI,Arial,sans-serif\" text-anchor=\"middle\" font-size=\"12\"  fill=\"#333\">File</text><rect x=\"78\" y=\"31\" width=\"62\" height=\"20\" fill=\"#fff\" stroke=\"#333\" stroke-width=\"1.5\"/><text x=\"109\" y=\"46\" font-family=\"Segoe UI,Arial,sans-serif\" text-anchor=\"middle\" font-size=\"12\" font-weight=\"700\" fill=\"#333\">Home</text><text x=\"177\" y=\"46\" font-family=\"Segoe UI,Arial,sans-serif\" text-anchor=\"middle\" font-size=\"12\"  fill=\"#333\">Insert</text><text x=\"245\" y=\"46\" font-family=\"Segoe UI,Arial,sans-serif\" text-anchor=\"middle\" font-size=\"12\"  fill=\"#333\">Design</text><text x=\"313\" y=\"46\" font-family=\"Segoe UI,Arial,sans-serif\" text-anchor=\"middle\" font-size=\"12\"  fill=\"#333\">Layout</text><text x=\"381\" y=\"46\" font-family=\"Segoe UI,Arial,sans-serif\" text-anchor=\"middle\" font-size=\"12\"  fill=\"#333\">References</text><text x=\"449\" y=\"46\" font-family=\"Segoe UI,Arial,sans-serif\" text-anchor=\"middle\" font-size=\"12\"  fill=\"#333\">Mailings</text><text x=\"517\" y=\"46\" font-family=\"Segoe UI,Arial,sans-serif\" text-anchor=\"middle\" font-size=\"12\"  fill=\"#333\">Review</text><text x=\"585\" y=\"46\" font-family=\"Segoe UI,Arial,sans-serif\" text-anchor=\"middle\" font-size=\"12\"  fill=\"#333\">View</text><rect y=\"54\" width=\"640\" height=\"36\" fill=\"#e9ecef\"/><rect x=\"10\" y=\"59\" width=\"330\" height=\"26\" fill=\"#c8ced3\" stroke=\"#333\" stroke-width=\"2\"/><text x=\"18\" y=\"77\" font-family=\"Segoe UI,Arial,sans-serif\" font-size=\"13\" font-weight=\"700\" fill=\"#1F2933\">Replace — استبدال</text><text x=\"355\" y=\"72\" font-family=\"Segoe UI,Arial,sans-serif\" font-size=\"11\" font-weight=\"700\" fill=\"#333\">Highlighted command or group</text><text x=\"355\" y=\"85\" font-family=\"Segoe UI,Arial,sans-serif\" font-size=\"11\" fill=\"#0B5D52\">الأمر أو المجموعة المميَّزة</text><rect x=\"110\" y=\"98\" width=\"420\" height=\"138\" fill=\"#fff\" stroke=\"#777\"/><text x=\"128\" y=\"120\" font-family=\"Segoe UI,Arial,sans-serif\" font-size=\"13\" font-weight=\"700\" fill=\"#222\">Find what: computer</text><text x=\"512\" y=\"137\" font-family=\"Segoe UI,Arial,sans-serif\" text-anchor=\"end\" font-size=\"12\" fill=\"#0B5D52\" direction=\"rtl\">البحث عن: computer</text><path d=\"M122 142H518\" stroke=\"#c9cfd4\" stroke-dasharray=\"2 3\"/><text x=\"128\" y=\"160\" font-family=\"Segoe UI,Arial,sans-serif\" font-size=\"13\" font-weight=\"700\" fill=\"#222\">Replace with: system</text><text x=\"512\" y=\"177\" font-family=\"Segoe UI,Arial,sans-serif\" text-anchor=\"end\" font-size=\"12\" fill=\"#0B5D52\" direction=\"rtl\">استبدال بـ: system</text><path d=\"M122 182H518\" stroke=\"#c9cfd4\" stroke-dasharray=\"2 3\"/><text x=\"128\" y=\"200\" font-family=\"Segoe UI,Arial,sans-serif\" font-size=\"13\" font-weight=\"700\" fill=\"#222\">Find Next   Replace   Replace All</text><text x=\"512\" y=\"217\" font-family=\"Segoe UI,Arial,sans-serif\" text-anchor=\"end\" font-size=\"12\" fill=\"#0B5D52\" direction=\"rtl\">البحث عن التالي   استبدال   استبدال الكل</text><path d=\"M122 222H518\" stroke=\"#c9cfd4\" stroke-dasharray=\"2 3\"/><rect y=\"248\" width=\"640\" height=\"22\" fill=\"#7d878e\"/><text x=\"10\" y=\"263\" font-family=\"Segoe UI,Arial,sans-serif\" font-size=\"11\" fill=\"#fff\">Illustrative schematic — exact appearance varies by Word version. / مخطط توضيحي — يختلف المظهر الفعلي حسب إصدار Word.</text></svg>",
+      "caption": {
+        "en": "Figure 6. Home tab — Replace. Annotated instructional schematic, not a captured screenshot.",
+        "ar": "الشكل 6. تبويب Home — Replace. مخطط تعليمي توضيحي، وليس لقطة شاشة حقيقية."
+      }
+    },
+    {
+      "type": "callout",
+      "variant": "tip",
+      "text": {
+        "en": "**Key point —** Command location: Home > Replace. The desktop Windows version is assumed; names and placement may vary by release.",
+        "ar": "**النقطة الأساسية —** موقع الأمر: Home > Replace. يُفترض إصدار سطح المكتب لنظام Windows، وقد تختلف الأسماء والمواضع حسب الإصدار."
+      }
+    },
+    {
+      "type": "heading",
+      "level": 2,
+      "text": {
+        "en": "7. Font family, size and emphasis",
+        "ar": "7. نوع الخط وحجمه والتمييز"
+      }
+    },
+    {
+      "type": "paragraph",
+      "text": {
+        "en": "Character formatting changes selected text. Font family defines letter shapes; size is measured in points. Bold, italic and underline emphasize text. Font color and highlighting are different properties.",
+        "ar": "يغيّر تنسيق الأحرف النصَّ المحدَّد. يحدّد نوع الخط أشكال الحروف، ويُقاس الحجم بالنقاط. وتُبرز الأنماط الغامق والمائل والمسطَّر النص. ولون الخط والتظليل خاصيتان مختلفتان."
+      }
+    },
+    {
+      "type": "heading",
+      "level": 3,
+      "text": {
+        "en": "How to use the command",
+        "ar": "طريقة استخدام الأمر"
+      }
+    },
+    {
+      "type": "paragraph",
+      "text": {
+        "en": "Select text. In Home > Font choose Times New Roman and 14 pt. Use B, I or U; choose Font Color or Text Highlight Color. Ctrl+B, Ctrl+I and Ctrl+U toggle emphasis.",
+        "ar": "حدّد النص. من Home > Font اختر Times New Roman و14 pt. استخدم B أو I أو U، واختر Font Color أو Text Highlight Color. تعمل Ctrl+B وCtrl+I وCtrl+U على تشغيل التمييز وإيقافه."
+      }
+    },
+    {
+      "type": "svg",
+      "xml": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 640 270\"><rect width=\"640\" height=\"270\" fill=\"#8d969d\"/><rect width=\"640\" height=\"28\" fill=\"#2b2f33\"/><text x=\"12\" y=\"19\" font-family=\"Segoe UI,Arial,sans-serif\" fill=\"#fff\" font-size=\"13\" font-weight=\"700\">Document1 - Word  |  Annotated interface diagram / مخطط توضيحي للواجهة</text><rect y=\"28\" width=\"640\" height=\"26\" fill=\"#e9ecef\"/><text x=\"41\" y=\"46\" font-family=\"Segoe UI,Arial,sans-serif\" text-anchor=\"middle\" font-size=\"12\"  fill=\"#333\">File</text><rect x=\"78\" y=\"31\" width=\"62\" height=\"20\" fill=\"#fff\" stroke=\"#333\" stroke-width=\"1.5\"/><text x=\"109\" y=\"46\" font-family=\"Segoe UI,Arial,sans-serif\" text-anchor=\"middle\" font-size=\"12\" font-weight=\"700\" fill=\"#333\">Home</text><text x=\"177\" y=\"46\" font-family=\"Segoe UI,Arial,sans-serif\" text-anchor=\"middle\" font-size=\"12\"  fill=\"#333\">Insert</text><text x=\"245\" y=\"46\" font-family=\"Segoe UI,Arial,sans-serif\" text-anchor=\"middle\" font-size=\"12\"  fill=\"#333\">Design</text><text x=\"313\" y=\"46\" font-family=\"Segoe UI,Arial,sans-serif\" text-anchor=\"middle\" font-size=\"12\"  fill=\"#333\">Layout</text><text x=\"381\" y=\"46\" font-family=\"Segoe UI,Arial,sans-serif\" text-anchor=\"middle\" font-size=\"12\"  fill=\"#333\">References</text><text x=\"449\" y=\"46\" font-family=\"Segoe UI,Arial,sans-serif\" text-anchor=\"middle\" font-size=\"12\"  fill=\"#333\">Mailings</text><text x=\"517\" y=\"46\" font-family=\"Segoe UI,Arial,sans-serif\" text-anchor=\"middle\" font-size=\"12\"  fill=\"#333\">Review</text><text x=\"585\" y=\"46\" font-family=\"Segoe UI,Arial,sans-serif\" text-anchor=\"middle\" font-size=\"12\"  fill=\"#333\">View</text><rect y=\"54\" width=\"640\" height=\"36\" fill=\"#e9ecef\"/><rect x=\"10\" y=\"59\" width=\"330\" height=\"26\" fill=\"#c8ced3\" stroke=\"#333\" stroke-width=\"2\"/><text x=\"18\" y=\"77\" font-family=\"Segoe UI,Arial,sans-serif\" font-size=\"13\" font-weight=\"700\" fill=\"#1F2933\">Font — الخط</text><text x=\"355\" y=\"72\" font-family=\"Segoe UI,Arial,sans-serif\" font-size=\"11\" font-weight=\"700\" fill=\"#333\">Highlighted command or group</text><text x=\"355\" y=\"85\" font-family=\"Segoe UI,Arial,sans-serif\" font-size=\"11\" fill=\"#0B5D52\">الأمر أو المجموعة المميَّزة</text><rect x=\"110\" y=\"98\" width=\"420\" height=\"138\" fill=\"#fff\" stroke=\"#777\"/><text x=\"128\" y=\"120\" font-family=\"Segoe UI,Arial,sans-serif\" font-size=\"13\" font-weight=\"700\" fill=\"#222\">Times New Roman   14 pt</text><path d=\"M122 142H518\" stroke=\"#c9cfd4\" stroke-dasharray=\"2 3\"/><text x=\"128\" y=\"160\" font-family=\"Segoe UI,Arial,sans-serif\" font-size=\"13\" font-weight=\"700\" fill=\"#222\">Bold   Italic   Underline</text><text x=\"512\" y=\"177\" font-family=\"Segoe UI,Arial,sans-serif\" text-anchor=\"end\" font-size=\"12\" fill=\"#0B5D52\" direction=\"rtl\">غامق   مائل   مسطَّر</text><path d=\"M122 182H518\" stroke=\"#c9cfd4\" stroke-dasharray=\"2 3\"/><text x=\"128\" y=\"200\" font-family=\"Segoe UI,Arial,sans-serif\" font-size=\"13\" font-weight=\"700\" fill=\"#222\">Font Color   Highlight</text><text x=\"512\" y=\"217\" font-family=\"Segoe UI,Arial,sans-serif\" text-anchor=\"end\" font-size=\"12\" fill=\"#0B5D52\" direction=\"rtl\">لون الخط   تظليل</text><path d=\"M122 222H518\" stroke=\"#c9cfd4\" stroke-dasharray=\"2 3\"/><rect y=\"248\" width=\"640\" height=\"22\" fill=\"#7d878e\"/><text x=\"10\" y=\"263\" font-family=\"Segoe UI,Arial,sans-serif\" font-size=\"11\" fill=\"#fff\">Illustrative schematic — exact appearance varies by Word version. / مخطط توضيحي — يختلف المظهر الفعلي حسب إصدار Word.</text></svg>",
+      "caption": {
+        "en": "Figure 7. Home tab — Font. Annotated instructional schematic, not a captured screenshot.",
+        "ar": "الشكل 7. تبويب Home — Font. مخطط تعليمي توضيحي، وليس لقطة شاشة حقيقية."
+      }
+    },
+    {
+      "type": "callout",
+      "variant": "tip",
+      "text": {
+        "en": "**Key point —** Command location: Home > Font. The desktop Windows version is assumed; names and placement may vary by release.",
+        "ar": "**النقطة الأساسية —** موقع الأمر: Home > Font. يُفترض إصدار سطح المكتب لنظام Windows، وقد تختلف الأسماء والمواضع حسب الإصدار."
+      }
+    },
+    {
+      "type": "heading",
+      "level": 2,
+      "text": {
+        "en": "8. Superscript, subscript and clear formatting",
+        "ar": "8. الكتابة المرتفعة والمنخفضة ومسح التنسيق"
+      }
+    },
+    {
+      "type": "paragraph",
+      "text": {
+        "en": "Superscript raises characters above the baseline, while subscript lowers them. Clear All Formatting removes direct formatting from selected text.",
+        "ar": "ترفع الكتابة المرتفعة (Superscript) الأحرف فوق خط الأساس، بينما تخفضها الكتابة المنخفضة (Subscript). ويزيل Clear All Formatting التنسيق المباشر من النص المحدَّد."
+      }
+    },
+    {
+      "type": "heading",
+      "level": 3,
+      "text": {
+        "en": "How to use the command",
+        "ar": "طريقة استخدام الأمر"
+      }
+    },
+    {
+      "type": "paragraph",
+      "text": {
+        "en": "Select the relevant characters and choose Home > Font > Superscript or Subscript. Use Clear All Formatting to reset unwanted direct formatting.",
+        "ar": "حدّد الأحرف المعنية واختر Home > Font > Superscript أو Subscript. استخدم Clear All Formatting لإعادة ضبط التنسيق المباشر غير المرغوب فيه."
+      }
+    },
+    {
+      "type": "svg",
+      "xml": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 640 270\"><rect width=\"640\" height=\"270\" fill=\"#8d969d\"/><rect width=\"640\" height=\"28\" fill=\"#2b2f33\"/><text x=\"12\" y=\"19\" font-family=\"Segoe UI,Arial,sans-serif\" fill=\"#fff\" font-size=\"13\" font-weight=\"700\">Document1 - Word  |  Annotated interface diagram / مخطط توضيحي للواجهة</text><rect y=\"28\" width=\"640\" height=\"26\" fill=\"#e9ecef\"/><text x=\"41\" y=\"46\" font-family=\"Segoe UI,Arial,sans-serif\" text-anchor=\"middle\" font-size=\"12\"  fill=\"#333\">File</text><rect x=\"78\" y=\"31\" width=\"62\" height=\"20\" fill=\"#fff\" stroke=\"#333\" stroke-width=\"1.5\"/><text x=\"109\" y=\"46\" font-family=\"Segoe UI,Arial,sans-serif\" text-anchor=\"middle\" font-size=\"12\" font-weight=\"700\" fill=\"#333\">Home</text><text x=\"177\" y=\"46\" font-family=\"Segoe UI,Arial,sans-serif\" text-anchor=\"middle\" font-size=\"12\"  fill=\"#333\">Insert</text><text x=\"245\" y=\"46\" font-family=\"Segoe UI,Arial,sans-serif\" text-anchor=\"middle\" font-size=\"12\"  fill=\"#333\">Design</text><text x=\"313\" y=\"46\" font-family=\"Segoe UI,Arial,sans-serif\" text-anchor=\"middle\" font-size=\"12\"  fill=\"#333\">Layout</text><text x=\"381\" y=\"46\" font-family=\"Segoe UI,Arial,sans-serif\" text-anchor=\"middle\" font-size=\"12\"  fill=\"#333\">References</text><text x=\"449\" y=\"46\" font-family=\"Segoe UI,Arial,sans-serif\" text-anchor=\"middle\" font-size=\"12\"  fill=\"#333\">Mailings</text><text x=\"517\" y=\"46\" font-family=\"Segoe UI,Arial,sans-serif\" text-anchor=\"middle\" font-size=\"12\"  fill=\"#333\">Review</text><text x=\"585\" y=\"46\" font-family=\"Segoe UI,Arial,sans-serif\" text-anchor=\"middle\" font-size=\"12\"  fill=\"#333\">View</text><rect y=\"54\" width=\"640\" height=\"36\" fill=\"#e9ecef\"/><rect x=\"10\" y=\"59\" width=\"330\" height=\"26\" fill=\"#c8ced3\" stroke=\"#333\" stroke-width=\"2\"/><text x=\"18\" y=\"77\" font-family=\"Segoe UI,Arial,sans-serif\" font-size=\"13\" font-weight=\"700\" fill=\"#1F2933\">Font — الخط</text><text x=\"355\" y=\"72\" font-family=\"Segoe UI,Arial,sans-serif\" font-size=\"11\" font-weight=\"700\" fill=\"#333\">Highlighted command or group</text><text x=\"355\" y=\"85\" font-family=\"Segoe UI,Arial,sans-serif\" font-size=\"11\" fill=\"#0B5D52\">الأمر أو المجموعة المميَّزة</text><rect x=\"110\" y=\"98\" width=\"420\" height=\"138\" fill=\"#fff\" stroke=\"#777\"/><text x=\"128\" y=\"120\" font-family=\"Segoe UI,Arial,sans-serif\" font-size=\"13\" font-weight=\"700\" fill=\"#222\">x² superscript</text><text x=\"512\" y=\"137\" font-family=\"Segoe UI,Arial,sans-serif\" text-anchor=\"end\" font-size=\"12\" fill=\"#0B5D52\" direction=\"rtl\">x² مرتفع</text><path d=\"M122 142H518\" stroke=\"#c9cfd4\" stroke-dasharray=\"2 3\"/><text x=\"128\" y=\"160\" font-family=\"Segoe UI,Arial,sans-serif\" font-size=\"13\" font-weight=\"700\" fill=\"#222\">H₂O subscript</text><text x=\"512\" y=\"177\" font-family=\"Segoe UI,Arial,sans-serif\" text-anchor=\"end\" font-size=\"12\" fill=\"#0B5D52\" direction=\"rtl\">H₂O منخفض</text><path d=\"M122 182H518\" stroke=\"#c9cfd4\" stroke-dasharray=\"2 3\"/><text x=\"128\" y=\"200\" font-family=\"Segoe UI,Arial,sans-serif\" font-size=\"13\" font-weight=\"700\" fill=\"#222\">Clear All Formatting</text><text x=\"512\" y=\"217\" font-family=\"Segoe UI,Arial,sans-serif\" text-anchor=\"end\" font-size=\"12\" fill=\"#0B5D52\" direction=\"rtl\">مسح كل التنسيق</text><path d=\"M122 222H518\" stroke=\"#c9cfd4\" stroke-dasharray=\"2 3\"/><rect y=\"248\" width=\"640\" height=\"22\" fill=\"#7d878e\"/><text x=\"10\" y=\"263\" font-family=\"Segoe UI,Arial,sans-serif\" font-size=\"11\" fill=\"#fff\">Illustrative schematic — exact appearance varies by Word version. / مخطط توضيحي — يختلف المظهر الفعلي حسب إصدار Word.</text></svg>",
+      "caption": {
+        "en": "Figure 8. Home tab — Font. Annotated instructional schematic, not a captured screenshot.",
+        "ar": "الشكل 8. تبويب Home — Font. مخطط تعليمي توضيحي، وليس لقطة شاشة حقيقية."
+      }
+    },
+    {
+      "type": "callout",
+      "variant": "tip",
+      "text": {
+        "en": "**Key point —** Command location: Home > Font. The desktop Windows version is assumed; names and placement may vary by release.",
+        "ar": "**النقطة الأساسية —** موقع الأمر: Home > Font. يُفترض إصدار سطح المكتب لنظام Windows، وقد تختلف الأسماء والمواضع حسب الإصدار."
+      }
+    },
+    {
+      "type": "heading",
+      "level": 2,
+      "text": {
+        "en": "9. Paragraph alignment",
+        "ar": "9. محاذاة الفقرة"
+      }
+    },
+    {
+      "type": "paragraph",
+      "text": {
+        "en": "Left, center, right and justified alignment determine how text is arranged between margins. Justification adjusts interword spacing, usually excluding the last line.",
+        "ar": "تحدّد المحاذاة إلى اليسار والتوسيط والمحاذاة إلى اليمين والضبط كيفيةَ ترتيب النص بين الهوامش. ويعدّل الضبطُ المسافاتِ بين الكلمات، وعادةً باستثناء السطر الأخير."
+      }
+    },
+    {
+      "type": "heading",
+      "level": 3,
+      "text": {
+        "en": "How to use the command",
+        "ar": "طريقة استخدام الأمر"
+      }
+    },
+    {
+      "type": "paragraph",
+      "text": {
+        "en": "Place the cursor in a paragraph. Choose Home > Paragraph > Align Left, Center, Align Right or Justify. Shortcuts: Ctrl+L, Ctrl+E, Ctrl+R and Ctrl+J.",
+        "ar": "ضع المؤشر داخل فقرة. اختر Home > Paragraph > Align Left أو Center أو Align Right أو Justify. الاختصارات: Ctrl+L وCtrl+E وCtrl+R وCtrl+J."
+      }
+    },
+    {
+      "type": "svg",
+      "xml": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 640 310\"><rect width=\"640\" height=\"310\" fill=\"#8d969d\"/><rect width=\"640\" height=\"28\" fill=\"#2b2f33\"/><text x=\"12\" y=\"19\" font-family=\"Segoe UI,Arial,sans-serif\" fill=\"#fff\" font-size=\"13\" font-weight=\"700\">Document1 - Word  |  Annotated interface diagram / مخطط توضيحي للواجهة</text><rect y=\"28\" width=\"640\" height=\"26\" fill=\"#e9ecef\"/><text x=\"41\" y=\"46\" font-family=\"Segoe UI,Arial,sans-serif\" text-anchor=\"middle\" font-size=\"12\"  fill=\"#333\">File</text><rect x=\"78\" y=\"31\" width=\"62\" height=\"20\" fill=\"#fff\" stroke=\"#333\" stroke-width=\"1.5\"/><text x=\"109\" y=\"46\" font-family=\"Segoe UI,Arial,sans-serif\" text-anchor=\"middle\" font-size=\"12\" font-weight=\"700\" fill=\"#333\">Home</text><text x=\"177\" y=\"46\" font-family=\"Segoe UI,Arial,sans-serif\" text-anchor=\"middle\" font-size=\"12\"  fill=\"#333\">Insert</text><text x=\"245\" y=\"46\" font-family=\"Segoe UI,Arial,sans-serif\" text-anchor=\"middle\" font-size=\"12\"  fill=\"#333\">Design</text><text x=\"313\" y=\"46\" font-family=\"Segoe UI,Arial,sans-serif\" text-anchor=\"middle\" font-size=\"12\"  fill=\"#333\">Layout</text><text x=\"381\" y=\"46\" font-family=\"Segoe UI,Arial,sans-serif\" text-anchor=\"middle\" font-size=\"12\"  fill=\"#333\">References</text><text x=\"449\" y=\"46\" font-family=\"Segoe UI,Arial,sans-serif\" text-anchor=\"middle\" font-size=\"12\"  fill=\"#333\">Mailings</text><text x=\"517\" y=\"46\" font-family=\"Segoe UI,Arial,sans-serif\" text-anchor=\"middle\" font-size=\"12\"  fill=\"#333\">Review</text><text x=\"585\" y=\"46\" font-family=\"Segoe UI,Arial,sans-serif\" text-anchor=\"middle\" font-size=\"12\"  fill=\"#333\">View</text><rect y=\"54\" width=\"640\" height=\"36\" fill=\"#e9ecef\"/><rect x=\"10\" y=\"59\" width=\"330\" height=\"26\" fill=\"#c8ced3\" stroke=\"#333\" stroke-width=\"2\"/><text x=\"18\" y=\"77\" font-family=\"Segoe UI,Arial,sans-serif\" font-size=\"13\" font-weight=\"700\" fill=\"#1F2933\">Paragraph — فقرة</text><text x=\"355\" y=\"72\" font-family=\"Segoe UI,Arial,sans-serif\" font-size=\"11\" font-weight=\"700\" fill=\"#333\">Highlighted command or group</text><text x=\"355\" y=\"85\" font-family=\"Segoe UI,Arial,sans-serif\" font-size=\"11\" fill=\"#0B5D52\">الأمر أو المجموعة المميَّزة</text><rect x=\"110\" y=\"98\" width=\"420\" height=\"178\" fill=\"#fff\" stroke=\"#777\"/><text x=\"128\" y=\"120\" font-family=\"Segoe UI,Arial,sans-serif\" font-size=\"13\" font-weight=\"700\" fill=\"#222\">Left aligned</text><text x=\"512\" y=\"137\" font-family=\"Segoe UI,Arial,sans-serif\" text-anchor=\"end\" font-size=\"12\" fill=\"#0B5D52\" direction=\"rtl\">محاذاة إلى اليسار</text><path d=\"M122 142H518\" stroke=\"#c9cfd4\" stroke-dasharray=\"2 3\"/><text x=\"128\" y=\"160\" font-family=\"Segoe UI,Arial,sans-serif\" font-size=\"13\" font-weight=\"700\" fill=\"#222\">Centered</text><text x=\"512\" y=\"177\" font-family=\"Segoe UI,Arial,sans-serif\" text-anchor=\"end\" font-size=\"12\" fill=\"#0B5D52\" direction=\"rtl\">توسيط</text><path d=\"M122 182H518\" stroke=\"#c9cfd4\" stroke-dasharray=\"2 3\"/><text x=\"128\" y=\"200\" font-family=\"Segoe UI,Arial,sans-serif\" font-size=\"13\" font-weight=\"700\" fill=\"#222\">Right aligned</text><text x=\"512\" y=\"217\" font-family=\"Segoe UI,Arial,sans-serif\" text-anchor=\"end\" font-size=\"12\" fill=\"#0B5D52\" direction=\"rtl\">محاذاة إلى اليمين</text><path d=\"M122 222H518\" stroke=\"#c9cfd4\" stroke-dasharray=\"2 3\"/><text x=\"128\" y=\"240\" font-family=\"Segoe UI,Arial,sans-serif\" font-size=\"13\" font-weight=\"700\" fill=\"#222\">Justified text fills the line</text><text x=\"512\" y=\"257\" font-family=\"Segoe UI,Arial,sans-serif\" text-anchor=\"end\" font-size=\"12\" fill=\"#0B5D52\" direction=\"rtl\">النص المضبوط يملأ السطر</text><path d=\"M122 262H518\" stroke=\"#c9cfd4\" stroke-dasharray=\"2 3\"/><rect y=\"288\" width=\"640\" height=\"22\" fill=\"#7d878e\"/><text x=\"10\" y=\"303\" font-family=\"Segoe UI,Arial,sans-serif\" font-size=\"11\" fill=\"#fff\">Illustrative schematic — exact appearance varies by Word version. / مخطط توضيحي — يختلف المظهر الفعلي حسب إصدار Word.</text></svg>",
+      "caption": {
+        "en": "Figure 9. Home tab — Paragraph. Annotated instructional schematic, not a captured screenshot.",
+        "ar": "الشكل 9. تبويب Home — Paragraph. مخطط تعليمي توضيحي، وليس لقطة شاشة حقيقية."
+      }
+    },
+    {
+      "type": "callout",
+      "variant": "tip",
+      "text": {
+        "en": "**Key point —** Command location: Home > Paragraph. The desktop Windows version is assumed; names and placement may vary by release.",
+        "ar": "**النقطة الأساسية —** موقع الأمر: Home > Paragraph. يُفترض إصدار سطح المكتب لنظام Windows، وقد تختلف الأسماء والمواضع حسب الإصدار."
+      }
+    },
+    {
+      "type": "heading",
+      "level": 2,
+      "text": {
+        "en": "10. Line spacing and indentation",
+        "ar": "10. تباعد الأسطر والمسافة البادئة"
+      }
+    },
+    {
+      "type": "paragraph",
+      "text": {
+        "en": "Line spacing controls vertical distance between lines. Before and After settings control paragraph separation. First-line and hanging indents affect different lines of a paragraph.",
+        "ar": "يتحكم تباعد الأسطر في المسافة الرأسية بين الأسطر. وتتحكم إعدادات Before وAfter في الفصل بين الفقرات. وتؤثر المسافة البادئة للسطر الأول والمسافة البادئة المعلَّقة في أسطر مختلفة من الفقرة."
+      }
+    },
+    {
+      "type": "heading",
+      "level": 3,
+      "text": {
+        "en": "How to use the command",
+        "ar": "طريقة استخدام الأمر"
+      }
+    },
+    {
+      "type": "paragraph",
+      "text": {
+        "en": "Open the Paragraph dialog using its small launcher. Set indentation, Before/After spacing and Line spacing. Choose 1.5 lines if required; confirm with OK.",
+        "ar": "افتح مربع حوار Paragraph باستخدام زر التشغيل الصغير الخاص به. اضبط المسافة البادئة، والتباعد Before/After، وتباعد الأسطر. اختر 1.5 lines إذا لزم الأمر، ثم أكّد بالضغط على OK."
+      }
+    },
+    {
+      "type": "svg",
+      "xml": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 640 310\"><rect width=\"640\" height=\"310\" fill=\"#8d969d\"/><rect width=\"640\" height=\"28\" fill=\"#2b2f33\"/><text x=\"12\" y=\"19\" font-family=\"Segoe UI,Arial,sans-serif\" fill=\"#fff\" font-size=\"13\" font-weight=\"700\">Document1 - Word  |  Annotated interface diagram / مخطط توضيحي للواجهة</text><rect y=\"28\" width=\"640\" height=\"26\" fill=\"#e9ecef\"/><text x=\"41\" y=\"46\" font-family=\"Segoe UI,Arial,sans-serif\" text-anchor=\"middle\" font-size=\"12\"  fill=\"#333\">File</text><rect x=\"78\" y=\"31\" width=\"62\" height=\"20\" fill=\"#fff\" stroke=\"#333\" stroke-width=\"1.5\"/><text x=\"109\" y=\"46\" font-family=\"Segoe UI,Arial,sans-serif\" text-anchor=\"middle\" font-size=\"12\" font-weight=\"700\" fill=\"#333\">Home</text><text x=\"177\" y=\"46\" font-family=\"Segoe UI,Arial,sans-serif\" text-anchor=\"middle\" font-size=\"12\"  fill=\"#333\">Insert</text><text x=\"245\" y=\"46\" font-family=\"Segoe UI,Arial,sans-serif\" text-anchor=\"middle\" font-size=\"12\"  fill=\"#333\">Design</text><text x=\"313\" y=\"46\" font-family=\"Segoe UI,Arial,sans-serif\" text-anchor=\"middle\" font-size=\"12\"  fill=\"#333\">Layout</text><text x=\"381\" y=\"46\" font-family=\"Segoe UI,Arial,sans-serif\" text-anchor=\"middle\" font-size=\"12\"  fill=\"#333\">References</text><text x=\"449\" y=\"46\" font-family=\"Segoe UI,Arial,sans-serif\" text-anchor=\"middle\" font-size=\"12\"  fill=\"#333\">Mailings</text><text x=\"517\" y=\"46\" font-family=\"Segoe UI,Arial,sans-serif\" text-anchor=\"middle\" font-size=\"12\"  fill=\"#333\">Review</text><text x=\"585\" y=\"46\" font-family=\"Segoe UI,Arial,sans-serif\" text-anchor=\"middle\" font-size=\"12\"  fill=\"#333\">View</text><rect y=\"54\" width=\"640\" height=\"36\" fill=\"#e9ecef\"/><rect x=\"10\" y=\"59\" width=\"330\" height=\"26\" fill=\"#c8ced3\" stroke=\"#333\" stroke-width=\"2\"/><text x=\"18\" y=\"77\" font-family=\"Segoe UI,Arial,sans-serif\" font-size=\"13\" font-weight=\"700\" fill=\"#1F2933\">Paragraph dialog — مربع حوار الفقرة</text><text x=\"355\" y=\"72\" font-family=\"Segoe UI,Arial,sans-serif\" font-size=\"11\" font-weight=\"700\" fill=\"#333\">Highlighted command or group</text><text x=\"355\" y=\"85\" font-family=\"Segoe UI,Arial,sans-serif\" font-size=\"11\" fill=\"#0B5D52\">الأمر أو المجموعة المميَّزة</text><rect x=\"110\" y=\"98\" width=\"420\" height=\"178\" fill=\"#fff\" stroke=\"#777\"/><text x=\"128\" y=\"120\" font-family=\"Segoe UI,Arial,sans-serif\" font-size=\"13\" font-weight=\"700\" fill=\"#222\">Indentation: Left 0 cm / Right 0 cm</text><text x=\"512\" y=\"137\" font-family=\"Segoe UI,Arial,sans-serif\" text-anchor=\"end\" font-size=\"12\" fill=\"#0B5D52\" direction=\"rtl\">المسافة البادئة: يسار 0 cm / يمين 0 cm</text><path d=\"M122 142H518\" stroke=\"#c9cfd4\" stroke-dasharray=\"2 3\"/><text x=\"128\" y=\"160\" font-family=\"Segoe UI,Arial,sans-serif\" font-size=\"13\" font-weight=\"700\" fill=\"#222\">Special: First line</text><text x=\"512\" y=\"177\" font-family=\"Segoe UI,Arial,sans-serif\" text-anchor=\"end\" font-size=\"12\" fill=\"#0B5D52\" direction=\"rtl\">خاص: السطر الأول</text><path d=\"M122 182H518\" stroke=\"#c9cfd4\" stroke-dasharray=\"2 3\"/><text x=\"128\" y=\"200\" font-family=\"Segoe UI,Arial,sans-serif\" font-size=\"13\" font-weight=\"700\" fill=\"#222\">Spacing: Before 0 pt / After 6 pt</text><text x=\"512\" y=\"217\" font-family=\"Segoe UI,Arial,sans-serif\" text-anchor=\"end\" font-size=\"12\" fill=\"#0B5D52\" direction=\"rtl\">التباعد: قبل 0 pt / بعد 6 pt</text><path d=\"M122 222H518\" stroke=\"#c9cfd4\" stroke-dasharray=\"2 3\"/><text x=\"128\" y=\"240\" font-family=\"Segoe UI,Arial,sans-serif\" font-size=\"13\" font-weight=\"700\" fill=\"#222\">Line spacing: 1.5 lines</text><text x=\"512\" y=\"257\" font-family=\"Segoe UI,Arial,sans-serif\" text-anchor=\"end\" font-size=\"12\" fill=\"#0B5D52\" direction=\"rtl\">تباعد الأسطر: 1.5 سطر</text><path d=\"M122 262H518\" stroke=\"#c9cfd4\" stroke-dasharray=\"2 3\"/><rect y=\"288\" width=\"640\" height=\"22\" fill=\"#7d878e\"/><text x=\"10\" y=\"303\" font-family=\"Segoe UI,Arial,sans-serif\" font-size=\"11\" fill=\"#fff\">Illustrative schematic — exact appearance varies by Word version. / مخطط توضيحي — يختلف المظهر الفعلي حسب إصدار Word.</text></svg>",
+      "caption": {
+        "en": "Figure 10. Home tab — Paragraph dialog. Annotated instructional schematic, not a captured screenshot.",
+        "ar": "الشكل 10. تبويب Home — Paragraph dialog. مخطط تعليمي توضيحي، وليس لقطة شاشة حقيقية."
+      }
+    },
+    {
+      "type": "callout",
+      "variant": "tip",
+      "text": {
+        "en": "**Key point —** Command location: Home > Paragraph dialog. The desktop Windows version is assumed; names and placement may vary by release.",
+        "ar": "**النقطة الأساسية —** موقع الأمر: Home > Paragraph dialog. يُفترض إصدار سطح المكتب لنظام Windows، وقد تختلف الأسماء والمواضع حسب الإصدار."
+      }
+    },
+    {
+      "type": "heading",
+      "level": 2,
+      "text": {
+        "en": "11. Bullets, numbering and multilevel lists",
+        "ar": "11. التعداد النقطي والترقيم والقوائم متعددة المستويات"
+      }
+    },
+    {
+      "type": "paragraph",
+      "text": {
+        "en": "Bullets represent unordered items; numbering represents ordered items. Multilevel lists represent nested relationships.",
+        "ar": "تمثّل النقاط عناصر غير مرتَّبة، ويمثّل الترقيم عناصر مرتَّبة. وتمثّل القوائم متعددة المستويات علاقات متداخلة."
+      }
+    },
+    {
+      "type": "heading",
+      "level": 3,
+      "text": {
+        "en": "How to use the command",
+        "ar": "طريقة استخدام الأمر"
+      }
+    },
+    {
+      "type": "paragraph",
+      "text": {
+        "en": "Select paragraphs and choose Bullets, Numbering or Multilevel List in the Paragraph group. Use Increase/Decrease Indent to change list level as appropriate.",
+        "ar": "حدّد الفقرات واختر Bullets أو Numbering أو Multilevel List من مجموعة Paragraph. استخدم Increase/Decrease Indent لتغيير مستوى القائمة حسب الحاجة."
+      }
+    },
+    {
+      "type": "svg",
+      "xml": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 640 310\"><rect width=\"640\" height=\"310\" fill=\"#8d969d\"/><rect width=\"640\" height=\"28\" fill=\"#2b2f33\"/><text x=\"12\" y=\"19\" font-family=\"Segoe UI,Arial,sans-serif\" fill=\"#fff\" font-size=\"13\" font-weight=\"700\">Document1 - Word  |  Annotated interface diagram / مخطط توضيحي للواجهة</text><rect y=\"28\" width=\"640\" height=\"26\" fill=\"#e9ecef\"/><text x=\"41\" y=\"46\" font-family=\"Segoe UI,Arial,sans-serif\" text-anchor=\"middle\" font-size=\"12\"  fill=\"#333\">File</text><rect x=\"78\" y=\"31\" width=\"62\" height=\"20\" fill=\"#fff\" stroke=\"#333\" stroke-width=\"1.5\"/><text x=\"109\" y=\"46\" font-family=\"Segoe UI,Arial,sans-serif\" text-anchor=\"middle\" font-size=\"12\" font-weight=\"700\" fill=\"#333\">Home</text><text x=\"177\" y=\"46\" font-family=\"Segoe UI,Arial,sans-serif\" text-anchor=\"middle\" font-size=\"12\"  fill=\"#333\">Insert</text><text x=\"245\" y=\"46\" font-family=\"Segoe UI,Arial,sans-serif\" text-anchor=\"middle\" font-size=\"12\"  fill=\"#333\">Design</text><text x=\"313\" y=\"46\" font-family=\"Segoe UI,Arial,sans-serif\" text-anchor=\"middle\" font-size=\"12\"  fill=\"#333\">Layout</text><text x=\"381\" y=\"46\" font-family=\"Segoe UI,Arial,sans-serif\" text-anchor=\"middle\" font-size=\"12\"  fill=\"#333\">References</text><text x=\"449\" y=\"46\" font-family=\"Segoe UI,Arial,sans-serif\" text-anchor=\"middle\" font-size=\"12\"  fill=\"#333\">Mailings</text><text x=\"517\" y=\"46\" font-family=\"Segoe UI,Arial,sans-serif\" text-anchor=\"middle\" font-size=\"12\"  fill=\"#333\">Review</text><text x=\"585\" y=\"46\" font-family=\"Segoe UI,Arial,sans-serif\" text-anchor=\"middle\" font-size=\"12\"  fill=\"#333\">View</text><rect y=\"54\" width=\"640\" height=\"36\" fill=\"#e9ecef\"/><rect x=\"10\" y=\"59\" width=\"330\" height=\"26\" fill=\"#c8ced3\" stroke=\"#333\" stroke-width=\"2\"/><text x=\"18\" y=\"77\" font-family=\"Segoe UI,Arial,sans-serif\" font-size=\"13\" font-weight=\"700\" fill=\"#1F2933\">Lists — القوائم</text><text x=\"355\" y=\"72\" font-family=\"Segoe UI,Arial,sans-serif\" font-size=\"11\" font-weight=\"700\" fill=\"#333\">Highlighted command or group</text><text x=\"355\" y=\"85\" font-family=\"Segoe UI,Arial,sans-serif\" font-size=\"11\" fill=\"#0B5D52\">الأمر أو المجموعة المميَّزة</text><rect x=\"110\" y=\"98\" width=\"420\" height=\"178\" fill=\"#fff\" stroke=\"#777\"/><text x=\"128\" y=\"120\" font-family=\"Segoe UI,Arial,sans-serif\" font-size=\"13\" font-weight=\"700\" fill=\"#222\">• Item A</text><text x=\"512\" y=\"137\" font-family=\"Segoe UI,Arial,sans-serif\" text-anchor=\"end\" font-size=\"12\" fill=\"#0B5D52\" direction=\"rtl\">• العنصر A</text><path d=\"M122 142H518\" stroke=\"#c9cfd4\" stroke-dasharray=\"2 3\"/><text x=\"128\" y=\"160\" font-family=\"Segoe UI,Arial,sans-serif\" font-size=\"13\" font-weight=\"700\" fill=\"#222\">• Item B</text><text x=\"512\" y=\"177\" font-family=\"Segoe UI,Arial,sans-serif\" text-anchor=\"end\" font-size=\"12\" fill=\"#0B5D52\" direction=\"rtl\">• العنصر B</text><path d=\"M122 182H518\" stroke=\"#c9cfd4\" stroke-dasharray=\"2 3\"/><text x=\"128\" y=\"200\" font-family=\"Segoe UI,Arial,sans-serif\" font-size=\"13\" font-weight=\"700\" fill=\"#222\">1. Main topic</text><text x=\"512\" y=\"217\" font-family=\"Segoe UI,Arial,sans-serif\" text-anchor=\"end\" font-size=\"12\" fill=\"#0B5D52\" direction=\"rtl\">1. الموضوع الرئيسي</text><path d=\"M122 222H518\" stroke=\"#c9cfd4\" stroke-dasharray=\"2 3\"/><text x=\"128\" y=\"240\" font-family=\"Segoe UI,Arial,sans-serif\" font-size=\"13\" font-weight=\"700\" fill=\"#222\">   1.1 Subtopic</text><text x=\"512\" y=\"257\" font-family=\"Segoe UI,Arial,sans-serif\" text-anchor=\"end\" font-size=\"12\" fill=\"#0B5D52\" direction=\"rtl\">   1.1 موضوع فرعي</text><path d=\"M122 262H518\" stroke=\"#c9cfd4\" stroke-dasharray=\"2 3\"/><rect y=\"288\" width=\"640\" height=\"22\" fill=\"#7d878e\"/><text x=\"10\" y=\"303\" font-family=\"Segoe UI,Arial,sans-serif\" font-size=\"11\" fill=\"#fff\">Illustrative schematic — exact appearance varies by Word version. / مخطط توضيحي — يختلف المظهر الفعلي حسب إصدار Word.</text></svg>",
+      "caption": {
+        "en": "Figure 11. Home tab — Lists. Annotated instructional schematic, not a captured screenshot.",
+        "ar": "الشكل 11. تبويب Home — Lists. مخطط تعليمي توضيحي، وليس لقطة شاشة حقيقية."
+      }
+    },
+    {
+      "type": "callout",
+      "variant": "tip",
+      "text": {
+        "en": "**Key point —** Command location: Home > Lists. The desktop Windows version is assumed; names and placement may vary by release.",
+        "ar": "**النقطة الأساسية —** موقع الأمر: Home > Lists. يُفترض إصدار سطح المكتب لنظام Windows، وقد تختلف الأسماء والمواضع حسب الإصدار."
+      }
+    },
+    {
+      "type": "heading",
+      "level": 2,
+      "text": {
+        "en": "12. Styles and headings",
+        "ar": "12. الأنماط والعناوين"
+      }
+    },
+    {
+      "type": "paragraph",
+      "text": {
+        "en": "Styles are named sets of formatting properties. Heading styles create a document hierarchy and support navigation and automatic contents.",
+        "ar": "الأنماط مجموعات مسمّاة من خصائص التنسيق. وتُنشئ أنماط العناوين تسلسلاً هرمياً للمستند وتدعم التنقل وجدول المحتويات التلقائي."
+      }
+    },
+    {
+      "type": "heading",
+      "level": 3,
+      "text": {
+        "en": "How to use the command",
+        "ar": "طريقة استخدام الأمر"
+      }
+    },
+    {
+      "type": "paragraph",
+      "text": {
+        "en": "Select a heading paragraph and choose Heading 1 or Heading 2 from Home > Styles. Right-click a style and choose Modify to change its appearance consistently.",
+        "ar": "حدّد فقرة عنوان واختر Heading 1 أو Heading 2 من Home > Styles. انقر بزر الفأرة الأيمن على نمط واختر Modify لتغيير مظهره بشكل متّسق."
+      }
+    },
+    {
+      "type": "svg",
+      "xml": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 640 350\"><rect width=\"640\" height=\"350\" fill=\"#8d969d\"/><rect width=\"640\" height=\"28\" fill=\"#2b2f33\"/><text x=\"12\" y=\"19\" font-family=\"Segoe UI,Arial,sans-serif\" fill=\"#fff\" font-size=\"13\" font-weight=\"700\">Document1 - Word  |  Annotated interface diagram / مخطط توضيحي للواجهة</text><rect y=\"28\" width=\"640\" height=\"26\" fill=\"#e9ecef\"/><text x=\"41\" y=\"46\" font-family=\"Segoe UI,Arial,sans-serif\" text-anchor=\"middle\" font-size=\"12\"  fill=\"#333\">File</text><rect x=\"78\" y=\"31\" width=\"62\" height=\"20\" fill=\"#fff\" stroke=\"#333\" stroke-width=\"1.5\"/><text x=\"109\" y=\"46\" font-family=\"Segoe UI,Arial,sans-serif\" text-anchor=\"middle\" font-size=\"12\" font-weight=\"700\" fill=\"#333\">Home</text><text x=\"177\" y=\"46\" font-family=\"Segoe UI,Arial,sans-serif\" text-anchor=\"middle\" font-size=\"12\"  fill=\"#333\">Insert</text><text x=\"245\" y=\"46\" font-family=\"Segoe UI,Arial,sans-serif\" text-anchor=\"middle\" font-size=\"12\"  fill=\"#333\">Design</text><text x=\"313\" y=\"46\" font-family=\"Segoe UI,Arial,sans-serif\" text-anchor=\"middle\" font-size=\"12\"  fill=\"#333\">Layout</text><text x=\"381\" y=\"46\" font-family=\"Segoe UI,Arial,sans-serif\" text-anchor=\"middle\" font-size=\"12\"  fill=\"#333\">References</text><text x=\"449\" y=\"46\" font-family=\"Segoe UI,Arial,sans-serif\" text-anchor=\"middle\" font-size=\"12\"  fill=\"#333\">Mailings</text><text x=\"517\" y=\"46\" font-family=\"Segoe UI,Arial,sans-serif\" text-anchor=\"middle\" font-size=\"12\"  fill=\"#333\">Review</text><text x=\"585\" y=\"46\" font-family=\"Segoe UI,Arial,sans-serif\" text-anchor=\"middle\" font-size=\"12\"  fill=\"#333\">View</text><rect y=\"54\" width=\"640\" height=\"36\" fill=\"#e9ecef\"/><rect x=\"10\" y=\"59\" width=\"330\" height=\"26\" fill=\"#c8ced3\" stroke=\"#333\" stroke-width=\"2\"/><text x=\"18\" y=\"77\" font-family=\"Segoe UI,Arial,sans-serif\" font-size=\"13\" font-weight=\"700\" fill=\"#1F2933\">Styles — الأنماط</text><text x=\"355\" y=\"72\" font-family=\"Segoe UI,Arial,sans-serif\" font-size=\"11\" font-weight=\"700\" fill=\"#333\">Highlighted command or group</text><text x=\"355\" y=\"85\" font-family=\"Segoe UI,Arial,sans-serif\" font-size=\"11\" fill=\"#0B5D52\">الأمر أو المجموعة المميَّزة</text><rect x=\"110\" y=\"98\" width=\"420\" height=\"218\" fill=\"#fff\" stroke=\"#777\"/><text x=\"128\" y=\"120\" font-family=\"Segoe UI,Arial,sans-serif\" font-size=\"13\" font-weight=\"700\" fill=\"#222\">Normal</text><text x=\"512\" y=\"137\" font-family=\"Segoe UI,Arial,sans-serif\" text-anchor=\"end\" font-size=\"12\" fill=\"#0B5D52\" direction=\"rtl\">عادي</text><path d=\"M122 142H518\" stroke=\"#c9cfd4\" stroke-dasharray=\"2 3\"/><text x=\"128\" y=\"160\" font-family=\"Segoe UI,Arial,sans-serif\" font-size=\"13\" font-weight=\"700\" fill=\"#222\">Heading 1</text><text x=\"512\" y=\"177\" font-family=\"Segoe UI,Arial,sans-serif\" text-anchor=\"end\" font-size=\"12\" fill=\"#0B5D52\" direction=\"rtl\">عنوان 1</text><path d=\"M122 182H518\" stroke=\"#c9cfd4\" stroke-dasharray=\"2 3\"/><text x=\"128\" y=\"200\" font-family=\"Segoe UI,Arial,sans-serif\" font-size=\"13\" font-weight=\"700\" fill=\"#222\">Heading 2</text><text x=\"512\" y=\"217\" font-family=\"Segoe UI,Arial,sans-serif\" text-anchor=\"end\" font-size=\"12\" fill=\"#0B5D52\" direction=\"rtl\">عنوان 2</text><path d=\"M122 222H518\" stroke=\"#c9cfd4\" stroke-dasharray=\"2 3\"/><text x=\"128\" y=\"240\" font-family=\"Segoe UI,Arial,sans-serif\" font-size=\"13\" font-weight=\"700\" fill=\"#222\">1. Main heading</text><text x=\"512\" y=\"257\" font-family=\"Segoe UI,Arial,sans-serif\" text-anchor=\"end\" font-size=\"12\" fill=\"#0B5D52\" direction=\"rtl\">1. العنوان الرئيسي</text><path d=\"M122 262H518\" stroke=\"#c9cfd4\" stroke-dasharray=\"2 3\"/><text x=\"128\" y=\"280\" font-family=\"Segoe UI,Arial,sans-serif\" font-size=\"13\" font-weight=\"700\" fill=\"#222\">1.1 Subheading</text><text x=\"512\" y=\"297\" font-family=\"Segoe UI,Arial,sans-serif\" text-anchor=\"end\" font-size=\"12\" fill=\"#0B5D52\" direction=\"rtl\">1.1 عنوان فرعي</text><path d=\"M122 302H518\" stroke=\"#c9cfd4\" stroke-dasharray=\"2 3\"/><rect y=\"328\" width=\"640\" height=\"22\" fill=\"#7d878e\"/><text x=\"10\" y=\"343\" font-family=\"Segoe UI,Arial,sans-serif\" font-size=\"11\" fill=\"#fff\">Illustrative schematic — exact appearance varies by Word version. / مخطط توضيحي — يختلف المظهر الفعلي حسب إصدار Word.</text></svg>",
+      "caption": {
+        "en": "Figure 12. Home tab — Styles. Annotated instructional schematic, not a captured screenshot.",
+        "ar": "الشكل 12. تبويب Home — Styles. مخطط تعليمي توضيحي، وليس لقطة شاشة حقيقية."
+      }
+    },
+    {
+      "type": "callout",
+      "variant": "tip",
+      "text": {
+        "en": "**Key point —** Command location: Home > Styles. The desktop Windows version is assumed; names and placement may vary by release.",
+        "ar": "**النقطة الأساسية —** موقع الأمر: Home > Styles. يُفترض إصدار سطح المكتب لنظام Windows، وقد تختلف الأسماء والمواضع حسب الإصدار."
+      }
+    },
+    {
+      "type": "heading",
+      "level": 2,
+      "text": {
+        "en": "13. Margins, orientation and paper size",
+        "ar": "13. الهوامش والاتجاه وحجم الورق"
+      }
+    },
+    {
+      "type": "paragraph",
+      "text": {
+        "en": "Margins separate content from page edges. Orientation determines portrait or landscape layout. Paper size defines the physical sheet dimensions.",
+        "ar": "تفصل الهوامش المحتوى عن حواف الصفحة. ويحدّد الاتجاه التخطيط العمودي أو الأفقي. ويحدّد حجم الورق الأبعاد الفعلية للورقة."
+      }
+    },
+    {
+      "type": "heading",
+      "level": 3,
+      "text": {
+        "en": "How to use the command",
+        "ar": "طريقة استخدام الأمر"
+      }
+    },
+    {
+      "type": "paragraph",
+      "text": {
+        "en": "Choose Layout > Margins > Custom Margins if needed. Choose Orientation > Portrait or Landscape. Choose Size > A4 (210 × 297 mm).",
+        "ar": "اختر Layout > Margins > Custom Margins عند الحاجة. اختر Orientation > Portrait أو Landscape. اختر Size > A4 (210 × 297 mm)."
+      }
+    },
+    {
+      "type": "svg",
+      "xml": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 640 270\"><rect width=\"640\" height=\"270\" fill=\"#8d969d\"/><rect width=\"640\" height=\"28\" fill=\"#2b2f33\"/><text x=\"12\" y=\"19\" font-family=\"Segoe UI,Arial,sans-serif\" fill=\"#fff\" font-size=\"13\" font-weight=\"700\">Document1 - Word  |  Annotated interface diagram / مخطط توضيحي للواجهة</text><rect y=\"28\" width=\"640\" height=\"26\" fill=\"#e9ecef\"/><text x=\"41\" y=\"46\" font-family=\"Segoe UI,Arial,sans-serif\" text-anchor=\"middle\" font-size=\"12\"  fill=\"#333\">File</text><text x=\"109\" y=\"46\" font-family=\"Segoe UI,Arial,sans-serif\" text-anchor=\"middle\" font-size=\"12\"  fill=\"#333\">Home</text><text x=\"177\" y=\"46\" font-family=\"Segoe UI,Arial,sans-serif\" text-anchor=\"middle\" font-size=\"12\"  fill=\"#333\">Insert</text><text x=\"245\" y=\"46\" font-family=\"Segoe UI,Arial,sans-serif\" text-anchor=\"middle\" font-size=\"12\"  fill=\"#333\">Design</text><rect x=\"282\" y=\"31\" width=\"62\" height=\"20\" fill=\"#fff\" stroke=\"#333\" stroke-width=\"1.5\"/><text x=\"313\" y=\"46\" font-family=\"Segoe UI,Arial,sans-serif\" text-anchor=\"middle\" font-size=\"12\" font-weight=\"700\" fill=\"#333\">Layout</text><text x=\"381\" y=\"46\" font-family=\"Segoe UI,Arial,sans-serif\" text-anchor=\"middle\" font-size=\"12\"  fill=\"#333\">References</text><text x=\"449\" y=\"46\" font-family=\"Segoe UI,Arial,sans-serif\" text-anchor=\"middle\" font-size=\"12\"  fill=\"#333\">Mailings</text><text x=\"517\" y=\"46\" font-family=\"Segoe UI,Arial,sans-serif\" text-anchor=\"middle\" font-size=\"12\"  fill=\"#333\">Review</text><text x=\"585\" y=\"46\" font-family=\"Segoe UI,Arial,sans-serif\" text-anchor=\"middle\" font-size=\"12\"  fill=\"#333\">View</text><rect y=\"54\" width=\"640\" height=\"36\" fill=\"#e9ecef\"/><rect x=\"10\" y=\"59\" width=\"330\" height=\"26\" fill=\"#c8ced3\" stroke=\"#333\" stroke-width=\"2\"/><text x=\"18\" y=\"77\" font-family=\"Segoe UI,Arial,sans-serif\" font-size=\"13\" font-weight=\"700\" fill=\"#1F2933\">Page Setup — إعداد الصفحة</text><text x=\"355\" y=\"72\" font-family=\"Segoe UI,Arial,sans-serif\" font-size=\"11\" font-weight=\"700\" fill=\"#333\">Highlighted command or group</text><text x=\"355\" y=\"85\" font-family=\"Segoe UI,Arial,sans-serif\" font-size=\"11\" fill=\"#0B5D52\">الأمر أو المجموعة المميَّزة</text><rect x=\"110\" y=\"98\" width=\"420\" height=\"138\" fill=\"#fff\" stroke=\"#777\"/><text x=\"128\" y=\"120\" font-family=\"Segoe UI,Arial,sans-serif\" font-size=\"13\" font-weight=\"700\" fill=\"#222\">Margins: Top / Bottom / Left / Right</text><text x=\"512\" y=\"137\" font-family=\"Segoe UI,Arial,sans-serif\" text-anchor=\"end\" font-size=\"12\" fill=\"#0B5D52\" direction=\"rtl\">الهوامش: أعلى / أسفل / يسار / يمين</text><path d=\"M122 142H518\" stroke=\"#c9cfd4\" stroke-dasharray=\"2 3\"/><text x=\"128\" y=\"160\" font-family=\"Segoe UI,Arial,sans-serif\" font-size=\"13\" font-weight=\"700\" fill=\"#222\">Orientation: Portrait / Landscape</text><text x=\"512\" y=\"177\" font-family=\"Segoe UI,Arial,sans-serif\" text-anchor=\"end\" font-size=\"12\" fill=\"#0B5D52\" direction=\"rtl\">الاتجاه: عمودي / أفقي</text><path d=\"M122 182H518\" stroke=\"#c9cfd4\" stroke-dasharray=\"2 3\"/><text x=\"128\" y=\"200\" font-family=\"Segoe UI,Arial,sans-serif\" font-size=\"13\" font-weight=\"700\" fill=\"#222\">Size: A4</text><text x=\"512\" y=\"217\" font-family=\"Segoe UI,Arial,sans-serif\" text-anchor=\"end\" font-size=\"12\" fill=\"#0B5D52\" direction=\"rtl\">الحجم: A4</text><path d=\"M122 222H518\" stroke=\"#c9cfd4\" stroke-dasharray=\"2 3\"/><rect y=\"248\" width=\"640\" height=\"22\" fill=\"#7d878e\"/><text x=\"10\" y=\"263\" font-family=\"Segoe UI,Arial,sans-serif\" font-size=\"11\" fill=\"#fff\">Illustrative schematic — exact appearance varies by Word version. / مخطط توضيحي — يختلف المظهر الفعلي حسب إصدار Word.</text></svg>",
+      "caption": {
+        "en": "Figure 13. Layout tab — Page Setup. Annotated instructional schematic, not a captured screenshot.",
+        "ar": "الشكل 13. تبويب Layout — Page Setup. مخطط تعليمي توضيحي، وليس لقطة شاشة حقيقية."
+      }
+    },
+    {
+      "type": "callout",
+      "variant": "tip",
+      "text": {
+        "en": "**Key point —** Command location: Layout > Page Setup. The desktop Windows version is assumed; names and placement may vary by release.",
+        "ar": "**النقطة الأساسية —** موقع الأمر: Layout > Page Setup. يُفترض إصدار سطح المكتب لنظام Windows، وقد تختلف الأسماء والمواضع حسب الإصدار."
+      }
+    },
+    {
+      "type": "heading",
+      "level": 2,
+      "text": {
+        "en": "14. Columns, page breaks and section breaks",
+        "ar": "14. الأعمدة وفواصل الصفحات وفواصل الأقسام"
+      }
+    },
+    {
+      "type": "paragraph",
+      "text": {
+        "en": "Columns divide text into vertical areas. A page break starts a new page; a section break creates a region with independent layout settings.",
+        "ar": "تقسّم الأعمدة النص إلى مناطق رأسية. ويبدأ فاصل الصفحة صفحة جديدة، وينشئ فاصل القسم منطقة لها إعدادات تخطيط مستقلة."
+      }
+    },
+    {
+      "type": "heading",
+      "level": 3,
+      "text": {
+        "en": "How to use the command",
+        "ar": "طريقة استخدام الأمر"
+      }
+    },
+    {
+      "type": "paragraph",
+      "text": {
+        "en": "Choose Layout > Columns > Two. For a new page press Ctrl+Enter. For independent settings choose Layout > Breaks > Next Page or Continuous under Section Breaks.",
+        "ar": "اختر Layout > Columns > Two. ولصفحة جديدة اضغط Ctrl+Enter. وللإعدادات المستقلة اختر Layout > Breaks > Next Page أو Continuous ضمن Section Breaks."
+      }
+    },
+    {
+      "type": "svg",
+      "xml": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 640 270\"><rect width=\"640\" height=\"270\" fill=\"#8d969d\"/><rect width=\"640\" height=\"28\" fill=\"#2b2f33\"/><text x=\"12\" y=\"19\" font-family=\"Segoe UI,Arial,sans-serif\" fill=\"#fff\" font-size=\"13\" font-weight=\"700\">Document1 - Word  |  Annotated interface diagram / مخطط توضيحي للواجهة</text><rect y=\"28\" width=\"640\" height=\"26\" fill=\"#e9ecef\"/><text x=\"41\" y=\"46\" font-family=\"Segoe UI,Arial,sans-serif\" text-anchor=\"middle\" font-size=\"12\"  fill=\"#333\">File</text><text x=\"109\" y=\"46\" font-family=\"Segoe UI,Arial,sans-serif\" text-anchor=\"middle\" font-size=\"12\"  fill=\"#333\">Home</text><text x=\"177\" y=\"46\" font-family=\"Segoe UI,Arial,sans-serif\" text-anchor=\"middle\" font-size=\"12\"  fill=\"#333\">Insert</text><text x=\"245\" y=\"46\" font-family=\"Segoe UI,Arial,sans-serif\" text-anchor=\"middle\" font-size=\"12\"  fill=\"#333\">Design</text><rect x=\"282\" y=\"31\" width=\"62\" height=\"20\" fill=\"#fff\" stroke=\"#333\" stroke-width=\"1.5\"/><text x=\"313\" y=\"46\" font-family=\"Segoe UI,Arial,sans-serif\" text-anchor=\"middle\" font-size=\"12\" font-weight=\"700\" fill=\"#333\">Layout</text><text x=\"381\" y=\"46\" font-family=\"Segoe UI,Arial,sans-serif\" text-anchor=\"middle\" font-size=\"12\"  fill=\"#333\">References</text><text x=\"449\" y=\"46\" font-family=\"Segoe UI,Arial,sans-serif\" text-anchor=\"middle\" font-size=\"12\"  fill=\"#333\">Mailings</text><text x=\"517\" y=\"46\" font-family=\"Segoe UI,Arial,sans-serif\" text-anchor=\"middle\" font-size=\"12\"  fill=\"#333\">Review</text><text x=\"585\" y=\"46\" font-family=\"Segoe UI,Arial,sans-serif\" text-anchor=\"middle\" font-size=\"12\"  fill=\"#333\">View</text><rect y=\"54\" width=\"640\" height=\"36\" fill=\"#e9ecef\"/><rect x=\"10\" y=\"59\" width=\"330\" height=\"26\" fill=\"#c8ced3\" stroke=\"#333\" stroke-width=\"2\"/><text x=\"18\" y=\"77\" font-family=\"Segoe UI,Arial,sans-serif\" font-size=\"13\" font-weight=\"700\" fill=\"#1F2933\">Breaks / Columns — الفواصل / الأعمدة</text><text x=\"355\" y=\"72\" font-family=\"Segoe UI,Arial,sans-serif\" font-size=\"11\" font-weight=\"700\" fill=\"#333\">Highlighted command or group</text><text x=\"355\" y=\"85\" font-family=\"Segoe UI,Arial,sans-serif\" font-size=\"11\" fill=\"#0B5D52\">الأمر أو المجموعة المميَّزة</text><rect x=\"110\" y=\"98\" width=\"420\" height=\"138\" fill=\"#fff\" stroke=\"#777\"/><text x=\"128\" y=\"120\" font-family=\"Segoe UI,Arial,sans-serif\" font-size=\"13\" font-weight=\"700\" fill=\"#222\">Columns: One / Two / Three</text><text x=\"512\" y=\"137\" font-family=\"Segoe UI,Arial,sans-serif\" text-anchor=\"end\" font-size=\"12\" fill=\"#0B5D52\" direction=\"rtl\">الأعمدة: واحد / اثنان / ثلاثة</text><path d=\"M122 142H518\" stroke=\"#c9cfd4\" stroke-dasharray=\"2 3\"/><text x=\"128\" y=\"160\" font-family=\"Segoe UI,Arial,sans-serif\" font-size=\"13\" font-weight=\"700\" fill=\"#222\">Page Break</text><text x=\"512\" y=\"177\" font-family=\"Segoe UI,Arial,sans-serif\" text-anchor=\"end\" font-size=\"12\" fill=\"#0B5D52\" direction=\"rtl\">فاصل صفحة</text><path d=\"M122 182H518\" stroke=\"#c9cfd4\" stroke-dasharray=\"2 3\"/><text x=\"128\" y=\"200\" font-family=\"Segoe UI,Arial,sans-serif\" font-size=\"13\" font-weight=\"700\" fill=\"#222\">Section Break: Next Page / Continuous</text><text x=\"512\" y=\"217\" font-family=\"Segoe UI,Arial,sans-serif\" text-anchor=\"end\" font-size=\"12\" fill=\"#0B5D52\" direction=\"rtl\">فاصل قسم: الصفحة التالية / متواصل</text><path d=\"M122 222H518\" stroke=\"#c9cfd4\" stroke-dasharray=\"2 3\"/><rect y=\"248\" width=\"640\" height=\"22\" fill=\"#7d878e\"/><text x=\"10\" y=\"263\" font-family=\"Segoe UI,Arial,sans-serif\" font-size=\"11\" fill=\"#fff\">Illustrative schematic — exact appearance varies by Word version. / مخطط توضيحي — يختلف المظهر الفعلي حسب إصدار Word.</text></svg>",
+      "caption": {
+        "en": "Figure 14. Layout tab — Breaks / Columns. Annotated instructional schematic, not a captured screenshot.",
+        "ar": "الشكل 14. تبويب Layout — Breaks / Columns. مخطط تعليمي توضيحي، وليس لقطة شاشة حقيقية."
+      }
+    },
+    {
+      "type": "callout",
+      "variant": "tip",
+      "text": {
+        "en": "**Key point —** Command location: Layout > Breaks / Columns. The desktop Windows version is assumed; names and placement may vary by release.",
+        "ar": "**النقطة الأساسية —** موقع الأمر: Layout > Breaks / Columns. يُفترض إصدار سطح المكتب لنظام Windows، وقد تختلف الأسماء والمواضع حسب الإصدار."
+      }
+    },
+    {
+      "type": "heading",
+      "level": 2,
+      "text": {
+        "en": "15. Headers, footers and page numbers",
+        "ar": "15. الرؤوس والتذييلات وأرقام الصفحات"
+      }
+    },
+    {
+      "type": "paragraph",
+      "text": {
+        "en": "Headers and footers repeat information in page margins. Page numbers are fields that follow pagination. Sections can use independent numbering and headers.",
+        "ar": "تكرّر الرؤوس والتذييلات المعلومات في هوامش الصفحات. وأرقام الصفحات حقول تتبع ترقيم الصفحات. ويمكن للأقسام استخدام ترقيم ورؤوس مستقلة."
+      }
+    },
+    {
+      "type": "heading",
+      "level": 3,
+      "text": {
+        "en": "How to use the command",
+        "ar": "طريقة استخدام الأمر"
+      }
+    },
+    {
+      "type": "paragraph",
+      "text": {
+        "en": "Choose Insert > Header or Footer. Choose Page Number and a location. To separate sections, open the header/footer and disable Link to Previous; use Format Page Numbers to set the starting number.",
+        "ar": "اختر Insert > Header أو Footer. اختر Page Number وموضعاً له. ولفصل الأقسام، افتح الرأس/التذييل وعطّل Link to Previous، واستخدم Format Page Numbers لتحديد رقم البداية."
+      }
+    },
+    {
+      "type": "svg",
+      "xml": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 640 270\"><rect width=\"640\" height=\"270\" fill=\"#8d969d\"/><rect width=\"640\" height=\"28\" fill=\"#2b2f33\"/><text x=\"12\" y=\"19\" font-family=\"Segoe UI,Arial,sans-serif\" fill=\"#fff\" font-size=\"13\" font-weight=\"700\">Document1 - Word  |  Annotated interface diagram / مخطط توضيحي للواجهة</text><rect y=\"28\" width=\"640\" height=\"26\" fill=\"#e9ecef\"/><text x=\"41\" y=\"46\" font-family=\"Segoe UI,Arial,sans-serif\" text-anchor=\"middle\" font-size=\"12\"  fill=\"#333\">File</text><text x=\"109\" y=\"46\" font-family=\"Segoe UI,Arial,sans-serif\" text-anchor=\"middle\" font-size=\"12\"  fill=\"#333\">Home</text><rect x=\"146\" y=\"31\" width=\"62\" height=\"20\" fill=\"#fff\" stroke=\"#333\" stroke-width=\"1.5\"/><text x=\"177\" y=\"46\" font-family=\"Segoe UI,Arial,sans-serif\" text-anchor=\"middle\" font-size=\"12\" font-weight=\"700\" fill=\"#333\">Insert</text><text x=\"245\" y=\"46\" font-family=\"Segoe UI,Arial,sans-serif\" text-anchor=\"middle\" font-size=\"12\"  fill=\"#333\">Design</text><text x=\"313\" y=\"46\" font-family=\"Segoe UI,Arial,sans-serif\" text-anchor=\"middle\" font-size=\"12\"  fill=\"#333\">Layout</text><text x=\"381\" y=\"46\" font-family=\"Segoe UI,Arial,sans-serif\" text-anchor=\"middle\" font-size=\"12\"  fill=\"#333\">References</text><text x=\"449\" y=\"46\" font-family=\"Segoe UI,Arial,sans-serif\" text-anchor=\"middle\" font-size=\"12\"  fill=\"#333\">Mailings</text><text x=\"517\" y=\"46\" font-family=\"Segoe UI,Arial,sans-serif\" text-anchor=\"middle\" font-size=\"12\"  fill=\"#333\">Review</text><text x=\"585\" y=\"46\" font-family=\"Segoe UI,Arial,sans-serif\" text-anchor=\"middle\" font-size=\"12\"  fill=\"#333\">View</text><rect y=\"54\" width=\"640\" height=\"36\" fill=\"#e9ecef\"/><rect x=\"10\" y=\"59\" width=\"330\" height=\"26\" fill=\"#c8ced3\" stroke=\"#333\" stroke-width=\"2\"/><text x=\"18\" y=\"77\" font-family=\"Segoe UI,Arial,sans-serif\" font-size=\"13\" font-weight=\"700\" fill=\"#1F2933\">Header &amp; Footer — الرأس والتذييل</text><text x=\"355\" y=\"72\" font-family=\"Segoe UI,Arial,sans-serif\" font-size=\"11\" font-weight=\"700\" fill=\"#333\">Highlighted command or group</text><text x=\"355\" y=\"85\" font-family=\"Segoe UI,Arial,sans-serif\" font-size=\"11\" fill=\"#0B5D52\">الأمر أو المجموعة المميَّزة</text><rect x=\"110\" y=\"98\" width=\"420\" height=\"138\" fill=\"#fff\" stroke=\"#777\"/><text x=\"128\" y=\"120\" font-family=\"Segoe UI,Arial,sans-serif\" font-size=\"13\" font-weight=\"700\" fill=\"#222\">Header: Course title</text><text x=\"512\" y=\"137\" font-family=\"Segoe UI,Arial,sans-serif\" text-anchor=\"end\" font-size=\"12\" fill=\"#0B5D52\" direction=\"rtl\">الرأس: عنوان المقرر</text><path d=\"M122 142H518\" stroke=\"#c9cfd4\" stroke-dasharray=\"2 3\"/><text x=\"128\" y=\"160\" font-family=\"Segoe UI,Arial,sans-serif\" font-size=\"13\" font-weight=\"700\" fill=\"#222\">Document body</text><text x=\"512\" y=\"177\" font-family=\"Segoe UI,Arial,sans-serif\" text-anchor=\"end\" font-size=\"12\" fill=\"#0B5D52\" direction=\"rtl\">متن المستند</text><path d=\"M122 182H518\" stroke=\"#c9cfd4\" stroke-dasharray=\"2 3\"/><text x=\"128\" y=\"200\" font-family=\"Segoe UI,Arial,sans-serif\" font-size=\"13\" font-weight=\"700\" fill=\"#222\">Footer: Page 1</text><text x=\"512\" y=\"217\" font-family=\"Segoe UI,Arial,sans-serif\" text-anchor=\"end\" font-size=\"12\" fill=\"#0B5D52\" direction=\"rtl\">التذييل: الصفحة 1</text><path d=\"M122 222H518\" stroke=\"#c9cfd4\" stroke-dasharray=\"2 3\"/><rect y=\"248\" width=\"640\" height=\"22\" fill=\"#7d878e\"/><text x=\"10\" y=\"263\" font-family=\"Segoe UI,Arial,sans-serif\" font-size=\"11\" fill=\"#fff\">Illustrative schematic — exact appearance varies by Word version. / مخطط توضيحي — يختلف المظهر الفعلي حسب إصدار Word.</text></svg>",
+      "caption": {
+        "en": "Figure 15. Insert tab — Header & Footer. Annotated instructional schematic, not a captured screenshot.",
+        "ar": "الشكل 15. تبويب Insert — Header & Footer. مخطط تعليمي توضيحي، وليس لقطة شاشة حقيقية."
+      }
+    },
+    {
+      "type": "callout",
+      "variant": "tip",
+      "text": {
+        "en": "**Key point —** Command location: Insert > Header & Footer. The desktop Windows version is assumed; names and placement may vary by release.",
+        "ar": "**النقطة الأساسية —** موقع الأمر: Insert > Header & Footer. يُفترض إصدار سطح المكتب لنظام Windows، وقد تختلف الأسماء والمواضع حسب الإصدار."
+      }
+    },
+    {
+      "type": "heading",
+      "level": 2,
+      "text": {
+        "en": "16. Tables",
+        "ar": "16. الجداول"
+      }
+    },
+    {
+      "type": "paragraph",
+      "text": {
+        "en": "Tables organize data in rows, columns and cells. Table Layout provides commands to insert or delete rows, merge cells, split cells and adjust dimensions.",
+        "ar": "تنظّم الجداول البيانات في صفوف وأعمدة وخلايا. ويوفّر Table Layout أوامر لإدراج الصفوف أو حذفها، ودمج الخلايا، وتقسيم الخلايا، وضبط الأبعاد."
+      }
+    },
+    {
+      "type": "heading",
+      "level": 3,
+      "text": {
+        "en": "How to use the command",
+        "ar": "طريقة استخدام الأمر"
+      }
+    },
+    {
+      "type": "paragraph",
+      "text": {
+        "en": "Choose Insert > Table and select the grid dimensions. Click inside the table to reveal Table Design and Layout. Select cells and use Merge Cells or Split Cells; use Repeat Header Rows for long tables.",
+        "ar": "اختر Insert > Table وحدّد أبعاد الشبكة. انقر داخل الجدول لإظهار Table Design وLayout. حدّد الخلايا واستخدم Merge Cells أو Split Cells، واستخدم Repeat Header Rows للجداول الطويلة."
+      }
+    },
+    {
+      "type": "svg",
+      "xml": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 640 270\"><rect width=\"640\" height=\"270\" fill=\"#8d969d\"/><rect width=\"640\" height=\"28\" fill=\"#2b2f33\"/><text x=\"12\" y=\"19\" font-family=\"Segoe UI,Arial,sans-serif\" fill=\"#fff\" font-size=\"13\" font-weight=\"700\">Document1 - Word  |  Annotated interface diagram / مخطط توضيحي للواجهة</text><rect y=\"28\" width=\"640\" height=\"26\" fill=\"#e9ecef\"/><text x=\"41\" y=\"46\" font-family=\"Segoe UI,Arial,sans-serif\" text-anchor=\"middle\" font-size=\"12\"  fill=\"#333\">File</text><text x=\"109\" y=\"46\" font-family=\"Segoe UI,Arial,sans-serif\" text-anchor=\"middle\" font-size=\"12\"  fill=\"#333\">Home</text><rect x=\"146\" y=\"31\" width=\"62\" height=\"20\" fill=\"#fff\" stroke=\"#333\" stroke-width=\"1.5\"/><text x=\"177\" y=\"46\" font-family=\"Segoe UI,Arial,sans-serif\" text-anchor=\"middle\" font-size=\"12\" font-weight=\"700\" fill=\"#333\">Insert</text><text x=\"245\" y=\"46\" font-family=\"Segoe UI,Arial,sans-serif\" text-anchor=\"middle\" font-size=\"12\"  fill=\"#333\">Design</text><text x=\"313\" y=\"46\" font-family=\"Segoe UI,Arial,sans-serif\" text-anchor=\"middle\" font-size=\"12\"  fill=\"#333\">Layout</text><text x=\"381\" y=\"46\" font-family=\"Segoe UI,Arial,sans-serif\" text-anchor=\"middle\" font-size=\"12\"  fill=\"#333\">References</text><text x=\"449\" y=\"46\" font-family=\"Segoe UI,Arial,sans-serif\" text-anchor=\"middle\" font-size=\"12\"  fill=\"#333\">Mailings</text><text x=\"517\" y=\"46\" font-family=\"Segoe UI,Arial,sans-serif\" text-anchor=\"middle\" font-size=\"12\"  fill=\"#333\">Review</text><text x=\"585\" y=\"46\" font-family=\"Segoe UI,Arial,sans-serif\" text-anchor=\"middle\" font-size=\"12\"  fill=\"#333\">View</text><rect y=\"54\" width=\"640\" height=\"36\" fill=\"#e9ecef\"/><rect x=\"10\" y=\"59\" width=\"330\" height=\"26\" fill=\"#c8ced3\" stroke=\"#333\" stroke-width=\"2\"/><text x=\"18\" y=\"77\" font-family=\"Segoe UI,Arial,sans-serif\" font-size=\"13\" font-weight=\"700\" fill=\"#1F2933\">Table — جدول</text><text x=\"355\" y=\"72\" font-family=\"Segoe UI,Arial,sans-serif\" font-size=\"11\" font-weight=\"700\" fill=\"#333\">Highlighted command or group</text><text x=\"355\" y=\"85\" font-family=\"Segoe UI,Arial,sans-serif\" font-size=\"11\" fill=\"#0B5D52\">الأمر أو المجموعة المميَّزة</text><rect x=\"110\" y=\"98\" width=\"420\" height=\"138\" fill=\"#fff\" stroke=\"#777\"/><rect x=\"130\" y=\"108\" width=\"190\" height=\"36\" fill=\"#24313b\" stroke=\"#555\"/><text x=\"140\" y=\"124\" font-family=\"Segoe UI,Arial,sans-serif\" font-size=\"12\" font-weight=\"700\" fill=\"#fff\">Name</text><text x=\"310\" y=\"139\" font-family=\"Segoe UI,Arial,sans-serif\" text-anchor=\"end\" font-size=\"11\" fill=\"#BFE6DD\" direction=\"rtl\">الاسم</text><rect x=\"320\" y=\"108\" width=\"190\" height=\"36\" fill=\"#24313b\" stroke=\"#555\"/><text x=\"330\" y=\"124\" font-family=\"Segoe UI,Arial,sans-serif\" font-size=\"12\" font-weight=\"700\" fill=\"#fff\">Score</text><text x=\"500\" y=\"139\" font-family=\"Segoe UI,Arial,sans-serif\" text-anchor=\"end\" font-size=\"11\" fill=\"#BFE6DD\" direction=\"rtl\">الدرجة</text><rect x=\"130\" y=\"148\" width=\"190\" height=\"36\" fill=\"#fff\" stroke=\"#555\"/><text x=\"140\" y=\"164\" font-family=\"Segoe UI,Arial,sans-serif\" font-size=\"12\" font-weight=\"700\" fill=\"#222\">Student A</text><text x=\"310\" y=\"179\" font-family=\"Segoe UI,Arial,sans-serif\" text-anchor=\"end\" font-size=\"11\" fill=\"#0B5D52\" direction=\"rtl\">الطالب A</text><rect x=\"320\" y=\"148\" width=\"190\" height=\"36\" fill=\"#fff\" stroke=\"#555\"/><text x=\"330\" y=\"164\" font-family=\"Segoe UI,Arial,sans-serif\" font-size=\"12\" font-weight=\"700\" fill=\"#222\">90</text><text x=\"500\" y=\"179\" font-family=\"Segoe UI,Arial,sans-serif\" text-anchor=\"end\" font-size=\"11\" fill=\"#0B5D52\" direction=\"rtl\">90</text><rect x=\"130\" y=\"188\" width=\"190\" height=\"36\" fill=\"#fff\" stroke=\"#555\"/><text x=\"140\" y=\"204\" font-family=\"Segoe UI,Arial,sans-serif\" font-size=\"12\" font-weight=\"700\" fill=\"#222\">Student B</text><text x=\"310\" y=\"219\" font-family=\"Segoe UI,Arial,sans-serif\" text-anchor=\"end\" font-size=\"11\" fill=\"#0B5D52\" direction=\"rtl\">الطالب B</text><rect x=\"320\" y=\"188\" width=\"190\" height=\"36\" fill=\"#fff\" stroke=\"#555\"/><text x=\"330\" y=\"204\" font-family=\"Segoe UI,Arial,sans-serif\" font-size=\"12\" font-weight=\"700\" fill=\"#222\">85</text><text x=\"500\" y=\"219\" font-family=\"Segoe UI,Arial,sans-serif\" text-anchor=\"end\" font-size=\"11\" fill=\"#0B5D52\" direction=\"rtl\">85</text><rect y=\"248\" width=\"640\" height=\"22\" fill=\"#7d878e\"/><text x=\"10\" y=\"263\" font-family=\"Segoe UI,Arial,sans-serif\" font-size=\"11\" fill=\"#fff\">Illustrative schematic — exact appearance varies by Word version. / مخطط توضيحي — يختلف المظهر الفعلي حسب إصدار Word.</text></svg>",
+      "caption": {
+        "en": "Figure 16. Insert tab — Table. Annotated instructional schematic, not a captured screenshot.",
+        "ar": "الشكل 16. تبويب Insert — Table. مخطط تعليمي توضيحي، وليس لقطة شاشة حقيقية."
+      }
+    },
+    {
+      "type": "callout",
+      "variant": "tip",
+      "text": {
+        "en": "**Key point —** Command location: Insert > Table. The desktop Windows version is assumed; names and placement may vary by release.",
+        "ar": "**النقطة الأساسية —** موقع الأمر: Insert > Table. يُفترض إصدار سطح المكتب لنظام Windows، وقد تختلف الأسماء والمواضع حسب الإصدار."
+      }
+    },
+    {
+      "type": "heading",
+      "level": 2,
+      "text": {
+        "en": "17. Pictures and text wrapping",
+        "ar": "17. الصور والتفاف النص"
+      }
+    },
+    {
+      "type": "paragraph",
+      "text": {
+        "en": "Pictures can be inline or floating. Inline pictures behave like characters; floating pictures use anchors and wrapping. Square, Tight, Top and Bottom, Behind Text and In Front of Text determine how text interacts with images.",
+        "ar": "يمكن أن تكون الصور ضمن السطر أو عائمة. تتصرف الصور الموضوعة ضمن السطر مثل الأحرف، بينما تستخدم الصور العائمة نقاط الارتساء والالتفاف. وتحدّد الخيارات Square وTight وTop and Bottom وBehind Text وIn Front of Text كيفيةَ تفاعل النص مع الصور."
+      }
+    },
+    {
+      "type": "heading",
+      "level": 3,
+      "text": {
+        "en": "How to use the command",
+        "ar": "طريقة استخدام الأمر"
+      }
+    },
+    {
+      "type": "paragraph",
+      "text": {
+        "en": "Choose Insert > Pictures > This Device. Select the picture and open Picture Format > Wrap Text. Use Crop or Size to adjust it; preserve aspect ratio when resizing.",
+        "ar": "اختر Insert > Pictures > This Device. حدّد الصورة وافتح Picture Format > Wrap Text. استخدم Crop أو Size لضبطها، وحافظ على نسبة الأبعاد عند تغيير الحجم."
+      }
+    },
+    {
+      "type": "svg",
+      "xml": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 640 310\"><rect width=\"640\" height=\"310\" fill=\"#8d969d\"/><rect width=\"640\" height=\"28\" fill=\"#2b2f33\"/><text x=\"12\" y=\"19\" font-family=\"Segoe UI,Arial,sans-serif\" fill=\"#fff\" font-size=\"13\" font-weight=\"700\">Document1 - Word  |  Annotated interface diagram / مخطط توضيحي للواجهة</text><rect y=\"28\" width=\"640\" height=\"26\" fill=\"#e9ecef\"/><text x=\"41\" y=\"46\" font-family=\"Segoe UI,Arial,sans-serif\" text-anchor=\"middle\" font-size=\"12\"  fill=\"#333\">File</text><text x=\"109\" y=\"46\" font-family=\"Segoe UI,Arial,sans-serif\" text-anchor=\"middle\" font-size=\"12\"  fill=\"#333\">Home</text><rect x=\"146\" y=\"31\" width=\"62\" height=\"20\" fill=\"#fff\" stroke=\"#333\" stroke-width=\"1.5\"/><text x=\"177\" y=\"46\" font-family=\"Segoe UI,Arial,sans-serif\" text-anchor=\"middle\" font-size=\"12\" font-weight=\"700\" fill=\"#333\">Insert</text><text x=\"245\" y=\"46\" font-family=\"Segoe UI,Arial,sans-serif\" text-anchor=\"middle\" font-size=\"12\"  fill=\"#333\">Design</text><text x=\"313\" y=\"46\" font-family=\"Segoe UI,Arial,sans-serif\" text-anchor=\"middle\" font-size=\"12\"  fill=\"#333\">Layout</text><text x=\"381\" y=\"46\" font-family=\"Segoe UI,Arial,sans-serif\" text-anchor=\"middle\" font-size=\"12\"  fill=\"#333\">References</text><text x=\"449\" y=\"46\" font-family=\"Segoe UI,Arial,sans-serif\" text-anchor=\"middle\" font-size=\"12\"  fill=\"#333\">Mailings</text><text x=\"517\" y=\"46\" font-family=\"Segoe UI,Arial,sans-serif\" text-anchor=\"middle\" font-size=\"12\"  fill=\"#333\">Review</text><text x=\"585\" y=\"46\" font-family=\"Segoe UI,Arial,sans-serif\" text-anchor=\"middle\" font-size=\"12\"  fill=\"#333\">View</text><rect y=\"54\" width=\"640\" height=\"36\" fill=\"#e9ecef\"/><rect x=\"10\" y=\"59\" width=\"330\" height=\"26\" fill=\"#c8ced3\" stroke=\"#333\" stroke-width=\"2\"/><text x=\"18\" y=\"77\" font-family=\"Segoe UI,Arial,sans-serif\" font-size=\"13\" font-weight=\"700\" fill=\"#1F2933\">Pictures / Wrap Text — الصور / التفاف النص</text><text x=\"355\" y=\"72\" font-family=\"Segoe UI,Arial,sans-serif\" font-size=\"11\" font-weight=\"700\" fill=\"#333\">Highlighted command or group</text><text x=\"355\" y=\"85\" font-family=\"Segoe UI,Arial,sans-serif\" font-size=\"11\" fill=\"#0B5D52\">الأمر أو المجموعة المميَّزة</text><rect x=\"110\" y=\"98\" width=\"420\" height=\"178\" fill=\"#fff\" stroke=\"#777\"/><text x=\"128\" y=\"120\" font-family=\"Segoe UI,Arial,sans-serif\" font-size=\"13\" font-weight=\"700\" fill=\"#222\">In Line with Text</text><text x=\"512\" y=\"137\" font-family=\"Segoe UI,Arial,sans-serif\" text-anchor=\"end\" font-size=\"12\" fill=\"#0B5D52\" direction=\"rtl\">ضمن السطر مع النص</text><path d=\"M122 142H518\" stroke=\"#c9cfd4\" stroke-dasharray=\"2 3\"/><text x=\"128\" y=\"160\" font-family=\"Segoe UI,Arial,sans-serif\" font-size=\"13\" font-weight=\"700\" fill=\"#222\">Square / Tight</text><text x=\"512\" y=\"177\" font-family=\"Segoe UI,Arial,sans-serif\" text-anchor=\"end\" font-size=\"12\" fill=\"#0B5D52\" direction=\"rtl\">مربع / ضيق</text><path d=\"M122 182H518\" stroke=\"#c9cfd4\" stroke-dasharray=\"2 3\"/><text x=\"128\" y=\"200\" font-family=\"Segoe UI,Arial,sans-serif\" font-size=\"13\" font-weight=\"700\" fill=\"#222\">Top and Bottom</text><text x=\"512\" y=\"217\" font-family=\"Segoe UI,Arial,sans-serif\" text-anchor=\"end\" font-size=\"12\" fill=\"#0B5D52\" direction=\"rtl\">أعلى وأسفل</text><path d=\"M122 222H518\" stroke=\"#c9cfd4\" stroke-dasharray=\"2 3\"/><text x=\"128\" y=\"240\" font-family=\"Segoe UI,Arial,sans-serif\" font-size=\"13\" font-weight=\"700\" fill=\"#222\">Behind / In Front of Text</text><text x=\"512\" y=\"257\" font-family=\"Segoe UI,Arial,sans-serif\" text-anchor=\"end\" font-size=\"12\" fill=\"#0B5D52\" direction=\"rtl\">خلف النص / أمام النص</text><path d=\"M122 262H518\" stroke=\"#c9cfd4\" stroke-dasharray=\"2 3\"/><rect y=\"288\" width=\"640\" height=\"22\" fill=\"#7d878e\"/><text x=\"10\" y=\"303\" font-family=\"Segoe UI,Arial,sans-serif\" font-size=\"11\" fill=\"#fff\">Illustrative schematic — exact appearance varies by Word version. / مخطط توضيحي — يختلف المظهر الفعلي حسب إصدار Word.</text></svg>",
+      "caption": {
+        "en": "Figure 17. Insert tab — Pictures / Wrap Text. Annotated instructional schematic, not a captured screenshot.",
+        "ar": "الشكل 17. تبويب Insert — Pictures / Wrap Text. مخطط تعليمي توضيحي، وليس لقطة شاشة حقيقية."
+      }
+    },
+    {
+      "type": "callout",
+      "variant": "tip",
+      "text": {
+        "en": "**Key point —** Command location: Insert > Pictures / Wrap Text. The desktop Windows version is assumed; names and placement may vary by release.",
+        "ar": "**النقطة الأساسية —** موقع الأمر: Insert > Pictures / Wrap Text. يُفترض إصدار سطح المكتب لنظام Windows، وقد تختلف الأسماء والمواضع حسب الإصدار."
+      }
+    },
+    {
+      "type": "heading",
+      "level": 2,
+      "text": {
+        "en": "18. Shapes, text boxes, symbols and equations",
+        "ar": "18. الأشكال ومربعات النص والرموز والمعادلات"
+      }
+    },
+    {
+      "type": "paragraph",
+      "text": {
+        "en": "Shapes provide diagrams and graphical elements. Text boxes hold independently positioned text. Symbols and equations support special characters and mathematical notation.",
+        "ar": "توفّر الأشكال المخططات والعناصر الرسومية. وتحمل مربعات النص نصاً يُحدَّد موضعه باستقلال. وتدعم الرموز والمعادلات الأحرف الخاصة والتدوين الرياضي."
+      }
+    },
+    {
+      "type": "heading",
+      "level": 3,
+      "text": {
+        "en": "How to use the command",
+        "ar": "طريقة استخدام الأمر"
+      }
+    },
+    {
+      "type": "paragraph",
+      "text": {
+        "en": "Choose Insert > Shapes and drag to draw. Choose Text Box to insert text independently. Use Insert > Symbol or Equation for special notation.",
+        "ar": "اختر Insert > Shapes واسحب للرسم. اختر Text Box لإدراج نص بشكل مستقل. استخدم Insert > Symbol أو Equation للتدوين الخاص."
+      }
+    },
+    {
+      "type": "svg",
+      "xml": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 640 270\"><rect width=\"640\" height=\"270\" fill=\"#8d969d\"/><rect width=\"640\" height=\"28\" fill=\"#2b2f33\"/><text x=\"12\" y=\"19\" font-family=\"Segoe UI,Arial,sans-serif\" fill=\"#fff\" font-size=\"13\" font-weight=\"700\">Document1 - Word  |  Annotated interface diagram / مخطط توضيحي للواجهة</text><rect y=\"28\" width=\"640\" height=\"26\" fill=\"#e9ecef\"/><text x=\"41\" y=\"46\" font-family=\"Segoe UI,Arial,sans-serif\" text-anchor=\"middle\" font-size=\"12\"  fill=\"#333\">File</text><text x=\"109\" y=\"46\" font-family=\"Segoe UI,Arial,sans-serif\" text-anchor=\"middle\" font-size=\"12\"  fill=\"#333\">Home</text><rect x=\"146\" y=\"31\" width=\"62\" height=\"20\" fill=\"#fff\" stroke=\"#333\" stroke-width=\"1.5\"/><text x=\"177\" y=\"46\" font-family=\"Segoe UI,Arial,sans-serif\" text-anchor=\"middle\" font-size=\"12\" font-weight=\"700\" fill=\"#333\">Insert</text><text x=\"245\" y=\"46\" font-family=\"Segoe UI,Arial,sans-serif\" text-anchor=\"middle\" font-size=\"12\"  fill=\"#333\">Design</text><text x=\"313\" y=\"46\" font-family=\"Segoe UI,Arial,sans-serif\" text-anchor=\"middle\" font-size=\"12\"  fill=\"#333\">Layout</text><text x=\"381\" y=\"46\" font-family=\"Segoe UI,Arial,sans-serif\" text-anchor=\"middle\" font-size=\"12\"  fill=\"#333\">References</text><text x=\"449\" y=\"46\" font-family=\"Segoe UI,Arial,sans-serif\" text-anchor=\"middle\" font-size=\"12\"  fill=\"#333\">Mailings</text><text x=\"517\" y=\"46\" font-family=\"Segoe UI,Arial,sans-serif\" text-anchor=\"middle\" font-size=\"12\"  fill=\"#333\">Review</text><text x=\"585\" y=\"46\" font-family=\"Segoe UI,Arial,sans-serif\" text-anchor=\"middle\" font-size=\"12\"  fill=\"#333\">View</text><rect y=\"54\" width=\"640\" height=\"36\" fill=\"#e9ecef\"/><rect x=\"10\" y=\"59\" width=\"330\" height=\"26\" fill=\"#c8ced3\" stroke=\"#333\" stroke-width=\"2\"/><text x=\"18\" y=\"77\" font-family=\"Segoe UI,Arial,sans-serif\" font-size=\"13\" font-weight=\"700\" fill=\"#1F2933\">Illustrations / Symbols — الرسومات / الرموز</text><text x=\"355\" y=\"72\" font-family=\"Segoe UI,Arial,sans-serif\" font-size=\"11\" font-weight=\"700\" fill=\"#333\">Highlighted command or group</text><text x=\"355\" y=\"85\" font-family=\"Segoe UI,Arial,sans-serif\" font-size=\"11\" fill=\"#0B5D52\">الأمر أو المجموعة المميَّزة</text><rect x=\"110\" y=\"98\" width=\"420\" height=\"138\" fill=\"#fff\" stroke=\"#777\"/><text x=\"128\" y=\"120\" font-family=\"Segoe UI,Arial,sans-serif\" font-size=\"13\" font-weight=\"700\" fill=\"#222\">Shapes: rectangle / arrow</text><text x=\"512\" y=\"137\" font-family=\"Segoe UI,Arial,sans-serif\" text-anchor=\"end\" font-size=\"12\" fill=\"#0B5D52\" direction=\"rtl\">الأشكال: مستطيل / سهم</text><path d=\"M122 142H518\" stroke=\"#c9cfd4\" stroke-dasharray=\"2 3\"/><text x=\"128\" y=\"160\" font-family=\"Segoe UI,Arial,sans-serif\" font-size=\"13\" font-weight=\"700\" fill=\"#222\">Text Box: label</text><text x=\"512\" y=\"177\" font-family=\"Segoe UI,Arial,sans-serif\" text-anchor=\"end\" font-size=\"12\" fill=\"#0B5D52\" direction=\"rtl\">مربع نص: تسمية</text><path d=\"M122 182H518\" stroke=\"#c9cfd4\" stroke-dasharray=\"2 3\"/><text x=\"128\" y=\"200\" font-family=\"Segoe UI,Arial,sans-serif\" font-size=\"13\" font-weight=\"700\" fill=\"#222\">Equation: x² + y²</text><text x=\"512\" y=\"217\" font-family=\"Segoe UI,Arial,sans-serif\" text-anchor=\"end\" font-size=\"12\" fill=\"#0B5D52\" direction=\"rtl\">معادلة: x² + y²</text><path d=\"M122 222H518\" stroke=\"#c9cfd4\" stroke-dasharray=\"2 3\"/><rect y=\"248\" width=\"640\" height=\"22\" fill=\"#7d878e\"/><text x=\"10\" y=\"263\" font-family=\"Segoe UI,Arial,sans-serif\" font-size=\"11\" fill=\"#fff\">Illustrative schematic — exact appearance varies by Word version. / مخطط توضيحي — يختلف المظهر الفعلي حسب إصدار Word.</text></svg>",
+      "caption": {
+        "en": "Figure 18. Insert tab — Illustrations / Symbols. Annotated instructional schematic, not a captured screenshot.",
+        "ar": "الشكل 18. تبويب Insert — Illustrations / Symbols. مخطط تعليمي توضيحي، وليس لقطة شاشة حقيقية."
+      }
+    },
+    {
+      "type": "callout",
+      "variant": "tip",
+      "text": {
+        "en": "**Key point —** Command location: Insert > Illustrations / Symbols. The desktop Windows version is assumed; names and placement may vary by release.",
+        "ar": "**النقطة الأساسية —** موقع الأمر: Insert > Illustrations / Symbols. يُفترض إصدار سطح المكتب لنظام Windows، وقد تختلف الأسماء والمواضع حسب الإصدار."
+      }
+    },
+    {
+      "type": "heading",
+      "level": 2,
+      "text": {
+        "en": "19. Captions and cross-references",
+        "ar": "19. التسميات التوضيحية والإسنادات الترافقية"
+      }
+    },
+    {
+      "type": "paragraph",
+      "text": {
+        "en": "Captions label figures and tables with automatic numbers. Cross-references link to existing headings, figures or tables and can update after changes.",
+        "ar": "تُعنون التسميات التوضيحية الأشكال والجداول بأرقام تلقائية. وترتبط الإسنادات الترافقية بعناوين أو أشكال أو جداول موجودة، ويمكن أن تتحدّث بعد التغييرات."
+      }
+    },
+    {
+      "type": "heading",
+      "level": 3,
+      "text": {
+        "en": "How to use the command",
+        "ar": "طريقة استخدام الأمر"
+      }
+    },
+    {
+      "type": "paragraph",
+      "text": {
+        "en": "Select a figure and choose References > Insert Caption. Select Figure or Table. To refer to it, choose Cross-reference, select the reference type and item, then Insert.",
+        "ar": "حدّد شكلاً واختر References > Insert Caption. اختر Figure أو Table. وللإشارة إليه، اختر Cross-reference، وحدّد نوع المرجع والعنصر، ثم Insert."
+      }
+    },
+    {
+      "type": "svg",
+      "xml": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 640 270\"><rect width=\"640\" height=\"270\" fill=\"#8d969d\"/><rect width=\"640\" height=\"28\" fill=\"#2b2f33\"/><text x=\"12\" y=\"19\" font-family=\"Segoe UI,Arial,sans-serif\" fill=\"#fff\" font-size=\"13\" font-weight=\"700\">Document1 - Word  |  Annotated interface diagram / مخطط توضيحي للواجهة</text><rect y=\"28\" width=\"640\" height=\"26\" fill=\"#e9ecef\"/><text x=\"41\" y=\"46\" font-family=\"Segoe UI,Arial,sans-serif\" text-anchor=\"middle\" font-size=\"12\"  fill=\"#333\">File</text><text x=\"109\" y=\"46\" font-family=\"Segoe UI,Arial,sans-serif\" text-anchor=\"middle\" font-size=\"12\"  fill=\"#333\">Home</text><text x=\"177\" y=\"46\" font-family=\"Segoe UI,Arial,sans-serif\" text-anchor=\"middle\" font-size=\"12\"  fill=\"#333\">Insert</text><text x=\"245\" y=\"46\" font-family=\"Segoe UI,Arial,sans-serif\" text-anchor=\"middle\" font-size=\"12\"  fill=\"#333\">Design</text><text x=\"313\" y=\"46\" font-family=\"Segoe UI,Arial,sans-serif\" text-anchor=\"middle\" font-size=\"12\"  fill=\"#333\">Layout</text><rect x=\"350\" y=\"31\" width=\"62\" height=\"20\" fill=\"#fff\" stroke=\"#333\" stroke-width=\"1.5\"/><text x=\"381\" y=\"46\" font-family=\"Segoe UI,Arial,sans-serif\" text-anchor=\"middle\" font-size=\"12\" font-weight=\"700\" fill=\"#333\">References</text><text x=\"449\" y=\"46\" font-family=\"Segoe UI,Arial,sans-serif\" text-anchor=\"middle\" font-size=\"12\"  fill=\"#333\">Mailings</text><text x=\"517\" y=\"46\" font-family=\"Segoe UI,Arial,sans-serif\" text-anchor=\"middle\" font-size=\"12\"  fill=\"#333\">Review</text><text x=\"585\" y=\"46\" font-family=\"Segoe UI,Arial,sans-serif\" text-anchor=\"middle\" font-size=\"12\"  fill=\"#333\">View</text><rect y=\"54\" width=\"640\" height=\"36\" fill=\"#e9ecef\"/><rect x=\"10\" y=\"59\" width=\"330\" height=\"26\" fill=\"#c8ced3\" stroke=\"#333\" stroke-width=\"2\"/><text x=\"18\" y=\"77\" font-family=\"Segoe UI,Arial,sans-serif\" font-size=\"13\" font-weight=\"700\" fill=\"#1F2933\">Insert Caption — إدراج تسمية توضيحية</text><text x=\"355\" y=\"72\" font-family=\"Segoe UI,Arial,sans-serif\" font-size=\"11\" font-weight=\"700\" fill=\"#333\">Highlighted command or group</text><text x=\"355\" y=\"85\" font-family=\"Segoe UI,Arial,sans-serif\" font-size=\"11\" fill=\"#0B5D52\">الأمر أو المجموعة المميَّزة</text><rect x=\"110\" y=\"98\" width=\"420\" height=\"138\" fill=\"#fff\" stroke=\"#777\"/><text x=\"128\" y=\"120\" font-family=\"Segoe UI,Arial,sans-serif\" font-size=\"13\" font-weight=\"700\" fill=\"#222\">Label: Figure</text><text x=\"512\" y=\"137\" font-family=\"Segoe UI,Arial,sans-serif\" text-anchor=\"end\" font-size=\"12\" fill=\"#0B5D52\" direction=\"rtl\">التسمية: شكل</text><path d=\"M122 142H518\" stroke=\"#c9cfd4\" stroke-dasharray=\"2 3\"/><text x=\"128\" y=\"160\" font-family=\"Segoe UI,Arial,sans-serif\" font-size=\"13\" font-weight=\"700\" fill=\"#222\">Caption: Figure 1. Document structure</text><text x=\"512\" y=\"177\" font-family=\"Segoe UI,Arial,sans-serif\" text-anchor=\"end\" font-size=\"12\" fill=\"#0B5D52\" direction=\"rtl\">التسمية التوضيحية: الشكل 1. بنية المستند</text><path d=\"M122 182H518\" stroke=\"#c9cfd4\" stroke-dasharray=\"2 3\"/><text x=\"128\" y=\"200\" font-family=\"Segoe UI,Arial,sans-serif\" font-size=\"13\" font-weight=\"700\" fill=\"#222\">Cross-reference: Figure 1</text><text x=\"512\" y=\"217\" font-family=\"Segoe UI,Arial,sans-serif\" text-anchor=\"end\" font-size=\"12\" fill=\"#0B5D52\" direction=\"rtl\">إسناد ترافقي: الشكل 1</text><path d=\"M122 222H518\" stroke=\"#c9cfd4\" stroke-dasharray=\"2 3\"/><rect y=\"248\" width=\"640\" height=\"22\" fill=\"#7d878e\"/><text x=\"10\" y=\"263\" font-family=\"Segoe UI,Arial,sans-serif\" font-size=\"11\" fill=\"#fff\">Illustrative schematic — exact appearance varies by Word version. / مخطط توضيحي — يختلف المظهر الفعلي حسب إصدار Word.</text></svg>",
+      "caption": {
+        "en": "Figure 19. References tab — Insert Caption. Annotated instructional schematic, not a captured screenshot.",
+        "ar": "الشكل 19. تبويب References — Insert Caption. مخطط تعليمي توضيحي، وليس لقطة شاشة حقيقية."
+      }
+    },
+    {
+      "type": "callout",
+      "variant": "tip",
+      "text": {
+        "en": "**Key point —** Command location: References > Insert Caption. The desktop Windows version is assumed; names and placement may vary by release.",
+        "ar": "**النقطة الأساسية —** موقع الأمر: References > Insert Caption. يُفترض إصدار سطح المكتب لنظام Windows، وقد تختلف الأسماء والمواضع حسب الإصدار."
+      }
+    },
+    {
+      "type": "heading",
+      "level": 2,
+      "text": {
+        "en": "20. Automatic table of contents",
+        "ar": "20. جدول المحتويات التلقائي"
+      }
+    },
+    {
+      "type": "paragraph",
+      "text": {
+        "en": "A table of contents uses heading styles to build a structured list of headings and page numbers.",
+        "ar": "يستخدم جدول المحتويات أنماط العناوين لبناء قائمة منظَّمة بالعناوين وأرقام الصفحات."
+      }
+    },
+    {
+      "type": "heading",
+      "level": 3,
+      "text": {
+        "en": "How to use the command",
+        "ar": "طريقة استخدام الأمر"
+      }
+    },
+    {
+      "type": "paragraph",
+      "text": {
+        "en": "Apply Heading 1 and Heading 2 to headings. Place the cursor where the contents should appear. Choose References > Table of Contents > Automatic Table. Right-click and choose Update Field after editing.",
+        "ar": "طبّق Heading 1 وHeading 2 على العناوين. ضع المؤشر حيث يجب أن يظهر جدول المحتويات. اختر References > Table of Contents > Automatic Table. وبعد التحرير انقر بزر الفأرة الأيمن واختر Update Field."
+      }
+    },
+    {
+      "type": "svg",
+      "xml": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 640 270\"><rect width=\"640\" height=\"270\" fill=\"#8d969d\"/><rect width=\"640\" height=\"28\" fill=\"#2b2f33\"/><text x=\"12\" y=\"19\" font-family=\"Segoe UI,Arial,sans-serif\" fill=\"#fff\" font-size=\"13\" font-weight=\"700\">Document1 - Word  |  Annotated interface diagram / مخطط توضيحي للواجهة</text><rect y=\"28\" width=\"640\" height=\"26\" fill=\"#e9ecef\"/><text x=\"41\" y=\"46\" font-family=\"Segoe UI,Arial,sans-serif\" text-anchor=\"middle\" font-size=\"12\"  fill=\"#333\">File</text><text x=\"109\" y=\"46\" font-family=\"Segoe UI,Arial,sans-serif\" text-anchor=\"middle\" font-size=\"12\"  fill=\"#333\">Home</text><text x=\"177\" y=\"46\" font-family=\"Segoe UI,Arial,sans-serif\" text-anchor=\"middle\" font-size=\"12\"  fill=\"#333\">Insert</text><text x=\"245\" y=\"46\" font-family=\"Segoe UI,Arial,sans-serif\" text-anchor=\"middle\" font-size=\"12\"  fill=\"#333\">Design</text><text x=\"313\" y=\"46\" font-family=\"Segoe UI,Arial,sans-serif\" text-anchor=\"middle\" font-size=\"12\"  fill=\"#333\">Layout</text><rect x=\"350\" y=\"31\" width=\"62\" height=\"20\" fill=\"#fff\" stroke=\"#333\" stroke-width=\"1.5\"/><text x=\"381\" y=\"46\" font-family=\"Segoe UI,Arial,sans-serif\" text-anchor=\"middle\" font-size=\"12\" font-weight=\"700\" fill=\"#333\">References</text><text x=\"449\" y=\"46\" font-family=\"Segoe UI,Arial,sans-serif\" text-anchor=\"middle\" font-size=\"12\"  fill=\"#333\">Mailings</text><text x=\"517\" y=\"46\" font-family=\"Segoe UI,Arial,sans-serif\" text-anchor=\"middle\" font-size=\"12\"  fill=\"#333\">Review</text><text x=\"585\" y=\"46\" font-family=\"Segoe UI,Arial,sans-serif\" text-anchor=\"middle\" font-size=\"12\"  fill=\"#333\">View</text><rect y=\"54\" width=\"640\" height=\"36\" fill=\"#e9ecef\"/><rect x=\"10\" y=\"59\" width=\"330\" height=\"26\" fill=\"#c8ced3\" stroke=\"#333\" stroke-width=\"2\"/><text x=\"18\" y=\"77\" font-family=\"Segoe UI,Arial,sans-serif\" font-size=\"13\" font-weight=\"700\" fill=\"#1F2933\">Table of Contents — جدول المحتويات</text><text x=\"355\" y=\"72\" font-family=\"Segoe UI,Arial,sans-serif\" font-size=\"11\" font-weight=\"700\" fill=\"#333\">Highlighted command or group</text><text x=\"355\" y=\"85\" font-family=\"Segoe UI,Arial,sans-serif\" font-size=\"11\" fill=\"#0B5D52\">الأمر أو المجموعة المميَّزة</text><rect x=\"110\" y=\"98\" width=\"420\" height=\"138\" fill=\"#fff\" stroke=\"#777\"/><text x=\"128\" y=\"120\" font-family=\"Segoe UI,Arial,sans-serif\" font-size=\"13\" font-weight=\"700\" fill=\"#222\">1. Introduction ........ 2</text><text x=\"512\" y=\"137\" font-family=\"Segoe UI,Arial,sans-serif\" text-anchor=\"end\" font-size=\"12\" fill=\"#0B5D52\" direction=\"rtl\">1. المقدمة ........ 2</text><path d=\"M122 142H518\" stroke=\"#c9cfd4\" stroke-dasharray=\"2 3\"/><text x=\"128\" y=\"160\" font-family=\"Segoe UI,Arial,sans-serif\" font-size=\"13\" font-weight=\"700\" fill=\"#222\">2. Main topic .......... 3</text><text x=\"512\" y=\"177\" font-family=\"Segoe UI,Arial,sans-serif\" text-anchor=\"end\" font-size=\"12\" fill=\"#0B5D52\" direction=\"rtl\">2. الموضوع الرئيسي .......... 3</text><path d=\"M122 182H518\" stroke=\"#c9cfd4\" stroke-dasharray=\"2 3\"/><text x=\"128\" y=\"200\" font-family=\"Segoe UI,Arial,sans-serif\" font-size=\"13\" font-weight=\"700\" fill=\"#222\">   2.1 Subtopic ........ 4</text><text x=\"512\" y=\"217\" font-family=\"Segoe UI,Arial,sans-serif\" text-anchor=\"end\" font-size=\"12\" fill=\"#0B5D52\" direction=\"rtl\">   2.1 موضوع فرعي ........ 4</text><path d=\"M122 222H518\" stroke=\"#c9cfd4\" stroke-dasharray=\"2 3\"/><rect y=\"248\" width=\"640\" height=\"22\" fill=\"#7d878e\"/><text x=\"10\" y=\"263\" font-family=\"Segoe UI,Arial,sans-serif\" font-size=\"11\" fill=\"#fff\">Illustrative schematic — exact appearance varies by Word version. / مخطط توضيحي — يختلف المظهر الفعلي حسب إصدار Word.</text></svg>",
+      "caption": {
+        "en": "Figure 20. References tab — Table of Contents. Annotated instructional schematic, not a captured screenshot.",
+        "ar": "الشكل 20. تبويب References — Table of Contents. مخطط تعليمي توضيحي، وليس لقطة شاشة حقيقية."
+      }
+    },
+    {
+      "type": "callout",
+      "variant": "tip",
+      "text": {
+        "en": "**Key point —** Command location: References > Table of Contents. The desktop Windows version is assumed; names and placement may vary by release.",
+        "ar": "**النقطة الأساسية —** موقع الأمر: References > Table of Contents. يُفترض إصدار سطح المكتب لنظام Windows، وقد تختلف الأسماء والمواضع حسب الإصدار."
+      }
+    },
+    {
+      "type": "heading",
+      "level": 2,
+      "text": {
+        "en": "21. Footnotes, citations and bibliography",
+        "ar": "21. الحواشي والاقتباسات وقائمة المراجع"
+      }
+    },
+    {
+      "type": "paragraph",
+      "text": {
+        "en": "Footnotes appear at the bottom of a page; endnotes appear at the end of a document or section. Citation tools store source details and format references in a selected style.",
+        "ar": "تظهر الحواشي السفلية أسفل الصفحة، وتظهر الحواشي الختامية في نهاية المستند أو القسم. وتخزّن أدوات الاقتباس تفاصيل المصادر وتنسّق المراجع بنمط محدَّد."
+      }
+    },
+    {
+      "type": "heading",
+      "level": 3,
+      "text": {
+        "en": "How to use the command",
+        "ar": "طريقة استخدام الأمر"
+      }
+    },
+    {
+      "type": "paragraph",
+      "text": {
+        "en": "Choose References > Insert Footnote. For citations, choose Style, then Insert Citation > Add New Source. Enter verified source details and insert Bibliography at the end.",
+        "ar": "اختر References > Insert Footnote. وللاقتباسات اختر Style، ثم Insert Citation > Add New Source. أدخل تفاصيل مصدر موثَّقة، وأدرج Bibliography في النهاية."
+      }
+    },
+    {
+      "type": "svg",
+      "xml": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 640 310\"><rect width=\"640\" height=\"310\" fill=\"#8d969d\"/><rect width=\"640\" height=\"28\" fill=\"#2b2f33\"/><text x=\"12\" y=\"19\" font-family=\"Segoe UI,Arial,sans-serif\" fill=\"#fff\" font-size=\"13\" font-weight=\"700\">Document1 - Word  |  Annotated interface diagram / مخطط توضيحي للواجهة</text><rect y=\"28\" width=\"640\" height=\"26\" fill=\"#e9ecef\"/><text x=\"41\" y=\"46\" font-family=\"Segoe UI,Arial,sans-serif\" text-anchor=\"middle\" font-size=\"12\"  fill=\"#333\">File</text><text x=\"109\" y=\"46\" font-family=\"Segoe UI,Arial,sans-serif\" text-anchor=\"middle\" font-size=\"12\"  fill=\"#333\">Home</text><text x=\"177\" y=\"46\" font-family=\"Segoe UI,Arial,sans-serif\" text-anchor=\"middle\" font-size=\"12\"  fill=\"#333\">Insert</text><text x=\"245\" y=\"46\" font-family=\"Segoe UI,Arial,sans-serif\" text-anchor=\"middle\" font-size=\"12\"  fill=\"#333\">Design</text><text x=\"313\" y=\"46\" font-family=\"Segoe UI,Arial,sans-serif\" text-anchor=\"middle\" font-size=\"12\"  fill=\"#333\">Layout</text><rect x=\"350\" y=\"31\" width=\"62\" height=\"20\" fill=\"#fff\" stroke=\"#333\" stroke-width=\"1.5\"/><text x=\"381\" y=\"46\" font-family=\"Segoe UI,Arial,sans-serif\" text-anchor=\"middle\" font-size=\"12\" font-weight=\"700\" fill=\"#333\">References</text><text x=\"449\" y=\"46\" font-family=\"Segoe UI,Arial,sans-serif\" text-anchor=\"middle\" font-size=\"12\"  fill=\"#333\">Mailings</text><text x=\"517\" y=\"46\" font-family=\"Segoe UI,Arial,sans-serif\" text-anchor=\"middle\" font-size=\"12\"  fill=\"#333\">Review</text><text x=\"585\" y=\"46\" font-family=\"Segoe UI,Arial,sans-serif\" text-anchor=\"middle\" font-size=\"12\"  fill=\"#333\">View</text><rect y=\"54\" width=\"640\" height=\"36\" fill=\"#e9ecef\"/><rect x=\"10\" y=\"59\" width=\"330\" height=\"26\" fill=\"#c8ced3\" stroke=\"#333\" stroke-width=\"2\"/><text x=\"18\" y=\"77\" font-family=\"Segoe UI,Arial,sans-serif\" font-size=\"13\" font-weight=\"700\" fill=\"#1F2933\">Citations &amp; Bibliography — الاقتباسات وقائمة المراجع</text><text x=\"355\" y=\"72\" font-family=\"Segoe UI,Arial,sans-serif\" font-size=\"11\" font-weight=\"700\" fill=\"#333\">Highlighted command or group</text><text x=\"355\" y=\"85\" font-family=\"Segoe UI,Arial,sans-serif\" font-size=\"11\" fill=\"#0B5D52\">الأمر أو المجموعة المميَّزة</text><rect x=\"110\" y=\"98\" width=\"420\" height=\"178\" fill=\"#fff\" stroke=\"#777\"/><text x=\"128\" y=\"120\" font-family=\"Segoe UI,Arial,sans-serif\" font-size=\"13\" font-weight=\"700\" fill=\"#222\">Insert Footnote¹</text><text x=\"512\" y=\"137\" font-family=\"Segoe UI,Arial,sans-serif\" text-anchor=\"end\" font-size=\"12\" fill=\"#0B5D52\" direction=\"rtl\">إدراج حاشية سفلية¹</text><path d=\"M122 142H518\" stroke=\"#c9cfd4\" stroke-dasharray=\"2 3\"/><text x=\"128\" y=\"160\" font-family=\"Segoe UI,Arial,sans-serif\" font-size=\"13\" font-weight=\"700\" fill=\"#222\">Style: APA</text><text x=\"512\" y=\"177\" font-family=\"Segoe UI,Arial,sans-serif\" text-anchor=\"end\" font-size=\"12\" fill=\"#0B5D52\" direction=\"rtl\">النمط: APA</text><path d=\"M122 182H518\" stroke=\"#c9cfd4\" stroke-dasharray=\"2 3\"/><text x=\"128\" y=\"200\" font-family=\"Segoe UI,Arial,sans-serif\" font-size=\"13\" font-weight=\"700\" fill=\"#222\">Insert Citation / Add New Source</text><text x=\"512\" y=\"217\" font-family=\"Segoe UI,Arial,sans-serif\" text-anchor=\"end\" font-size=\"12\" fill=\"#0B5D52\" direction=\"rtl\">إدراج اقتباس / إضافة مصدر جديد</text><path d=\"M122 222H518\" stroke=\"#c9cfd4\" stroke-dasharray=\"2 3\"/><text x=\"128\" y=\"240\" font-family=\"Segoe UI,Arial,sans-serif\" font-size=\"13\" font-weight=\"700\" fill=\"#222\">Bibliography</text><text x=\"512\" y=\"257\" font-family=\"Segoe UI,Arial,sans-serif\" text-anchor=\"end\" font-size=\"12\" fill=\"#0B5D52\" direction=\"rtl\">قائمة المراجع</text><path d=\"M122 262H518\" stroke=\"#c9cfd4\" stroke-dasharray=\"2 3\"/><rect y=\"288\" width=\"640\" height=\"22\" fill=\"#7d878e\"/><text x=\"10\" y=\"303\" font-family=\"Segoe UI,Arial,sans-serif\" font-size=\"11\" fill=\"#fff\">Illustrative schematic — exact appearance varies by Word version. / مخطط توضيحي — يختلف المظهر الفعلي حسب إصدار Word.</text></svg>",
+      "caption": {
+        "en": "Figure 21. References tab — Citations & Bibliography. Annotated instructional schematic, not a captured screenshot.",
+        "ar": "الشكل 21. تبويب References — Citations & Bibliography. مخطط تعليمي توضيحي، وليس لقطة شاشة حقيقية."
+      }
+    },
+    {
+      "type": "callout",
+      "variant": "tip",
+      "text": {
+        "en": "**Key point —** Command location: References > Citations & Bibliography. The desktop Windows version is assumed; names and placement may vary by release.",
+        "ar": "**النقطة الأساسية —** موقع الأمر: References > Citations & Bibliography. يُفترض إصدار سطح المكتب لنظام Windows، وقد تختلف الأسماء والمواضع حسب الإصدار."
+      }
+    },
+    {
+      "type": "heading",
+      "level": 2,
+      "text": {
+        "en": "22. Proofing and word count",
+        "ar": "22. التدقيق وعدد الكلمات"
+      }
+    },
+    {
+      "type": "paragraph",
+      "text": {
+        "en": "Proofing identifies possible spelling and grammar errors according to the selected language. Word count reports document length. Suggestions require human review.",
+        "ar": "يحدّد التدقيقُ الأخطاءَ الإملائية والنحوية المحتملة وفق اللغة المحدَّدة. ويعرض عدد الكلمات طول المستند. وتحتاج الاقتراحات إلى مراجعة بشرية."
+      }
+    },
+    {
+      "type": "heading",
+      "level": 3,
+      "text": {
+        "en": "How to use the command",
+        "ar": "طريقة استخدام الأمر"
+      }
+    },
+    {
+      "type": "paragraph",
+      "text": {
+        "en": "Choose Review > Editor (or Spelling & Grammar in older versions). Set proofing language using Review > Language. Choose Word Count to inspect counts.",
+        "ar": "اختر Review > Editor (أو Spelling & Grammar في الإصدارات الأقدم). اضبط لغة التدقيق باستخدام Review > Language. اختر Word Count لفحص الأعداد."
+      }
+    },
+    {
+      "type": "svg",
+      "xml": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 640 270\"><rect width=\"640\" height=\"270\" fill=\"#8d969d\"/><rect width=\"640\" height=\"28\" fill=\"#2b2f33\"/><text x=\"12\" y=\"19\" font-family=\"Segoe UI,Arial,sans-serif\" fill=\"#fff\" font-size=\"13\" font-weight=\"700\">Document1 - Word  |  Annotated interface diagram / مخطط توضيحي للواجهة</text><rect y=\"28\" width=\"640\" height=\"26\" fill=\"#e9ecef\"/><text x=\"41\" y=\"46\" font-family=\"Segoe UI,Arial,sans-serif\" text-anchor=\"middle\" font-size=\"12\"  fill=\"#333\">File</text><text x=\"109\" y=\"46\" font-family=\"Segoe UI,Arial,sans-serif\" text-anchor=\"middle\" font-size=\"12\"  fill=\"#333\">Home</text><text x=\"177\" y=\"46\" font-family=\"Segoe UI,Arial,sans-serif\" text-anchor=\"middle\" font-size=\"12\"  fill=\"#333\">Insert</text><text x=\"245\" y=\"46\" font-family=\"Segoe UI,Arial,sans-serif\" text-anchor=\"middle\" font-size=\"12\"  fill=\"#333\">Design</text><text x=\"313\" y=\"46\" font-family=\"Segoe UI,Arial,sans-serif\" text-anchor=\"middle\" font-size=\"12\"  fill=\"#333\">Layout</text><text x=\"381\" y=\"46\" font-family=\"Segoe UI,Arial,sans-serif\" text-anchor=\"middle\" font-size=\"12\"  fill=\"#333\">References</text><text x=\"449\" y=\"46\" font-family=\"Segoe UI,Arial,sans-serif\" text-anchor=\"middle\" font-size=\"12\"  fill=\"#333\">Mailings</text><rect x=\"486\" y=\"31\" width=\"62\" height=\"20\" fill=\"#fff\" stroke=\"#333\" stroke-width=\"1.5\"/><text x=\"517\" y=\"46\" font-family=\"Segoe UI,Arial,sans-serif\" text-anchor=\"middle\" font-size=\"12\" font-weight=\"700\" fill=\"#333\">Review</text><text x=\"585\" y=\"46\" font-family=\"Segoe UI,Arial,sans-serif\" text-anchor=\"middle\" font-size=\"12\"  fill=\"#333\">View</text><rect y=\"54\" width=\"640\" height=\"36\" fill=\"#e9ecef\"/><rect x=\"10\" y=\"59\" width=\"330\" height=\"26\" fill=\"#c8ced3\" stroke=\"#333\" stroke-width=\"2\"/><text x=\"18\" y=\"77\" font-family=\"Segoe UI,Arial,sans-serif\" font-size=\"13\" font-weight=\"700\" fill=\"#1F2933\">Editor / Word Count — المدقق / عدد الكلمات</text><text x=\"355\" y=\"72\" font-family=\"Segoe UI,Arial,sans-serif\" font-size=\"11\" font-weight=\"700\" fill=\"#333\">Highlighted command or group</text><text x=\"355\" y=\"85\" font-family=\"Segoe UI,Arial,sans-serif\" font-size=\"11\" fill=\"#0B5D52\">الأمر أو المجموعة المميَّزة</text><rect x=\"110\" y=\"98\" width=\"420\" height=\"138\" fill=\"#fff\" stroke=\"#777\"/><text x=\"128\" y=\"120\" font-family=\"Segoe UI,Arial,sans-serif\" font-size=\"13\" font-weight=\"700\" fill=\"#222\">Editor: Spelling / Grammar</text><text x=\"512\" y=\"137\" font-family=\"Segoe UI,Arial,sans-serif\" text-anchor=\"end\" font-size=\"12\" fill=\"#0B5D52\" direction=\"rtl\">المدقق: الإملاء / النحو</text><path d=\"M122 142H518\" stroke=\"#c9cfd4\" stroke-dasharray=\"2 3\"/><text x=\"128\" y=\"160\" font-family=\"Segoe UI,Arial,sans-serif\" font-size=\"13\" font-weight=\"700\" fill=\"#222\">Proofing language: English</text><text x=\"512\" y=\"177\" font-family=\"Segoe UI,Arial,sans-serif\" text-anchor=\"end\" font-size=\"12\" fill=\"#0B5D52\" direction=\"rtl\">لغة التدقيق: الإنجليزية</text><path d=\"M122 182H518\" stroke=\"#c9cfd4\" stroke-dasharray=\"2 3\"/><text x=\"128\" y=\"200\" font-family=\"Segoe UI,Arial,sans-serif\" font-size=\"13\" font-weight=\"700\" fill=\"#222\">Words: 250</text><text x=\"512\" y=\"217\" font-family=\"Segoe UI,Arial,sans-serif\" text-anchor=\"end\" font-size=\"12\" fill=\"#0B5D52\" direction=\"rtl\">الكلمات: 250</text><path d=\"M122 222H518\" stroke=\"#c9cfd4\" stroke-dasharray=\"2 3\"/><rect y=\"248\" width=\"640\" height=\"22\" fill=\"#7d878e\"/><text x=\"10\" y=\"263\" font-family=\"Segoe UI,Arial,sans-serif\" font-size=\"11\" fill=\"#fff\">Illustrative schematic — exact appearance varies by Word version. / مخطط توضيحي — يختلف المظهر الفعلي حسب إصدار Word.</text></svg>",
+      "caption": {
+        "en": "Figure 22. Review tab — Editor / Word Count. Annotated instructional schematic, not a captured screenshot.",
+        "ar": "الشكل 22. تبويب Review — Editor / Word Count. مخطط تعليمي توضيحي، وليس لقطة شاشة حقيقية."
+      }
+    },
+    {
+      "type": "callout",
+      "variant": "tip",
+      "text": {
+        "en": "**Key point —** Command location: Review > Editor / Word Count. The desktop Windows version is assumed; names and placement may vary by release.",
+        "ar": "**النقطة الأساسية —** موقع الأمر: Review > Editor / Word Count. يُفترض إصدار سطح المكتب لنظام Windows، وقد تختلف الأسماء والمواضع حسب الإصدار."
+      }
+    },
+    {
+      "type": "heading",
+      "level": 2,
+      "text": {
+        "en": "23. Comments and Track Changes",
+        "ar": "23. التعليقات وتعقّب التغييرات"
+      }
+    },
+    {
+      "type": "paragraph",
+      "text": {
+        "en": "Comments attach feedback without changing the original text. Track Changes records revisions. Hiding markup does not remove revisions.",
+        "ar": "تُرفق التعليقات الملاحظات دون تغيير النص الأصلي. ويسجّل Track Changes التعديلات. وإخفاء العلامات لا يزيل التعديلات."
+      }
+    },
+    {
+      "type": "heading",
+      "level": 3,
+      "text": {
+        "en": "How to use the command",
+        "ar": "طريقة استخدام الأمر"
+      }
+    },
+    {
+      "type": "paragraph",
+      "text": {
+        "en": "Select text and choose Review > New Comment. Turn on Track Changes before editing. Use Accept or Reject to resolve each revision; inspect All Markup before finalizing.",
+        "ar": "حدّد نصاً واختر Review > New Comment. شغّل Track Changes قبل التحرير. استخدم Accept أو Reject لحسم كل تعديل، وافحص All Markup قبل الإنهاء."
+      }
+    },
+    {
+      "type": "svg",
+      "xml": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 640 270\"><rect width=\"640\" height=\"270\" fill=\"#8d969d\"/><rect width=\"640\" height=\"28\" fill=\"#2b2f33\"/><text x=\"12\" y=\"19\" font-family=\"Segoe UI,Arial,sans-serif\" fill=\"#fff\" font-size=\"13\" font-weight=\"700\">Document1 - Word  |  Annotated interface diagram / مخطط توضيحي للواجهة</text><rect y=\"28\" width=\"640\" height=\"26\" fill=\"#e9ecef\"/><text x=\"41\" y=\"46\" font-family=\"Segoe UI,Arial,sans-serif\" text-anchor=\"middle\" font-size=\"12\"  fill=\"#333\">File</text><text x=\"109\" y=\"46\" font-family=\"Segoe UI,Arial,sans-serif\" text-anchor=\"middle\" font-size=\"12\"  fill=\"#333\">Home</text><text x=\"177\" y=\"46\" font-family=\"Segoe UI,Arial,sans-serif\" text-anchor=\"middle\" font-size=\"12\"  fill=\"#333\">Insert</text><text x=\"245\" y=\"46\" font-family=\"Segoe UI,Arial,sans-serif\" text-anchor=\"middle\" font-size=\"12\"  fill=\"#333\">Design</text><text x=\"313\" y=\"46\" font-family=\"Segoe UI,Arial,sans-serif\" text-anchor=\"middle\" font-size=\"12\"  fill=\"#333\">Layout</text><text x=\"381\" y=\"46\" font-family=\"Segoe UI,Arial,sans-serif\" text-anchor=\"middle\" font-size=\"12\"  fill=\"#333\">References</text><text x=\"449\" y=\"46\" font-family=\"Segoe UI,Arial,sans-serif\" text-anchor=\"middle\" font-size=\"12\"  fill=\"#333\">Mailings</text><rect x=\"486\" y=\"31\" width=\"62\" height=\"20\" fill=\"#fff\" stroke=\"#333\" stroke-width=\"1.5\"/><text x=\"517\" y=\"46\" font-family=\"Segoe UI,Arial,sans-serif\" text-anchor=\"middle\" font-size=\"12\" font-weight=\"700\" fill=\"#333\">Review</text><text x=\"585\" y=\"46\" font-family=\"Segoe UI,Arial,sans-serif\" text-anchor=\"middle\" font-size=\"12\"  fill=\"#333\">View</text><rect y=\"54\" width=\"640\" height=\"36\" fill=\"#e9ecef\"/><rect x=\"10\" y=\"59\" width=\"330\" height=\"26\" fill=\"#c8ced3\" stroke=\"#333\" stroke-width=\"2\"/><text x=\"18\" y=\"77\" font-family=\"Segoe UI,Arial,sans-serif\" font-size=\"13\" font-weight=\"700\" fill=\"#1F2933\">Tracking — التعقّب</text><text x=\"355\" y=\"72\" font-family=\"Segoe UI,Arial,sans-serif\" font-size=\"11\" font-weight=\"700\" fill=\"#333\">Highlighted command or group</text><text x=\"355\" y=\"85\" font-family=\"Segoe UI,Arial,sans-serif\" font-size=\"11\" fill=\"#0B5D52\">الأمر أو المجموعة المميَّزة</text><rect x=\"110\" y=\"98\" width=\"420\" height=\"138\" fill=\"#fff\" stroke=\"#777\"/><text x=\"128\" y=\"120\" font-family=\"Segoe UI,Arial,sans-serif\" font-size=\"13\" font-weight=\"700\" fill=\"#222\">New Comment: Check wording</text><text x=\"512\" y=\"137\" font-family=\"Segoe UI,Arial,sans-serif\" text-anchor=\"end\" font-size=\"12\" fill=\"#0B5D52\" direction=\"rtl\">تعليق جديد: راجع الصياغة</text><path d=\"M122 142H518\" stroke=\"#c9cfd4\" stroke-dasharray=\"2 3\"/><text x=\"128\" y=\"160\" font-family=\"Segoe UI,Arial,sans-serif\" font-size=\"13\" font-weight=\"700\" fill=\"#222\">Track Changes: On</text><text x=\"512\" y=\"177\" font-family=\"Segoe UI,Arial,sans-serif\" text-anchor=\"end\" font-size=\"12\" fill=\"#0B5D52\" direction=\"rtl\">تعقّب التغييرات: مُفعَّل</text><path d=\"M122 182H518\" stroke=\"#c9cfd4\" stroke-dasharray=\"2 3\"/><text x=\"128\" y=\"200\" font-family=\"Segoe UI,Arial,sans-serif\" font-size=\"13\" font-weight=\"700\" fill=\"#222\">Accept / Reject</text><text x=\"512\" y=\"217\" font-family=\"Segoe UI,Arial,sans-serif\" text-anchor=\"end\" font-size=\"12\" fill=\"#0B5D52\" direction=\"rtl\">قبول / رفض</text><path d=\"M122 222H518\" stroke=\"#c9cfd4\" stroke-dasharray=\"2 3\"/><rect y=\"248\" width=\"640\" height=\"22\" fill=\"#7d878e\"/><text x=\"10\" y=\"263\" font-family=\"Segoe UI,Arial,sans-serif\" font-size=\"11\" fill=\"#fff\">Illustrative schematic — exact appearance varies by Word version. / مخطط توضيحي — يختلف المظهر الفعلي حسب إصدار Word.</text></svg>",
+      "caption": {
+        "en": "Figure 23. Review tab — Tracking. Annotated instructional schematic, not a captured screenshot.",
+        "ar": "الشكل 23. تبويب Review — Tracking. مخطط تعليمي توضيحي، وليس لقطة شاشة حقيقية."
+      }
+    },
+    {
+      "type": "callout",
+      "variant": "tip",
+      "text": {
+        "en": "**Key point —** Command location: Review > Tracking. The desktop Windows version is assumed; names and placement may vary by release.",
+        "ar": "**النقطة الأساسية —** موقع الأمر: Review > Tracking. يُفترض إصدار سطح المكتب لنظام Windows، وقد تختلف الأسماء والمواضع حسب الإصدار."
+      }
+    },
+    {
+      "type": "heading",
+      "level": 2,
+      "text": {
+        "en": "24. Mail merge",
+        "ar": "24. دمج المراسلات"
+      }
+    },
+    {
+      "type": "paragraph",
+      "text": {
+        "en": "Mail merge combines a main document with a recipient list to generate personalized documents. Merge fields are replaced by corresponding recipient values.",
+        "ar": "يجمع دمج المراسلات مستنداً رئيسياً مع قائمة مستلمين لإنشاء مستندات مخصَّصة. وتُستبدل حقول الدمج بالقيم المقابلة لكل مستلم."
+      }
+    },
+    {
+      "type": "heading",
+      "level": 3,
+      "text": {
+        "en": "How to use the command",
+        "ar": "طريقة استخدام الأمر"
+      }
+    },
+    {
+      "type": "paragraph",
+      "text": {
+        "en": "Choose Mailings > Start Mail Merge > Letters. Select Recipients, insert merge fields, preview results, then Finish & Merge. Verify records before printing.",
+        "ar": "اختر Mailings > Start Mail Merge > Letters. اختر Select Recipients، وأدرج حقول الدمج، واعرض النتائج مسبقاً، ثم Finish & Merge. تحقّق من السجلات قبل الطباعة."
+      }
+    },
+    {
+      "type": "svg",
+      "xml": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 640 270\"><rect width=\"640\" height=\"270\" fill=\"#8d969d\"/><rect width=\"640\" height=\"28\" fill=\"#2b2f33\"/><text x=\"12\" y=\"19\" font-family=\"Segoe UI,Arial,sans-serif\" fill=\"#fff\" font-size=\"13\" font-weight=\"700\">Document1 - Word  |  Annotated interface diagram / مخطط توضيحي للواجهة</text><rect y=\"28\" width=\"640\" height=\"26\" fill=\"#e9ecef\"/><text x=\"41\" y=\"46\" font-family=\"Segoe UI,Arial,sans-serif\" text-anchor=\"middle\" font-size=\"12\"  fill=\"#333\">File</text><text x=\"109\" y=\"46\" font-family=\"Segoe UI,Arial,sans-serif\" text-anchor=\"middle\" font-size=\"12\"  fill=\"#333\">Home</text><text x=\"177\" y=\"46\" font-family=\"Segoe UI,Arial,sans-serif\" text-anchor=\"middle\" font-size=\"12\"  fill=\"#333\">Insert</text><text x=\"245\" y=\"46\" font-family=\"Segoe UI,Arial,sans-serif\" text-anchor=\"middle\" font-size=\"12\"  fill=\"#333\">Design</text><text x=\"313\" y=\"46\" font-family=\"Segoe UI,Arial,sans-serif\" text-anchor=\"middle\" font-size=\"12\"  fill=\"#333\">Layout</text><text x=\"381\" y=\"46\" font-family=\"Segoe UI,Arial,sans-serif\" text-anchor=\"middle\" font-size=\"12\"  fill=\"#333\">References</text><rect x=\"418\" y=\"31\" width=\"62\" height=\"20\" fill=\"#fff\" stroke=\"#333\" stroke-width=\"1.5\"/><text x=\"449\" y=\"46\" font-family=\"Segoe UI,Arial,sans-serif\" text-anchor=\"middle\" font-size=\"12\" font-weight=\"700\" fill=\"#333\">Mailings</text><text x=\"517\" y=\"46\" font-family=\"Segoe UI,Arial,sans-serif\" text-anchor=\"middle\" font-size=\"12\"  fill=\"#333\">Review</text><text x=\"585\" y=\"46\" font-family=\"Segoe UI,Arial,sans-serif\" text-anchor=\"middle\" font-size=\"12\"  fill=\"#333\">View</text><rect y=\"54\" width=\"640\" height=\"36\" fill=\"#e9ecef\"/><rect x=\"10\" y=\"59\" width=\"330\" height=\"26\" fill=\"#c8ced3\" stroke=\"#333\" stroke-width=\"2\"/><text x=\"18\" y=\"77\" font-family=\"Segoe UI,Arial,sans-serif\" font-size=\"13\" font-weight=\"700\" fill=\"#1F2933\">Start Mail Merge — بدء دمج المراسلات</text><text x=\"355\" y=\"72\" font-family=\"Segoe UI,Arial,sans-serif\" font-size=\"11\" font-weight=\"700\" fill=\"#333\">Highlighted command or group</text><text x=\"355\" y=\"85\" font-family=\"Segoe UI,Arial,sans-serif\" font-size=\"11\" fill=\"#0B5D52\">الأمر أو المجموعة المميَّزة</text><rect x=\"110\" y=\"98\" width=\"420\" height=\"138\" fill=\"#fff\" stroke=\"#777\"/><text x=\"128\" y=\"120\" font-family=\"Segoe UI,Arial,sans-serif\" font-size=\"13\" font-weight=\"700\" fill=\"#222\">Dear «FirstName»,</text><text x=\"512\" y=\"137\" font-family=\"Segoe UI,Arial,sans-serif\" text-anchor=\"end\" font-size=\"12\" fill=\"#0B5D52\" direction=\"rtl\">عزيزي «FirstName»،</text><path d=\"M122 142H518\" stroke=\"#c9cfd4\" stroke-dasharray=\"2 3\"/><text x=\"128\" y=\"160\" font-family=\"Segoe UI,Arial,sans-serif\" font-size=\"13\" font-weight=\"700\" fill=\"#222\">Select Recipients → Insert Merge Field</text><text x=\"512\" y=\"177\" font-family=\"Segoe UI,Arial,sans-serif\" text-anchor=\"end\" font-size=\"12\" fill=\"#0B5D52\" direction=\"rtl\">تحديد المستلمين ← إدراج حقل دمج</text><path d=\"M122 182H518\" stroke=\"#c9cfd4\" stroke-dasharray=\"2 3\"/><text x=\"128\" y=\"200\" font-family=\"Segoe UI,Arial,sans-serif\" font-size=\"13\" font-weight=\"700\" fill=\"#222\">Preview Results → Finish &amp; Merge</text><text x=\"512\" y=\"217\" font-family=\"Segoe UI,Arial,sans-serif\" text-anchor=\"end\" font-size=\"12\" fill=\"#0B5D52\" direction=\"rtl\">معاينة النتائج ← إنهاء ودمج</text><path d=\"M122 222H518\" stroke=\"#c9cfd4\" stroke-dasharray=\"2 3\"/><rect y=\"248\" width=\"640\" height=\"22\" fill=\"#7d878e\"/><text x=\"10\" y=\"263\" font-family=\"Segoe UI,Arial,sans-serif\" font-size=\"11\" fill=\"#fff\">Illustrative schematic — exact appearance varies by Word version. / مخطط توضيحي — يختلف المظهر الفعلي حسب إصدار Word.</text></svg>",
+      "caption": {
+        "en": "Figure 24. Mailings tab — Start Mail Merge. Annotated instructional schematic, not a captured screenshot.",
+        "ar": "الشكل 24. تبويب Mailings — Start Mail Merge. مخطط تعليمي توضيحي، وليس لقطة شاشة حقيقية."
+      }
+    },
+    {
+      "type": "callout",
+      "variant": "tip",
+      "text": {
+        "en": "**Key point —** Command location: Mailings > Start Mail Merge. The desktop Windows version is assumed; names and placement may vary by release.",
+        "ar": "**النقطة الأساسية —** موقع الأمر: Mailings > Start Mail Merge. يُفترض إصدار سطح المكتب لنظام Windows، وقد تختلف الأسماء والمواضع حسب الإصدار."
+      }
+    },
+    {
+      "type": "heading",
+      "level": 2,
+      "text": {
+        "en": "25. Document views and navigation",
+        "ar": "25. طرق عرض المستند والتنقل"
+      }
+    },
+    {
+      "type": "paragraph",
+      "text": {
+        "en": "Print Layout shows page arrangement. Draft emphasizes text editing. Navigation Pane supports heading-based movement and search. Zoom changes on-screen magnification only.",
+        "ar": "يعرض Print Layout ترتيب الصفحات. ويركّز Draft على تحرير النص. ويدعم Navigation Pane التنقل المعتمد على العناوين والبحث. ويغيّر Zoom درجة التكبير على الشاشة فقط."
+      }
+    },
+    {
+      "type": "heading",
+      "level": 3,
+      "text": {
+        "en": "How to use the command",
+        "ar": "طريقة استخدام الأمر"
+      }
+    },
+    {
+      "type": "paragraph",
+      "text": {
+        "en": "Choose View > Print Layout or Draft. Enable Navigation Pane and Ruler as needed. Adjust Zoom or use the status-bar slider.",
+        "ar": "اختر View > Print Layout أو Draft. فعّل Navigation Pane وRuler حسب الحاجة. اضبط Zoom أو استخدم شريط التمرير في شريط الحالة."
+      }
+    },
+    {
+      "type": "svg",
+      "xml": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 640 270\"><rect width=\"640\" height=\"270\" fill=\"#8d969d\"/><rect width=\"640\" height=\"28\" fill=\"#2b2f33\"/><text x=\"12\" y=\"19\" font-family=\"Segoe UI,Arial,sans-serif\" fill=\"#fff\" font-size=\"13\" font-weight=\"700\">Document1 - Word  |  Annotated interface diagram / مخطط توضيحي للواجهة</text><rect y=\"28\" width=\"640\" height=\"26\" fill=\"#e9ecef\"/><text x=\"41\" y=\"46\" font-family=\"Segoe UI,Arial,sans-serif\" text-anchor=\"middle\" font-size=\"12\"  fill=\"#333\">File</text><text x=\"109\" y=\"46\" font-family=\"Segoe UI,Arial,sans-serif\" text-anchor=\"middle\" font-size=\"12\"  fill=\"#333\">Home</text><text x=\"177\" y=\"46\" font-family=\"Segoe UI,Arial,sans-serif\" text-anchor=\"middle\" font-size=\"12\"  fill=\"#333\">Insert</text><text x=\"245\" y=\"46\" font-family=\"Segoe UI,Arial,sans-serif\" text-anchor=\"middle\" font-size=\"12\"  fill=\"#333\">Design</text><text x=\"313\" y=\"46\" font-family=\"Segoe UI,Arial,sans-serif\" text-anchor=\"middle\" font-size=\"12\"  fill=\"#333\">Layout</text><text x=\"381\" y=\"46\" font-family=\"Segoe UI,Arial,sans-serif\" text-anchor=\"middle\" font-size=\"12\"  fill=\"#333\">References</text><text x=\"449\" y=\"46\" font-family=\"Segoe UI,Arial,sans-serif\" text-anchor=\"middle\" font-size=\"12\"  fill=\"#333\">Mailings</text><text x=\"517\" y=\"46\" font-family=\"Segoe UI,Arial,sans-serif\" text-anchor=\"middle\" font-size=\"12\"  fill=\"#333\">Review</text><rect x=\"554\" y=\"31\" width=\"62\" height=\"20\" fill=\"#fff\" stroke=\"#333\" stroke-width=\"1.5\"/><text x=\"585\" y=\"46\" font-family=\"Segoe UI,Arial,sans-serif\" text-anchor=\"middle\" font-size=\"12\" font-weight=\"700\" fill=\"#333\">View</text><rect y=\"54\" width=\"640\" height=\"36\" fill=\"#e9ecef\"/><rect x=\"10\" y=\"59\" width=\"330\" height=\"26\" fill=\"#c8ced3\" stroke=\"#333\" stroke-width=\"2\"/><text x=\"18\" y=\"77\" font-family=\"Segoe UI,Arial,sans-serif\" font-size=\"13\" font-weight=\"700\" fill=\"#1F2933\">Views / Navigation Pane — طرق العرض / جزء التنقل</text><text x=\"355\" y=\"72\" font-family=\"Segoe UI,Arial,sans-serif\" font-size=\"11\" font-weight=\"700\" fill=\"#333\">Highlighted command or group</text><text x=\"355\" y=\"85\" font-family=\"Segoe UI,Arial,sans-serif\" font-size=\"11\" fill=\"#0B5D52\">الأمر أو المجموعة المميَّزة</text><rect x=\"110\" y=\"98\" width=\"420\" height=\"138\" fill=\"#fff\" stroke=\"#777\"/><text x=\"128\" y=\"120\" font-family=\"Segoe UI,Arial,sans-serif\" font-size=\"13\" font-weight=\"700\" fill=\"#222\">Print Layout / Draft</text><text x=\"512\" y=\"137\" font-family=\"Segoe UI,Arial,sans-serif\" text-anchor=\"end\" font-size=\"12\" fill=\"#0B5D52\" direction=\"rtl\">تخطيط الطباعة / مسودة</text><path d=\"M122 142H518\" stroke=\"#c9cfd4\" stroke-dasharray=\"2 3\"/><text x=\"128\" y=\"160\" font-family=\"Segoe UI,Arial,sans-serif\" font-size=\"13\" font-weight=\"700\" fill=\"#222\">Navigation Pane: Headings</text><text x=\"512\" y=\"177\" font-family=\"Segoe UI,Arial,sans-serif\" text-anchor=\"end\" font-size=\"12\" fill=\"#0B5D52\" direction=\"rtl\">جزء التنقل: العناوين</text><path d=\"M122 182H518\" stroke=\"#c9cfd4\" stroke-dasharray=\"2 3\"/><text x=\"128\" y=\"200\" font-family=\"Segoe UI,Arial,sans-serif\" font-size=\"13\" font-weight=\"700\" fill=\"#222\">Zoom: 100%</text><text x=\"512\" y=\"217\" font-family=\"Segoe UI,Arial,sans-serif\" text-anchor=\"end\" font-size=\"12\" fill=\"#0B5D52\" direction=\"rtl\">التكبير: 100%</text><path d=\"M122 222H518\" stroke=\"#c9cfd4\" stroke-dasharray=\"2 3\"/><rect y=\"248\" width=\"640\" height=\"22\" fill=\"#7d878e\"/><text x=\"10\" y=\"263\" font-family=\"Segoe UI,Arial,sans-serif\" font-size=\"11\" fill=\"#fff\">Illustrative schematic — exact appearance varies by Word version. / مخطط توضيحي — يختلف المظهر الفعلي حسب إصدار Word.</text></svg>",
+      "caption": {
+        "en": "Figure 25. View tab — Views / Navigation Pane. Annotated instructional schematic, not a captured screenshot.",
+        "ar": "الشكل 25. تبويب View — Views / Navigation Pane. مخطط تعليمي توضيحي، وليس لقطة شاشة حقيقية."
+      }
+    },
+    {
+      "type": "callout",
+      "variant": "tip",
+      "text": {
+        "en": "**Key point —** Command location: View > Views / Navigation Pane. The desktop Windows version is assumed; names and placement may vary by release.",
+        "ar": "**النقطة الأساسية —** موقع الأمر: View > Views / Navigation Pane. يُفترض إصدار سطح المكتب لنظام Windows، وقد تختلف الأسماء والمواضع حسب الإصدار."
+      }
+    },
+    {
+      "type": "heading",
+      "level": 2,
+      "text": {
+        "en": "26. Exporting and printing",
+        "ar": "26. التصدير والطباعة"
+      }
+    },
+    {
+      "type": "paragraph",
+      "text": {
+        "en": "Print preview shows pagination and page layout before output. Print settings control copies, range, printer and duplex options when supported. PDF export creates a fixed-layout copy.",
+        "ar": "تعرض معاينة الطباعة ترقيم الصفحات وتخطيطها قبل الإخراج. وتتحكم إعدادات الطباعة في عدد النسخ والنطاق والطابعة وخيارات الطباعة على الوجهين عند توفرها. وينشئ التصدير إلى PDF نسخة ذات تخطيط ثابت."
+      }
+    },
+    {
+      "type": "heading",
+      "level": 3,
+      "text": {
+        "en": "How to use the command",
+        "ar": "طريقة استخدام الأمر"
+      }
+    },
+    {
+      "type": "paragraph",
+      "text": {
+        "en": "Choose File > Print (Ctrl+P), inspect the preview and select settings. To create a PDF, choose File > Export > Create PDF/XPS or Save As > PDF. Retain the DOCX original.",
+        "ar": "اختر File > Print (Ctrl+P)، وافحص المعاينة، وحدّد الإعدادات. ولإنشاء ملف PDF اختر File > Export > Create PDF/XPS أو Save As > PDF. احتفظ بالأصل بصيغة DOCX."
+      }
+    },
+    {
+      "type": "svg",
+      "xml": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 640 310\"><rect width=\"640\" height=\"310\" fill=\"#8d969d\"/><rect width=\"640\" height=\"28\" fill=\"#2b2f33\"/><text x=\"12\" y=\"19\" font-family=\"Segoe UI,Arial,sans-serif\" fill=\"#fff\" font-size=\"13\" font-weight=\"700\">Document1 - Word  |  Annotated interface diagram / مخطط توضيحي للواجهة</text><rect y=\"28\" width=\"640\" height=\"26\" fill=\"#e9ecef\"/><rect x=\"10\" y=\"31\" width=\"62\" height=\"20\" fill=\"#fff\" stroke=\"#333\" stroke-width=\"1.5\"/><text x=\"41\" y=\"46\" font-family=\"Segoe UI,Arial,sans-serif\" text-anchor=\"middle\" font-size=\"12\" font-weight=\"700\" fill=\"#333\">File</text><text x=\"109\" y=\"46\" font-family=\"Segoe UI,Arial,sans-serif\" text-anchor=\"middle\" font-size=\"12\"  fill=\"#333\">Home</text><text x=\"177\" y=\"46\" font-family=\"Segoe UI,Arial,sans-serif\" text-anchor=\"middle\" font-size=\"12\"  fill=\"#333\">Insert</text><text x=\"245\" y=\"46\" font-family=\"Segoe UI,Arial,sans-serif\" text-anchor=\"middle\" font-size=\"12\"  fill=\"#333\">Design</text><text x=\"313\" y=\"46\" font-family=\"Segoe UI,Arial,sans-serif\" text-anchor=\"middle\" font-size=\"12\"  fill=\"#333\">Layout</text><text x=\"381\" y=\"46\" font-family=\"Segoe UI,Arial,sans-serif\" text-anchor=\"middle\" font-size=\"12\"  fill=\"#333\">References</text><text x=\"449\" y=\"46\" font-family=\"Segoe UI,Arial,sans-serif\" text-anchor=\"middle\" font-size=\"12\"  fill=\"#333\">Mailings</text><text x=\"517\" y=\"46\" font-family=\"Segoe UI,Arial,sans-serif\" text-anchor=\"middle\" font-size=\"12\"  fill=\"#333\">Review</text><text x=\"585\" y=\"46\" font-family=\"Segoe UI,Arial,sans-serif\" text-anchor=\"middle\" font-size=\"12\"  fill=\"#333\">View</text><rect y=\"54\" width=\"640\" height=\"36\" fill=\"#e9ecef\"/><rect x=\"10\" y=\"59\" width=\"330\" height=\"26\" fill=\"#c8ced3\" stroke=\"#333\" stroke-width=\"2\"/><text x=\"18\" y=\"77\" font-family=\"Segoe UI,Arial,sans-serif\" font-size=\"13\" font-weight=\"700\" fill=\"#1F2933\">Print / Export — طباعة / تصدير</text><text x=\"355\" y=\"72\" font-family=\"Segoe UI,Arial,sans-serif\" font-size=\"11\" font-weight=\"700\" fill=\"#333\">Highlighted command or group</text><text x=\"355\" y=\"85\" font-family=\"Segoe UI,Arial,sans-serif\" font-size=\"11\" fill=\"#0B5D52\">الأمر أو المجموعة المميَّزة</text><rect x=\"110\" y=\"98\" width=\"420\" height=\"178\" fill=\"#fff\" stroke=\"#777\"/><text x=\"128\" y=\"120\" font-family=\"Segoe UI,Arial,sans-serif\" font-size=\"13\" font-weight=\"700\" fill=\"#222\">Printer: Select printer</text><text x=\"512\" y=\"137\" font-family=\"Segoe UI,Arial,sans-serif\" text-anchor=\"end\" font-size=\"12\" fill=\"#0B5D52\" direction=\"rtl\">الطابعة: اختر طابعة</text><path d=\"M122 142H518\" stroke=\"#c9cfd4\" stroke-dasharray=\"2 3\"/><text x=\"128\" y=\"160\" font-family=\"Segoe UI,Arial,sans-serif\" font-size=\"13\" font-weight=\"700\" fill=\"#222\">Copies: 1 / Pages: All</text><text x=\"512\" y=\"177\" font-family=\"Segoe UI,Arial,sans-serif\" text-anchor=\"end\" font-size=\"12\" fill=\"#0B5D52\" direction=\"rtl\">النسخ: 1 / الصفحات: الكل</text><path d=\"M122 182H518\" stroke=\"#c9cfd4\" stroke-dasharray=\"2 3\"/><text x=\"128\" y=\"200\" font-family=\"Segoe UI,Arial,sans-serif\" font-size=\"13\" font-weight=\"700\" fill=\"#222\">Preview → Print</text><text x=\"512\" y=\"217\" font-family=\"Segoe UI,Arial,sans-serif\" text-anchor=\"end\" font-size=\"12\" fill=\"#0B5D52\" direction=\"rtl\">معاينة ← طباعة</text><path d=\"M122 222H518\" stroke=\"#c9cfd4\" stroke-dasharray=\"2 3\"/><text x=\"128\" y=\"240\" font-family=\"Segoe UI,Arial,sans-serif\" font-size=\"13\" font-weight=\"700\" fill=\"#222\">Export: PDF</text><text x=\"512\" y=\"257\" font-family=\"Segoe UI,Arial,sans-serif\" text-anchor=\"end\" font-size=\"12\" fill=\"#0B5D52\" direction=\"rtl\">تصدير: PDF</text><path d=\"M122 262H518\" stroke=\"#c9cfd4\" stroke-dasharray=\"2 3\"/><rect y=\"288\" width=\"640\" height=\"22\" fill=\"#7d878e\"/><text x=\"10\" y=\"303\" font-family=\"Segoe UI,Arial,sans-serif\" font-size=\"11\" fill=\"#fff\">Illustrative schematic — exact appearance varies by Word version. / مخطط توضيحي — يختلف المظهر الفعلي حسب إصدار Word.</text></svg>",
+      "caption": {
+        "en": "Figure 26. File tab — Print / Export. Annotated instructional schematic, not a captured screenshot.",
+        "ar": "الشكل 26. تبويب File — Print / Export. مخطط تعليمي توضيحي، وليس لقطة شاشة حقيقية."
+      }
+    },
+    {
+      "type": "callout",
+      "variant": "tip",
+      "text": {
+        "en": "**Key point —** Command location: File > Print / Export. The desktop Windows version is assumed; names and placement may vary by release.",
+        "ar": "**النقطة الأساسية —** موقع الأمر: File > Print / Export. يُفترض إصدار سطح المكتب لنظام Windows، وقد تختلف الأسماء والمواضع حسب الإصدار."
+      }
+    }
+  ],
+  "quiz": [
+    {
+      "type": "mcq",
+      "prompt": {
+        "en": "Which command shows spaces, paragraph marks and breaks in a document?",
+        "ar": "أي أمر يُظهر المسافات وعلامات الفقرات والفواصل في المستند؟"
+      },
+      "options": [
+        {
+          "en": "View > Zoom",
+          "ar": "View > Zoom"
+        },
+        {
+          "en": "Home > Paragraph > Show/Hide ¶",
+          "ar": "Home > Paragraph > Show/Hide ¶"
+        },
+        {
+          "en": "Review > Track Changes",
+          "ar": "Review > Track Changes"
+        },
+        {
+          "en": "Layout > Breaks",
+          "ar": "Layout > Breaks"
+        }
+      ],
+      "correct": 1,
+      "explanation": {
+        "en": "Section 1: choose Show/Hide ¶ to observe spaces, paragraph marks and breaks; click again to hide them.",
+        "ar": "الفقرة 1: اختر Show/Hide ¶ لملاحظة المسافات وعلامات الفقرات والفواصل، وانقر مرة أخرى لإخفائها."
+      },
+      "optionExplanations": [
+        {
+          "en": "Zoom only changes on-screen magnification.",
+          "ar": "Zoom يغيّر درجة التكبير على الشاشة فقط."
+        },
+        null,
+        {
+          "en": "Track Changes records revisions; it does not show paragraph marks.",
+          "ar": "Track Changes يسجّل التعديلات ولا يُظهر علامات الفقرات."
+        },
+        {
+          "en": "Breaks inserts page or section breaks; it does not show the marks.",
+          "ar": "Breaks يُدرج فواصل الصفحات أو الأقسام ولا يُظهر العلامات."
+        }
+      ]
+    },
+    {
+      "type": "mcq",
+      "prompt": {
+        "en": "What does the zoom control change?",
+        "ar": "ماذا يغيّر عنصر التحكم بالتكبير (Zoom)؟"
+      },
+      "options": [
+        {
+          "en": "The font size of the text",
+          "ar": "حجم خط النص"
+        },
+        {
+          "en": "The paper size",
+          "ar": "حجم الورق"
+        },
+        {
+          "en": "The printed size of the pages",
+          "ar": "الحجم المطبوع للصفحات"
+        },
+        {
+          "en": "Display magnification, without changing printed size",
+          "ar": "درجة تكبير العرض، دون تغيير الحجم المطبوع"
+        }
+      ],
+      "correct": 3,
+      "explanation": {
+        "en": "Section 2 states that zoom changes display magnification without changing printed size.",
+        "ar": "تنص الفقرة 2 على أن Zoom يغيّر درجة تكبير العرض دون تغيير الحجم المطبوع."
+      },
+      "optionExplanations": [
+        {
+          "en": "Font size is set in Home > Font; zoom does not change the text.",
+          "ar": "حجم الخط يُضبط من Home > Font، وZoom لا يغيّر النص."
+        },
+        {
+          "en": "Paper size is chosen with Layout > Size.",
+          "ar": "حجم الورق يُختار من Layout > Size."
+        },
+        {
+          "en": "The lecture says zoom does NOT change printed size.",
+          "ar": "تقول المحاضرة إن Zoom لا يغيّر الحجم المطبوع."
+        },
+        null
+      ]
+    },
+    {
+      "type": "mcq",
+      "prompt": {
+        "en": "Which file format is the standard editable Word format?",
+        "ar": "ما صيغة Word القياسية القابلة للتحرير؟"
+      },
+      "options": [
+        {
+          "en": "DOCX",
+          "ar": "DOCX"
+        },
+        {
+          "en": "PDF",
+          "ar": "PDF"
+        },
+        {
+          "en": "TXT",
+          "ar": "TXT"
+        },
+        {
+          "en": "DOC",
+          "ar": "DOC"
+        }
+      ],
+      "correct": 0,
+      "explanation": {
+        "en": "Section 4: DOCX is the standard editable Word format; DOC is a legacy format.",
+        "ar": "الفقرة 4: DOCX هي صيغة Word القياسية القابلة للتحرير، وDOC صيغة قديمة."
+      },
+      "optionExplanations": [
+        null,
+        {
+          "en": "PDF preserves page layout for distribution.",
+          "ar": "تحافظ PDF على تخطيط الصفحة لأغراض التوزيع."
+        },
+        {
+          "en": "TXT stores plain text only.",
+          "ar": "TXT تخزّن نصاً عادياً فقط."
+        },
+        {
+          "en": "DOC is described as a legacy format.",
+          "ar": "وُصفت DOC بأنها صيغة قديمة."
+        }
+      ]
+    },
+    {
+      "type": "mcq",
+      "prompt": {
+        "en": "Which shortcut opens Find and Replace?",
+        "ar": "ما الاختصار الذي يفتح البحث والاستبدال؟"
+      },
+      "options": [
+        {
+          "en": "Ctrl+A",
+          "ar": "Ctrl+A"
+        },
+        {
+          "en": "Ctrl+Z",
+          "ar": "Ctrl+Z"
+        },
+        {
+          "en": "Ctrl+H",
+          "ar": "Ctrl+H"
+        },
+        {
+          "en": "Ctrl+P",
+          "ar": "Ctrl+P"
+        }
+      ],
+      "correct": 2,
+      "explanation": {
+        "en": "Section 6: press Ctrl+H, then fill Find what and Replace with.",
+        "ar": "الفقرة 6: اضغط Ctrl+H ثم املأ Find what وReplace with."
+      },
+      "optionExplanations": [
+        {
+          "en": "Ctrl+A selects the document.",
+          "ar": "Ctrl+A يحدّد المستند."
+        },
+        {
+          "en": "Ctrl+Z undoes an action.",
+          "ar": "Ctrl+Z يتراجع عن إجراء."
+        },
+        null,
+        {
+          "en": "Ctrl+P opens Print.",
+          "ar": "Ctrl+P يفتح الطباعة."
+        }
+      ]
+    },
+    {
+      "type": "mcq",
+      "prompt": {
+        "en": "What does Cut do?",
+        "ar": "ماذا يفعل القصّ (Cut)؟"
+      },
+      "options": [
+        {
+          "en": "It duplicates content",
+          "ar": "ينسخ المحتوى"
+        },
+        {
+          "en": "It moves content",
+          "ar": "ينقل المحتوى"
+        },
+        {
+          "en": "It inserts clipboard content",
+          "ar": "يُدرج محتوى الحافظة"
+        },
+        {
+          "en": "It removes direct formatting",
+          "ar": "يزيل التنسيق المباشر"
+        }
+      ],
+      "correct": 1,
+      "explanation": {
+        "en": "Section 5: Cut moves content, Copy duplicates it, and Paste inserts clipboard content.",
+        "ar": "الفقرة 5: القص ينقل المحتوى، والنسخ ينسخه، واللصق يُدرج محتوى الحافظة."
+      },
+      "optionExplanations": [
+        {
+          "en": "That is Copy.",
+          "ar": "هذا هو النسخ (Copy)."
+        },
+        null,
+        {
+          "en": "That is Paste.",
+          "ar": "هذا هو اللصق (Paste)."
+        },
+        {
+          "en": "That is Clear All Formatting.",
+          "ar": "هذا هو Clear All Formatting."
+        }
+      ]
+    },
+    {
+      "type": "mcq",
+      "prompt": {
+        "en": "Which shortcut justifies a paragraph?",
+        "ar": "ما الاختصار الذي يضبط الفقرة (Justify)؟"
+      },
+      "options": [
+        {
+          "en": "Ctrl+E",
+          "ar": "Ctrl+E"
+        },
+        {
+          "en": "Ctrl+L",
+          "ar": "Ctrl+L"
+        },
+        {
+          "en": "Ctrl+R",
+          "ar": "Ctrl+R"
+        },
+        {
+          "en": "Ctrl+J",
+          "ar": "Ctrl+J"
+        }
+      ],
+      "correct": 3,
+      "explanation": {
+        "en": "Section 9 lists Ctrl+L, Ctrl+E, Ctrl+R and Ctrl+J for Align Left, Center, Align Right and Justify.",
+        "ar": "تذكر الفقرة 9 الاختصارات Ctrl+L وCtrl+E وCtrl+R وCtrl+J للمحاذاة يساراً والتوسيط والمحاذاة يميناً والضبط."
+      },
+      "optionExplanations": [
+        {
+          "en": "Ctrl+E centers the paragraph.",
+          "ar": "Ctrl+E يوسّط الفقرة."
+        },
+        {
+          "en": "Ctrl+L aligns left.",
+          "ar": "Ctrl+L يحاذي إلى اليسار."
+        },
+        {
+          "en": "Ctrl+R aligns right.",
+          "ar": "Ctrl+R يحاذي إلى اليمين."
+        },
+        null
+      ]
+    },
+    {
+      "type": "mcq",
+      "prompt": {
+        "en": "Superscript…",
+        "ar": "الكتابة المرتفعة (Superscript)…"
+      },
+      "options": [
+        {
+          "en": "raises characters above the baseline",
+          "ar": "ترفع الأحرف فوق خط الأساس"
+        },
+        {
+          "en": "lowers characters below the baseline",
+          "ar": "تخفض الأحرف تحت خط الأساس"
+        },
+        {
+          "en": "removes direct formatting",
+          "ar": "تزيل التنسيق المباشر"
+        },
+        {
+          "en": "changes the font family",
+          "ar": "تغيّر نوع الخط"
+        }
+      ],
+      "correct": 0,
+      "explanation": {
+        "en": "Section 8: superscript raises characters above the baseline, while subscript lowers them.",
+        "ar": "الفقرة 8: الكتابة المرتفعة ترفع الأحرف فوق خط الأساس، بينما تخفضها الكتابة المنخفضة."
+      },
+      "optionExplanations": [
+        null,
+        {
+          "en": "That is subscript, as in H₂O.",
+          "ar": "هذه الكتابة المنخفضة، كما في H₂O."
+        },
+        {
+          "en": "That is Clear All Formatting.",
+          "ar": "هذا Clear All Formatting."
+        },
+        {
+          "en": "Font family defines letter shapes; it is a different setting.",
+          "ar": "نوع الخط يحدّد أشكال الحروف، وهو إعداد مختلف."
+        }
+      ]
+    },
+    {
+      "type": "mcq",
+      "prompt": {
+        "en": "Where are margins, orientation and paper size set?",
+        "ar": "أين تُضبط الهوامش والاتجاه وحجم الورق؟"
+      },
+      "options": [
+        {
+          "en": "Home > Paragraph",
+          "ar": "Home > Paragraph"
+        },
+        {
+          "en": "Insert > Header & Footer",
+          "ar": "Insert > Header & Footer"
+        },
+        {
+          "en": "Layout > Page Setup",
+          "ar": "Layout > Page Setup"
+        },
+        {
+          "en": "View > Navigation Pane",
+          "ar": "View > Navigation Pane"
+        }
+      ],
+      "correct": 2,
+      "explanation": {
+        "en": "Section 13: Layout > Margins, Orientation and Size (Page Setup).",
+        "ar": "الفقرة 13: Layout > Margins وOrientation وSize (إعداد الصفحة)."
+      },
+      "optionExplanations": [
+        {
+          "en": "The Paragraph group sets alignment and spacing, not paper size.",
+          "ar": "مجموعة Paragraph تضبط المحاذاة والتباعد، لا حجم الورق."
+        },
+        {
+          "en": "This adds headers, footers and page numbers.",
+          "ar": "هذا يضيف الرؤوس والتذييلات وأرقام الصفحات."
+        },
+        null,
+        {
+          "en": "This is for heading-based movement and search.",
+          "ar": "هذا للتنقل المعتمد على العناوين والبحث."
+        }
+      ]
+    },
+    {
+      "type": "mcq",
+      "prompt": {
+        "en": "Which key combination starts a new page (page break)?",
+        "ar": "ما الاختصار الذي يبدأ صفحة جديدة (فاصل صفحة)؟"
+      },
+      "options": [
+        {
+          "en": "Ctrl+N",
+          "ar": "Ctrl+N"
+        },
+        {
+          "en": "Ctrl+Enter",
+          "ar": "Ctrl+Enter"
+        },
+        {
+          "en": "Ctrl+S",
+          "ar": "Ctrl+S"
+        },
+        {
+          "en": "Ctrl+O",
+          "ar": "Ctrl+O"
+        }
+      ],
+      "correct": 1,
+      "explanation": {
+        "en": "Section 14: for a new page press Ctrl+Enter.",
+        "ar": "الفقرة 14: لصفحة جديدة اضغط Ctrl+Enter."
+      },
+      "optionExplanations": [
+        {
+          "en": "Ctrl+N creates a new document, not a new page.",
+          "ar": "Ctrl+N ينشئ مستنداً جديداً، لا صفحة جديدة."
+        },
+        null,
+        {
+          "en": "Ctrl+S saves changes.",
+          "ar": "Ctrl+S يحفظ التغييرات."
+        },
+        {
+          "en": "Ctrl+O opens a document.",
+          "ar": "Ctrl+O يفتح مستنداً."
+        }
+      ]
+    },
+    {
+      "type": "mcq",
+      "prompt": {
+        "en": "What does an automatic table of contents need?",
+        "ar": "ماذا يحتاج جدول المحتويات التلقائي؟"
+      },
+      "options": [
+        {
+          "en": "Footnotes on every page",
+          "ar": "حواشٍ سفلية في كل صفحة"
+        },
+        {
+          "en": "A recipient list",
+          "ar": "قائمة مستلمين"
+        },
+        {
+          "en": "Track Changes turned on",
+          "ar": "تشغيل Track Changes"
+        },
+        {
+          "en": "Heading styles (Heading 1, Heading 2) applied to the headings",
+          "ar": "تطبيق أنماط العناوين (Heading 1 وHeading 2) على العناوين"
+        }
+      ],
+      "correct": 3,
+      "explanation": {
+        "en": "Section 20: the table of contents uses heading styles to build the list of headings and page numbers.",
+        "ar": "الفقرة 20: يستخدم جدول المحتويات أنماط العناوين لبناء قائمة العناوين وأرقام الصفحات."
+      },
+      "optionExplanations": [
+        {
+          "en": "Footnotes are not used to build the contents.",
+          "ar": "لا تُستخدم الحواشي في بناء جدول المحتويات."
+        },
+        {
+          "en": "A recipient list is used in mail merge.",
+          "ar": "قائمة المستلمين تُستخدم في دمج المراسلات."
+        },
+        {
+          "en": "Track Changes records revisions; it does not build contents.",
+          "ar": "Track Changes يسجّل التعديلات ولا يبني جدول المحتويات."
+        },
+        null
+      ]
+    },
+    {
+      "type": "mcq",
+      "prompt": {
+        "en": "Does hiding markup remove the revisions recorded by Track Changes?",
+        "ar": "هل إخفاء العلامات يزيل التعديلات التي سجّلها Track Changes؟"
+      },
+      "options": [
+        {
+          "en": "No — hiding markup does not remove revisions; use Accept or Reject",
+          "ar": "لا — إخفاء العلامات لا يزيل التعديلات؛ استخدم Accept أو Reject"
+        },
+        {
+          "en": "Yes, hiding markup deletes them",
+          "ar": "نعم، إخفاء العلامات يحذفها"
+        },
+        {
+          "en": "Yes, but only for comments",
+          "ar": "نعم، ولكن للتعليقات فقط"
+        },
+        {
+          "en": "Only Clear All Formatting can remove them",
+          "ar": "لا يزيلها إلا Clear All Formatting"
+        }
+      ],
+      "correct": 0,
+      "explanation": {
+        "en": "Section 23: hiding markup does not remove revisions; resolve each revision with Accept or Reject.",
+        "ar": "الفقرة 23: إخفاء العلامات لا يزيل التعديلات؛ احسم كل تعديل بـ Accept أو Reject."
+      },
+      "optionExplanations": [
+        null,
+        {
+          "en": "The lecture says the opposite: hiding markup does not remove revisions.",
+          "ar": "تقول المحاضرة العكس: إخفاء العلامات لا يزيل التعديلات."
+        },
+        {
+          "en": "Comments attach feedback without changing the text; hiding markup removes nothing.",
+          "ar": "التعليقات تُرفق الملاحظات دون تغيير النص، وإخفاء العلامات لا يزيل شيئاً."
+        },
+        {
+          "en": "Clear All Formatting removes direct formatting, not revisions; revisions are resolved with Accept or Reject.",
+          "ar": "Clear All Formatting يزيل التنسيق المباشر لا التعديلات؛ والتعديلات تُحسم بـ Accept أو Reject."
+        }
+      ]
+    },
+    {
+      "type": "mcq",
+      "prompt": {
+        "en": "In mail merge, what replaces the merge fields?",
+        "ar": "في دمج المراسلات، بماذا تُستبدل حقول الدمج؟"
+      },
+      "options": [
+        {
+          "en": "Page numbers",
+          "ar": "أرقام الصفحات"
+        },
+        {
+          "en": "Captions of figures",
+          "ar": "التسميات التوضيحية للأشكال"
+        },
+        {
+          "en": "The corresponding recipient values",
+          "ar": "بالقيم المقابلة لكل مستلم"
+        },
+        {
+          "en": "The bibliography",
+          "ar": "قائمة المراجع"
+        }
+      ],
+      "correct": 2,
+      "explanation": {
+        "en": "Section 24: merge fields are replaced by corresponding recipient values.",
+        "ar": "الفقرة 24: تُستبدل حقول الدمج بالقيم المقابلة لكل مستلم."
+      },
+      "optionExplanations": [
+        {
+          "en": "Page numbers are fields that follow pagination, used in headers and footers.",
+          "ar": "أرقام الصفحات حقول تتبع ترقيم الصفحات وتُستخدم في الرؤوس والتذييلات."
+        },
+        {
+          "en": "Captions label figures and tables; they are not mail merge values.",
+          "ar": "التسميات التوضيحية تُعنون الأشكال والجداول، وليست قيم دمج."
+        },
+        null,
+        {
+          "en": "The bibliography lists sources; it is not part of mail merge.",
+          "ar": "قائمة المراجع تسرد المصادر، وليست جزءاً من دمج المراسلات."
+        }
+      ]
+    }
+  ]
+}

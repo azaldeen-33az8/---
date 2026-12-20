@@ -1,0 +1,999 @@
+{
+  "class": "computer-fundamentals",
+  "number": 3,
+  "slug": "operating-systems-and-gui",
+  "title": {
+    "en": "Operating Systems and Graphical User Interface",
+    "ar": "أنظمة التشغيل وواجهة المستخدم الرسومية"
+  },
+  "summary": {
+    "en": "Operating systems: their functions, types and examples; user interfaces, GUI elements, window controls, files and folders, basic file operations and system settings.",
+    "ar": "أنظمة التشغيل: وظائفها وأنواعها وأمثلتها؛ وواجهات المستخدم، وعناصر الواجهة الرسومية، وأزرار التحكم بالنافذة، والملفات والمجلدات، والعمليات الأساسية على الملفات، وإعدادات النظام."
+  },
+  "blocks": [
+    {
+      "type": "heading",
+      "level": 2,
+      "text": {
+        "en": "1. Operating System (OS)",
+        "ar": "1. نظام التشغيل (OS)"
+      }
+    },
+    {
+      "type": "paragraph",
+      "text": {
+        "en": "An operating system is system software that manages computer hardware, runs applications and allows the user to interact with the computer.",
+        "ar": "نظام التشغيل برمجية نظام تدير عتاد الحاسوب، وتشغّل التطبيقات، وتتيح للمستخدم التفاعل مع الحاسوب."
+      }
+    },
+    {
+      "type": "definition",
+      "term": {
+        "en": "Kernel",
+        "ar": "النواة (Kernel)"
+      },
+      "text": {
+        "en": "The central part of the operating system that controls computer resources.",
+        "ar": "الجزء المركزي من نظام التشغيل الذي يتحكم في موارد الحاسوب."
+      }
+    },
+    {
+      "type": "svg",
+      "xml": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 570 67\"><rect x=\"1\" y=\"1\" width=\"168\" height=\"64\" rx=\"9\" fill=\"#DCEAF6\" stroke=\"#4a5a68\" stroke-width=\"1.5\"/><text x=\"85\" y=\"28\" font-family=\"Segoe UI,Arial,sans-serif\" text-anchor=\"middle\" font-size=\"14\" font-weight=\"700\" fill=\"#1B3A4B\">User-space application</text><text x=\"85\" y=\"49\" font-family=\"Segoe UI,Arial,sans-serif\" text-anchor=\"middle\" font-size=\"13\" fill=\"#0B5D52\" direction=\"rtl\">تطبيق في فضاء المستخدم</text><path d=\"M172 33h20\" stroke=\"#4a5a68\" stroke-width=\"2\"/><path d=\"M198 33l-9-5v10z\" fill=\"#4a5a68\"/><rect x=\"201\" y=\"1\" width=\"168\" height=\"64\" rx=\"9\" fill=\"#E3F1EC\" stroke=\"#4a5a68\" stroke-width=\"1.5\"/><text x=\"285\" y=\"28\" font-family=\"Segoe UI,Arial,sans-serif\" text-anchor=\"middle\" font-size=\"14\" font-weight=\"700\" fill=\"#1B3A4B\">System call interface</text><text x=\"285\" y=\"49\" font-family=\"Segoe UI,Arial,sans-serif\" text-anchor=\"middle\" font-size=\"13\" fill=\"#0B5D52\" direction=\"rtl\">واجهة استدعاءات النظام</text><path d=\"M372 33h20\" stroke=\"#4a5a68\" stroke-width=\"2\"/><path d=\"M398 33l-9-5v10z\" fill=\"#4a5a68\"/><rect x=\"401\" y=\"1\" width=\"168\" height=\"64\" rx=\"9\" fill=\"#FBEFD3\" stroke=\"#4a5a68\" stroke-width=\"1.5\"/><text x=\"485\" y=\"28\" font-family=\"Segoe UI,Arial,sans-serif\" text-anchor=\"middle\" font-size=\"14\" font-weight=\"700\" fill=\"#1B3A4B\">Kernel services</text><text x=\"485\" y=\"49\" font-family=\"Segoe UI,Arial,sans-serif\" text-anchor=\"middle\" font-size=\"13\" fill=\"#0B5D52\" direction=\"rtl\">خدمات النواة</text></svg>",
+      "caption": {
+        "en": "Figure 1. Application and operating system interaction.",
+        "ar": "الشكل 1. التفاعل بين التطبيق ونظام التشغيل."
+      }
+    },
+    {
+      "type": "heading",
+      "level": 2,
+      "text": {
+        "en": "2. Functions of an Operating System",
+        "ar": "2. وظائف نظام التشغيل"
+      }
+    },
+    {
+      "type": "definition",
+      "term": {
+        "en": "Process management",
+        "ar": "إدارة العمليات"
+      },
+      "text": {
+        "en": "Controls running programs and allocates processor time.",
+        "ar": "تتحكم في البرامج قيد التشغيل وتخصّص وقت المعالج."
+      }
+    },
+    {
+      "type": "definition",
+      "term": {
+        "en": "Memory management",
+        "ar": "إدارة الذاكرة"
+      },
+      "text": {
+        "en": "Allocates memory to programs and releases it when no longer needed.",
+        "ar": "تخصّص الذاكرة للبرامج وتحرّرها عندما لا تعود هناك حاجة إليها."
+      }
+    },
+    {
+      "type": "definition",
+      "term": {
+        "en": "File management",
+        "ar": "إدارة الملفات"
+      },
+      "text": {
+        "en": "Organizes files and folders and manages their operations.",
+        "ar": "تنظّم الملفات والمجلدات وتدير عملياتها."
+      }
+    },
+    {
+      "type": "definition",
+      "term": {
+        "en": "Device management",
+        "ar": "إدارة الأجهزة"
+      },
+      "text": {
+        "en": "Controls connected hardware through device drivers.",
+        "ar": "تتحكم في العتاد المتصل عبر مشغّلات الأجهزة."
+      }
+    },
+    {
+      "type": "definition",
+      "term": {
+        "en": "Security",
+        "ar": "الأمان"
+      },
+      "text": {
+        "en": "Protects data and controls user access.",
+        "ar": "يحمي البيانات ويتحكم في وصول المستخدمين."
+      }
+    },
+    {
+      "type": "definition",
+      "term": {
+        "en": "Error handling",
+        "ar": "معالجة الأخطاء"
+      },
+      "text": {
+        "en": "Detects and reports system problems.",
+        "ar": "تكتشف مشكلات النظام وتُبلغ عنها."
+      }
+    },
+    {
+      "type": "heading",
+      "level": 2,
+      "text": {
+        "en": "3. Types of Operating Systems",
+        "ar": "3. أنواع أنظمة التشغيل"
+      }
+    },
+    {
+      "type": "definition",
+      "term": {
+        "en": "Single-user",
+        "ar": "أحادي المستخدم"
+      },
+      "text": {
+        "en": "Designed primarily for one interactive user at a time.",
+        "ar": "مصمَّم أساساً لمستخدم تفاعلي واحد في كل مرة."
+      }
+    },
+    {
+      "type": "definition",
+      "term": {
+        "en": "Multi-user",
+        "ar": "متعدد المستخدمين"
+      },
+      "text": {
+        "en": "Allows multiple users to access system resources.",
+        "ar": "يتيح لعدة مستخدمين الوصول إلى موارد النظام."
+      }
+    },
+    {
+      "type": "definition",
+      "term": {
+        "en": "Multitasking",
+        "ar": "متعدد المهام"
+      },
+      "text": {
+        "en": "Allows several programs to run during the same period.",
+        "ar": "يتيح تشغيل عدة برامج خلال الفترة نفسها."
+      }
+    },
+    {
+      "type": "definition",
+      "term": {
+        "en": "Real-time",
+        "ar": "الزمن الحقيقي"
+      },
+      "text": {
+        "en": "Responds to events within specified time limits, such as in industrial control systems.",
+        "ar": "يستجيب للأحداث ضمن حدود زمنية محدَّدة، كما في أنظمة التحكم الصناعي."
+      }
+    },
+    {
+      "type": "definition",
+      "term": {
+        "en": "Mobile",
+        "ar": "أنظمة الأجهزة المحمولة"
+      },
+      "text": {
+        "en": "Designed for smartphones and tablets.",
+        "ar": "مصمَّمة للهواتف الذكية والأجهزة اللوحية."
+      }
+    },
+    {
+      "type": "heading",
+      "level": 2,
+      "text": {
+        "en": "4. Examples of Operating Systems",
+        "ar": "4. أمثلة على أنظمة التشغيل"
+      }
+    },
+    {
+      "type": "definition",
+      "term": {
+        "en": "Windows",
+        "ar": "Windows"
+      },
+      "text": {
+        "en": "Commonly used on personal computers.",
+        "ar": "يُستخدم عادةً في الحواسيب الشخصية."
+      }
+    },
+    {
+      "type": "definition",
+      "term": {
+        "en": "macOS",
+        "ar": "macOS"
+      },
+      "text": {
+        "en": "Used on Apple Mac computers.",
+        "ar": "يُستخدم في حواسيب Mac من Apple."
+      }
+    },
+    {
+      "type": "definition",
+      "term": {
+        "en": "Linux",
+        "ar": "Linux"
+      },
+      "text": {
+        "en": "Used on computers, servers and embedded systems.",
+        "ar": "يُستخدم في الحواسيب والخوادم والأنظمة المضمَّنة."
+      }
+    },
+    {
+      "type": "definition",
+      "term": {
+        "en": "Android",
+        "ar": "Android"
+      },
+      "text": {
+        "en": "Used on many smartphones and tablets.",
+        "ar": "يُستخدم في كثير من الهواتف الذكية والأجهزة اللوحية."
+      }
+    },
+    {
+      "type": "definition",
+      "term": {
+        "en": "iOS",
+        "ar": "iOS"
+      },
+      "text": {
+        "en": "Used on Apple iPhones.",
+        "ar": "يُستخدم في هواتف iPhone من Apple."
+      }
+    },
+    {
+      "type": "heading",
+      "level": 2,
+      "text": {
+        "en": "5. User Interface",
+        "ar": "5. واجهة المستخدم"
+      }
+    },
+    {
+      "type": "paragraph",
+      "text": {
+        "en": "A user interface allows a person to communicate with a computer.",
+        "ar": "تتيح واجهة المستخدم للشخص التواصل مع الحاسوب."
+      }
+    },
+    {
+      "type": "definition",
+      "term": {
+        "en": "Graphical User Interface (GUI)",
+        "ar": "واجهة المستخدم الرسومية (GUI)"
+      },
+      "text": {
+        "en": "Uses visual elements such as icons, windows and menus.",
+        "ar": "تستخدم عناصر مرئية مثل الأيقونات والنوافذ والقوائم."
+      }
+    },
+    {
+      "type": "definition",
+      "term": {
+        "en": "Command-Line Interface (CLI)",
+        "ar": "واجهة سطر الأوامر (CLI)"
+      },
+      "text": {
+        "en": "Accepts commands typed as text.",
+        "ar": "تستقبل أوامر مكتوبة نصاً."
+      }
+    },
+    {
+      "type": "heading",
+      "level": 2,
+      "text": {
+        "en": "6. Main Elements of a GUI",
+        "ar": "6. العناصر الرئيسية للواجهة الرسومية"
+      }
+    },
+    {
+      "type": "definition",
+      "term": {
+        "en": "Desktop",
+        "ar": "سطح المكتب"
+      },
+      "text": {
+        "en": "The main graphical workspace.",
+        "ar": "مساحة العمل الرسومية الرئيسية."
+      }
+    },
+    {
+      "type": "definition",
+      "term": {
+        "en": "Icon",
+        "ar": "الأيقونة"
+      },
+      "text": {
+        "en": "A small symbol representing a program, file or action.",
+        "ar": "رمز صغير يمثّل برنامجاً أو ملفاً أو إجراءً."
+      }
+    },
+    {
+      "type": "definition",
+      "term": {
+        "en": "Taskbar",
+        "ar": "شريط المهام"
+      },
+      "text": {
+        "en": "Provides access to running and pinned applications.",
+        "ar": "يوفّر الوصول إلى التطبيقات قيد التشغيل والمثبَّتة."
+      }
+    },
+    {
+      "type": "definition",
+      "term": {
+        "en": "Start menu",
+        "ar": "قائمة ابدأ"
+      },
+      "text": {
+        "en": "Provides access to applications and system settings.",
+        "ar": "توفّر الوصول إلى التطبيقات وإعدادات النظام."
+      }
+    },
+    {
+      "type": "definition",
+      "term": {
+        "en": "Window",
+        "ar": "النافذة"
+      },
+      "text": {
+        "en": "An area displaying a program or document.",
+        "ar": "مساحة تعرض برنامجاً أو مستنداً."
+      }
+    },
+    {
+      "type": "definition",
+      "term": {
+        "en": "Pointer",
+        "ar": "المؤشر"
+      },
+      "text": {
+        "en": "An on-screen indicator used to select items.",
+        "ar": "علامة على الشاشة تُستخدم لتحديد العناصر."
+      }
+    },
+    {
+      "type": "svg",
+      "xml": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 620 300\"><rect x=\"1\" y=\"1\" width=\"618\" height=\"298\" rx=\"6\" fill=\"#d8e6f2\" stroke=\"#4a5a68\" stroke-width=\"1.5\"/><rect x=\"54\" y=\"22\" width=\"42\" height=\"34\" rx=\"3\" fill=\"#F2B544\" stroke=\"#4a5a68\"/><text x=\"75\" y=\"72\" font-family=\"Segoe UI,Arial,sans-serif\" text-anchor=\"middle\" font-size=\"11\" font-weight=\"700\" fill=\"#1B3A4B\">Folder icon / أيقونة مجلد</text><rect x=\"58\" y=\"90\" width=\"34\" height=\"34\" rx=\"6\" fill=\"#2b74ad\"/><circle cx=\"75\" cy=\"107\" r=\"9\" fill=\"#fff\"/><text x=\"75\" y=\"140\" font-family=\"Segoe UI,Arial,sans-serif\" text-anchor=\"middle\" font-size=\"11\" font-weight=\"700\" fill=\"#1B3A4B\">Application icon / أيقونة تطبيق</text><rect x=\"170\" y=\"20\" width=\"430\" height=\"220\" fill=\"#fff\" stroke=\"#4a5a68\" stroke-width=\"1.5\"/><rect x=\"170\" y=\"20\" width=\"430\" height=\"26\" fill=\"#1B3A4B\"/><text x=\"290\" y=\"38\" font-family=\"Segoe UI,Arial,sans-serif\" text-anchor=\"middle\" font-size=\"11\" font-weight=\"700\" fill=\"#fff\">Title bar / شريط العنوان</text><text x=\"540\" y=\"38\" font-family=\"Segoe UI,Arial,sans-serif\" fill=\"#fff\" font-size=\"14\" font-weight=\"700\">–  □  ×</text><rect x=\"170\" y=\"46\" width=\"430\" height=\"22\" fill=\"#e9ecef\"/><text x=\"240\" y=\"61\" font-family=\"Segoe UI,Arial,sans-serif\" text-anchor=\"middle\" font-size=\"11\" font-weight=\"700\" fill=\"#333\">Menu bar / شريط القوائم</text><text x=\"385\" y=\"150\" font-family=\"Segoe UI,Arial,sans-serif\" text-anchor=\"middle\" font-size=\"11\" font-weight=\"700\" fill=\"#4a5a68\">Content area / منطقة المحتوى</text><text x=\"380\" y=\"268\" font-family=\"Segoe UI,Arial,sans-serif\" text-anchor=\"middle\" font-size=\"11\" font-weight=\"700\" fill=\"#4a5a68\">Desktop workspace / مساحة عمل سطح المكتب</text><rect x=\"1\" y=\"276\" width=\"618\" height=\"23\" fill=\"#1B3A4B\"/><rect x=\"8\" y=\"279\" width=\"78\" height=\"17\" rx=\"3\" fill=\"#0E7C6B\"/><text x=\"47\" y=\"292\" font-family=\"Segoe UI,Arial,sans-serif\" text-anchor=\"middle\" font-size=\"11\" font-weight=\"700\" fill=\"#fff\">Start / ابدأ</text><text x=\"200\" y=\"292\" font-family=\"Segoe UI,Arial,sans-serif\" text-anchor=\"middle\" font-size=\"11\" font-weight=\"700\" fill=\"#fff\">Taskbar / شريط المهام</text><text x=\"545\" y=\"292\" font-family=\"Segoe UI,Arial,sans-serif\" text-anchor=\"middle\" font-size=\"11\" font-weight=\"700\" fill=\"#fff\">System tray / علبة النظام</text></svg>",
+      "caption": {
+        "en": "Figure 2. Illustrated desktop and window elements.",
+        "ar": "الشكل 2. توضيح عناصر سطح المكتب والنافذة."
+      }
+    },
+    {
+      "type": "heading",
+      "level": 2,
+      "text": {
+        "en": "7. Window Controls",
+        "ar": "7. أزرار التحكم بالنافذة"
+      }
+    },
+    {
+      "type": "definition",
+      "term": {
+        "en": "Minimize",
+        "ar": "التصغير"
+      },
+      "text": {
+        "en": "Hides a window without normally closing the program.",
+        "ar": "يخفي النافذة دون إغلاق البرنامج عادةً."
+      }
+    },
+    {
+      "type": "definition",
+      "term": {
+        "en": "Maximize",
+        "ar": "التكبير"
+      },
+      "text": {
+        "en": "Expands a window to fill the available screen area.",
+        "ar": "يوسّع النافذة لتملأ مساحة الشاشة المتاحة."
+      }
+    },
+    {
+      "type": "definition",
+      "term": {
+        "en": "Restore",
+        "ar": "الاستعادة"
+      },
+      "text": {
+        "en": "Returns a window to its previous size.",
+        "ar": "تعيد النافذة إلى حجمها السابق."
+      }
+    },
+    {
+      "type": "definition",
+      "term": {
+        "en": "Close",
+        "ar": "الإغلاق"
+      },
+      "text": {
+        "en": "Closes the selected window.",
+        "ar": "يغلق النافذة المحدَّدة."
+      }
+    },
+    {
+      "type": "heading",
+      "level": 2,
+      "text": {
+        "en": "8. Files and Folders",
+        "ar": "8. الملفات والمجلدات"
+      }
+    },
+    {
+      "type": "definition",
+      "term": {
+        "en": "File",
+        "ar": "الملف"
+      },
+      "text": {
+        "en": "A named collection of stored data, such as a document or image.",
+        "ar": "مجموعة مسمّاة من البيانات المخزَّنة، مثل مستند أو صورة."
+      }
+    },
+    {
+      "type": "definition",
+      "term": {
+        "en": "Folder",
+        "ar": "المجلد"
+      },
+      "text": {
+        "en": "A container used to organize files and other folders.",
+        "ar": "حاوية تُستخدم لتنظيم الملفات والمجلدات الأخرى."
+      }
+    },
+    {
+      "type": "definition",
+      "term": {
+        "en": "File extension",
+        "ar": "امتداد الملف"
+      },
+      "text": {
+        "en": "The ending of a filename that often identifies its format, such as .pdf or .jpg.",
+        "ar": "نهاية اسم الملف التي تحدّد غالباً صيغته، مثل ‎.pdf أو ‎.jpg."
+      }
+    },
+    {
+      "type": "svg",
+      "xml": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 770 67\"><rect x=\"1\" y=\"1\" width=\"168\" height=\"64\" rx=\"9\" fill=\"#DCEAF6\" stroke=\"#4a5a68\" stroke-width=\"1.5\"/><text x=\"85\" y=\"28\" font-family=\"Segoe UI,Arial,sans-serif\" text-anchor=\"middle\" font-size=\"14\" font-weight=\"700\" fill=\"#1B3A4B\">Root directory</text><text x=\"85\" y=\"49\" font-family=\"Segoe UI,Arial,sans-serif\" text-anchor=\"middle\" font-size=\"13\" fill=\"#0B5D52\" direction=\"rtl\">الدليل الجذر</text><path d=\"M172 33h20\" stroke=\"#4a5a68\" stroke-width=\"2\"/><path d=\"M198 33l-9-5v10z\" fill=\"#4a5a68\"/><rect x=\"201\" y=\"1\" width=\"168\" height=\"64\" rx=\"9\" fill=\"#E3F1EC\" stroke=\"#4a5a68\" stroke-width=\"1.5\"/><text x=\"285\" y=\"28\" font-family=\"Segoe UI,Arial,sans-serif\" text-anchor=\"middle\" font-size=\"14\" font-weight=\"700\" fill=\"#1B3A4B\">Folder</text><text x=\"285\" y=\"49\" font-family=\"Segoe UI,Arial,sans-serif\" text-anchor=\"middle\" font-size=\"13\" fill=\"#0B5D52\" direction=\"rtl\">مجلد</text><path d=\"M372 33h20\" stroke=\"#4a5a68\" stroke-width=\"2\"/><path d=\"M398 33l-9-5v10z\" fill=\"#4a5a68\"/><rect x=\"401\" y=\"1\" width=\"168\" height=\"64\" rx=\"9\" fill=\"#FBEFD3\" stroke=\"#4a5a68\" stroke-width=\"1.5\"/><text x=\"485\" y=\"28\" font-family=\"Segoe UI,Arial,sans-serif\" text-anchor=\"middle\" font-size=\"14\" font-weight=\"700\" fill=\"#1B3A4B\">Subfolder</text><text x=\"485\" y=\"49\" font-family=\"Segoe UI,Arial,sans-serif\" text-anchor=\"middle\" font-size=\"13\" fill=\"#0B5D52\" direction=\"rtl\">مجلد فرعي</text><path d=\"M572 33h20\" stroke=\"#4a5a68\" stroke-width=\"2\"/><path d=\"M598 33l-9-5v10z\" fill=\"#4a5a68\"/><rect x=\"601\" y=\"1\" width=\"168\" height=\"64\" rx=\"9\" fill=\"#F2E3E8\" stroke=\"#4a5a68\" stroke-width=\"1.5\"/><text x=\"685\" y=\"28\" font-family=\"Segoe UI,Arial,sans-serif\" text-anchor=\"middle\" font-size=\"14\" font-weight=\"700\" fill=\"#1B3A4B\">File</text><text x=\"685\" y=\"49\" font-family=\"Segoe UI,Arial,sans-serif\" text-anchor=\"middle\" font-size=\"13\" fill=\"#0B5D52\" direction=\"rtl\">ملف</text></svg>",
+      "caption": {
+        "en": "Figure 3. Example of file and folder organization.",
+        "ar": "الشكل 3. مثال على تنظيم الملفات والمجلدات."
+      }
+    },
+    {
+      "type": "heading",
+      "level": 2,
+      "text": {
+        "en": "9. Basic File Operations",
+        "ar": "9. العمليات الأساسية على الملفات"
+      }
+    },
+    {
+      "type": "definition",
+      "term": {
+        "en": "Create",
+        "ar": "الإنشاء"
+      },
+      "text": {
+        "en": "Make a new file or folder.",
+        "ar": "إنشاء ملف أو مجلد جديد."
+      }
+    },
+    {
+      "type": "definition",
+      "term": {
+        "en": "Copy",
+        "ar": "النسخ"
+      },
+      "text": {
+        "en": "Make a duplicate of an item.",
+        "ar": "عمل نسخة مطابقة من عنصر."
+      }
+    },
+    {
+      "type": "definition",
+      "term": {
+        "en": "Move",
+        "ar": "النقل"
+      },
+      "text": {
+        "en": "Transfer an item to another location.",
+        "ar": "نقل عنصر إلى موقع آخر."
+      }
+    },
+    {
+      "type": "definition",
+      "term": {
+        "en": "Rename",
+        "ar": "إعادة التسمية"
+      },
+      "text": {
+        "en": "Change the name of an item.",
+        "ar": "تغيير اسم عنصر."
+      }
+    },
+    {
+      "type": "definition",
+      "term": {
+        "en": "Delete",
+        "ar": "الحذف"
+      },
+      "text": {
+        "en": "Remove an item.",
+        "ar": "إزالة عنصر."
+      }
+    },
+    {
+      "type": "heading",
+      "level": 2,
+      "text": {
+        "en": "10. System Settings",
+        "ar": "10. إعدادات النظام"
+      }
+    },
+    {
+      "type": "paragraph",
+      "text": {
+        "en": "System settings allow users to change display, sound, language, network and accessibility preferences.",
+        "ar": "تتيح إعدادات النظام للمستخدمين تغيير تفضيلات العرض والصوت واللغة والشبكة وإمكانية الوصول."
+      }
+    }
+  ],
+  "quiz": [
+    {
+      "type": "mcq",
+      "prompt": {
+        "en": "What is an operating system, according to the lecture?",
+        "ar": "ما نظام التشغيل بحسب المحاضرة؟"
+      },
+      "options": [
+        {
+          "en": "An application program used only for writing documents",
+          "ar": "برنامج تطبيقي يُستخدم لكتابة المستندات فقط"
+        },
+        {
+          "en": "System software that manages computer hardware, runs applications and allows the user to interact with the computer",
+          "ar": "برمجية نظام تدير عتاد الحاسوب وتشغّل التطبيقات وتتيح للمستخدم التفاعل مع الحاسوب"
+        },
+        {
+          "en": "A hardware part inside the processor",
+          "ar": "جزء من العتاد داخل المعالج"
+        },
+        {
+          "en": "A file that stores the user’s documents",
+          "ar": "ملف يخزّن مستندات المستخدم"
+        }
+      ],
+      "correct": 1,
+      "explanation": {
+        "en": "This is the definition given in section 1 of the lecture.",
+        "ar": "هذا هو التعريف الوارد في الفقرة 1 من المحاضرة."
+      },
+      "optionExplanations": [
+        {
+          "en": "Writing documents is a task of application software such as a word processor; the operating system manages the hardware and runs applications.",
+          "ar": "كتابة المستندات من مهام البرمجيات التطبيقية مثل معالج النصوص؛ أما نظام التشغيل فيدير العتاد ويشغّل التطبيقات."
+        },
+        null,
+        {
+          "en": "The operating system is system software, not hardware.",
+          "ar": "نظام التشغيل برمجية نظام وليس عتاداً."
+        },
+        {
+          "en": "A file is a named collection of stored data; the operating system is the software that manages files and the hardware.",
+          "ar": "الملف مجموعة مسمّاة من البيانات المخزّنة؛ أما نظام التشغيل فهو البرمجية التي تدير الملفات والعتاد."
+        }
+      ]
+    },
+    {
+      "type": "mcq",
+      "prompt": {
+        "en": "What is the kernel?",
+        "ar": "ما النواة (Kernel)؟"
+      },
+      "options": [
+        {
+          "en": "The on-screen indicator used to select items",
+          "ar": "العلامة على الشاشة التي تُستخدم لتحديد العناصر"
+        },
+        {
+          "en": "The bar that shows running applications",
+          "ar": "الشريط الذي يعرض التطبيقات قيد التشغيل"
+        },
+        {
+          "en": "A user-space application",
+          "ar": "تطبيق في فضاء المستخدم"
+        },
+        {
+          "en": "The central part of the operating system that controls computer resources",
+          "ar": "الجزء المركزي من نظام التشغيل الذي يتحكم في موارد الحاسوب"
+        }
+      ],
+      "correct": 3,
+      "explanation": {
+        "en": "The lecture defines the kernel as the central part of the OS that controls computer resources.",
+        "ar": "تعرّف المحاضرة النواة بأنها الجزء المركزي من نظام التشغيل الذي يتحكم في موارد الحاسوب."
+      },
+      "optionExplanations": [
+        {
+          "en": "That is the pointer, one of the GUI elements.",
+          "ar": "هذا هو المؤشر، وهو من عناصر الواجهة الرسومية."
+        },
+        {
+          "en": "That is the taskbar.",
+          "ar": "هذا هو شريط المهام."
+        },
+        {
+          "en": "In Figure 1 the user-space application calls the system call interface, which reaches the kernel services; it is not the kernel.",
+          "ar": "في الشكل 1 يستدعي التطبيقُ في فضاء المستخدم واجهةَ استدعاءات النظام التي تصل إلى خدمات النواة؛ فهو ليس النواة."
+        },
+        null
+      ]
+    },
+    {
+      "type": "mcq",
+      "prompt": {
+        "en": "In Figure 1, what comes between the user-space application and the kernel services?",
+        "ar": "في الشكل 1، ما الذي يقع بين التطبيق في فضاء المستخدم وخدمات النواة؟"
+      },
+      "options": [
+        {
+          "en": "The system call interface",
+          "ar": "واجهة استدعاءات النظام"
+        },
+        {
+          "en": "The taskbar",
+          "ar": "شريط المهام"
+        },
+        {
+          "en": "The root directory",
+          "ar": "الدليل الجذر"
+        },
+        {
+          "en": "The device drivers",
+          "ar": "مشغّلات الأجهزة"
+        }
+      ],
+      "correct": 0,
+      "explanation": {
+        "en": "Figure 1 shows: user-space application → system call interface → kernel services.",
+        "ar": "يوضّح الشكل 1: تطبيق في فضاء المستخدم ← واجهة استدعاءات النظام ← خدمات النواة."
+      },
+      "optionExplanations": [
+        null,
+        {
+          "en": "The taskbar is a GUI element, not part of Figure 1.",
+          "ar": "شريط المهام من عناصر الواجهة الرسومية، وليس جزءاً من الشكل 1."
+        },
+        {
+          "en": "The root directory belongs to Figure 3 (file and folder organization).",
+          "ar": "الدليل الجذر يخص الشكل 3 (تنظيم الملفات والمجلدات)."
+        },
+        {
+          "en": "Device drivers are mentioned under device management, not in Figure 1.",
+          "ar": "ذُكرت مشغّلات الأجهزة ضمن إدارة الأجهزة، وليس في الشكل 1."
+        }
+      ]
+    },
+    {
+      "type": "mcq",
+      "prompt": {
+        "en": "Which OS function allocates memory to programs and releases it when no longer needed?",
+        "ar": "أي وظيفة من وظائف نظام التشغيل تخصّص الذاكرة للبرامج وتحرّرها عندما لا تعود هناك حاجة إليها؟"
+      },
+      "options": [
+        {
+          "en": "Process management",
+          "ar": "إدارة العمليات"
+        },
+        {
+          "en": "Device management",
+          "ar": "إدارة الأجهزة"
+        },
+        {
+          "en": "Memory management",
+          "ar": "إدارة الذاكرة"
+        },
+        {
+          "en": "Error handling",
+          "ar": "معالجة الأخطاء"
+        }
+      ],
+      "correct": 2,
+      "explanation": {
+        "en": "This is exactly the definition of memory management in section 2.",
+        "ar": "هذا هو تعريف إدارة الذاكرة في الفقرة 2."
+      },
+      "optionExplanations": [
+        {
+          "en": "Process management controls running programs and allocates processor time, not memory.",
+          "ar": "إدارة العمليات تتحكم في البرامج قيد التشغيل وتخصّص وقت المعالج، لا الذاكرة."
+        },
+        {
+          "en": "Device management controls connected hardware through device drivers.",
+          "ar": "إدارة الأجهزة تتحكم في العتاد المتصل عبر مشغّلات الأجهزة."
+        },
+        null,
+        {
+          "en": "Error handling detects and reports system problems.",
+          "ar": "معالجة الأخطاء تكتشف مشكلات النظام وتُبلغ عنها."
+        }
+      ]
+    },
+    {
+      "type": "mcq",
+      "prompt": {
+        "en": "Which type of operating system responds to events within specified time limits, such as in industrial control systems?",
+        "ar": "أي نوع من أنظمة التشغيل يستجيب للأحداث ضمن حدود زمنية محدّدة، كما في أنظمة التحكم الصناعي؟"
+      },
+      "options": [
+        {
+          "en": "Single-user",
+          "ar": "أحادي المستخدم"
+        },
+        {
+          "en": "Real-time",
+          "ar": "الزمن الحقيقي"
+        },
+        {
+          "en": "Multitasking",
+          "ar": "متعدد المهام"
+        },
+        {
+          "en": "Mobile",
+          "ar": "الأجهزة المحمولة"
+        }
+      ],
+      "correct": 1,
+      "explanation": {
+        "en": "The lecture gives industrial control systems as the example of real-time operating systems.",
+        "ar": "تذكر المحاضرة أنظمة التحكم الصناعي مثالاً على أنظمة الزمن الحقيقي."
+      },
+      "optionExplanations": [
+        {
+          "en": "Single-user systems are designed primarily for one interactive user at a time.",
+          "ar": "الأنظمة أحادية المستخدم مصمّمة أساساً لمستخدم تفاعلي واحد في كل مرة."
+        },
+        null,
+        {
+          "en": "Multitasking allows several programs to run during the same period; it is not defined by time limits.",
+          "ar": "تعدد المهام يتيح تشغيل عدة برامج خلال الفترة نفسها، ولا يُعرَّف بالحدود الزمنية."
+        },
+        {
+          "en": "Mobile operating systems are designed for smartphones and tablets.",
+          "ar": "أنظمة الأجهزة المحمولة مصمّمة للهواتف الذكية والأجهزة اللوحية."
+        }
+      ]
+    },
+    {
+      "type": "mcq",
+      "prompt": {
+        "en": "According to the lecture, Linux is used on…",
+        "ar": "بحسب المحاضرة، يُستخدم Linux في…"
+      },
+      "options": [
+        {
+          "en": "Apple iPhones only",
+          "ar": "هواتف iPhone من Apple فقط"
+        },
+        {
+          "en": "Apple Mac computers only",
+          "ar": "حواسيب Mac من Apple فقط"
+        },
+        {
+          "en": "Personal computers only",
+          "ar": "الحواسيب الشخصية فقط"
+        },
+        {
+          "en": "Computers, servers and embedded systems",
+          "ar": "الحواسيب والخوادم والأنظمة المضمّنة"
+        }
+      ],
+      "correct": 3,
+      "explanation": {
+        "en": "Section 4 says: Linux — used on computers, servers and embedded systems.",
+        "ar": "تقول الفقرة 4: Linux — يُستخدم في الحواسيب والخوادم والأنظمة المضمّنة."
+      },
+      "optionExplanations": [
+        {
+          "en": "That describes iOS.",
+          "ar": "هذا وصف iOS."
+        },
+        {
+          "en": "That describes macOS.",
+          "ar": "هذا وصف macOS."
+        },
+        {
+          "en": "Windows is described as commonly used on personal computers; Linux is listed for computers, servers and embedded systems.",
+          "ar": "وُصف Windows بأنه يُستخدم عادةً في الحواسيب الشخصية؛ أما Linux فذُكر للحواسيب والخوادم والأنظمة المضمّنة."
+        },
+        null
+      ]
+    },
+    {
+      "type": "mcq",
+      "prompt": {
+        "en": "What is the difference between a GUI and a CLI?",
+        "ar": "ما الفرق بين الواجهة الرسومية GUI وواجهة سطر الأوامر CLI؟"
+      },
+      "options": [
+        {
+          "en": "A GUI uses visual elements such as icons, windows and menus; a CLI accepts commands typed as text",
+          "ar": "تستخدم GUI عناصر مرئية مثل الأيقونات والنوافذ والقوائم، وتستقبل CLI أوامر مكتوبة نصاً"
+        },
+        {
+          "en": "A GUI accepts typed commands; a CLI uses icons and windows",
+          "ar": "تستقبل GUI الأوامر المكتوبة، وتستخدم CLI الأيقونات والنوافذ"
+        },
+        {
+          "en": "Both accept commands typed as text only",
+          "ar": "كلتاهما تستقبل أوامر مكتوبة نصاً فقط"
+        },
+        {
+          "en": "A GUI is hardware and a CLI is software",
+          "ar": "GUI عتاد وCLI برمجية"
+        }
+      ],
+      "correct": 0,
+      "explanation": {
+        "en": "These are the two definitions given in section 5.",
+        "ar": "هذان هما التعريفان الواردان في الفقرة 5."
+      },
+      "optionExplanations": [
+        null,
+        {
+          "en": "This reverses the two definitions.",
+          "ar": "هذا يعكس التعريفين."
+        },
+        {
+          "en": "Only the CLI accepts commands typed as text; the GUI uses visual elements.",
+          "ar": "واجهة سطر الأوامر وحدها تستقبل أوامر مكتوبة نصاً؛ أما الرسومية فتستخدم عناصر مرئية."
+        },
+        {
+          "en": "Both are user interfaces that let a person communicate with a computer.",
+          "ar": "كلتاهما واجهة مستخدم تتيح للشخص التواصل مع الحاسوب."
+        }
+      ]
+    },
+    {
+      "type": "mcq",
+      "prompt": {
+        "en": "Which GUI element provides access to running and pinned applications?",
+        "ar": "أي عنصر من عناصر الواجهة الرسومية يوفّر الوصول إلى التطبيقات قيد التشغيل والمثبّتة؟"
+      },
+      "options": [
+        {
+          "en": "Start menu",
+          "ar": "قائمة ابدأ"
+        },
+        {
+          "en": "Pointer",
+          "ar": "المؤشر"
+        },
+        {
+          "en": "Taskbar",
+          "ar": "شريط المهام"
+        },
+        {
+          "en": "Desktop",
+          "ar": "سطح المكتب"
+        }
+      ],
+      "correct": 2,
+      "explanation": {
+        "en": "The lecture defines the taskbar this way.",
+        "ar": "هكذا تعرّف المحاضرة شريط المهام."
+      },
+      "optionExplanations": [
+        {
+          "en": "The Start menu provides access to applications and system settings.",
+          "ar": "قائمة ابدأ توفّر الوصول إلى التطبيقات وإعدادات النظام."
+        },
+        {
+          "en": "The pointer is an on-screen indicator used to select items.",
+          "ar": "المؤشر علامة على الشاشة تُستخدم لتحديد العناصر."
+        },
+        null,
+        {
+          "en": "The desktop is the main graphical workspace.",
+          "ar": "سطح المكتب هو مساحة العمل الرسومية الرئيسية."
+        }
+      ]
+    },
+    {
+      "type": "mcq",
+      "prompt": {
+        "en": "Which window control hides a window without normally closing the program?",
+        "ar": "أي زر تحكم بالنافذة يخفي النافذة دون إغلاق البرنامج عادةً؟"
+      },
+      "options": [
+        {
+          "en": "Maximize",
+          "ar": "التكبير"
+        },
+        {
+          "en": "Minimize",
+          "ar": "التصغير"
+        },
+        {
+          "en": "Restore",
+          "ar": "الاستعادة"
+        },
+        {
+          "en": "Close",
+          "ar": "الإغلاق"
+        }
+      ],
+      "correct": 1,
+      "explanation": {
+        "en": "Section 7: Minimize hides a window without normally closing the program.",
+        "ar": "الفقرة 7: التصغير يخفي النافذة دون إغلاق البرنامج عادةً."
+      },
+      "optionExplanations": [
+        {
+          "en": "Maximize expands a window to fill the available screen area.",
+          "ar": "التكبير يوسّع النافذة لتملأ مساحة الشاشة المتاحة."
+        },
+        null,
+        {
+          "en": "Restore returns a window to its previous size.",
+          "ar": "الاستعادة تعيد النافذة إلى حجمها السابق."
+        },
+        {
+          "en": "Close closes the selected window.",
+          "ar": "الإغلاق يغلق النافذة المحددة."
+        }
+      ]
+    },
+    {
+      "type": "mcq",
+      "prompt": {
+        "en": "What is a file extension?",
+        "ar": "ما امتداد الملف؟"
+      },
+      "options": [
+        {
+          "en": "A container used to organize files and other folders",
+          "ar": "حاوية تُستخدم لتنظيم الملفات والمجلدات الأخرى"
+        },
+        {
+          "en": "Making a duplicate of an item",
+          "ar": "عمل نسخة مطابقة من عنصر"
+        },
+        {
+          "en": "Transferring an item to another location",
+          "ar": "نقل عنصر إلى موقع آخر"
+        },
+        {
+          "en": "The ending of a filename that often identifies its format, such as .pdf or .jpg",
+          "ar": "نهاية اسم الملف التي تحدّد غالباً صيغته، مثل ‎.pdf أو ‎.jpg"
+        }
+      ],
+      "correct": 3,
+      "explanation": {
+        "en": "This is the definition in section 8.",
+        "ar": "هذا هو التعريف في الفقرة 8."
+      },
+      "optionExplanations": [
+        {
+          "en": "That is the definition of a folder.",
+          "ar": "هذا تعريف المجلد."
+        },
+        {
+          "en": "That is the Copy operation.",
+          "ar": "هذه عملية النسخ."
+        },
+        {
+          "en": "That is the Move operation.",
+          "ar": "هذه عملية النقل."
+        },
+        null
+      ]
+    }
+  ]
+}
