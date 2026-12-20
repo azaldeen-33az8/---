@@ -1,0 +1,128 @@
+{
+  "class": "logic",
+  "number": 1,
+  "slug": "introduction-to-number-systems",
+  "title": { "en": "Lecture 1: Introduction to Number Systems", "ar": "المحاضرة 1: مقدمة في أنظمة الأعداد" },
+  "summary": {
+    "en": "Types of number system (binary, decimal, octal, hexadecimal), classification by the base, the digits of each system, LSB and MSB, the four number systems from 0 to 23, the two binary options, and conversion among bases.",
+    "ar": "أنواع نظام الأعداد (الثنائي والعشري والثماني والسداسي عشر)، وتصنيفها حسب الأساس، وأرقام كل نظام، والبت الأقل أهمية والأكثر أهمية، وأنظمة الأعداد الأربعة من 0 إلى 23، وخيارا النظام الثنائي، والتحويل بين الأسس."
+  },
+  "blocks": [
+    { "type": "heading", "level": 2, "text": { "en": "Lecture Outline", "ar": "محتويات المحاضرة" } },
+    { "type": "paragraph", "text": { "en": "**Introduction to Number Systems**", "ar": "**مقدمة في أنظمة الأعداد**" } },
+    { "type": "list", "ordered": true, "items": [
+      { "en": "Binary Number System", "ar": "نظام الأعداد الثنائي" },
+      { "en": "Decimal Number System", "ar": "نظام الأعداد العشري" },
+      { "en": "Octal Number System", "ar": "نظام الأعداد الثماني" },
+      { "en": "Hexadecimal Number System", "ar": "نظام الأعداد السداسي عشر" }
+    ] },
+    { "type": "heading", "level": 2, "text": { "en": "Introduction to Number Systems", "ar": "مقدمة في أنظمة الأعداد" } },
+    { "type": "paragraph", "text": {
+      "en": "There are several number systems which we normally use, such as decimal, binary, octal, hexadecimal, etc. Amongst them we are most familiar with the decimal number system.",
+      "ar": "هناك عدة أنظمة أعداد نستخدمها عادةً، مثل النظام العشري والثنائي والثماني والسداسي عشر، وغيرها. ومن بينها فإن النظام العشري هو الأكثر ألفةً لنا." } },
+    { "type": "paragraph", "text": {
+      "en": "These systems are classified according to the values of the **base of the number system**:",
+      "ar": "تُصنَّف هذه الأنظمة وفقاً لقيم **أساس نظام الأعداد**:" } },
+    { "type": "list", "ordered": true, "items": [
+      { "en": "The number system having the value of the base as **10** is called a **decimal number system**", "ar": "نظام الأعداد الذي تكون قيمة أساسه **10** يُسمّى **نظام الأعداد العشري**" },
+      { "en": "The number system having the value of the base as **2** is called a **binary number system**", "ar": "نظام الأعداد الذي تكون قيمة أساسه **2** يُسمّى **نظام الأعداد الثنائي**" },
+      { "en": "The number system having the value of the base as **8** is called **octal number system**", "ar": "نظام الأعداد الذي تكون قيمة أساسه **8** يُسمّى **نظام الأعداد الثماني**" },
+      { "en": "The number system having the value of the base as **16** are called **hexadecimal number systems**", "ar": "أنظمة الأعداد التي تكون قيمة أساسها **16** تُسمّى **أنظمة الأعداد السداسية عشرية**" }
+    ] },
+    { "type": "table",
+      "headers": [ { "en": "Number System", "ar": "نظام الأعداد" }, { "en": "Base and digits", "ar": "الأساس والأرقام" } ],
+      "rows": [
+        [ { "en": "Decimal Numbers", "ar": "الأعداد العشرية" }, { "en": "Base 10 (0-9)", "ar": "الأساس 10 (0-9)" } ],
+        [ { "en": "Binary Numbers", "ar": "الأعداد الثنائية" }, { "en": "Base 2 (0,1)", "ar": "الأساس 2 (0,1)" } ],
+        [ { "en": "Octal Numbers", "ar": "الأعداد الثمانية" }, { "en": "Octal 8 (0-7)", "ar": "ثماني 8 (0-7)" } ],
+        [ { "en": "Hexadecimal Numbers", "ar": "الأعداد السداسية عشرية" }, { "en": "Hexadecimal 16 (0-9, A-F)", "ar": "سداسي عشر 16 (0-9, A-F)" } ]
+      ] },
+    { "type": "list", "ordered": false, "items": [
+      { "en": "Decimal system we have **10** different digits, which are **0, 1, 2, 3, 4, 5, 6, 7, and 9**", "ar": "في النظام العشري لدينا **10** أرقام مختلفة، وهي **0، 1، 2، 3، 4، 5، 6، 7، و9**" },
+      { "en": "Binary system has **only 2** different digits: 0 and 1.", "ar": "النظام الثنائي لديه **رقمان اثنان فقط** مختلفان: 0 و1." }
+    ] },
+    { "type": "callout", "variant": "note", "text": {
+      "en": "**Note:** Hence, a binary number cannot have any digit other than 0 or 1. So to deal with a binary number system is quite easier than a decimal system.",
+      "ar": "**ملاحظة:** لذلك لا يمكن أن يحتوي العدد الثنائي على أي رقم غير 0 أو 1. ولهذا فإن التعامل مع نظام الأعداد الثنائي أسهل بكثير من النظام العشري." } },
+    { "type": "example", "title": { "en": "Example", "ar": "مثال" }, "text": {
+      "en": "Now, in a digital world, we can think in binary nature, e.g., a light can be either off or on. There is no state in between these two. So we generally use the binary system when we deal with the digital world. Here comes the utility of a binary system.",
+      "ar": "الآن، في العالم الرقمي يمكننا التفكير بطبيعة ثنائية، فمثلاً يمكن للمصباح أن يكون إما مطفأً أو مضاءً، ولا توجد حالة بين هاتين الحالتين. لذا نستخدم عادةً النظام الثنائي عندما نتعامل مع العالم الرقمي. وهنا تظهر فائدة النظام الثنائي." } },
+    { "type": "definition", "term": { "en": "LSB / LSD", "ar": "LSB / LSD" }, "text": {
+      "en": "The **right most digit** in a number system is called the ‘Least Significant Bit’ **(LSB)** or ‘Least Significant Digit’ **(LSD)**",
+      "ar": "يُسمّى **الرقم الواقع في أقصى اليمين** في نظام الأعداد «البت الأقل أهمية» **(LSB)** أو «الرقم الأقل أهمية» **(LSD)**" } },
+    { "type": "definition", "term": { "en": "MSB / MSD", "ar": "MSB / MSD" }, "text": {
+      "en": "The **left most digit** in a number system is called the ‘Most Significant Bit’ **(MSB)** or ‘Most Significant Digit’ **(MSD)**.",
+      "ar": "ويُسمّى **الرقم الواقع في أقصى اليسار** في نظام الأعداد «البت الأكثر أهمية» **(MSB)** أو «الرقم الأكثر أهمية» **(MSD)**." } },
+    { "type": "svg", "xml": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 600 180\" direction=\"ltr\" font-family=\"Segoe UI,Tahoma,Arial\"><g font-size=\"24\" font-weight=\"700\" text-anchor=\"middle\" fill=\"#1F2933\"><rect x=\"105\" y=\"20\" width=\"35\" height=\"44\" rx=\"5\" fill=\"#d6eaf8\" stroke=\"#2F3E46\" stroke-width=\"2\"/><text x=\"122.5\" y=\"51\">1</text><rect x=\"144\" y=\"20\" width=\"35\" height=\"44\" rx=\"5\" fill=\"#F3F6F8\" stroke=\"#2F3E46\" stroke-width=\"2\"/><text x=\"161.5\" y=\"51\">0</text><rect x=\"183\" y=\"20\" width=\"35\" height=\"44\" rx=\"5\" fill=\"#F3F6F8\" stroke=\"#2F3E46\" stroke-width=\"2\"/><text x=\"200.5\" y=\"51\">0</text><rect x=\"222\" y=\"20\" width=\"35\" height=\"44\" rx=\"5\" fill=\"#F3F6F8\" stroke=\"#2F3E46\" stroke-width=\"2\"/><text x=\"239.5\" y=\"51\">0</text><rect x=\"261\" y=\"20\" width=\"35\" height=\"44\" rx=\"5\" fill=\"#F3F6F8\" stroke=\"#2F3E46\" stroke-width=\"2\"/><text x=\"278.5\" y=\"51\">1</text><rect x=\"300\" y=\"20\" width=\"35\" height=\"44\" rx=\"5\" fill=\"#F3F6F8\" stroke=\"#2F3E46\" stroke-width=\"2\"/><text x=\"317.5\" y=\"51\">1</text><rect x=\"339\" y=\"20\" width=\"35\" height=\"44\" rx=\"5\" fill=\"#F3F6F8\" stroke=\"#2F3E46\" stroke-width=\"2\"/><text x=\"356.5\" y=\"51\">0</text><rect x=\"378\" y=\"20\" width=\"35\" height=\"44\" rx=\"5\" fill=\"#F3F6F8\" stroke=\"#2F3E46\" stroke-width=\"2\"/><text x=\"395.5\" y=\"51\">0</text><rect x=\"417\" y=\"20\" width=\"35\" height=\"44\" rx=\"5\" fill=\"#F3F6F8\" stroke=\"#2F3E46\" stroke-width=\"2\"/><text x=\"434.5\" y=\"51\">1</text><rect x=\"456\" y=\"20\" width=\"35\" height=\"44\" rx=\"5\" fill=\"#fde2e2\" stroke=\"#2F3E46\" stroke-width=\"2\"/><text x=\"473.5\" y=\"51\">0</text></g><path d=\"M122 64V96\" stroke=\"#2b74ad\" stroke-width=\"3\"/><path d=\"M473 64V96\" stroke=\"#C0283C\" stroke-width=\"3\"/><rect x=\"37\" y=\"96\" width=\"170\" height=\"62\" rx=\"9\" fill=\"#d6eaf8\" stroke=\"#2b74ad\" stroke-width=\"2\"/><text x=\"122\" y=\"118\" text-anchor=\"middle\" font-size=\"16\" font-weight=\"700\" fill=\"#1B3A4B\">MSD</text><text x=\"122\" y=\"136\" text-anchor=\"middle\" font-size=\"13\" fill=\"#1B3A4B\">left most digit</text><text x=\"122\" y=\"152\" text-anchor=\"middle\" font-size=\"13\" fill=\"#0B5D52\">الرقم في أقصى اليسار</text><rect x=\"388\" y=\"96\" width=\"170\" height=\"62\" rx=\"9\" fill=\"#fde2e2\" stroke=\"#C0283C\" stroke-width=\"2\"/><text x=\"473\" y=\"118\" text-anchor=\"middle\" font-size=\"16\" font-weight=\"700\" fill=\"#1B3A4B\">LSD</text><text x=\"473\" y=\"136\" text-anchor=\"middle\" font-size=\"13\" fill=\"#1B3A4B\">right most digit</text><text x=\"473\" y=\"152\" text-anchor=\"middle\" font-size=\"13\" fill=\"#0B5D52\">الرقم في أقصى اليمين</text></svg>", "caption": { "en": "1000110010: MSD on the left, LSD on the right", "ar": "1000110010: الرقم الأكثر أهمية في اليسار، والأقل أهمية في اليمين" } },
+    { "type": "list", "ordered": false, "items": [
+      { "en": "In an **octal number system**, there are **8 digits 0, 1, 2, 3, 4, 5, 6, and 7**. Hence, any octal number cannot have any digit greater than 7.", "ar": "في **نظام الأعداد الثماني** توجد **8 أرقام: 0، 1، 2، 3، 4، 5، 6، و7**. لذلك لا يمكن لأي عدد ثماني أن يحتوي على أي رقم أكبر من 7." },
+      { "en": "Similarly, a **hexadecimal number system** has **16 digits 0 to 9** and the rest of the six digits are specified by letter symbols as **A, B, C, D, E, and F**.", "ar": "وبالمثل، فإن **نظام الأعداد السداسي عشر** لديه **16 رقماً: من 0 إلى 9**، وتُحدَّد الأرقام الستة الباقية برموز حرفية هي **A و B و C و D و E و F**." },
+      { "en": "Here A, B, C, D, E, and F represent decimal 10, 11, 12, 13, 14, and 15 respectively. Octal and hexadecimal codes are helpful to write the assembly-level language.", "ar": "هنا تمثّل A و B و C و D و E و F القيم العشرية 10 و11 و12 و13 و14 و15 على الترتيب. والرموز الثمانية والسداسية عشرية مفيدة في كتابة لغة مستوى التجميع." }
+    ] },
+    { "type": "heading", "level": 3, "text": { "en": "Common Number Systems", "ar": "أنظمة الأعداد الشائعة" } },
+    { "type": "table",
+      "headers": [ { "en": "System", "ar": "النظام" }, { "en": "Base", "ar": "الأساس" }, { "en": "Symbols", "ar": "الرموز" }, { "en": "Used by humans?", "ar": "يستخدمه البشر؟" }, { "en": "Used in computers?", "ar": "يُستخدم في الحواسيب؟" } ],
+      "rows": [
+        [ { "en": "Decimal", "ar": "العشري" }, { "en": "10", "ar": "10" }, { "en": "0, 1, … 9", "ar": "0, 1, … 9" }, { "en": "Yes", "ar": "نعم" }, { "en": "No", "ar": "لا" } ],
+        [ { "en": "Binary", "ar": "الثنائي" }, { "en": "2", "ar": "2" }, { "en": "0, 1", "ar": "0, 1" }, { "en": "No", "ar": "لا" }, { "en": "Yes", "ar": "نعم" } ],
+        [ { "en": "Octal", "ar": "الثماني" }, { "en": "8", "ar": "8" }, { "en": "0, 1, … 7", "ar": "0, 1, … 7" }, { "en": "No", "ar": "لا" }, { "en": "No", "ar": "لا" } ],
+        [ { "en": "Hexa-decimal", "ar": "السداسي عشر" }, { "en": "16", "ar": "16" }, { "en": "0, 1, … 9, A, B, … F", "ar": "0, 1, … 9, A, B, … F" }, { "en": "No", "ar": "لا" }, { "en": "No", "ar": "لا" } ]
+      ] },
+    { "type": "paragraph", "text": { "en": "**The four number systems are:**", "ar": "**أنظمة الأعداد الأربعة هي:**" } },
+    { "type": "table",
+      "headers": [ { "en": "Decimal", "ar": "العشري" }, { "en": "Binary", "ar": "الثنائي" }, { "en": "Octal", "ar": "الثماني" }, { "en": "Hexa-decimal", "ar": "السداسي عشر" } ],
+      "rows": [
+        [ { "en": "0", "ar": "0" }, { "en": "0", "ar": "0" }, { "en": "0", "ar": "0" }, { "en": "0", "ar": "0" } ],
+        [ { "en": "1", "ar": "1" }, { "en": "1", "ar": "1" }, { "en": "1", "ar": "1" }, { "en": "1", "ar": "1" } ],
+        [ { "en": "2", "ar": "2" }, { "en": "10", "ar": "10" }, { "en": "2", "ar": "2" }, { "en": "2", "ar": "2" } ],
+        [ { "en": "3", "ar": "3" }, { "en": "11", "ar": "11" }, { "en": "3", "ar": "3" }, { "en": "3", "ar": "3" } ],
+        [ { "en": "4", "ar": "4" }, { "en": "100", "ar": "100" }, { "en": "4", "ar": "4" }, { "en": "4", "ar": "4" } ],
+        [ { "en": "5", "ar": "5" }, { "en": "101", "ar": "101" }, { "en": "5", "ar": "5" }, { "en": "5", "ar": "5" } ],
+        [ { "en": "6", "ar": "6" }, { "en": "110", "ar": "110" }, { "en": "6", "ar": "6" }, { "en": "6", "ar": "6" } ],
+        [ { "en": "7", "ar": "7" }, { "en": "111", "ar": "111" }, { "en": "7", "ar": "7" }, { "en": "7", "ar": "7" } ],
+        [ { "en": "8", "ar": "8" }, { "en": "1000", "ar": "1000" }, { "en": "10", "ar": "10" }, { "en": "8", "ar": "8" } ],
+        [ { "en": "9", "ar": "9" }, { "en": "1001", "ar": "1001" }, { "en": "11", "ar": "11" }, { "en": "9", "ar": "9" } ],
+        [ { "en": "10", "ar": "10" }, { "en": "1010", "ar": "1010" }, { "en": "12", "ar": "12" }, { "en": "A", "ar": "A" } ],
+        [ { "en": "11", "ar": "11" }, { "en": "1011", "ar": "1011" }, { "en": "13", "ar": "13" }, { "en": "B", "ar": "B" } ],
+        [ { "en": "12", "ar": "12" }, { "en": "1100", "ar": "1100" }, { "en": "14", "ar": "14" }, { "en": "C", "ar": "C" } ],
+        [ { "en": "13", "ar": "13" }, { "en": "1101", "ar": "1101" }, { "en": "15", "ar": "15" }, { "en": "D", "ar": "D" } ],
+        [ { "en": "14", "ar": "14" }, { "en": "1110", "ar": "1110" }, { "en": "16", "ar": "16" }, { "en": "E", "ar": "E" } ],
+        [ { "en": "15", "ar": "15" }, { "en": "1111", "ar": "1111" }, { "en": "17", "ar": "17" }, { "en": "F", "ar": "F" } ],
+        [ { "en": "16", "ar": "16" }, { "en": "10000", "ar": "10000" }, { "en": "20", "ar": "20" }, { "en": "10", "ar": "10" } ],
+        [ { "en": "17", "ar": "17" }, { "en": "10001", "ar": "10001" }, { "en": "21", "ar": "21" }, { "en": "11", "ar": "11" } ],
+        [ { "en": "18", "ar": "18" }, { "en": "10010", "ar": "10010" }, { "en": "22", "ar": "22" }, { "en": "12", "ar": "12" } ],
+        [ { "en": "19", "ar": "19" }, { "en": "10011", "ar": "10011" }, { "en": "23", "ar": "23" }, { "en": "13", "ar": "13" } ],
+        [ { "en": "20", "ar": "20" }, { "en": "10100", "ar": "10100" }, { "en": "24", "ar": "24" }, { "en": "14", "ar": "14" } ],
+        [ { "en": "21", "ar": "21" }, { "en": "10101", "ar": "10101" }, { "en": "25", "ar": "25" }, { "en": "15", "ar": "15" } ],
+        [ { "en": "22", "ar": "22" }, { "en": "10110", "ar": "10110" }, { "en": "26", "ar": "26" }, { "en": "16", "ar": "16" } ],
+        [ { "en": "23", "ar": "23" }, { "en": "10111", "ar": "10111" }, { "en": "27", "ar": "27" }, { "en": "17", "ar": "17" } ]
+      ] },
+    { "type": "heading", "level": 3, "text": { "en": "In the Binary system, we have two options:", "ar": "في النظام الثنائي لدينا خياران:" } },
+    { "type": "table",
+      "headers": [ { "en": "Option 1", "ar": "الخيار 1" }, { "en": "Option 2", "ar": "الخيار 2" } ],
+      "rows": [
+        [ { "en": "5 V", "ar": "5 V" }, { "en": "0 V", "ar": "0 V" } ],
+        [ { "en": "1", "ar": "1" }, { "en": "0", "ar": "0" } ],
+        [ { "en": "ON", "ar": "تشغيل" }, { "en": "OFF", "ar": "إطفاء" } ],
+        [ { "en": "High", "ar": "مرتفع" }, { "en": "Low", "ar": "منخفض" } ]
+      ] },
+    { "type": "paragraph", "text": { "en": "**In Binary numbers, we have only two choices:**", "ar": "**في الأعداد الثنائية لدينا خياران فقط:**" } },
+    { "type": "image", "src": "images/leds.png", "alt": { "en": "Four lamps on a breadboard showing the binary number 1001", "ar": "أربعة مصابيح على لوحة توصيل تُظهر العدد الثنائي 1001" } },
+    { "type": "heading", "level": 2, "text": { "en": "Conversion Among Bases", "ar": "التحويل بين الأسس" } },
+    { "type": "paragraph", "text": { "en": "The possibilities are:", "ar": "الاحتمالات هي:" } },
+    { "type": "svg", "xml": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 560 260\" direction=\"ltr\" font-family=\"Segoe UI,Tahoma,Arial\"><defs><marker id=\"lgh\" viewBox=\"0 0 10 10\" refX=\"9\" refY=\"5\" markerWidth=\"6\" markerHeight=\"6\" orient=\"auto-start-reverse\"><path d=\"M0 0L10 5 0 10z\" fill=\"#1F2933\"/></marker></defs><g stroke=\"#1F2933\" stroke-width=\"2.6\" marker-start=\"url(#lgh)\" marker-end=\"url(#lgh)\"><line x1=\"110\" y1=\"72\" x2=\"110\" y2=\"182\"/><line x1=\"450\" y1=\"72\" x2=\"450\" y2=\"182\"/><line x1=\"225\" y1=\"40\" x2=\"335\" y2=\"40\"/><line x1=\"225\" y1=\"215\" x2=\"335\" y2=\"215\"/><line x1=\"222\" y1=\"64\" x2=\"338\" y2=\"190\"/><line x1=\"338\" y1=\"64\" x2=\"222\" y2=\"190\"/></g><g fill=\"#fff\" stroke=\"#1B3A4B\" stroke-width=\"2.4\"><ellipse cx=\"110\" cy=\"40\" rx=\"95\" ry=\"27\"/><ellipse cx=\"450\" cy=\"40\" rx=\"95\" ry=\"27\"/><ellipse cx=\"110\" cy=\"215\" rx=\"95\" ry=\"27\"/><ellipse cx=\"450\" cy=\"215\" rx=\"95\" ry=\"27\"/></g><g text-anchor=\"middle\" font-weight=\"700\"><text x=\"110\" y=\"38\" font-size=\"17\" fill=\"#1B3A4B\">Decimal</text><text x=\"110\" y=\"56\" font-size=\"13\" fill=\"#0B5D52\">العشري</text><text x=\"450\" y=\"38\" font-size=\"17\" fill=\"#1B3A4B\">Octal</text><text x=\"450\" y=\"56\" font-size=\"13\" fill=\"#0B5D52\">الثماني</text><text x=\"110\" y=\"213\" font-size=\"17\" fill=\"#1B3A4B\">Binary</text><text x=\"110\" y=\"231\" font-size=\"13\" fill=\"#0B5D52\">الثنائي</text><text x=\"450\" y=\"213\" font-size=\"17\" fill=\"#1B3A4B\">Hexadecimal</text><text x=\"450\" y=\"231\" font-size=\"13\" fill=\"#0B5D52\">السداسي عشر</text></g></svg>" },
+    { "type": "heading", "level": 3, "text": { "en": "Quick Example", "ar": "مثال سريع" } },
+    { "type": "formula", "text": "25₁₀ = 11001₂ = 31₈ = 19₁₆", "caption": { "en": "The subscripts 10, 2, 8 and 16 are the bases.", "ar": "الأرقام الصغيرة 10 و2 و8 و16 هي الأسس." } }
+  ],
+  "quiz": [{"type":"mcq","prompt":{"en":"A number system whose base is 2 is called:","ar":"نظام الأعداد الذي أساسه 2 يُسمّى:"},"options":[{"en":"The binary number system","ar":"نظام الأعداد الثنائي"},{"en":"The decimal number system","ar":"نظام الأعداد العشري"},{"en":"The octal number system","ar":"نظام الأعداد الثماني"},{"en":"The hexadecimal number system","ar":"نظام الأعداد السداسي عشر"}],"correct":0,"explanation":{"en":"The booklet: the number system having the value of the base as 2 is called a binary number system.","ar":"في الملزمة: نظام الأعداد الذي تكون قيمة أساسه 2 يُسمّى نظام الأعداد الثنائي."},"optionExplanations":[null,{"en":"The decimal system has base 10.","ar":"النظام العشري أساسه 10."},{"en":"The octal system has base 8.","ar":"النظام الثماني أساسه 8."},{"en":"The hexadecimal system has base 16.","ar":"النظام السداسي عشر أساسه 16."}]},
+{"type":"mcq","prompt":{"en":"Which number system are we most familiar with?","ar":"ما نظام الأعداد الأكثر ألفةً لنا؟"},"options":[{"en":"Binary","ar":"الثنائي"},{"en":"Decimal","ar":"العشري"},{"en":"Octal","ar":"الثماني"},{"en":"Hexadecimal","ar":"السداسي عشر"}],"correct":1,"explanation":{"en":"Amongst the number systems we normally use, we are most familiar with the decimal number system.","ar":"من بين أنظمة الأعداد التي نستخدمها عادةً، فإن النظام العشري هو الأكثر ألفةً لنا."},"optionExplanations":[{"en":"Binary is used in computers, not the system we are most familiar with.","ar":"الثنائي يُستخدم في الحواسيب، وليس النظام الأكثر ألفةً لنا."},null,{"en":"The booklet names decimal, not octal, as the most familiar.","ar":"الملزمة تذكر العشري، لا الثماني، بوصفه الأكثر ألفة."},{"en":"The booklet names decimal, not hexadecimal, as the most familiar.","ar":"الملزمة تذكر العشري، لا السداسي عشر، بوصفه الأكثر ألفة."}]},
+{"type":"mcq","prompt":{"en":"How many different digits does the binary system have?","ar":"كم رقماً مختلفاً لدى النظام الثنائي؟"},"options":[{"en":"8","ar":"8"},{"en":"10","ar":"10"},{"en":"Only 2: 0 and 1","ar":"رقمان فقط: 0 و1"},{"en":"16","ar":"16"}],"correct":2,"explanation":{"en":"The binary system has only 2 different digits: 0 and 1.","ar":"النظام الثنائي لديه رقمان مختلفان فقط: 0 و1."},"optionExplanations":[{"en":"8 digits belong to the octal system.","ar":"الأرقام الثمانية للنظام الثماني."},{"en":"10 digits belong to the decimal system.","ar":"الأرقام العشرة للنظام العشري."},null,{"en":"16 digits belong to the hexadecimal system.","ar":"الأرقام الستة عشر للنظام السداسي عشر."}]},
+{"type":"mcq","prompt":{"en":"The right most digit of a number is called:","ar":"الرقم الواقع في أقصى يمين العدد يُسمّى:"},"options":[{"en":"MSB or MSD","ar":"MSB أو MSD"},{"en":"The base","ar":"الأساس"},{"en":"The hexadecimal digit","ar":"الرقم السداسي عشري"},{"en":"LSB or LSD","ar":"LSB أو LSD"}],"correct":3,"explanation":{"en":"The right most digit is the Least Significant Bit (LSB) or Least Significant Digit (LSD).","ar":"الرقم في أقصى اليمين هو البت الأقل أهمية (LSB) أو الرقم الأقل أهمية (LSD)."},"optionExplanations":[{"en":"MSB/MSD is the left most digit.","ar":"MSB/MSD هو الرقم في أقصى اليسار."},{"en":"The base is the value that classifies the number system, not a digit position.","ar":"الأساس هو القيمة التي يُصنَّف بها نظام الأعداد، وليس موضع رقم."},{"en":"That is not a name of a digit position.","ar":"هذا ليس اسماً لموضع رقم."},null]},
+{"type":"mcq","prompt":{"en":"In the number 1000110010, the MSD is the digit on the:","ar":"في العدد 1000110010 يكون الرقم الأكثر أهمية MSD هو الرقم الواقع في:"},"options":[{"en":"Left most position","ar":"أقصى اليسار"},{"en":"Right most position","ar":"أقصى اليمين"},{"en":"Middle","ar":"المنتصف"},{"en":"Second from the right","ar":"الثاني من اليمين"}],"correct":0,"explanation":{"en":"The left most digit is the Most Significant Digit (MSD).","ar":"الرقم في أقصى اليسار هو الرقم الأكثر أهمية (MSD)."},"optionExplanations":[null,{"en":"The right most digit is the LSD.","ar":"الرقم في أقصى اليمين هو LSD."},{"en":"The booklet defines only the left most and right most digits.","ar":"الملزمة تعرّف الرقمين في أقصى اليسار وأقصى اليمين فقط."},{"en":"The MSD is the left most digit.","ar":"MSD هو الرقم في أقصى اليسار."}]},
+{"type":"mcq","prompt":{"en":"Which digit can never appear in an octal number?","ar":"أي رقم لا يمكن أن يظهر أبداً في عدد ثماني؟"},"options":[{"en":"0","ar":"0"},{"en":"8","ar":"8"},{"en":"5","ar":"5"},{"en":"7","ar":"7"}],"correct":1,"explanation":{"en":"The octal digits are 0 to 7, so an octal number cannot have any digit greater than 7.","ar":"أرقام النظام الثماني من 0 إلى 7، لذلك لا يمكن لأي عدد ثماني أن يحتوي على رقم أكبر من 7."},"optionExplanations":[{"en":"0 is an octal digit.","ar":"0 رقم ثماني."},null,{"en":"5 is an octal digit.","ar":"5 رقم ثماني."},{"en":"7 is the largest octal digit.","ar":"7 هو أكبر رقم ثماني."}]},
+{"type":"mcq","prompt":{"en":"In hexadecimal, the letter D represents the decimal value:","ar":"في النظام السداسي عشر يمثّل الحرف D القيمة العشرية:"},"options":[{"en":"11","ar":"11"},{"en":"12","ar":"12"},{"en":"13","ar":"13"},{"en":"14","ar":"14"}],"correct":2,"explanation":{"en":"A, B, C, D, E and F represent decimal 10, 11, 12, 13, 14 and 15 respectively.","ar":"تمثّل A و B و C و D و E و F القيم العشرية 10 و11 و12 و13 و14 و15 على الترتيب."},"optionExplanations":[{"en":"11 is B.","ar":"11 هو B."},{"en":"12 is C.","ar":"12 هو C."},null,{"en":"14 is E.","ar":"14 هو E."}]},
+{"type":"mcq","prompt":{"en":"According to the table of common number systems, which system is used in computers?","ar":"حسب جدول أنظمة الأعداد الشائعة، أي نظام يُستخدم في الحواسيب؟"},"options":[{"en":"Decimal","ar":"العشري"},{"en":"Octal","ar":"الثماني"},{"en":"Hexadecimal","ar":"السداسي عشر"},{"en":"Binary","ar":"الثنائي"}],"correct":3,"explanation":{"en":"In the table, only binary has “Yes” under “Used in computers?”.","ar":"في الجدول، الثنائي فقط له «نعم» تحت «يُستخدم في الحواسيب؟»."},"optionExplanations":[{"en":"Decimal is used by humans; the table says No for computers.","ar":"العشري يستخدمه البشر؛ والجدول يقول «لا» للحواسيب."},{"en":"The table says No for octal.","ar":"الجدول يقول «لا» للثماني."},{"en":"The table says No for hexadecimal.","ar":"الجدول يقول «لا» للسداسي عشر."},null]},
+{"type":"mcq","prompt":{"en":"From the table, decimal 12 is written in binary, octal and hexadecimal as:","ar":"من الجدول، يُكتب العدد العشري 12 في الثنائي والثماني والسداسي عشر هكذا:"},"options":[{"en":"1100, 14, C","ar":"1100، 14، C"},{"en":"1010, 12, A","ar":"1010، 12، A"},{"en":"1110, 16, E","ar":"1110، 16، E"},{"en":"1100, 12, C","ar":"1100، 12، C"}],"correct":0,"explanation":{"en":"The row for 12 reads: binary 1100, octal 14, hexadecimal C.","ar":"صف العدد 12: الثنائي 1100، والثماني 14، والسداسي عشر C."},"optionExplanations":[null,{"en":"That is the row for decimal 10.","ar":"هذا صف العدد العشري 10."},{"en":"That is the row for decimal 14.","ar":"هذا صف العدد العشري 14."},{"en":"In octal, 12 decimal is 14, not 12.","ar":"العدد العشري 12 في الثماني هو 14 وليس 12."}]},
+{"type":"mcq","prompt":{"en":"In the binary system, 5 V corresponds to:","ar":"في النظام الثنائي، تقابل 5 فولت:"},"options":[{"en":"0, OFF, Low","ar":"0، إطفاء، منخفض"},{"en":"1, ON, High","ar":"1، تشغيل، مرتفع"},{"en":"1, OFF, Low","ar":"1، إطفاء، منخفض"},{"en":"0, ON, High","ar":"0، تشغيل، مرتفع"}],"correct":1,"explanation":{"en":"The booklet: 5 V → 1 → ON → High, and 0 V → 0 → OFF → Low.","ar":"في الملزمة: 5 V ← 1 ← تشغيل ← مرتفع، و 0 V ← 0 ← إطفاء ← منخفض."},"optionExplanations":[{"en":"That chain belongs to 0 V.","ar":"هذه السلسلة تخص 0 فولت."},null,{"en":"1 goes with ON and High.","ar":"الواحد يقابل التشغيل والمرتفع."},{"en":"0 goes with OFF and Low.","ar":"الصفر يقابل الإطفاء والمنخفض."}]},
+{"type":"mcq","prompt":{"en":"In the quick example 25₁₀ = 11001₂ = 31₈ = 19₁₆, what is 25 in octal?","ar":"في المثال السريع 25₁₀ = 11001₂ = 31₈ = 19₁₆، ما قيمة 25 في الثماني؟"},"options":[{"en":"11001","ar":"11001"},{"en":"19","ar":"19"},{"en":"31","ar":"31"},{"en":"25","ar":"25"}],"correct":2,"explanation":{"en":"The subscript 8 marks the octal value: 31₈.","ar":"الرقم الصغير 8 يدل على القيمة الثمانية: 31₈."},"optionExplanations":[{"en":"11001 is the binary value (base 2).","ar":"11001 هي القيمة الثنائية (الأساس 2)."},{"en":"19 is the hexadecimal value (base 16).","ar":"19 هي القيمة السداسية عشرية (الأساس 16)."},null,{"en":"25 is the decimal value (base 10).","ar":"25 هي القيمة العشرية (الأساس 10)."}]}]
+}
