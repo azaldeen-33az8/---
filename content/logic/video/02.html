@@ -385,86 +385,212 @@ const pair=(a,b,fin,base)=>{let A=box(X[a]),B=box(X[b]);const h=Math.max(A.h,B.h
 const fix=e=>e.ok?{...e,res:e.ok}:e;
 return {X,box,pair,svg,eq,eqw,fix,W,setEtc:l=>{etcL=l}};
 })();
-const L2={n:'#1B3A4B',t:'#0E7C6B',r:'#C0283C'};
-/* one worked box, its rows appear in step with the narration; fin = final result under it */
-const l2Box=(key,d,fin,base)=>{const e=CV.fix(CV.X[key]);CV.setEtc(tx('en','ar'));const n=e.k==='pow'?2:e.rows.length;
- const g=(k,s)=>`<g class="fu" style="--d:${(d*(.12+.68*k/n)).toFixed(1)}s">${s}</g>`;const b=CV.box({...e,on:e.use},g);let H=b.h+2,s=b.s;
- if(fin){const w=CV.eqw(fin[0],fin[1],10,base,19);s+=`<g class="fu" style="--d:${(d*.86).toFixed(1)}s"><path d="M163 ${H+2}h20v9h12l-22 14-22-14h12z" fill="${L2.n}"/><rect x="${172-w/2-14}" y="${H+30}" width="${w+28}" height="34" rx="6" fill="#EAF5F1" stroke="${L2.t}" stroke-width="2"/>${CV.eq(172-w/2,H+53,fin[0],10,fin[1],base,19).o}</g>`;H+=66}
- return CV.svg(345,H,s,'style="width:100%;max-height:350px;flex:none"')};
-const l2Steps=(rows,d)=>`<div class="col" style="align-items:center;gap:14px;width:100%"><div class="pop" style="--d:.4s;font:800 24px Segoe UI,Tahoma;color:${L2.t}">${tx('Technique','الأسلوب')}</div>${rows.map(([s,e,a],k)=>`<div class="fu" dir="${tx('ltr','rtl')}" style="--d:${(d*(.2+.7*k/rows.length)).toFixed(1)}s;display:flex;align-items:center;gap:16px;width:100%;max-width:460px"><span dir="ltr" style="min-width:76px;text-align:center;border:2px solid #3d5568;border-radius:9px;background:#CFEFE3;font:800 24px/1.7 Segoe UI;color:${L2.n}">${s}</span><span style="font:700 20px/1.5 Segoe UI,Tahoma;color:${L2.n}">${tx(e,a)}</span></div>`).join('')}</div>`;
-const l2Out=d=>`<div class="col" style="align-items:center;gap:16px;width:100%">${[['2','Conversion of Decimal into Binary system','التحويل من النظام العشري إلى النظام الثنائي','#CFE3F5'],['8','Conversion of Decimal into Octal system','التحويل من النظام العشري إلى النظام الثماني','#CFEFE3'],['16','Conversion of Decimal into Hexadecimal system','التحويل من النظام العشري إلى النظام السداسي عشر','#FBE6B8']].map(([b,e,a,f],k)=>`<div class="pop" dir="${tx('ltr','rtl')}" style="--d:${(d*(.15+.25*k)).toFixed(1)}s;display:flex;align-items:center;gap:16px;width:100%;max-width:560px"><span dir="ltr" style="white-space:nowrap;border:2px solid #3d5568;border-radius:9px;background:${f};padding:4px 12px;font:800 24px/1.5 Segoe UI;color:${L2.n}">10 → ${b}</span><span style="font:700 18px/1.5 Segoe UI,Tahoma;color:${L2.n}">${tx(e,a)}</span></div>`).join('')}</div>`;
+/* Detailed explainer. Every line of a scene is ONE sentence in both languages: [en, ar, step, strip]
+   step = which part of the worked box appears with it; strip = small working shown only during it.
+   Visuals follow the caption number (.st-cap data-j), so they stay in step with the voice. */
+const L2={n:'#1B3A4B',t:'#0E7C6B',r:'#C0283C',f:'Segoe UI,Tahoma'};
+(()=>{const st=document.createElement('style');st.textContent='#stage [data-s],#stage [data-o]{opacity:0;transition:opacity .45s}#stage [data-s].on,#stage [data-o].now{opacity:1}#stage svg [data-s].now text{fill:#B4530A}#stage div[data-s].now{outline:3px solid #F2B544;outline-offset:2px;border-radius:9px}.l2f{position:relative;height:42px;width:100%;flex:none}.l2f div{position:absolute;inset:0;display:flex;align-items:center;justify-content:center}.l2f span{background:#FFF6D6;border:2px solid #F2B544;border-radius:9px;padding:2px 16px;font:800 21px/1.5 Segoe UI,Tahoma;color:#1B3A4B;white-space:nowrap}';document.head.appendChild(st);
+const up=c=>{const j=+c.dataset.j,g=c.parentElement;if(!g)return;g.querySelectorAll('[data-s]').forEach(e=>{const s=+e.dataset.s;e.classList.toggle('on',s<=j);e.classList.toggle('now',s===j)});g.querySelectorAll('[data-o]').forEach(e=>e.classList.toggle('now',+e.dataset.o===j))};
+new MutationObserver(ms=>ms.forEach(m=>{if(m.target.classList&&m.target.classList.contains('st-cap'))up(m.target)})).observe(document.documentElement,{subtree:true,attributes:true,attributeFilter:['data-j']})})();
+const l2S=(t,pg,lines,v)=>({t,...(pg?{pg}:{}),lines,n:[lines.map(l=>l[0]).join(' '),lines.map(l=>l[1]).join(' ')],v:d=>v(d,lines)});
+const l2Strip=lines=>lines.some(l=>l[3])?`<div class="l2f">${lines.map((l,j)=>l[3]?`<div data-o="${j}"><span dir="${Array.isArray(l[3])?tx('ltr','rtl'):'ltr'}">${Array.isArray(l[3])?tx(...l[3]):l[3]}</span></div>`:'').join('')}</div>`:'';
+/* worked box: part k appears with the line whose step is k; fin = final result, shown with step 'fin' */
+const l2Box=(key,fin,base)=>(d,lines)=>{const e=CV.fix(CV.X[key]);CV.setEtc(tx('en','ar'));const at=k=>lines.findIndex(l=>l[2]===k);
+ const g=(k,s)=>`<g data-s="${at(k)}">${s}</g>`;const b=CV.box({...e,on:e.use},g);let H=b.h+2,s=b.s;
+ if(fin){const w=CV.eqw(fin[0],fin[1],10,base,19);s+=`<g data-s="${at('fin')}"><path d="M163 ${H+2}h20v9h12l-22 14-22-14h12z" fill="${L2.n}"/><rect x="${172-w/2-14}" y="${H+30}" width="${w+28}" height="34" rx="6" fill="#EAF5F1" stroke="${L2.t}" stroke-width="2"/>${CV.eq(172-w/2,H+53,fin[0],10,fin[1],base,19).o}</g>`;H+=66}
+ return CV.svg(345,H,s,'style="width:100%;max-height:298px;flex:none"')+l2Strip(lines)};
+/* rows: [badge, en, ar, line] */
+const l2Rows=(rows,W=600)=>(d,lines)=>`<div class="col" style="align-items:center;gap:13px;width:100%">${rows.map(([s,e,a,j,f])=>`<div data-s="${j}" dir="${tx('ltr','rtl')}" style="display:flex;align-items:center;gap:16px;width:100%;max-width:${W}px;padding:2px 4px"><span dir="ltr" style="min-width:86px;flex:none;text-align:center;border:2px solid #3d5568;border-radius:9px;background:${f||'#CFEFE3'};font:800 22px/1.65 ${L2.f};color:${L2.n};padding:0 8px;white-space:nowrap">${s}</span><span style="font:700 19px/1.5 ${L2.f};color:${L2.n}">${tx(e,a)}</span></div>`).join('')}</div>`+l2Strip(lines);
+/* chips: [top, bottom, line, fill] always left to right */
+const l2Chips=(cs,z=24,w=0)=>`<div dir="ltr" style="display:flex;flex-wrap:wrap;gap:9px;justify-content:center;direction:ltr">${cs.map(([a,b,j,f])=>`<div data-s="${j}" style="border:2px solid #3d5568;border-radius:9px;background:${f||'#fff'};text-align:center;padding:3px 9px;min-width:${w||z*2}px"><div style="font:800 ${z}px/1.4 ${L2.f};color:${L2.n}">${a}</div><div style="font:700 ${Math.round(z*.68)}px/1.4 ${L2.f};color:${L2.t}">${b}</div></div>`).join('')}</div>`;
+const l2Cap=(en,ar,j)=>`<div data-s="${j}" dir="${tx('ltr','rtl')}" style="font:700 19px/1.5 ${L2.f};color:${L2.t};text-align:center;padding:0 8px">${tx(en,ar)}</div>`;
+const Y2='#FBE6B8',G2='#CFEFE3',B2='#CFE3F5',P2='#F6D3D3';
 
 addLecture('logic',{id:2,title:['Lecture 2: Conversion of Decimal Numbers','المحاضرة 2: تحويل الأعداد العشرية'],
 scenes:[
-{t:['Conversion of Decimal Numbers','تحويل الأعداد العشرية'],
- n:['Logic, lecture two: conversion of decimal numbers into the binary, octal and hexadecimal systems.','المنطق المحدد، المحاضرة الثانية: تحويل الأعداد العشرية إلى الأنظمة الثنائي والثماني والسداسي عشر.'],
- v:d=>titleSc('Conversion of Decimal Numbers','تحويل الأعداد العشرية','calc',[['Decimal → Binary','عشري ← ثنائي'],['Decimal → Octal','عشري ← ثماني'],['Decimal → Hexadecimal','عشري ← سداسي عشر'],['Fractional conversion','التحويل الكسري']])},
-{t:['Lecture outline','محتويات المحاضرة'],pg:[2,.1,.26],
- n:['Lecture outline: conversion of decimal into binary system, conversion of decimal into octal system, and conversion of decimal into hexadecimal system.','محتويات المحاضرة: التحويل من النظام العشري إلى النظام الثنائي، والتحويل من النظام العشري إلى النظام الثماني، والتحويل من النظام العشري إلى النظام السداسي عشر.'],
- v:d=>l2Out(d)},
-{t:['Decimal to binary: technique','من العشري إلى الثنائي: الأسلوب'],pg:[2,.56,.76],
- n:['Decimal to binary. The technique: divide by two, and keep track of the remainder. The first remainder is bit zero, the LSB, least significant bit. The second remainder is bit one. Etcetera.','من العشري إلى الثنائي. الأسلوب: اقسم على اثنين، مع تتبّع الباقي. الباقي الأول هو البت صفر، LSB، أي البت الأقل أهمية. والباقي الثاني هو البت واحد. وهكذا.'],
- v:d=>l2Steps([['÷ 2','Divide by two, keep track of the remainder.','اقسم على اثنين، مع تتبّع الباقي.'],['bit 0','First remainder is bit 0 (LSB, least-significant bit).','الباقي الأول هو البت 0، البت الأقل أهمية.'],['bit 1','Second remainder is bit 1.','الباقي الثاني هو البت 1.'],['…','Etc.','وهكذا.']],d)},
-{t:['Method 1: 125 into binary','الطريقة 1: العدد 125 إلى ثنائي'],pg:[3,.05,.43],
- n:['Method one. Convert 125 into binary. 125 divided by 2 gives 62, remainder 1. This is the LSB. 62 gives 31, remainder 0. 31 gives 15, remainder 1. 15 gives 7, remainder 1. 7 gives 3, remainder 1. 3 gives 1, remainder 1. 1 gives 0, remainder 1. This is the MSB. So 125 is: one one one one one zero one, with the LSB on the right.','الطريقة الأولى. حوّل العدد 125 إلى ثنائي. 125 تقسيم 2 يعطي 62 والباقي 1، وهو LSB. و62 يعطي 31 والباقي 0. و31 يعطي 15 والباقي 1. و15 يعطي 7 والباقي 1. و7 يعطي 3 والباقي 1. و3 يعطي 1 والباقي 1. و1 يعطي 0 والباقي 1، وهو MSB. إذن 125 يساوي: واحد واحد واحد واحد واحد صفر واحد، و LSB في اليمين.'],
- v:d=>l2Box('d125',d)},
-{t:['Method 1: 30 into binary','الطريقة 1: العدد 30 إلى ثنائي'],pg:[3,.05,.43],
- n:['Convert 30 into binary. 30 divided by 2 gives 15, remainder 0. This is the LSB. 15 gives 7, remainder 1. 7 gives 3, remainder 1. 3 gives 1, remainder 1. 1 gives 0, remainder 1. This is the MSB. So 30 is: one one one one zero.','حوّل العدد 30 إلى ثنائي. 30 تقسيم 2 يعطي 15 والباقي 0، وهو LSB. و15 يعطي 7 والباقي 1. و7 يعطي 3 والباقي 1. و3 يعطي 1 والباقي 1. و1 يعطي 0 والباقي 1، وهو MSB. إذن 30 يساوي: واحد واحد واحد واحد صفر.'],
- v:d=>l2Box('d30',d)},
-{t:['Method 2: 34 into binary','الطريقة 2: العدد 34 إلى ثنائي'],pg:[3,.53,.83],
- n:['Method two. Convert 34 into binary. The powers of two are 32, 16, 8, 4, 2, and 1. 32 plus 2 equals 34. So 34 is: one zero zero zero one zero.','الطريقة الثانية. حوّل العدد 34 إلى ثنائي. قوى العدد اثنين هي 32 و16 و8 و4 و2 و1. و32 زائد 2 يساوي 34. إذن 34 يساوي: واحد صفر صفر صفر واحد صفر.'],
- v:d=>l2Box('p34',d)},
-{t:['Method 2: 19 into binary','الطريقة 2: العدد 19 إلى ثنائي'],pg:[3,.53,.83],
- n:['Convert 19 into binary. The powers of two are 16, 8, 4, 2, and 1. 16 plus 2 plus 1 equals 19. So 19 is: one zero zero one one.','حوّل العدد 19 إلى ثنائي. قوى العدد اثنين هي 16 و8 و4 و2 و1. و16 زائد 2 زائد 1 يساوي 19. إذن 19 يساوي: واحد صفر صفر واحد واحد.'],
- v:d=>l2Box('p19',d)},
-{t:['Fractional conversion','التحويل الكسري'],pg:[4,.03,.18],
- n:['Fractional conversion. So far we have dealt with the conversion of integer numbers only. Now, if the number contains the fractional part, we have to deal in a different way when converting the number from a different number system, that is, binary, octal, or hexadecimal, to a decimal number system, or vice versa. We illustrate this with examples.','التحويل الكسري. تعاملنا حتى الآن مع تحويل الأعداد الصحيحة فقط. أما الآن، فإذا كان العدد يحتوي على الجزء الكسري فعلينا أن نتعامل بطريقة مختلفة عند تحويل العدد من نظام أعداد مختلف، أي الثنائي أو الثماني أو السداسي عشر، إلى نظام الأعداد العشري أو بالعكس. ونوضّح ذلك بالأمثلة.'],
- v:d=>`<div class="col" style="align-items:center;gap:22px;width:100%"><div dir="ltr" class="pop" style="--d:.5s;font:800 64px Consolas,monospace;color:${L2.n}">25<span style="color:${L2.r}">.625</span></div><div class="row" dir="ltr" style="gap:18px;justify-content:center"><div class="note fu" dir="${tx('ltr','rtl')}" style="--d:${(d*.12).toFixed(1)}s">${tx('Integer number','العدد الصحيح')}<br><b dir="ltr">25</b></div><div class="note y fu" dir="${tx('ltr','rtl')}" style="--d:${(d*.32).toFixed(1)}s">${tx('Fractional part','الجزء الكسري')}<br><b dir="ltr">0.625</b></div></div><div class="fu" style="--d:${(d*.5).toFixed(1)}s;font:700 19px/1.6 Segoe UI,Tahoma;color:${L2.t};text-align:center">${tx('Binary, octal or hexadecimal ⇄ decimal','الثنائي أو الثماني أو السداسي عشر ⇄ العشري')}</div></div>`},
-{t:['25.625 into binary: 25','25.625 إلى ثنائي: العدد 25'],pg:[4,.17,.42],
- n:['Example: convert 25.625 into binary number. First, 25. 16 plus 8 plus 1 equals 25. So 25 is: one one zero zero one.','مثال: حوّل 25.625 إلى عدد ثنائي. أولاً 25. 16 زائد 8 زائد 1 يساوي 25. إذن 25 يساوي: واحد واحد صفر صفر واحد.'],
- v:d=>l2Box('p25',d)},
-{t:['25.625 into binary: 0.625','25.625 إلى ثنائي: الكسر 0.625'],pg:[4,.17,.42],
- n:['Now 0.625. Multiply by 2: 1.25, leaves 0.25, and gives 1. 0.25 times 2 is 0.5, and gives 0. 0.5 times 2 is 1, leaves 0, and gives 1. So 0.625 is: zero point one zero one. The result: 25.625 is one one zero zero one, point, one zero one.','والآن 0.625. اضرب في 2: الناتج 1.25، يبقى 0.25، ونأخذ 1. و0.25 ضرب 2 يساوي 0.5، ونأخذ 0. و0.5 ضرب 2 يساوي 1، يبقى 0، ونأخذ 1. إذن 0.625 يساوي: صفر فاصلة واحد صفر واحد. والنتيجة: 25.625 يساوي واحد واحد صفر صفر واحد، فاصلة، واحد صفر واحد.'],
- v:d=>l2Box('m625',d,['25.625','11001.101'],2)},
-{t:['42.6 into binary: 42','42.6 إلى ثنائي: العدد 42'],pg:[4,.51,.87],
- n:['Example: convert 42.6 into binary number. First, 42. 32 plus 8 plus 2 equals 42. So 42 is: one zero one zero one zero.','مثال: حوّل 42.6 إلى عدد ثنائي. أولاً 42. 32 زائد 8 زائد 2 يساوي 42. إذن 42 يساوي: واحد صفر واحد صفر واحد صفر.'],
- v:d=>l2Box('p42',d)},
-{t:['42.6 into binary: 0.6','42.6 إلى ثنائي: الكسر 0.6'],pg:[4,.51,.87],
- n:['Now 0.6. 0.6 times 2 is 1.2, gives 1. 0.2 times 2 is 0.4, gives 0. 0.4 times 2 is 0.8, gives 0. 0.8 times 2 is 1.6, gives 1. 0.6 times 2 is 1.2, gives 1. So 0.6 is: zero point one zero zero one one. The result: 42.6 is one zero one zero one zero, point, one zero zero one one.','والآن 0.6. 0.6 ضرب 2 يساوي 1.2، ونأخذ 1. و0.2 ضرب 2 يساوي 0.4، ونأخذ 0. و0.4 ضرب 2 يساوي 0.8، ونأخذ 0. و0.8 ضرب 2 يساوي 1.6، ونأخذ 1. و0.6 ضرب 2 يساوي 1.2، ونأخذ 1. إذن 0.6 يساوي: صفر فاصلة واحد صفر صفر واحد واحد. والنتيجة: 42.6 يساوي واحد صفر واحد صفر واحد صفر، فاصلة، واحد صفر صفر واحد واحد.'],
- v:d=>l2Box('m6',d,['42.6','101010.10011'],2)},
-{t:['Decimal to octal: technique','من العشري إلى الثماني: الأسلوب'],pg:[5,.07,.25],
- n:['Decimal to octal. The technique: divide by 8, and keep track of the remainder.','من العشري إلى الثماني. الأسلوب: اقسم على 8، وتتبّع الباقي.'],
- v:d=>l2Steps([['÷ 8','Divide by 8','اقسم على 8'],['R','Keep track of the remainder','تتبّع الباقي']],d)},
-{t:['1234 into octal','العدد 1234 إلى ثماني'],pg:[5,.53,.84],
- n:['Convert 1234 into octal. 1234 divided by 8 gives 154, remainder 2. This is the LSB. 154 gives 19, remainder 2. 19 gives 2, remainder 3. 2 gives 0, remainder 2. This is the MSB. So 1234 is: two three two two, in octal.','حوّل العدد 1234 إلى ثماني. 1234 تقسيم 8 يعطي 154 والباقي 2، وهو LSB. و154 يعطي 19 والباقي 2. و19 يعطي 2 والباقي 3. و2 يعطي 0 والباقي 2، وهو MSB. إذن 1234 يساوي في الثماني: اثنان ثلاثة اثنان اثنان.'],
- v:d=>l2Box('o1234',d)},
-{t:['1750 into octal','العدد 1750 إلى ثماني'],pg:[5,.53,.84],
- n:['Convert 1750 into octal. 1750 divided by 8 gives 218, remainder 6. This is the LSB. 218 gives 27, remainder 2. 27 gives 3, remainder 3. 3 gives 0, remainder 3. This is the MSB. So 1750 is: three three two six, in octal.','حوّل العدد 1750 إلى ثماني. 1750 تقسيم 8 يعطي 218 والباقي 6، وهو LSB. و218 يعطي 27 والباقي 2. و27 يعطي 3 والباقي 3. و3 يعطي 0 والباقي 3، وهو MSB. إذن 1750 يساوي في الثماني: ثلاثة ثلاثة اثنان ستة.'],
- v:d=>l2Box('o1750',d)},
-{t:['42.356 into octal: 42','42.356 إلى ثماني: العدد 42'],pg:[6,.04,.38],
- n:['Convert the fractional decimal 42.356 into octal number. First, 42. 42 divided by 8 gives 5, remainder 2. 5 gives 0, remainder 5. So 42 is: five two, in octal.','حوّل العدد العشري الكسري 42.356 إلى عدد ثماني. أولاً 42. 42 تقسيم 8 يعطي 5 والباقي 2. و5 يعطي 0 والباقي 5. إذن 42 يساوي في الثماني: خمسة اثنان.'],
- v:d=>l2Box('o42',d)},
-{t:['42.356 into octal: 0.356','42.356 إلى ثماني: الكسر 0.356'],pg:[6,.04,.38],
- n:['Now 0.356. Times 8 is 2.848, gives 2. 0.848 times 8 is 6.784, gives 6. 0.784 times 8 is 6.272, gives 6. 0.272 times 8 is 2.176, gives 2. 0.176 times 8 is 1.408, gives 1. Etcetera. So 0.356 is: zero point two six six two one. The result is: five two, point, two six six two one, in octal.','والآن 0.356. ضرب 8 يساوي 2.848، ونأخذ 2. و0.848 ضرب 8 يساوي 6.784، ونأخذ 6. و0.784 ضرب 8 يساوي 6.272، ونأخذ 6. و0.272 ضرب 8 يساوي 2.176، ونأخذ 2. و0.176 ضرب 8 يساوي 1.408، ونأخذ 1. وهكذا. إذن 0.356 يساوي: صفر فاصلة اثنان ستة ستة اثنان واحد. والنتيجة في الثماني: خمسة اثنان، فاصلة، اثنان ستة ستة اثنان واحد.'],
- v:d=>l2Box('m356',d,['42.356','52.26621..'],8)},
-{t:['Decimal to hexadecimal: technique','من العشري إلى السداسي عشر: الأسلوب'],pg:[6,.52,.7],
- n:['Decimal to hexadecimal. The technique: divide by 16, and keep track of the remainder.','من العشري إلى السداسي عشر. الأسلوب: اقسم على 16، وتتبّع الباقي.'],
- v:d=>l2Steps([['÷ 16','Divide by 16','اقسم على 16'],['R','Keep track of the remainder','تتبّع الباقي']],d)},
-{t:['1234 into hexadecimal','العدد 1234 إلى سداسي عشر'],pg:[7,.02,.37],
- n:['Convert 1234 into hexadecimal. 1234 divided by 16 gives 77, remainder 2. This is the LSB. 77 gives 4, remainder 13, which is D. 4 gives 0, remainder 4. This is the MSB. So 1234 is: four, D, two, in hexadecimal.','حوّل العدد 1234 إلى سداسي عشر. 1234 تقسيم 16 يعطي 77 والباقي 2، وهو LSB. و77 يعطي 4 والباقي 13، أي D. و4 يعطي 0 والباقي 4، وهو MSB. إذن 1234 يساوي في السداسي عشر: أربعة، D، اثنان.'],
- v:d=>l2Box('h1234',d)},
-{t:['2550 into hexadecimal','العدد 2550 إلى سداسي عشر'],pg:[7,.02,.37],
- n:['Convert 2550 into hexadecimal. 2550 divided by 16 gives 159, remainder 6. 159 gives 9, remainder 15, which is F. 9 gives 0, remainder 9. So 2550 is: nine, F, six, in hexadecimal.','حوّل العدد 2550 إلى سداسي عشر. 2550 تقسيم 16 يعطي 159 والباقي 6. و159 يعطي 9 والباقي 15، أي F. و9 يعطي 0 والباقي 9. إذن 2550 يساوي في السداسي عشر: تسعة، F، ستة.'],
- v:d=>l2Box('h2550',d)},
-{t:['67.7 into hexadecimal: 67','67.7 إلى سداسي عشر: العدد 67'],pg:[7,.5,.85],
- n:['Convert the fractional decimal 67.7 into hexadecimal number. First, 67. 67 divided by 16 gives 4, remainder 3. 4 gives 0, remainder 4. So 67 is: four three, in hexadecimal.','حوّل العدد العشري الكسري 67.7 إلى عدد سداسي عشر. أولاً 67. 67 تقسيم 16 يعطي 4 والباقي 3. و4 يعطي 0 والباقي 4. إذن 67 يساوي في السداسي عشر: أربعة ثلاثة.'],
- v:d=>l2Box('h67',d)},
-{t:['67.7 into hexadecimal: 0.7','67.7 إلى سداسي عشر: الكسر 0.7'],pg:[7,.5,.85],
- n:['Now 0.7. Times 16 is 11.2, gives 11, which is B. 0.2 times 16 is 3.2, gives 3. Again, 0.2 times 16 is 3.2, gives 3. Etcetera. So 0.7 is: zero point B three three. The result: 67.7 is four three, point, B three three, in hexadecimal.','والآن 0.7. ضرب 16 يساوي 11.2، ونأخذ 11، أي B. و0.2 ضرب 16 يساوي 3.2، ونأخذ 3. ومرة أخرى 0.2 ضرب 16 يساوي 3.2، ونأخذ 3. وهكذا. إذن 0.7 يساوي: صفر فاصلة B ثلاثة ثلاثة. والنتيجة: 67.7 يساوي في السداسي عشر أربعة ثلاثة، فاصلة، B ثلاثة ثلاثة.'],
- v:d=>l2Box('m7',d,['67.7','43.B33..'],16)},
-{t:['Homework','الواجب المنزلي'],pg:[8,.08,.35],
- n:['Homework. Convert the decimal numbers 87, 22.1, 0.625, and 255.4 to binary, octal, and hexadecimal.','الواجب المنزلي. حوّل الأعداد العشرية 87 و22.1 و0.625 و255.4 إلى الثنائي والثماني والسداسي عشر.'],
- v:d=>table([['Decimal','العشري'],['Binary','الثنائي'],['Octal','الثماني'],['Hexadecimal','السداسي عشر']],['87','22.1','0.625','255.4'].map(x=>[x,'…','…','…']),d)}
+l2S(['Conversion of Decimal Numbers','تحويل الأعداد العشرية'],null,[
+['Logic, lecture two: converting decimal numbers into the binary, octal and hexadecimal systems.','المنطق المحدد، المحاضرة الثانية: تحويل الأعداد العشرية إلى الأنظمة الثنائي والثماني والسداسي عشر.'],
+['We will explain why each step works, and where the letters in hexadecimal come from.','وسنشرح لماذا تنجح كل خطوة، ومن أين جاءت الحروف في النظام السداسي عشر.']],
+ d=>titleSc('Conversion of Decimal Numbers','تحويل الأعداد العشرية','calc',[['Decimal → Binary','عشري ← ثنائي'],['Decimal → Octal','عشري ← ثماني'],['Decimal → Hexadecimal','عشري ← سداسي عشر'],['Where A–F come from','من أين جاءت الحروف']])),
+l2S(['Lecture outline','محتويات المحاضرة'],[2,.1,.26],[
+['The lecture has three parts.','تتكوّن المحاضرة من ثلاثة أجزاء.'],
+['First, the conversion of decimal into binary.','أولاً، التحويل من العشري إلى الثنائي.'],
+['Second, the conversion of decimal into octal.','ثانياً، التحويل من العشري إلى الثماني.'],
+['And third, the conversion of decimal into hexadecimal.','وثالثاً، التحويل من العشري إلى السداسي عشر.']],
+ l2Rows([['10 → 2','Conversion of Decimal into Binary system','التحويل من النظام العشري إلى النظام الثنائي',1,B2],['10 → 8','Conversion of Decimal into Octal system','التحويل من النظام العشري إلى النظام الثماني',2,G2],['10 → 16','Conversion of Decimal into Hexadecimal system','التحويل من النظام العشري إلى النظام السداسي عشر',3,Y2]])),
+l2S(['What do the digits of a number mean?','ماذا تعني أرقام العدد؟'],null,[
+['Before converting, let us remember what the digits of a number mean.','قبل التحويل، لنتذكّر ماذا تعني أرقام العدد.'],
+['In decimal the base is ten, so 125 means one hundred, plus two tens, plus five ones.','في النظام العشري الأساس هو عشرة، فالعدد 125 يعني مئة واحدة، زائد عشرتين، زائد خمسة آحاد.'],
+['In binary the base is two, so the places are worth 1, 2, 4, 8, 16: each one is double the one before it.','في النظام الثنائي الأساس هو اثنان، فقيم المراتب هي 1 و2 و4 و8 و16: كل مرتبة ضعف التي قبلها.'],
+['In octal each place is worth 8 times the one before it, and in hexadecimal 16 times.','وفي الثماني تساوي كل مرتبة 8 أضعاف التي قبلها، وفي السداسي عشر 16 ضعفاً.'],
+['So converting only writes the same quantity with a different base.','إذن التحويل يكتب الكمية نفسها بأساس مختلف فقط.']],
+ ()=>l2Chips([['1','× 100',1,Y2],['2','× 10',1,Y2],['5','× 1',1,Y2]],27)+l2Chips([[16,'2⁴',2,B2],[8,'2³',2,B2],[4,'2²',2,B2],[2,'2¹',2,B2],[1,'2⁰',2,B2]],22)+l2Chips([[64,'8²',3,G2],[8,'8¹',3,G2],[1,'8⁰',3,G2],[256,'16²',3,P2],[16,'16¹',3,P2],[1,'16⁰',3,P2]],22)+l2Cap('Same quantity, different base','الكمية نفسها، والأساس مختلف',4)),
+l2S(['Decimal to binary: technique','من العشري إلى الثنائي: الأسلوب'],[2,.56,.76],[
+['To go from decimal to binary, the technique is: divide by two, and keep track of the remainder.','للتحويل من العشري إلى الثنائي، الأسلوب هو: اقسم على اثنين، مع تتبّع الباقي.'],
+['Why does this work?','لماذا ينجح ذلك؟'],
+['Because when we divide by two the remainder can only be 0 or 1, and these are exactly the two binary digits.','لأن الباقي عند القسمة على اثنين لا يمكن أن يكون إلا 0 أو 1، وهما بالضبط رقما النظام الثنائي.'],
+['The first remainder is bit zero, the LSB, the least significant bit.','الباقي الأول هو البت صفر، LSB، أي البت الأقل أهمية.'],
+['The second remainder is bit one, and so on.','والباقي الثاني هو البت واحد، وهكذا.'],
+['We keep dividing until the result becomes zero.','ونستمر بالقسمة حتى يصبح الناتج صفراً.']],
+ l2Rows([['÷ 2','Divide by two, keep track of the remainder.','اقسم على اثنين، مع تتبّع الباقي.',0],['R = 0, 1','The remainder is always a binary digit.','الباقي دائماً رقم ثنائي.',2,Y2],['bit 0','First remainder (LSB, least-significant bit).','الباقي الأول، البت الأقل أهمية.',3],['bit 1','Second remainder.','الباقي الثاني.',4],['0','Stop when the result is zero.','نتوقف عندما يصبح الناتج صفراً.',5,P2]],460)),
+l2S(['Method 1: 125 into binary','الطريقة 1: العدد 125 إلى ثنائي'],[3,.05,.43],[
+['Method one: 125 divided by 2 is 62.5, so we keep the whole part, 62.','الطريقة الأولى: 125 تقسيم 2 يساوي 62.5، فنأخذ الجزء الصحيح 62.',0,'125 ÷ 2 = 62.5'],
+['62 times 2 is 124, so 1 is left over: the first remainder is 1, and it is the LSB.','62 ضرب 2 يساوي 124، فيبقى 1: الباقي الأول هو 1، وهو LSB.',null,'125 − 62 × 2 = 1'],
+['62 divided by 2 is exactly 31, nothing is left, so the remainder is 0.','62 تقسيم 2 يساوي 31 تماماً ولا يبقى شيء، فالباقي 0.',1,'62 − 31 × 2 = 0'],
+['31 divided by 2 gives 15, and 15 times 2 is 30, so the remainder is 1.','31 تقسيم 2 يعطي 15، و15 ضرب 2 يساوي 30، فالباقي 1.',2,'31 − 15 × 2 = 1'],
+['15 gives 7, remainder 1.','15 يعطي 7 والباقي 1.',3,'15 − 7 × 2 = 1'],
+['7 gives 3, remainder 1.','7 يعطي 3 والباقي 1.',4,'7 − 3 × 2 = 1'],
+['3 gives 1, remainder 1.','3 يعطي 1 والباقي 1.',5,'3 − 1 × 2 = 1'],
+['And 1 divided by 2 gives 0, remainder 1: this last one is the MSB, the most significant bit, and here we stop.','و1 تقسيم 2 يعطي 0 والباقي 1: هذا الأخير هو MSB، أي البت الأكثر أهمية، وهنا نتوقف.',6,'1 − 0 × 2 = 1'],
+['Now we write the remainders from the last one to the first: one one one one one zero one.','والآن نكتب البواقي من الأخير إلى الأول: واحد واحد واحد واحد واحد صفر واحد.',7]],l2Box('d125')),
+l2S(['Why from the last to the first?','لماذا من الأخير إلى الأول؟'],null,[
+['Why do we read the remainders from the bottom to the top?','لماذا نقرأ البواقي من الأسفل إلى الأعلى؟'],
+['The first remainder counts the ones, so its place is on the right, and the last remainder has the biggest value, so its place is on the left.','الباقي الأول يعدّ الآحاد فمكانه في اليمين، والباقي الأخير له أكبر قيمة فمكانه في اليسار.'],
+['Let us check: write the value of each place under its digit.','لنتحقق: نكتب قيمة كل مرتبة تحت رقمها.'],
+['Adding the places that have a 1 gives 125, so the answer is correct.','وبجمع المراتب التي فيها 1 نحصل على 125، إذن الجواب صحيح.'],
+['A shortcut: if the division by two ends in point five the remainder is 1, and if not, it is 0.','طريقة مختصرة: إذا انتهت القسمة على اثنين بنصف فالباقي 1، وإلا فهو 0.']],
+ ()=>l2Chips([...'1111101'].map((c,i)=>[c,i===0?'MSB':i===6?'LSB':'·',1,c==='1'?G2:'#fff']),28)+l2Chips([64,32,16,8,4,2,1].map(v=>[v,v===2?'× 0':'× 1',2,v===2?'#fff':G2]),20,56)+l2Cap('<bdi dir="ltr">64 + 32 + 16 + 8 + 4 + 1 = 125 ✓</bdi>','<bdi dir="ltr">64 + 32 + 16 + 8 + 4 + 1 = 125 ✓</bdi>',3)+l2Cap('<bdi dir="ltr">62.5</bdi> → remainder 1 &nbsp; | &nbsp; <bdi dir="ltr">31</bdi> → remainder 0','<bdi dir="ltr">62.5</bdi> ← الباقي 1 &nbsp; | &nbsp; <bdi dir="ltr">31</bdi> ← الباقي 0',4)),
+l2S(['Method 1: 30 into binary','الطريقة 1: العدد 30 إلى ثنائي'],[3,.05,.43],[
+['30 divided by 2 is exactly 15, so the remainder is 0, and this is the LSB.','30 تقسيم 2 يساوي 15 تماماً، فالباقي 0، وهو LSB.',0,'30 − 15 × 2 = 0'],
+['15 divided by 2 is 7.5, so we keep 7, and the remainder is 1.','15 تقسيم 2 يساوي 7.5، فنأخذ 7 والباقي 1.',1,'15 − 7 × 2 = 1'],
+['7 gives 3, remainder 1.','7 يعطي 3 والباقي 1.',2,'7 − 3 × 2 = 1'],
+['3 gives 1, remainder 1.','3 يعطي 1 والباقي 1.',3,'3 − 1 × 2 = 1'],
+['1 gives 0, remainder 1, and this is the MSB.','1 يعطي 0 والباقي 1، وهو MSB.',4,'1 − 0 × 2 = 1'],
+['From the last to the first, 30 is: one one one one zero.','من الأخير إلى الأول، 30 يساوي: واحد واحد واحد واحد صفر.',5,'16 + 8 + 4 + 2 = 30 ✓']],l2Box('d30')),
+l2S(['Method 2: 34 into binary','الطريقة 2: العدد 34 إلى ثنائي'],[3,.53,.83],[
+['Method two uses the powers of two instead of division, so let us convert 34.','الطريقة الثانية تستخدم قوى العدد اثنين بدل القسمة، فلنحوّل العدد 34.'],
+['We write the powers from right to left: 1, 2, 4, 8, 16, 32, and stop, because 64 is bigger than 34.','نكتب القوى من اليمين إلى اليسار: 1 و2 و4 و8 و16 و32، ونتوقف لأن 64 أكبر من 34.',0],
+['We take the biggest power that fits, 32, and 2 is left.','نأخذ أكبر قوة تدخل في العدد وهي 32، فيبقى 2.',null,'34 − 32 = 2'],
+['16, 8 and 4 do not fit, but 2 fits exactly.','و16 و8 و4 لا تدخل، لكن 2 تدخل تماماً.',null,'2 − 2 = 0'],
+['So 34 is 32 plus 2.','إذن 34 هو 32 زائد 2.',1],
+['We write 1 for each power we used and 0 for each power we skipped: one zero zero zero one zero.','نكتب 1 لكل قوة استخدمناها و0 لكل قوة تركناها: واحد صفر صفر صفر واحد صفر.',2]],l2Box('p34')),
+l2S(['Method 2: 19 into binary','الطريقة 2: العدد 19 إلى ثنائي'],[3,.53,.83],[
+['Now 19, and here we start from 16, because 32 is too big.','والآن العدد 19، ونبدأ هنا من 16 لأن 32 أكبر منه.',0],
+['19 minus 16 leaves 3.','19 ناقص 16 يبقى 3.',null,'19 − 16 = 3'],
+['8 and 4 do not fit, but 2 and 1 do, so 19 is 16 plus 2 plus 1.','8 و4 لا تدخلان، لكن 2 و1 تدخلان، إذن 19 هو 16 زائد 2 زائد 1.',1,'3 − 2 − 1 = 0'],
+['Used is 1 and skipped is 0, so the answer is: one zero zero one one.','المستخدمة 1 والمتروكة 0، فالجواب: واحد صفر صفر واحد واحد.',2]],l2Box('p19')),
+l2S(['Fractional conversion','التحويل الكسري'],[4,.03,.18],[
+['So far we have dealt with integer numbers only.','تعاملنا حتى الآن مع الأعداد الصحيحة فقط.'],
+['If the number contains a fractional part, we split it and deal with each part in a different way.','فإذا احتوى العدد على جزء كسري، نفصله ونتعامل مع كل جزء بطريقة مختلفة.'],
+['The integer part is converted as before.','الجزء الصحيح نحوّله كما سبق.'],
+['The fractional part is multiplied by the base, instead of being divided.','أما الجزء الكسري فنضربه في الأساس بدل القسمة عليه.'],
+['Why multiply?','لماذا الضرب؟'],
+['Because the places after the point are halves, quarters and eighths, and multiplying by two brings the next digit in front of the point.','لأن مراتب ما بعد الفاصلة هي أنصاف وأرباع وأثمان، والضرب في اثنين ينقل الرقم التالي إلى ما قبل الفاصلة.']],
+ ()=>`<div dir="ltr" data-s="0" style="font:800 56px/1.2 Consolas,monospace;color:${L2.n};padding:0 10px">25<span style="color:${L2.r}">.625</span></div>`+`<div style="display:flex;gap:14px;justify-content:center;direction:ltr">${[['25','Integer part','الجزء الصحيح','÷ 2',2,G2],['0.625','Fractional part','الجزء الكسري','× 2',3,Y2]].map(([v,e,a,o,j,f])=>`<div data-s="${j}" style="border:2px solid #3d5568;border-radius:9px;background:${f};padding:6px 16px;text-align:center;font:700 18px/1.5 ${L2.f};color:${L2.n}"><div dir="${tx('ltr','rtl')}">${tx(e,a)}</div><b dir="ltr" style="font-size:23px">${v} &nbsp; ${o}</b></div>`).join('')}</div>`+l2Chips([['½','0.5',5,B2],['¼','0.25',5,B2],['⅛','0.125',5,B2]],24)),
+l2S(['25.625 into binary: 25','25.625 إلى ثنائي: العدد 25'],[4,.17,.42],[
+['Example: convert 25.625, starting with the integer part, 25.','مثال: حوّل 25.625، ونبدأ بالجزء الصحيح 25.',0],
+['16 fits and leaves 9, and 8 fits and leaves 1, so 25 is 16 plus 8 plus 1.','16 تدخل ويبقى 9، و8 تدخل ويبقى 1، إذن 25 هو 16 زائد 8 زائد 1.',1,'25 − 16 − 8 − 1 = 0'],
+['And in binary it is: one one zero zero one.','وفي الثنائي يساوي: واحد واحد صفر صفر واحد.',2]],l2Box('p25')),
+l2S(['25.625 into binary: 0.625','25.625 إلى ثنائي: الكسر 0.625'],[4,.17,.42],[
+['Now the fractional part, 0.625.','والآن الجزء الكسري 0.625.'],
+['0.625 times 2 is 1.25: the whole part, 1, is our first digit, and 0.25 continues.','0.625 ضرب 2 يساوي 1.25: الجزء الصحيح 1 هو رقمنا الأول، ونكمل بالكسر 0.25.',0],
+['0.25 times 2 is 0.5: the whole part is 0, so the second digit is 0.','0.25 ضرب 2 يساوي 0.5: الجزء الصحيح 0، فالرقم الثاني 0.',1],
+['0.5 times 2 is exactly 1: the third digit is 1, and nothing is left to multiply.','0.5 ضرب 2 يساوي 1 تماماً: الرقم الثالث 1، ولم يبقَ شيء نضربه.',2],
+['Here we read from the first to the last, the opposite of division: one zero one.','وهنا نقرأ من الأول إلى الأخير، بعكس القسمة: واحد صفر واحد.',3,'0.5 + 0.125 = 0.625 ✓'],
+['Joining the two parts, 25.625 is one one zero zero one, point, one zero one.','وبجمع الجزأين، 25.625 يساوي واحد واحد صفر صفر واحد، فاصلة، واحد صفر واحد.','fin']],l2Box('m625',['25.625','11001.101'],2)),
+l2S(['42.6 into binary: 42','42.6 إلى ثنائي: العدد 42'],[4,.51,.87],[
+['Another example is 42.6, starting with 42.','مثال آخر هو 42.6، ونبدأ بالعدد 42.',0],
+['32 fits and leaves 10, and 8 fits and leaves 2, so 42 is 32 plus 8 plus 2.','32 تدخل ويبقى 10، و8 تدخل ويبقى 2، إذن 42 هو 32 زائد 8 زائد 2.',1,'42 − 32 − 8 − 2 = 0'],
+['And in binary it is: one zero one zero one zero.','وفي الثنائي يساوي: واحد صفر واحد صفر واحد صفر.',2]],l2Box('p42')),
+l2S(['42.6 into binary: 0.6','42.6 إلى ثنائي: الكسر 0.6'],[4,.51,.87],[
+['0.6 times 2 is 1.2, so the first digit is 1, and 0.2 continues.','0.6 ضرب 2 يساوي 1.2، فالرقم الأول 1، ونكمل بالكسر 0.2.',0],
+['0.2 becomes 0.4, so the digit is 0.','0.2 يصبح 0.4، فالرقم 0.',1],
+['0.4 becomes 0.8, again 0.','0.4 يصبح 0.8، أي 0 أيضاً.',2],
+['0.8 becomes 1.6, so the digit is 1, and 0.6 continues.','0.8 يصبح 1.6، فالرقم 1، ونكمل بالكسر 0.6.',3],
+['But 0.6 is where we started, so in binary this fraction repeats forever.','لكن 0.6 هو الكسر الذي بدأنا به، فهذا الكسر يتكرر في الثنائي إلى ما لا نهاية.',4,'0.6 → 0.2 → 0.4 → 0.8 → 0.6 …'],
+['We stop after five digits: zero point one zero zero one one.','نتوقف بعد خمسة أرقام: صفر فاصلة واحد صفر صفر واحد واحد.',5],
+['Joining the two parts gives the final result.','وبجمع الجزأين نحصل على النتيجة النهائية.','fin']],l2Box('m6',['42.6','101010.10011'],2)),
+l2S(['Decimal to octal: technique','من العشري إلى الثماني: الأسلوب'],[5,.07,.25],[
+['For decimal to octal only the base changes: divide by 8.','من العشري إلى الثماني لا يتغيّر إلا الأساس: اقسم على 8.'],
+['Keep track of the remainder.','وتتبّع الباقي.'],
+['Now the remainder can be anything from 0 to 7, and these are exactly the eight octal digits.','والباقي الآن يمكن أن يكون أي رقم من 0 إلى 7، وهي بالضبط أرقام النظام الثماني الثمانية.']],
+ l2Rows([['÷ 8','Divide by 8','اقسم على 8',0],['R','Keep track of the remainder','تتبّع الباقي',1],['0 … 7','The possible remainders','البواقي الممكنة',2,Y2]],420)),
+l2S(['1234 into octal','العدد 1234 إلى ثماني'],[5,.53,.84],[
+['1234 divided by 8 gives 154.','1234 تقسيم 8 يعطي 154.',0,'1234 ÷ 8 = 154.25'],
+['154 times 8 is 1232, so the remainder is 2, the LSB.','154 ضرب 8 يساوي 1232، فالباقي 2، وهو LSB.',null,'1234 − 1232 = 2'],
+['There is a quicker way: multiply the decimal part by the base, and 0.25 times 8 is also 2.','وهناك طريقة أسرع: اضرب الجزء العشري في الأساس، و0.25 ضرب 8 يساوي 2 أيضاً.',null,'0.25 × 8 = 2'],
+['154 gives 19, remainder 2.','154 يعطي 19 والباقي 2.',1,'0.25 × 8 = 2'],
+['19 gives 2, remainder 3.','19 يعطي 2 والباقي 3.',2,'0.375 × 8 = 3'],
+['And 2 is smaller than 8, so it gives 0, remainder 2, the MSB.','و2 أصغر من 8، فيعطي 0 والباقي 2، وهو MSB.',3,'0.25 × 8 = 2'],
+['From the last to the first: two three two two.','من الأخير إلى الأول: اثنان ثلاثة اثنان اثنان.',4]],l2Box('o1234')),
+l2S(['1750 into octal','العدد 1750 إلى ثماني'],[5,.53,.84],[
+['1750 divided by 8 gives 218, and 0.75 times 8 is 6, so the remainder is 6, the LSB.','1750 تقسيم 8 يعطي 218، و0.75 ضرب 8 يساوي 6، فالباقي 6، وهو LSB.',0,'0.75 × 8 = 6'],
+['218 gives 27, remainder 2.','218 يعطي 27 والباقي 2.',1,'0.25 × 8 = 2'],
+['27 gives 3, remainder 3.','27 يعطي 3 والباقي 3.',2,'0.375 × 8 = 3'],
+['3 gives 0, remainder 3, the MSB.','3 يعطي 0 والباقي 3، وهو MSB.',3,'0.375 × 8 = 3'],
+['So 1750 in octal is: three three two six.','إذن 1750 في الثماني يساوي: ثلاثة ثلاثة اثنان ستة.',4]],l2Box('o1750')),
+l2S(['42.356 into octal: 42','42.356 إلى ثماني: العدد 42'],[6,.04,.38],[
+['For 42.356 we start with 42: divided by 8 it gives 5, remainder 2.','في العدد 42.356 نبدأ بالعدد 42: بالقسمة على 8 يعطي 5 والباقي 2.',0,'42 − 5 × 8 = 2'],
+['5 gives 0, remainder 5.','5 يعطي 0 والباقي 5.',1],
+['So 42 in octal is: five two.','إذن 42 في الثماني يساوي: خمسة اثنان.',2]],l2Box('o42')),
+l2S(['42.356 into octal: 0.356','42.356 إلى ثماني: الكسر 0.356'],[6,.04,.38],[
+['For the fraction we multiply by 8: 0.356 times 8 is 2.848, so the first digit is 2.','في الكسر نضرب في 8: الكسر 0.356 ضرب 8 يساوي 2.848، فالرقم الأول 2.',0],
+['The next fraction, 0.848, gives 6.','والكسر التالي 0.848 يعطي 6.',1],
+['0.784 gives 6 again.','و0.784 يعطي 6 مرة أخرى.',2],
+['0.272 gives 2.','و0.272 يعطي 2.',3],
+['And 0.176 gives 1, and we could continue.','و0.176 يعطي 1، ويمكن أن نستمر.',4],
+['From top to bottom: zero point two six six two one.','من الأعلى إلى الأسفل: صفر فاصلة اثنان ستة ستة اثنان واحد.',5],
+['Joining the two parts gives the final result.','وبجمع الجزأين نحصل على النتيجة النهائية.','fin']],l2Box('m356',['42.356','52.26621..'],8)),
+l2S(['Decimal to hexadecimal: technique','من العشري إلى السداسي عشر: الأسلوب'],[6,.52,.7],[
+['For decimal to hexadecimal we divide by 16.','من العشري إلى السداسي عشر نقسم على 16.'],
+['We keep track of the remainder.','ونتتبّع الباقي.'],
+['But now the remainder can be anything from 0 to 15, and here a new problem appears.','لكن الباقي الآن يمكن أن يكون من 0 إلى 15، وهنا تظهر مشكلة جديدة.']],
+ l2Rows([['÷ 16','Divide by 16','اقسم على 16',0],['R','Keep track of the remainder','تتبّع الباقي',1],['0 … 15','The possible remainders','البواقي الممكنة',2,P2]],420)),
+l2S(['Hexadecimal letters: why do we need them?','حروف السداسي عشر: لماذا نحتاجها؟'],null,[
+['So where do the letters in hexadecimal come from?','إذن من أين جاءت الحروف في النظام السداسي عشر؟'],
+['Every number system needs as many symbols as its base: binary needs two, octal needs eight, and decimal needs ten.','كل نظام أعداد يحتاج إلى رموز بعدد أساسه: الثنائي يحتاج اثنين، والثماني ثمانية، والعشري عشرة.'],
+['Hexadecimal has base 16, so it needs sixteen symbols, for the values 0 to 15.','والسداسي عشر أساسه 16، فيحتاج إلى ستة عشر رمزاً، للقيم من 0 إلى 15.'],
+['But the digits we know are only ten: 0 to 9.','لكن الأرقام التي نعرفها عشرة فقط: من 0 إلى 9.'],
+['So six symbols are missing, for the values 10 to 15.','فتنقصنا ستة رموز، للقيم من 10 إلى 15.']],
+ ()=>l2Chips([['2','0 1',1,B2],['8','0 … 7',1,G2],['10','0 … 9',1,Y2],['16','0 … 15',2,P2]],27,92)+l2Chips([...'0123456789'].map(c=>[c,'✓',3,G2]),20,36)+l2Chips([10,11,12,13,14,15].map(v=>['?',v,4,P2]),22,46)),
+l2S(['Why not simply write 13?','لماذا لا نكتب 13 مباشرةً؟'],null,[
+['Why can we not simply write 13 as it is?','لماذا لا نستطيع أن نكتب 13 كما هو؟'],
+['Because 13 is two digits, and each place in a number may hold only one symbol.','لأن 13 رقمان، وكل مرتبة في العدد لا تتسع إلا لرمز واحد.'],
+['In hexadecimal, a 1 followed by a 3 means sixteen plus three, which is nineteen, not thirteen.','وفي السداسي عشر، الرقم 1 يليه 3 يعني ستة عشر زائد ثلاثة، أي تسعة عشر وليس ثلاثة عشر.'],
+['So the value thirteen needs one single symbol of its own, and that symbol is D.','إذن القيمة ثلاثة عشر تحتاج إلى رمز واحد خاص بها، وهذا الرمز هو D.']],
+ ()=>l2Chips([['1','× 16',1,Y2],['3','× 1',1,Y2]],40)+l2Cap('<bdi dir="ltr">1 × 16 + 3 × 1 = 19</bdi>','<bdi dir="ltr">1 × 16 + 3 × 1 = 19</bdi>',2)+l2Chips([['D','13',3,G2]],44)),
+l2S(['The letters A to F','الحروف من A إلى F'],null,[
+['The solution was to borrow symbols that already have a fixed order: the first letters of the English alphabet.','كان الحل استعارة رموز لها ترتيب ثابت: الحروف الأولى من الأبجدية الإنكليزية.'],
+['After 9 we continue: A is 10, B is 11, and C is 12.','بعد 9 نكمل: A يساوي 10، و B يساوي 11، و C يساوي 12.'],
+['Then D is 13, E is 14, and F is 15.','ثم D يساوي 13، و E يساوي 14، و F يساوي 15.'],
+['We stop at F because only six symbols were missing, and sixteen is written one zero.','ونتوقف عند F لأن الناقص ستة رموز فقط، والقيمة ستة عشر تُكتب واحد صفر.'],
+['So these letters are not variables; they are digits, just like 7 or 9.','إذن هذه الحروف ليست متغيرات، بل هي أرقام، مثل 7 أو 9 تماماً.']],
+ ()=>l2Chips([...'0123456789'].map(c=>[c,c,0,'#fff']),20,44)+l2Chips([['A',10,1,G2],['B',11,1,G2],['C',12,1,G2],['D',13,2,G2],['E',14,2,G2],['F',15,2,G2]],34,72)+l2Chips([['10','16',3,Y2]],24)+l2Cap('Letters here are digits, not variables','الحروف هنا أرقام وليست متغيرات',4)),
+l2S(['Who chose A to F?','من اختار الحروف من A إلى F؟'],null,[
+['These letters were not agreed on from the beginning.','لم يكن هناك اتفاق على هذه الحروف منذ البداية.'],
+['Some early computers used other letters: the Bendix G-15 computer, in 1956, used U to Z.','بعض الحواسيب القديمة استخدمت حروفاً أخرى: حاسوب Bendix G-15 عام 1956 استخدم الحروف من U إلى Z.'],
+['The National Bureau of Standards in the United States chose 0 to 9 with A to F.','أما المكتب الوطني للمعايير في الولايات المتحدة فاختار الأرقام من 0 إلى 9 مع الحروف من A إلى F.'],
+['That choice became the standard that everybody uses today.','وأصبح هذا الاختيار هو المعيار الذي يستخدمه الجميع اليوم.']],
+ l2Rows([['U V W X Y Z','Bendix G-15 computer, 1956','حاسوب <bdi dir="ltr">Bendix G-15</bdi> عام 1956',1,P2],['A B C D E F','National Bureau of Standards (USA)','المكتب الوطني للمعايير (الولايات المتحدة)',2,G2],['0–9, A–F','The standard used today','المعيار المستخدم اليوم',3,Y2]])),
+l2S(['1234 into hexadecimal','العدد 1234 إلى سداسي عشر'],[7,.02,.37],[
+['1234 divided by 16 gives 77, and 77 times 16 is 1232, so the remainder is 2, the LSB.','1234 تقسيم 16 يعطي 77، و77 ضرب 16 يساوي 1232، فالباقي 2، وهو LSB.',0,'1234 − 1232 = 2'],
+['77 divided by 16 gives 4, and 4 times 16 is 64, so the remainder is 13, and we write it as D.','77 تقسيم 16 يعطي 4، و4 ضرب 16 يساوي 64، فالباقي 13، ونكتبه D.',1,'77 − 64 = 13 → D'],
+['4 gives 0, remainder 4, the MSB.','4 يعطي 0 والباقي 4، وهو MSB.',2],
+['From the last to the first: four, D, two.','من الأخير إلى الأول: أربعة، D، اثنان.',3,'4 × 256 + 13 × 16 + 2 = 1234 ✓']],l2Box('h1234')),
+l2S(['2550 into hexadecimal','العدد 2550 إلى سداسي عشر'],[7,.02,.37],[
+['2550 divided by 16 gives 159, and 0.375 times 16 is 6, so the remainder is 6.','2550 تقسيم 16 يعطي 159، و0.375 ضرب 16 يساوي 6، فالباقي 6.',0,'0.375 × 16 = 6'],
+['159 gives 9, and 9 times 16 is 144, so the remainder is 15, which we write as F.','159 يعطي 9، و9 ضرب 16 يساوي 144، فالباقي 15، ونكتبه F.',1,'159 − 144 = 15 → F'],
+['9 gives 0, remainder 9.','9 يعطي 0 والباقي 9.',2],
+['So 2550 in hexadecimal is: nine, F, six.','إذن 2550 في السداسي عشر يساوي: تسعة، F، ستة.',3,'9 × 256 + 15 × 16 + 6 = 2550 ✓']],l2Box('h2550')),
+l2S(['67.7 into hexadecimal: 67','67.7 إلى سداسي عشر: العدد 67'],[7,.5,.85],[
+['The last example is 67.7: 67 divided by 16 gives 4, remainder 3.','المثال الأخير هو 67.7: العدد 67 تقسيم 16 يعطي 4 والباقي 3.',0,'67 − 4 × 16 = 3'],
+['4 gives 0, remainder 4.','4 يعطي 0 والباقي 4.',1],
+['So 67 in hexadecimal is: four three.','إذن 67 في السداسي عشر يساوي: أربعة ثلاثة.',2]],l2Box('h67')),
+l2S(['67.7 into hexadecimal: 0.7','67.7 إلى سداسي عشر: الكسر 0.7'],[7,.5,.85],[
+['0.7 times 16 is 11.2: the whole part is 11, and one place takes one symbol, so we write B.','0.7 ضرب 16 يساوي 11.2: الجزء الصحيح 11، والمرتبة تأخذ رمزاً واحداً، فنكتب B.',0,'11 → B'],
+['0.2 times 16 is 3.2, so the digit is 3.','0.2 ضرب 16 يساوي 3.2، فالرقم 3.',1],
+['0.2 is left again, so 3 will repeat forever.','يبقى 0.2 مرة أخرى، فسيتكرر الرقم 3 إلى ما لا نهاية.',2],
+['So 0.7 is: zero point B three three.','إذن 0.7 يساوي: صفر فاصلة B ثلاثة ثلاثة.',3],
+['Joining the two parts gives the final result.','وبجمع الجزأين نحصل على النتيجة النهائية.','fin']],l2Box('m7',['67.7','43.B33..'],16)),
+l2S(['Summary','الخلاصة'],null,[
+['To sum up, only the base changes: 2, 8, or 16.','الخلاصة: لا يتغيّر إلا الأساس، 2 أو 8 أو 16.'],
+['For the integer part, divide by the base and read the remainders from the last to the first.','في الجزء الصحيح: اقسم على الأساس، واقرأ البواقي من الأخير إلى الأول.'],
+['For the fractional part, multiply by the base and read the whole parts from the first to the last.','وفي الجزء الكسري: اضرب في الأساس، واقرأ الأجزاء الصحيحة من الأول إلى الأخير.'],
+['And in hexadecimal, change every value from 10 to 15 into its letter, A to F.','وفي السداسي عشر: حوّل كل قيمة من 10 إلى 15 إلى حرفها، من A إلى F.']],
+ l2Rows([['2, 8, 16','Only the base changes','لا يتغيّر إلا الأساس',0,B2],['÷ &nbsp;↑','Integer part: divide, read from last to first','الجزء الصحيح: قسمة، والقراءة من الأخير إلى الأول',1],['× &nbsp;↓','Fractional part: multiply, read from first to last','الجزء الكسري: ضرب، والقراءة من الأول إلى الأخير',2,Y2],['A … F','Hexadecimal: 10 to 15 become letters','السداسي عشر: القيم من 10 إلى 15 تصبح حروفاً',3,P2]])),
+l2S(['Homework','الواجب المنزلي'],[8,.08,.35],[
+['Homework: convert the decimal numbers 87, 22.1, 0.625, and 255.4 to binary, octal, and hexadecimal.','الواجب المنزلي: حوّل الأعداد العشرية 87 و22.1 و0.625 و255.4 إلى الثنائي والثماني والسداسي عشر.']],
+ d=>table([['Decimal','العشري'],['Binary','الثنائي'],['Octal','الثماني'],['Hexadecimal','السداسي عشر']],['87','22.1','0.625','255.4'].map(x=>[x,'…','…','…']),d))
 ],
 quiz:[
 {q:['To convert a decimal integer into binary (Method 1), we:','لتحويل عدد عشري صحيح إلى ثنائي (الطريقة 1):'],c:['Divide by 2 and keep track of the remainder','نقسم على 2 ونتتبّع الباقي'],x:['The technique in the lecture: divide by two, keep track of the remainder.','الأسلوب في المحاضرة: اقسم على اثنين، مع تتبّع الباقي.'],o:[[['Divide by 8 and keep track of the remainder','نقسم على 8 ونتتبّع الباقي'],['Dividing by 8 gives the octal number.','القسمة على 8 تعطي العدد الثماني.']],[['Divide by 16 and keep track of the remainder','نقسم على 16 ونتتبّع الباقي'],['Dividing by 16 gives the hexadecimal number.','القسمة على 16 تعطي العدد السداسي عشر.']],[['Divide by 10 and keep track of the remainder','نقسم على 10 ونتتبّع الباقي'],['10 is the base of the decimal system we are converting from.','العدد 10 هو أساس النظام العشري الذي نحوّل منه.']]]},
