@@ -1,0 +1,1852 @@
+{
+  "class": "computer-fundamentals",
+  "number": 5,
+  "slug": "introduction-to-cpp-codeblocks",
+  "title": {
+    "en": "C++ Lecture 1: Introduction to C++ Programming Using Code::Blocks",
+    "ar": "محاضرة ⁦C++⁩ الأولى: مقدمة في البرمجة بلغة ⁦C++⁩ باستخدام Code::Blocks"
+  },
+  "summary": {
+    "en": "A theoretical and practical lecture for absolute beginners, from installation to displaying multiple sentences.",
+    "ar": "محاضرة نظرية وعملية للمبتدئين تماماً، من التثبيت إلى عرض عدة جمل."
+  },
+  "blocks": [
+    {
+      "type": "heading",
+      "level": 2,
+      "text": {
+        "en": "1. Introduction to Programming",
+        "ar": "1. مقدمة في البرمجة"
+      }
+    },
+    {
+      "type": "paragraph",
+      "text": {
+        "en": "Programming is the process of writing a sequence of instructions to perform a specific task using a computer. A task may be as simple as displaying a sentence on the screen, or as complex as performing engineering calculations and controlling a robot’s movement.",
+        "ar": "البرمجة هي عملية كتابة سلسلة من التعليمات لتنفيذ مهمة محددة باستخدام الحاسوب. قد تكون المهمة بسيطة مثل عرض جملة على الشاشة، أو معقدة مثل إجراء حسابات هندسية والتحكم بحركة روبوت."
+      }
+    },
+    {
+      "type": "paragraph",
+      "text": {
+        "en": "C++ is a general-purpose programming language used to develop applications, software and systems that require efficient execution. In this lecture, we begin by writing simple text-based programs. No previous programming experience is required.",
+        "ar": "⁦C++⁩ لغة برمجة عامة الأغراض تُستخدم لتطوير التطبيقات والبرمجيات والأنظمة التي تتطلب تنفيذاً كفوءاً. نبدأ في هذه المحاضرة بكتابة برامج نصية بسيطة. ولا تُشترط أي خبرة سابقة في البرمجة."
+      }
+    },
+    {
+      "type": "heading",
+      "level": 2,
+      "text": {
+        "en": "2. What Is Code::Blocks?",
+        "ar": "2. ما هو Code::Blocks؟"
+      }
+    },
+    {
+      "type": "paragraph",
+      "text": {
+        "en": "Code::Blocks is a free, open-source Integrated Development Environment (IDE) that supports several programming languages, including C, C++ and Fortran. It is not a programming language itself; rather, it is a software application that helps programmers write, organize, build, run and debug source code.",
+        "ar": "Code::Blocks بيئة تطوير متكاملة (IDE) مجانية ومفتوحة المصدر تدعم عدة لغات برمجة، منها C و ⁦C++⁩ و Fortran. وهي ليست لغة برمجة بحد ذاتها، بل تطبيق برمجي يساعد المبرمجين على كتابة الشفرة المصدرية وتنظيمها وبنائها وتشغيلها وتصحيح أخطائها."
+      }
+    },
+    {
+      "type": "heading",
+      "level": 3,
+      "text": {
+        "en": "Why Do We Use Code::Blocks in This Lecture?",
+        "ar": "لماذا نستخدم Code::Blocks في هذه المحاضرة؟"
+      }
+    },
+    {
+      "type": "list",
+      "ordered": false,
+      "items": [
+        {
+          "en": "It combines the code editor, build tools, execution tools and debugger within a single interface.",
+          "ar": "يجمع محرر الشفرة وأدوات البناء وأدوات التنفيذ ومصحح الأخطاء في واجهة واحدة."
+        },
+        {
+          "en": "It offers an installation package containing the GNU GCC/G++ compiler, which simplifies setup on Windows.",
+          "ar": "يوفّر حزمة تثبيت تحتوي على المترجم ⁦GNU GCC/G++⁩، مما يبسّط الإعداد على نظام Windows."
+        },
+        {
+          "en": "It allows beginners to start with simple console projects before progressing to engineering applications.",
+          "ar": "يتيح للمبتدئين البدء بمشاريع Console بسيطة قبل الانتقال إلى التطبيقات الهندسية."
+        }
+      ]
+    },
+    {
+      "type": "heading",
+      "level": 3,
+      "text": {
+        "en": "Learning Objectives",
+        "ar": "الأهداف التعليمية"
+      }
+    },
+    {
+      "type": "list",
+      "ordered": false,
+      "items": [
+        {
+          "en": "Identify the main interface components, menus and their functions.",
+          "ar": "التعرّف على مكونات الواجهة الرئيسية والقوائم ووظائفها."
+        },
+        {
+          "en": "Download and install the software and create a C++ project.",
+          "ar": "تنزيل البرنامج وتثبيته وإنشاء مشروع ⁦C++⁩."
+        },
+        {
+          "en": "Understand the structure of the first program, run it and interpret its output.",
+          "ar": "فهم بنية البرنامج الأول وتشغيله وتفسير مخرجاته."
+        },
+        {
+          "en": "Use cout and endl to display one or more sentences on the screen.",
+          "ar": "استخدام cout و endl لعرض جملة واحدة أو أكثر على الشاشة."
+        }
+      ]
+    },
+    {
+      "type": "callout",
+      "variant": "note",
+      "text": {
+        "en": "Source of Figures 1–11: photographs of the practical computer-based lesson, supplied by the learner and oriented or cropped to show the relevant interface. The text-output examples are instructional illustrations.",
+        "ar": "مصدر الأشكال 1–11: صور فوتوغرافية للدرس العملي على الحاسوب، قدّمها المتعلم وجرى توجيهها أو قصّها لإظهار الواجهة المعنية. أما أمثلة المخرجات النصية فهي رسوم تعليمية توضيحية."
+      }
+    },
+    {
+      "type": "heading",
+      "level": 2,
+      "text": {
+        "en": "3. The Code::Blocks Interface",
+        "ar": "3. واجهة Code::Blocks"
+      }
+    },
+    {
+      "type": "paragraph",
+      "text": {
+        "en": "The interface consists of functional areas that help programmers access files, write instructions and examine results. Figure 1 shows the program interface when a source file is open.",
+        "ar": "تتكوّن الواجهة من مناطق وظيفية تساعد المبرمجين على الوصول إلى الملفات وكتابة التعليمات وفحص النتائج. ويبيّن الشكل 1 واجهة البرنامج عند فتح ملف مصدري."
+      }
+    },
+    {
+      "type": "image",
+      "src": "images/cpp1-f1.jpg",
+      "alt": {
+        "en": "Figure 1. The actual Code::Blocks interface with main.cpp open: the menus are at the top, the project panel is on the left, the code editor is in the center, and the message log is at the bottom.",
+        "ar": "الشكل 1. واجهة Code::Blocks الفعلية والملف main.cpp مفتوح: القوائم في الأعلى، ولوحة المشروع على اليسار، ومحرر الشفرة في الوسط، وسجل الرسائل في الأسفل."
+      }
+    },
+    {
+      "type": "table",
+      "headers": [
+        {
+          "en": "Part",
+          "ar": "الجزء"
+        },
+        {
+          "en": "Function",
+          "ar": "الوظيفة"
+        }
+      ],
+      "rows": [
+        [
+          {
+            "en": "Title bar",
+            "ar": "Title bar — شريط العنوان"
+          },
+          {
+            "en": "Displays the name of the open file, the project name and the software version.",
+            "ar": "يعرض اسم الملف المفتوح واسم المشروع وإصدار البرنامج."
+          }
+        ],
+        [
+          {
+            "en": "Menu bar",
+            "ar": "Menu bar — شريط القوائم"
+          },
+          {
+            "en": "Contains commands for file management, editing, building, running and configuring the software.",
+            "ar": "يحتوي على أوامر إدارة الملفات والتحرير والبناء والتشغيل وضبط البرنامج."
+          }
+        ],
+        [
+          {
+            "en": "Toolbars",
+            "ar": "Toolbars — أشرطة الأدوات"
+          },
+          {
+            "en": "Provide visual shortcuts for frequently used commands such as saving, building and running.",
+            "ar": "توفّر اختصارات مرئية للأوامر كثيرة الاستخدام مثل الحفظ والبناء والتشغيل."
+          }
+        ],
+        [
+          {
+            "en": "Management",
+            "ar": "Management — الإدارة"
+          },
+          {
+            "en": "The left panel displays projects, files and code symbols, including the Sources folder.",
+            "ar": "تعرض اللوحة اليسرى المشاريع والملفات ورموز الشفرة، بما فيها المجلد Sources."
+          }
+        ],
+        [
+          {
+            "en": "Code editor",
+            "ar": "Code editor — محرر الشفرة"
+          },
+          {
+            "en": "The central area where source code is written, with line numbers and syntax highlighting.",
+            "ar": "المنطقة الوسطى التي تُكتب فيها الشفرة المصدرية، مع أرقام الأسطر وتلوين الصياغة."
+          }
+        ],
+        [
+          {
+            "en": "Logs & others",
+            "ar": "Logs & others — السجلات وغيرها"
+          },
+          {
+            "en": "The bottom panel displays build logs, errors, warnings and results from other tools.",
+            "ar": "تعرض اللوحة السفلى سجلات البناء والأخطاء والتحذيرات ونتائج الأدوات الأخرى."
+          }
+        ],
+        [
+          {
+            "en": "Status bar",
+            "ar": "Status bar — شريط الحالة"
+          },
+          {
+            "en": "Displays the cursor position, editing status and other information.",
+            "ar": "يعرض موضع المؤشر وحالة التحرير ومعلومات أخرى."
+          }
+        ]
+      ]
+    },
+    {
+      "type": "callout",
+      "variant": "note",
+      "text": {
+        "en": "Note: The Console appears in a separate window when a console application is executed. It is not the code editor or the build log.",
+        "ar": "ملاحظة: تظهر نافذة Console في نافذة منفصلة عند تنفيذ تطبيق من نوع Console. وهي ليست محرر الشفرة ولا سجل البناء."
+      }
+    },
+    {
+      "type": "heading",
+      "level": 2,
+      "text": {
+        "en": "4. Main Menus and Their Functions",
+        "ar": "4. القوائم الرئيسية ووظائفها"
+      }
+    },
+    {
+      "type": "paragraph",
+      "text": {
+        "en": "In Code::Blocks version 25.03, the following menus appear at the top of the window. Additional menus may vary depending on the installed plugins.",
+        "ar": "في الإصدار 25.03 من Code::Blocks، تظهر القوائم الآتية أعلى النافذة. وقد تختلف القوائم الإضافية بحسب الإضافات المثبّتة."
+      }
+    },
+    {
+      "type": "table",
+      "headers": [
+        {
+          "en": "Menu",
+          "ar": "القائمة"
+        },
+        {
+          "en": "Main Function",
+          "ar": "الوظيفة الرئيسية"
+        }
+      ],
+      "rows": [
+        [
+          {
+            "en": "File",
+            "ar": "File — ملف"
+          },
+          {
+            "en": "Create, open, save and close files and projects.",
+            "ar": "إنشاء الملفات والمشاريع وفتحها وحفظها وإغلاقها."
+          }
+        ],
+        [
+          {
+            "en": "Edit",
+            "ar": "Edit — تحرير"
+          },
+          {
+            "en": "Edit source code, copy, paste, undo and redo actions.",
+            "ar": "تحرير الشفرة المصدرية والنسخ واللصق والتراجع عن الإجراءات وإعادتها."
+          }
+        ],
+        [
+          {
+            "en": "View",
+            "ar": "View — عرض"
+          },
+          {
+            "en": "Show or hide panels and toolbars and modify the interface layout.",
+            "ar": "إظهار اللوحات وأشرطة الأدوات أو إخفاؤها وتعديل تخطيط الواجهة."
+          }
+        ],
+        [
+          {
+            "en": "Search",
+            "ar": "Search — بحث"
+          },
+          {
+            "en": "Find or replace text within the code and navigate to a specific location.",
+            "ar": "البحث عن نص داخل الشفرة أو استبداله والانتقال إلى موضع محدد."
+          }
+        ],
+        [
+          {
+            "en": "Project",
+            "ar": "Project — المشروع"
+          },
+          {
+            "en": "Manage the project, add or remove files, and configure properties and build targets.",
+            "ar": "إدارة المشروع وإضافة الملفات أو إزالتها وضبط الخصائص وأهداف البناء."
+          }
+        ],
+        [
+          {
+            "en": "Build",
+            "ar": "Build — البناء"
+          },
+          {
+            "en": "Compile, build, run, rebuild or clean the project’s generated build files.",
+            "ar": "ترجمة المشروع أو بناؤه أو تشغيله أو إعادة بنائه أو تنظيف ملفات البناء الناتجة عنه."
+          }
+        ],
+        [
+          {
+            "en": "Debug",
+            "ar": "Debug — تصحيح الأخطاء"
+          },
+          {
+            "en": "Trace program execution step by step using the debugger and breakpoints.",
+            "ar": "تتبّع تنفيذ البرنامج خطوة بخطوة باستخدام مصحح الأخطاء ونقاط التوقف."
+          }
+        ],
+        [
+          {
+            "en": "Fortran",
+            "ar": "⁦Fortran⁩"
+          },
+          {
+            "en": "Provides commands associated with the Fortran language support plugin; not needed in this lecture.",
+            "ar": "توفّر أوامر مرتبطة بإضافة دعم لغة Fortran، ولا نحتاجها في هذه المحاضرة."
+          }
+        ],
+        [
+          {
+            "en": "wxSmith",
+            "ar": "⁦wxSmith⁩"
+          },
+          {
+            "en": "Assists in designing graphical user interfaces with wxWidgets.",
+            "ar": "تساعد في تصميم واجهات المستخدم الرسومية باستخدام wxWidgets."
+          }
+        ],
+        [
+          {
+            "en": "Tools",
+            "ar": "Tools — الأدوات"
+          },
+          {
+            "en": "Manage or run configured external tools and utility commands.",
+            "ar": "إدارة الأدوات الخارجية المضبوطة وأوامر الخدمات أو تشغيلها."
+          }
+        ],
+        [
+          {
+            "en": "Tools+",
+            "ar": "Tools+ — الأدوات+"
+          },
+          {
+            "en": "Provides additional utilities from certain plugins; functions vary with configuration.",
+            "ar": "توفّر أدوات مساعدة إضافية من إضافات معينة، وتختلف وظائفها بحسب الإعداد."
+          }
+        ],
+        [
+          {
+            "en": "Plugins",
+            "ar": "Plugins — الإضافات"
+          },
+          {
+            "en": "Access and manage the features supplied by available plugins.",
+            "ar": "الوصول إلى الميزات التي تقدّمها الإضافات المتاحة وإدارتها."
+          }
+        ],
+        [
+          {
+            "en": "DoxyBlocks",
+            "ar": "⁦DoxyBlocks⁩"
+          },
+          {
+            "en": "Provides tools to generate source-code documentation using Doxygen.",
+            "ar": "توفّر أدوات لتوليد توثيق الشفرة المصدرية باستخدام Doxygen."
+          }
+        ],
+        [
+          {
+            "en": "Settings",
+            "ar": "Settings — الإعدادات"
+          },
+          {
+            "en": "Configure the code editor, compiler, debugger and development environment.",
+            "ar": "ضبط محرر الشفرة والمترجم ومصحح الأخطاء وبيئة التطوير."
+          }
+        ],
+        [
+          {
+            "en": "Help",
+            "ar": "Help — المساعدة"
+          },
+          {
+            "en": "Access help resources and information about the program and its version.",
+            "ar": "الوصول إلى موارد المساعدة ومعلومات عن البرنامج وإصداره."
+          }
+        ]
+      ]
+    },
+    {
+      "type": "heading",
+      "level": 3,
+      "text": {
+        "en": "Essential Commands for Beginners",
+        "ar": "أوامر أساسية للمبتدئين"
+      }
+    },
+    {
+      "type": "table",
+      "headers": [
+        {
+          "en": "Shortcut",
+          "ar": "الاختصار"
+        },
+        {
+          "en": "Purpose",
+          "ar": "الغرض"
+        }
+      ],
+      "rows": [
+        [
+          {
+            "en": "Ctrl + S",
+            "ar": "⁦Ctrl + S⁩"
+          },
+          {
+            "en": "Save the current file.",
+            "ar": "حفظ الملف الحالي."
+          }
+        ],
+        [
+          {
+            "en": "F9",
+            "ar": "⁦F9⁩"
+          },
+          {
+            "en": "Build and run the project. This command is also available in the Build menu.",
+            "ar": "بناء المشروع وتشغيله. وهذا الأمر متاح أيضاً في القائمة Build."
+          }
+        ],
+        [
+          {
+            "en": "Ctrl + O",
+            "ar": "⁦Ctrl + O⁩"
+          },
+          {
+            "en": "Open an existing file.",
+            "ar": "فتح ملف موجود."
+          }
+        ]
+      ]
+    },
+    {
+      "type": "heading",
+      "level": 2,
+      "text": {
+        "en": "5. Downloading Code::Blocks for Windows",
+        "ar": "5. تنزيل Code::Blocks لنظام Windows"
+      }
+    },
+    {
+      "type": "paragraph",
+      "text": {
+        "en": "Before downloading, identify your system architecture: open Windows Settings, select System, then About, and check System type. This practical lesson uses 64-bit Windows 10.",
+        "ar": "قبل التنزيل، حدّد معمارية نظامك: افتح Windows Settings، واختر System ثم About، وتحقّق من System type. يستخدم هذا الدرس العملي نظام Windows 10 بمعمارية 64 بت."
+      }
+    },
+    {
+      "type": "paragraph",
+      "text": {
+        "en": "**1.** Open a web browser on the computer and visit the official binary releases page:",
+        "ar": "**1.** افتح متصفح ويب على الحاسوب وانتقل إلى صفحة الإصدارات التنفيذية الرسمية:"
+      }
+    },
+    {
+      "type": "code",
+      "language": "text",
+      "code": "https://www.codeblocks.org/downloads/binaries/"
+    },
+    {
+      "type": "image",
+      "src": "images/cpp1-f2.jpg",
+      "alt": {
+        "en": "Figure 2. The official Binary releases page, where the installer package is selected according to the operating system.",
+        "ar": "الشكل 2. صفحة Binary releases الرسمية، حيث تُختار حزمة التثبيت بحسب نظام التشغيل."
+      }
+    },
+    {
+      "type": "paragraph",
+      "text": {
+        "en": "**2.** Find the Microsoft Windows (64 bit, default) table and select the following file:",
+        "ar": "**2.** ابحث عن الجدول «⁦Microsoft Windows (64 bit, default)⁩» واختر الملف الآتي:"
+      }
+    },
+    {
+      "type": "code",
+      "language": "text",
+      "code": "codeblocks-25.03mingw-setup.exe"
+    },
+    {
+      "type": "image",
+      "src": "images/cpp1-f3.jpg",
+      "alt": {
+        "en": "Figure 3. Select the fourth row in the version 25.03 table and click the corresponding SourceForge.net link.",
+        "ar": "الشكل 3. اختر الصف الرابع في جدول الإصدار 25.03 وانقر رابط SourceForge.net المقابل له."
+      }
+    },
+    {
+      "type": "paragraph",
+      "text": {
+        "en": "This package includes the G++ compiler and MinGW tools as well as the Code::Blocks IDE. Do not select a package without mingw in its filename if a compiler has not already been installed.",
+        "ar": "تتضمن هذه الحزمة المترجم ⁦G++⁩ وأدوات MinGW إضافةً إلى بيئة التطوير Code::Blocks. لا تختر حزمة لا يحتوي اسم ملفها على mingw إذا لم يكن هناك مترجم مثبّت مسبقاً."
+      }
+    },
+    {
+      "type": "heading",
+      "level": 2,
+      "text": {
+        "en": "6. Downloading and Installing the Software",
+        "ar": "6. تنزيل البرنامج وتثبيته"
+      }
+    },
+    {
+      "type": "paragraph",
+      "text": {
+        "en": "**3.** After clicking SourceForge.net, wait for the download to begin automatically. Avoid advertisements and download buttons that do not refer to the specified filename.",
+        "ar": "**3.** بعد النقر على SourceForge.net، انتظر حتى يبدأ التنزيل تلقائياً. وتجنّب الإعلانات وأزرار التنزيل التي لا تشير إلى اسم الملف المحدد."
+      }
+    },
+    {
+      "type": "image",
+      "src": "images/cpp1-f4.jpg",
+      "alt": {
+        "en": "Figure 4. The SourceForge page and the Downloads panel in the upper-right corner confirm that the correct installer is downloading.",
+        "ar": "الشكل 4. صفحة SourceForge ولوحة Downloads في الزاوية العليا اليمنى تؤكدان أن ملف التثبيت الصحيح قيد التنزيل."
+      }
+    },
+    {
+      "type": "paragraph",
+      "text": {
+        "en": "**4.** Wait until the download is complete. Open the Downloads folder and double-click the installer file.",
+        "ar": "**4.** انتظر حتى يكتمل التنزيل. افتح المجلد Downloads وانقر نقراً مزدوجاً على ملف التثبيت."
+      }
+    },
+    {
+      "type": "paragraph",
+      "text": {
+        "en": "**5.** If Windows requests permission to make changes, select Yes after confirming that you opened the file obtained through the official website.",
+        "ar": "**5.** إذا طلب Windows الإذن بإجراء تغييرات، فاختر Yes بعد التأكد من أنك فتحت الملف الذي حصلت عليه عبر الموقع الرسمي."
+      }
+    },
+    {
+      "type": "paragraph",
+      "text": {
+        "en": "**6.** Follow the installer wizard: read each screen and select Next. Accept the license when I Agree appears, and retain the standard installation options, including MinGW.",
+        "ar": "**6.** اتبع معالج التثبيت: اقرأ كل شاشة واختر Next. اقبل الترخيص عند ظهور I Agree، وأبقِ خيارات التثبيت القياسية بما فيها MinGW."
+      }
+    },
+    {
+      "type": "paragraph",
+      "text": {
+        "en": "**7.** Choose an installation folder, or leave the default path. Click Install and wait for the process to finish.",
+        "ar": "**7.** اختر مجلد التثبيت أو اترك المسار الافتراضي. انقر Install وانتظر حتى تنتهي العملية."
+      }
+    },
+    {
+      "type": "paragraph",
+      "text": {
+        "en": "**8.** Click Finish when installation is complete, then launch Code::Blocks from the Start menu.",
+        "ar": "**8.** انقر Finish عند اكتمال التثبيت، ثم شغّل Code::Blocks من القائمة Start."
+      }
+    },
+    {
+      "type": "heading",
+      "level": 3,
+      "text": {
+        "en": "Configuring the Compiler on First Launch",
+        "ar": "ضبط المترجم عند التشغيل الأول"
+      }
+    },
+    {
+      "type": "paragraph",
+      "text": {
+        "en": "A compiler detection window may appear. If GNU GCC Compiler is detected, select it as the default compiler and confirm the selection. If it is not detected, first check that the mingw package was installed, then review the compiler configuration under Settings > Compiler.",
+        "ar": "قد تظهر نافذة اكتشاف المترجم. إذا اكتُشف GNU GCC Compiler، فاختره مترجماً افتراضياً وأكّد الاختيار. وإذا لم يُكتشف، فتحقّق أولاً من أن حزمة mingw قد ثُبّتت، ثم راجع إعداد المترجم ضمن ⁦Settings > Compiler⁩."
+      }
+    },
+    {
+      "type": "callout",
+      "variant": "note",
+      "text": {
+        "en": "Opening the interface alone does not guarantee that installation is complete. The decisive test is to create, build and run a small C++ project successfully.",
+        "ar": "فتح الواجهة وحده لا يضمن اكتمال التثبيت. الاختبار الحاسم هو إنشاء مشروع ⁦C++⁩ صغير وبناؤه وتشغيله بنجاح."
+      }
+    },
+    {
+      "type": "heading",
+      "level": 2,
+      "text": {
+        "en": "7. Troubleshooting a Possible Installation Error",
+        "ar": "7. معالجة خطأ محتمل في التثبيت"
+      }
+    },
+    {
+      "type": "paragraph",
+      "text": {
+        "en": "You may encounter the message Error opening file for writing. This means that the installer cannot write to a file. Possible causes include an existing instance of Code::Blocks running in the background or insufficient permissions.",
+        "ar": "قد تواجه الرسالة Error opening file for writing. وهذا يعني أن برنامج التثبيت لا يستطيع الكتابة في أحد الملفات. ومن الأسباب المحتملة وجود نسخة من Code::Blocks تعمل في الخلفية أو عدم كفاية الصلاحيات."
+      }
+    },
+    {
+      "type": "image",
+      "src": "images/cpp1-f5.jpg",
+      "alt": {
+        "en": "Figure 5. An actual installation error indicating that one of the program files could not be replaced.",
+        "ar": "الشكل 5. خطأ تثبيت فعلي يشير إلى تعذّر استبدال أحد ملفات البرنامج."
+      }
+    },
+    {
+      "type": "paragraph",
+      "text": {
+        "en": "**1.** Click Abort to stop the current installation attempt, then close Code::Blocks if it is open.",
+        "ar": "**1.** انقر Abort لإيقاف محاولة التثبيت الحالية، ثم أغلق Code::Blocks إذا كان مفتوحاً."
+      }
+    },
+    {
+      "type": "paragraph",
+      "text": {
+        "en": "**2.** Restart the computer. Right-click the installer file and select Run as administrator.",
+        "ar": "**2.** أعد تشغيل الحاسوب. انقر بالزر الأيمن على ملف التثبيت واختر Run as administrator."
+      }
+    },
+    {
+      "type": "paragraph",
+      "text": {
+        "en": "**3.** Repeat the installation procedure. Avoid Ignore, as it may skip a file required for the program to function.",
+        "ar": "**3.** كرّر إجراء التثبيت. وتجنّب Ignore لأنه قد يتخطى ملفاً ضرورياً لعمل البرنامج."
+      }
+    },
+    {
+      "type": "heading",
+      "level": 3,
+      "text": {
+        "en": "Verifying That the Program Opens",
+        "ar": "التحقق من أن البرنامج يُفتح"
+      }
+    },
+    {
+      "type": "image",
+      "src": "images/cpp1-f6.jpg",
+      "alt": {
+        "en": "Figure 6. The Code::Blocks start page. The Create a new project option is located in the center.",
+        "ar": "الشكل 6. صفحة البدء في Code::Blocks. يقع الخيار Create a new project في الوسط."
+      }
+    },
+    {
+      "type": "heading",
+      "level": 2,
+      "text": {
+        "en": "8. Creating the First C++ Project",
+        "ar": "8. إنشاء أول مشروع ⁦C++⁩"
+      }
+    },
+    {
+      "type": "paragraph",
+      "text": {
+        "en": "A project is a collection of files and settings required to build a program. In this lecture, we select a Console application to display results in a simple text-based window.",
+        "ar": "المشروع هو مجموعة من الملفات والإعدادات اللازمة لبناء برنامج. ونختار في هذه المحاضرة Console application لعرض النتائج في نافذة نصية بسيطة."
+      }
+    },
+    {
+      "type": "paragraph",
+      "text": {
+        "en": "**1.** On the start page, click Create a new project, or use File > New > Project.",
+        "ar": "**1.** في صفحة البدء، انقر Create a new project، أو استخدم ⁦File > New > Project⁩."
+      }
+    },
+    {
+      "type": "paragraph",
+      "text": {
+        "en": "**2.** Select Console application and then click Go.",
+        "ar": "**2.** اختر Console application ثم انقر Go."
+      }
+    },
+    {
+      "type": "image",
+      "src": "images/cpp1-f7.jpg",
+      "alt": {
+        "en": "Figure 7. The new project window. Console application is in the first column of the second row.",
+        "ar": "الشكل 7. نافذة المشروع الجديد. يقع Console application في العمود الأول من الصف الثاني."
+      }
+    },
+    {
+      "type": "paragraph",
+      "text": {
+        "en": "**3.** When the project wizard opens, click Next if a welcome page appears. Select C++, not C, then click Next.",
+        "ar": "**3.** عند فتح معالج المشروع، انقر Next إذا ظهرت صفحة ترحيب. اختر ⁦C++⁩ وليس C، ثم انقر Next."
+      }
+    },
+    {
+      "type": "callout",
+      "variant": "note",
+      "text": {
+        "en": "Selecting C++ is important because the source files use the .cpp extension and follow C++ syntax, including the use of cout.",
+        "ar": "اختيار ⁦C++⁩ مهم لأن الملفات المصدرية تستخدم الامتداد .cpp وتتبع صياغة ⁦C++⁩، بما في ذلك استخدام cout."
+      }
+    },
+    {
+      "type": "paragraph",
+      "text": {
+        "en": "**4.** Enter the project name and its storage folder in the next window, as shown in Figure 8.",
+        "ar": "**4.** أدخل اسم المشروع ومجلد تخزينه في النافذة التالية، كما في الشكل 8."
+      }
+    },
+    {
+      "type": "image",
+      "src": "images/cpp1-f8.jpg",
+      "alt": {
+        "en": "Figure 8. The project title and storage location window. Choose a name such as FirstProgram and a suitable folder.",
+        "ar": "الشكل 8. نافذة عنوان المشروع وموقع التخزين. اختر اسماً مثل FirstProgram ومجلداً مناسباً."
+      }
+    },
+    {
+      "type": "heading",
+      "level": 2,
+      "text": {
+        "en": "9. Naming the Project and Opening the Source File",
+        "ar": "9. تسمية المشروع وفتح الملف المصدري"
+      }
+    },
+    {
+      "type": "table",
+      "headers": [
+        {
+          "en": "Field",
+          "ar": "الحقل"
+        },
+        {
+          "en": "Action",
+          "ar": "الإجراء"
+        }
+      ],
+      "rows": [
+        [
+          {
+            "en": "Project title",
+            "ar": "Project title — عنوان المشروع"
+          },
+          {
+            "en": "Enter the project name, for example FirstProgram.",
+            "ar": "أدخل اسم المشروع، مثل FirstProgram."
+          }
+        ],
+        [
+          {
+            "en": "Folder to create project in",
+            "ar": "Folder to create project in — المجلد الذي يُنشأ فيه المشروع"
+          },
+          {
+            "en": "Click the three-dot button (...) and choose Desktop or Documents.",
+            "ar": "انقر زر النقاط الثلاث (...) واختر Desktop أو Documents."
+          }
+        ],
+        [
+          {
+            "en": "Project filename",
+            "ar": "Project filename — اسم ملف المشروع"
+          },
+          {
+            "en": "The project settings filename with a .cbp extension; it is generated automatically.",
+            "ar": "اسم ملف إعدادات المشروع بالامتداد .cbp، ويُنشأ تلقائياً."
+          }
+        ],
+        [
+          {
+            "en": "Resulting filename",
+            "ar": "Resulting filename — اسم الملف الناتج"
+          },
+          {
+            "en": "The complete path where the project file will be saved.",
+            "ar": "المسار الكامل الذي سيُحفظ فيه ملف المشروع."
+          }
+        ]
+      ]
+    },
+    {
+      "type": "paragraph",
+      "text": {
+        "en": "**5.** Click Next and keep GNU GCC Compiler selected. Retain the default build configurations, Debug and Release if displayed, then click Finish.",
+        "ar": "**5.** انقر Next وأبقِ GNU GCC Compiler محدداً. احتفظ بإعدادات البناء الافتراضية، Debug و Release إن ظهرتا، ثم انقر Finish."
+      }
+    },
+    {
+      "type": "paragraph",
+      "text": {
+        "en": "**6.** In the Management panel on the left, open the Projects tab. Expand Sources by clicking the small plus sign (+), then double-click main.cpp.",
+        "ar": "**6.** في اللوحة Management على اليسار، افتح التبويب Projects. وسّع Sources بالنقر على علامة الزائد الصغيرة (+)، ثم انقر نقراً مزدوجاً على main.cpp."
+      }
+    },
+    {
+      "type": "image",
+      "src": "images/cpp1-f9.jpg",
+      "alt": {
+        "en": "Figure 9. The newly created project in the left panel. The Sources folder contains main.cpp.",
+        "ar": "الشكل 9. المشروع المُنشأ حديثاً في اللوحة اليسرى. يحتوي المجلد Sources على main.cpp."
+      }
+    },
+    {
+      "type": "paragraph",
+      "text": {
+        "en": "The main.cpp file is the source code file. The .cpp extension identifies a C++ source file. The wizard generates a ready-to-use introductory example, shown in Figure 1.",
+        "ar": "الملف main.cpp هو ملف الشفرة المصدرية. ويدل الامتداد .cpp على ملف مصدري بلغة ⁦C++⁩. ويُنشئ المعالج مثالاً تمهيدياً جاهزاً للاستخدام، كما في الشكل 1."
+      }
+    },
+    {
+      "type": "heading",
+      "level": 3,
+      "text": {
+        "en": "The First Program: Hello world!",
+        "ar": "البرنامج الأول: ⁦Hello world!⁩"
+      }
+    },
+    {
+      "type": "code",
+      "language": "cpp",
+      "code": "#include <iostream>\n\nusing namespace std;\n\nint main()\n{\n    cout << \"Hello world!\" << endl;\n    return 0;\n}"
+    },
+    {
+      "type": "callout",
+      "variant": "note",
+      "text": {
+        "en": "At this stage, understand the structure of the example before modifying it. Write the instructions exactly as shown, paying attention to letter case and punctuation.",
+        "ar": "في هذه المرحلة، افهم بنية المثال قبل تعديله. اكتب التعليمات كما هي مبيّنة تماماً، مع الانتباه إلى حالة الأحرف وعلامات الترقيم."
+      }
+    },
+    {
+      "type": "heading",
+      "level": 2,
+      "text": {
+        "en": "10. Understanding the First Program Line by Line",
+        "ar": "10. فهم البرنامج الأول سطراً بسطر"
+      }
+    },
+    {
+      "type": "paragraph",
+      "text": {
+        "en": "Program execution begins in the main function. The other lines specify what the program requires and what it does within that function.",
+        "ar": "يبدأ تنفيذ البرنامج في الدالة main. وتحدّد الأسطر الأخرى ما يحتاجه البرنامج وما يفعله داخل تلك الدالة."
+      }
+    },
+    {
+      "type": "table",
+      "headers": [
+        {
+          "en": "Code",
+          "ar": "الشفرة"
+        },
+        {
+          "en": "Explanation",
+          "ar": "الشرح"
+        }
+      ],
+      "rows": [
+        [
+          {
+            "en": "#include <iostream>",
+            "ar": "⁦#include <iostream>⁩"
+          },
+          {
+            "en": "Includes the standard input/output header, enabling access to facilities such as cout.",
+            "ar": "يضمّن ملف الترويسة القياسي للإدخال والإخراج، مما يتيح الوصول إلى إمكانات مثل cout."
+          }
+        ],
+        [
+          {
+            "en": "using namespace std;",
+            "ar": "⁦using namespace std;⁩"
+          },
+          {
+            "en": "Allows names such as cout and endl to be used directly instead of std::cout and std::endl.",
+            "ar": "يسمح باستخدام أسماء مثل cout و endl مباشرةً بدلاً من ⁦std::cout⁩ و ⁦std::endl⁩."
+          }
+        ],
+        [
+          {
+            "en": "int main()",
+            "ar": "⁦int main()⁩"
+          },
+          {
+            "en": "The main function, where program execution begins. The int specifies the return type.",
+            "ar": "الدالة الرئيسية التي يبدأ منها تنفيذ البرنامج. وتحدّد int نوع القيمة المُعادة."
+          }
+        ],
+        [
+          {
+            "en": "{",
+            "ar": "⁦{⁩"
+          },
+          {
+            "en": "Opening brace: marks the beginning of the function body.",
+            "ar": "قوس الفتح: يحدّد بداية جسم الدالة."
+          }
+        ],
+        [
+          {
+            "en": "cout << \"Hello world!\" << endl;",
+            "ar": "⁦cout << \"Hello world!\" << endl;⁩"
+          },
+          {
+            "en": "Displays the text Hello world! and then moves to a new line.",
+            "ar": "يعرض النص ⁦Hello world!⁩ ثم ينتقل إلى سطر جديد."
+          }
+        ],
+        [
+          {
+            "en": "return 0;",
+            "ar": "⁦return 0;⁩"
+          },
+          {
+            "en": "Returns the value 0 to the operating system, indicating successful termination.",
+            "ar": "يعيد القيمة 0 إلى نظام التشغيل، دلالةً على الانتهاء بنجاح."
+          }
+        ],
+        [
+          {
+            "en": "}",
+            "ar": "⁦}⁩"
+          },
+          {
+            "en": "Closing brace: marks the end of the function body.",
+            "ar": "قوس الإغلاق: يحدّد نهاية جسم الدالة."
+          }
+        ]
+      ]
+    },
+    {
+      "type": "heading",
+      "level": 3,
+      "text": {
+        "en": "11. The cout Output Statement",
+        "ar": "11. جملة الإخراج cout"
+      }
+    },
+    {
+      "type": "paragraph",
+      "text": {
+        "en": "The cout object sends data to standard output, which usually appears in the Console window of our text-based application.",
+        "ar": "يرسل الكائن cout البيانات إلى الإخراج القياسي الذي يظهر عادةً في نافذة Console لتطبيقنا النصي."
+      }
+    },
+    {
+      "type": "code",
+      "language": "cpp",
+      "code": "cout << \"Hello world!\" << endl;"
+    },
+    {
+      "type": "table",
+      "headers": [
+        {
+          "en": "Element",
+          "ar": "العنصر"
+        },
+        {
+          "en": "Function",
+          "ar": "الوظيفة"
+        }
+      ],
+      "rows": [
+        [
+          {
+            "en": "cout",
+            "ar": "⁦cout⁩"
+          },
+          {
+            "en": "The standard output stream, used to display the required text.",
+            "ar": "مجرى الإخراج القياسي، ويُستخدم لعرض النص المطلوب."
+          }
+        ],
+        [
+          {
+            "en": "<<",
+            "ar": "⁦<<⁩"
+          },
+          {
+            "en": "The insertion operator, which sends the value on its right to the output stream.",
+            "ar": "عامل الإدراج، ويرسل القيمة الواقعة على يمينه إلى مجرى الإخراج."
+          }
+        ],
+        [
+          {
+            "en": "\"Hello world!\"",
+            "ar": "⁦\"Hello world!\"⁩"
+          },
+          {
+            "en": "Text enclosed in double quotation marks; its contents appear in the window.",
+            "ar": "نص محصور بين علامتي اقتباس مزدوجتين، ويظهر محتواه في النافذة."
+          }
+        ],
+        [
+          {
+            "en": "endl",
+            "ar": "⁦endl⁩"
+          },
+          {
+            "en": "Ends the current line, moves output to a new line and flushes the output buffer.",
+            "ar": "ينهي السطر الحالي وينقل الإخراج إلى سطر جديد ويفرّغ مخزن الإخراج المؤقت."
+          }
+        ],
+        [
+          {
+            "en": ";",
+            "ar": "⁦;⁩"
+          },
+          {
+            "en": "Semicolon: terminates the C++ statement.",
+            "ar": "الفاصلة المنقوطة: تنهي جملة ⁦C++⁩."
+          }
+        ]
+      ]
+    },
+    {
+      "type": "callout",
+      "variant": "note",
+      "text": {
+        "en": "Important: The text inside the quotation marks can be changed, but cout, endl and the other symbols must be written correctly.",
+        "ar": "مهم: يمكن تغيير النص الموجود داخل علامتي الاقتباس، لكن يجب كتابة cout و endl والرموز الأخرى بشكل صحيح."
+      }
+    },
+    {
+      "type": "heading",
+      "level": 2,
+      "text": {
+        "en": "12. Building and Running the First Program",
+        "ar": "12. بناء البرنامج الأول وتشغيله"
+      }
+    },
+    {
+      "type": "paragraph",
+      "text": {
+        "en": "**1.** Save main.cpp by pressing Ctrl + S.",
+        "ar": "**1.** احفظ main.cpp بالضغط على Ctrl + S."
+      }
+    },
+    {
+      "type": "paragraph",
+      "text": {
+        "en": "**2.** From the menu bar, select Build and then Build and run, or press F9.",
+        "ar": "**2.** من شريط القوائم، اختر Build ثم Build and run، أو اضغط F9."
+      }
+    },
+    {
+      "type": "paragraph",
+      "text": {
+        "en": "Build means compiling and linking the required components to produce an executable file. Run means executing that file. If the compiler identifies syntax errors, read Build messages, correct the indicated line, and build again.",
+        "ar": "البناء (Build) يعني ترجمة المكونات المطلوبة وربطها لإنتاج ملف تنفيذي. والتشغيل (Run) يعني تنفيذ ذلك الملف. وإذا اكتشف المترجم أخطاءً في الصياغة، فاقرأ Build messages وصحّح السطر المشار إليه، ثم أعد البناء."
+      }
+    },
+    {
+      "type": "image",
+      "src": "images/cpp1-f10.jpg",
+      "alt": {
+        "en": "Figure 10. The actual output of the first program: Hello world! followed by a successful termination message.",
+        "ar": "الشكل 10. المخرجات الفعلية للبرنامج الأول: ⁦Hello world!⁩ تليها رسالة انتهاء ناجح."
+      }
+    },
+    {
+      "type": "table",
+      "headers": [
+        {
+          "en": "Output",
+          "ar": "المخرجات"
+        },
+        {
+          "en": "Meaning",
+          "ar": "المعنى"
+        }
+      ],
+      "rows": [
+        [
+          {
+            "en": "Hello world!",
+            "ar": "⁦Hello world!⁩"
+          },
+          {
+            "en": "The text actually printed by the program.",
+            "ar": "النص الذي طبعه البرنامج فعلياً."
+          }
+        ],
+        [
+          {
+            "en": "Process returned 0",
+            "ar": "⁦Process returned 0⁩"
+          },
+          {
+            "en": "Exit code 0 indicates successful program termination.",
+            "ar": "رمز الخروج 0 يدل على انتهاء البرنامج بنجاح."
+          }
+        ],
+        [
+          {
+            "en": "execution time",
+            "ar": "execution time — وقت التنفيذ"
+          },
+          {
+            "en": "The execution time measured by the launch tool; the value may vary.",
+            "ar": "وقت التنفيذ الذي تقيسه أداة التشغيل، وقد تختلف القيمة."
+          }
+        ],
+        [
+          {
+            "en": "Press any key to continue",
+            "ar": "Press any key to continue — اضغط أي مفتاح للمتابعة"
+          },
+          {
+            "en": "Press any key to close the output window and return to the editor.",
+            "ar": "اضغط أي مفتاح لإغلاق نافذة المخرجات والعودة إلى المحرر."
+          }
+        ]
+      ]
+    },
+    {
+      "type": "heading",
+      "level": 3,
+      "text": {
+        "en": "13. First Practical Exercise: Changing the Text",
+        "ar": "13. التمرين العملي الأول: تغيير النص"
+      }
+    },
+    {
+      "type": "paragraph",
+      "text": {
+        "en": "Close the Console window and return to the source code. Replace only the text Hello world! with I love programming, keeping the quotation marks and all other symbols unchanged.",
+        "ar": "أغلق نافذة Console وارجع إلى الشفرة المصدرية. استبدل النص ⁦Hello world!⁩ فقط بالنص I love programming، مع إبقاء علامتي الاقتباس وجميع الرموز الأخرى دون تغيير."
+      }
+    },
+    {
+      "type": "code",
+      "language": "cpp",
+      "code": "cout << \"I love programming\" << endl;"
+    },
+    {
+      "type": "paragraph",
+      "text": {
+        "en": "Save the file and select Build and run again.",
+        "ar": "احفظ الملف واختر Build and run مرة أخرى."
+      }
+    },
+    {
+      "type": "image",
+      "src": "images/cpp1-f11.jpg",
+      "alt": {
+        "en": "Figure 11. The actual result after modifying the text: I love programming appears in the Console window.",
+        "ar": "الشكل 11. النتيجة الفعلية بعد تعديل النص: تظهر العبارة I love programming في نافذة Console."
+      }
+    },
+    {
+      "type": "heading",
+      "level": 2,
+      "text": {
+        "en": "14. Printing Multiple Sentences",
+        "ar": "14. طباعة عدة جمل"
+      }
+    },
+    {
+      "type": "paragraph",
+      "text": {
+        "en": "Several output statements can be written inside the main function. Sequential statements execute in the order in which they are written. Placing endl after each statement displays every sentence on a separate line.",
+        "ar": "يمكن كتابة عدة جمل إخراج داخل الدالة main. وتُنفَّذ الجمل المتتابعة بالترتيب الذي كُتبت به. ووضع endl بعد كل جملة إخراج يعرض كل عبارة في سطر منفصل."
+      }
+    },
+    {
+      "type": "heading",
+      "level": 3,
+      "text": {
+        "en": "Practical Example: Printing Three Sentences",
+        "ar": "مثال عملي: طباعة ثلاث جمل"
+      }
+    },
+    {
+      "type": "code",
+      "language": "cpp",
+      "code": "#include <iostream>\n\nusing namespace std;\n\nint main()\n{\n    cout << \"I love programming\" << endl;\n    cout << \"I am learning C++\" << endl;\n    cout << \"This is my first program\" << endl;\n    return 0;\n}"
+    },
+    {
+      "type": "heading",
+      "level": 3,
+      "text": {
+        "en": "Expected Output After Building and Running:",
+        "ar": "المخرجات المتوقعة بعد البناء والتشغيل:"
+      }
+    },
+    {
+      "type": "code",
+      "language": "text",
+      "code": "I love programming\nI am learning C++\nThis is my first program"
+    },
+    {
+      "type": "heading",
+      "level": 3,
+      "text": {
+        "en": "The Importance of endl in Formatting Output",
+        "ar": "أهمية endl في تنسيق المخرجات"
+      }
+    },
+    {
+      "type": "paragraph",
+      "text": {
+        "en": "Compare the two examples below. Each code fragment is written inside the body of main.",
+        "ar": "قارن بين المثالين أدناه. كل مقطع شفرة يُكتب داخل جسم الدالة main."
+      }
+    },
+    {
+      "type": "heading",
+      "level": 3,
+      "text": {
+        "en": "Case 1: Using endl",
+        "ar": "الحالة 1: باستخدام endl"
+      }
+    },
+    {
+      "type": "code",
+      "language": "cpp",
+      "code": "cout << \"Hello\" << endl;\ncout << \"World\" << endl;"
+    },
+    {
+      "type": "code",
+      "language": "text",
+      "code": "Hello\nWorld"
+    },
+    {
+      "type": "heading",
+      "level": 3,
+      "text": {
+        "en": "Case 2: Without endl",
+        "ar": "الحالة 2: بدون endl"
+      }
+    },
+    {
+      "type": "code",
+      "language": "cpp",
+      "code": "cout << \"Hello\";\ncout << \"World\";"
+    },
+    {
+      "type": "code",
+      "language": "text",
+      "code": "HelloWorld"
+    },
+    {
+      "type": "callout",
+      "variant": "note",
+      "text": {
+        "en": "Result: Without endl, the output stream does not automatically begin a new line. Nor is a space inserted between the two text strings unless the programmer writes one. The dark panels show expected program output, not actual execution screenshots.",
+        "ar": "النتيجة: بدون endl لا يبدأ مجرى الإخراج سطراً جديداً تلقائياً. ولا تُدرج مسافة بين السلسلتين النصيتين ما لم يكتبها المبرمج. وتعرض اللوحات الداكنة مخرجات البرنامج المتوقعة، لا لقطات شاشة لتنفيذ فعلي."
+      }
+    },
+    {
+      "type": "heading",
+      "level": 2,
+      "text": {
+        "en": "15. Practical Exercises and Assessment",
+        "ar": "15. تمارين عملية وتقييم"
+      }
+    },
+    {
+      "type": "paragraph",
+      "text": {
+        "en": "Complete the following exercises in the same project. Save your changes, then select Build and run after each attempt.",
+        "ar": "أكمل التمارين الآتية في المشروع نفسه. احفظ تغييراتك، ثم اختر Build and run بعد كل محاولة."
+      }
+    },
+    {
+      "type": "heading",
+      "level": 3,
+      "text": {
+        "en": "Exercise 1",
+        "ar": "التمرين 1"
+      }
+    },
+    {
+      "type": "paragraph",
+      "text": {
+        "en": "Write a program that displays the following sentences, each on a separate line, using three cout statements and three instances of endl.",
+        "ar": "اكتب برنامجاً يعرض الجمل الآتية، كل جملة في سطر منفصل، باستخدام ثلاث جمل cout وثلاث مرات endl."
+      }
+    },
+    {
+      "type": "code",
+      "language": "text",
+      "code": "My first C++ program\nI am studying programming\nWelcome to Code::Blocks"
+    },
+    {
+      "type": "heading",
+      "level": 3,
+      "text": {
+        "en": "Exercise 2",
+        "ar": "التمرين 2"
+      }
+    },
+    {
+      "type": "paragraph",
+      "text": {
+        "en": "Modify the previous program to display all three sentences on one line, with a space between the sentences. Compare the result with Exercise 1.",
+        "ar": "عدّل البرنامج السابق ليعرض الجمل الثلاث في سطر واحد، مع مسافة بين الجمل. وقارن النتيجة بالتمرين 1."
+      }
+    },
+    {
+      "type": "heading",
+      "level": 3,
+      "text": {
+        "en": "Review Questions",
+        "ar": "أسئلة المراجعة"
+      }
+    },
+    {
+      "type": "list",
+      "ordered": false,
+      "items": [
+        {
+          "en": "What is the difference between the C++ language and the Code::Blocks IDE?",
+          "ar": "ما الفرق بين لغة ⁦C++⁩ وبيئة التطوير Code::Blocks؟"
+        },
+        {
+          "en": "What is the function of a compiler?",
+          "ar": "ما وظيفة المترجم؟"
+        },
+        {
+          "en": "What is the difference between Build and Run?",
+          "ar": "ما الفرق بين Build و Run؟"
+        },
+        {
+          "en": "What is the name of the file in which we write code, and what is the purpose of main?",
+          "ar": "ما اسم الملف الذي نكتب فيه الشفرة، وما الغرض من main؟"
+        },
+        {
+          "en": "What is the function of cout, and why is endl used?",
+          "ar": "ما وظيفة cout، ولماذا يُستخدم endl؟"
+        },
+        {
+          "en": "What happens if the semicolon at the end of a cout statement is omitted?",
+          "ar": "ماذا يحدث إذا حُذفت الفاصلة المنقوطة في نهاية جملة cout؟"
+        }
+      ]
+    },
+    {
+      "type": "heading",
+      "level": 3,
+      "text": {
+        "en": "Lecture Summary",
+        "ar": "ملخص المحاضرة"
+      }
+    },
+    {
+      "type": "paragraph",
+      "text": {
+        "en": "We introduced programming and the integrated development environment, downloaded the appropriate installer with its compiler, created a C++ Console application, opened main.cpp and ran our first program. We then used cout and endl to print multiple sentences.",
+        "ar": "تعرّفنا على البرمجة وبيئة التطوير المتكاملة، ونزّلنا ملف التثبيت المناسب مع مترجمه، وأنشأنا تطبيق Console بلغة ⁦C++⁩، وفتحنا main.cpp وشغّلنا برنامجنا الأول. ثم استخدمنا cout و endl لطباعة عدة جمل."
+      }
+    },
+    {
+      "type": "heading",
+      "level": 3,
+      "text": {
+        "en": "References and Learning Resources",
+        "ar": "المراجع ومصادر التعلم"
+      }
+    },
+    {
+      "type": "paragraph",
+      "text": {
+        "en": "1. Official Code::Blocks website: binary releases and installer files. https://www.codeblocks.org/downloads/binaries/",
+        "ar": "1. موقع Code::Blocks الرسمي: الإصدارات التنفيذية وملفات التثبيت. https://www.codeblocks.org/downloads/binaries/"
+      }
+    },
+    {
+      "type": "paragraph",
+      "text": {
+        "en": "2. Official Code::Blocks user manual: installation and configuration with MinGW. https://www.codeblocks.org/docs/main_codeblocks_en3.html",
+        "ar": "2. دليل مستخدم Code::Blocks الرسمي: التثبيت والإعداد مع MinGW. https://www.codeblocks.org/docs/main_codeblocks_en3.html"
+      }
+    },
+    {
+      "type": "paragraph",
+      "text": {
+        "en": "3. C++ reference: the endl output manipulator. https://en.cppreference.com/cpp/io/manip/endl",
+        "ar": "3. مرجع ⁦C++⁩: معالج الإخراج endl. https://en.cppreference.com/cpp/io/manip/endl"
+      }
+    }
+  ],
+  "quiz": [
+    {
+      "type": "mcq",
+      "prompt": {
+        "en": "What is Code::Blocks?",
+        "ar": "ما هو Code::Blocks؟"
+      },
+      "options": [
+        {
+          "en": "A programming language",
+          "ar": "لغة برمجة"
+        },
+        {
+          "en": "An IDE that helps programmers write, build, run and debug code",
+          "ar": "بيئة تطوير متكاملة تساعد على كتابة الشفرة وبنائها وتشغيلها وتصحيحها"
+        },
+        {
+          "en": "An operating system",
+          "ar": "نظام تشغيل"
+        },
+        {
+          "en": "A web browser",
+          "ar": "متصفح ويب"
+        }
+      ],
+      "correct": 1,
+      "explanation": {
+        "en": "Section 2: Code::Blocks is a free, open-source Integrated Development Environment (IDE).",
+        "ar": "الفقرة 2: Code::Blocks بيئة تطوير متكاملة (IDE) مجانية ومفتوحة المصدر."
+      },
+      "optionExplanations": [
+        {
+          "en": "The lecture says it is not a programming language itself; C++ is the language.",
+          "ar": "تنص المحاضرة على أنه ليس لغة برمجة بحد ذاته، بل اللغة هي ⁦C++⁩."
+        },
+        null,
+        {
+          "en": "It is an application that runs on an operating system such as Windows.",
+          "ar": "هو تطبيق يعمل على نظام تشغيل مثل Windows."
+        },
+        {
+          "en": "The browser is only used to download the installer.",
+          "ar": "المتصفح يُستخدم فقط لتنزيل ملف التثبيت."
+        }
+      ]
+    },
+    {
+      "type": "mcq",
+      "prompt": {
+        "en": "Which file should be selected if no compiler is already installed?",
+        "ar": "أي ملف يجب اختياره إذا لم يكن هناك مترجم مثبّت مسبقاً؟"
+      },
+      "options": [
+        {
+          "en": "codeblocks-25.03-setup.exe",
+          "ar": "⁦codeblocks-25.03-setup.exe⁩"
+        },
+        {
+          "en": "codeblocks-25.03-setup-nonadmin.exe",
+          "ar": "⁦codeblocks-25.03-setup-nonadmin.exe⁩"
+        },
+        {
+          "en": "codeblocks-25.03-nosetup.zip",
+          "ar": "⁦codeblocks-25.03-nosetup.zip⁩"
+        },
+        {
+          "en": "codeblocks-25.03mingw-setup.exe",
+          "ar": "⁦codeblocks-25.03mingw-setup.exe⁩"
+        }
+      ],
+      "correct": 3,
+      "explanation": {
+        "en": "Section 5: this package includes the G++ compiler and MinGW tools as well as the IDE.",
+        "ar": "الفقرة 5: تتضمن هذه الحزمة المترجم ⁦G++⁩ وأدوات MinGW إضافةً إلى بيئة التطوير."
+      },
+      "optionExplanations": [
+        {
+          "en": "Its filename has no mingw, so it does not bring a compiler.",
+          "ar": "اسم الملف لا يحتوي على mingw، فلا يأتي معه مترجم."
+        },
+        {
+          "en": "This one is for users without administrator rights, and it has no mingw in its name.",
+          "ar": "هذا للمستخدمين الذين لا يملكون صلاحيات المسؤول، ولا يحتوي اسمه على mingw."
+        },
+        {
+          "en": "Its filename has no mingw, so it is not the package the lecture selects.",
+          "ar": "اسمه لا يحتوي على mingw، فليس الحزمة التي تختارها المحاضرة."
+        },
+        null
+      ]
+    },
+    {
+      "type": "mcq",
+      "prompt": {
+        "en": "The message “Error opening file for writing” appears during installation. What should you do first?",
+        "ar": "ظهرت الرسالة Error opening file for writing أثناء التثبيت. ماذا تفعل أولاً؟"
+      },
+      "options": [
+        {
+          "en": "Click Abort, then close Code::Blocks if it is open",
+          "ar": "تنقر Abort ثم تغلق Code::Blocks إذا كان مفتوحاً"
+        },
+        {
+          "en": "Click Ignore",
+          "ar": "تنقر Ignore"
+        },
+        {
+          "en": "Press F9",
+          "ar": "تضغط F9"
+        },
+        {
+          "en": "Create a new project",
+          "ar": "تنشئ مشروعاً جديداً"
+        }
+      ],
+      "correct": 0,
+      "explanation": {
+        "en": "Section 7, step 1: click Abort to stop the current attempt, then close Code::Blocks if it is open.",
+        "ar": "الفقرة 7، الخطوة 1: انقر Abort لإيقاف المحاولة الحالية، ثم أغلق Code::Blocks إذا كان مفتوحاً."
+      },
+      "optionExplanations": [
+        null,
+        {
+          "en": "Avoid Ignore: it may skip a file required for the program to function.",
+          "ar": "تجنّب Ignore لأنه قد يتخطى ملفاً ضرورياً لعمل البرنامج."
+        },
+        {
+          "en": "F9 builds and runs a project; it has nothing to do with installation.",
+          "ar": "F9 يبني المشروع ويشغّله، ولا علاقة له بالتثبيت."
+        },
+        {
+          "en": "The program must be installed correctly before creating a project.",
+          "ar": "يجب تثبيت البرنامج بشكل صحيح قبل إنشاء مشروع."
+        }
+      ]
+    },
+    {
+      "type": "mcq",
+      "prompt": {
+        "en": "Which project type is selected in this lecture?",
+        "ar": "ما نوع المشروع الذي نختاره في هذه المحاضرة؟"
+      },
+      "options": [
+        {
+          "en": "Empty project",
+          "ar": "⁦Empty project⁩"
+        },
+        {
+          "en": "Fortran application",
+          "ar": "⁦Fortran application⁩"
+        },
+        {
+          "en": "Console application",
+          "ar": "⁦Console application⁩"
+        },
+        {
+          "en": "Dynamic Link Library",
+          "ar": "⁦Dynamic Link Library⁩"
+        }
+      ],
+      "correct": 2,
+      "explanation": {
+        "en": "Section 8: we select a Console application to display results in a simple text-based window.",
+        "ar": "الفقرة 8: نختار Console application لعرض النتائج في نافذة نصية بسيطة."
+      },
+      "optionExplanations": [
+        {
+          "en": "It appears in the window, but the lecture selects Console application.",
+          "ar": "يظهر في النافذة، لكن المحاضرة تختار Console application."
+        },
+        {
+          "en": "We are writing C++; Fortran is not needed in this lecture.",
+          "ar": "نحن نكتب بلغة ⁦C++⁩، ولا نحتاج Fortran في هذه المحاضرة."
+        },
+        null,
+        {
+          "en": "The lecture needs a program that shows text in a Console window.",
+          "ar": "تحتاج المحاضرة إلى برنامج يعرض نصاً في نافذة Console."
+        }
+      ]
+    },
+    {
+      "type": "mcq",
+      "prompt": {
+        "en": "Where does program execution begin?",
+        "ar": "أين يبدأ تنفيذ البرنامج؟"
+      },
+      "options": [
+        {
+          "en": "At return 0;",
+          "ar": "عند ⁦return 0;⁩"
+        },
+        {
+          "en": "In the main function",
+          "ar": "في الدالة main"
+        },
+        {
+          "en": "At the closing brace",
+          "ar": "عند قوس الإغلاق"
+        },
+        {
+          "en": "In the build log",
+          "ar": "في سجل البناء"
+        }
+      ],
+      "correct": 1,
+      "explanation": {
+        "en": "Section 10: program execution begins in the main function.",
+        "ar": "الفقرة 10: يبدأ تنفيذ البرنامج في الدالة main."
+      },
+      "optionExplanations": [
+        {
+          "en": "return 0; returns 0 to the operating system and indicates successful termination.",
+          "ar": "⁦return 0;⁩ يعيد 0 إلى نظام التشغيل ويدل على الانتهاء بنجاح."
+        },
+        null,
+        {
+          "en": "The closing brace marks the end of the function body.",
+          "ar": "قوس الإغلاق يحدّد نهاية جسم الدالة."
+        },
+        {
+          "en": "The build log displays build messages; no program code runs there.",
+          "ar": "سجل البناء يعرض رسائل البناء، ولا تُنفّذ فيه الشفرة."
+        }
+      ]
+    },
+    {
+      "type": "mcq",
+      "prompt": {
+        "en": "What does #include <iostream> do?",
+        "ar": "ماذا يفعل ⁦#include <iostream>⁩؟"
+      },
+      "options": [
+        {
+          "en": "Moves output to a new line",
+          "ar": "ينقل الإخراج إلى سطر جديد"
+        },
+        {
+          "en": "Allows cout to be written without std::",
+          "ar": "يسمح بكتابة cout بدون ⁦std::⁩"
+        },
+        {
+          "en": "Ends the program successfully",
+          "ar": "ينهي البرنامج بنجاح"
+        },
+        {
+          "en": "Includes the standard input/output header, giving access to cout",
+          "ar": "يضمّن ترويسة الإدخال والإخراج القياسية فيتيح استخدام cout"
+        }
+      ],
+      "correct": 3,
+      "explanation": {
+        "en": "Section 10: it includes the standard input/output header, enabling access to facilities such as cout.",
+        "ar": "الفقرة 10: يضمّن ملف الترويسة القياسي للإدخال والإخراج، مما يتيح الوصول إلى إمكانات مثل cout."
+      },
+      "optionExplanations": [
+        {
+          "en": "That is the function of endl.",
+          "ar": "هذه وظيفة endl."
+        },
+        {
+          "en": "That is the function of using namespace std;",
+          "ar": "هذه وظيفة ⁦using namespace std;⁩"
+        },
+        {
+          "en": "That is indicated by return 0;",
+          "ar": "هذا ما يدل عليه ⁦return 0;⁩"
+        },
+        null
+      ]
+    },
+    {
+      "type": "mcq",
+      "prompt": {
+        "en": "What is the difference between Build and Run?",
+        "ar": "ما الفرق بين Build و Run؟"
+      },
+      "options": [
+        {
+          "en": "Build produces an executable file; Run executes it",
+          "ar": "Build ينتج ملفاً تنفيذياً، و Run ينفّذه"
+        },
+        {
+          "en": "Build saves the file; Run closes it",
+          "ar": "Build يحفظ الملف و Run يغلقه"
+        },
+        {
+          "en": "Build executes the file; Run compiles it",
+          "ar": "Build ينفّذ الملف و Run يترجمه"
+        },
+        {
+          "en": "There is no difference",
+          "ar": "لا يوجد فرق"
+        }
+      ],
+      "correct": 0,
+      "explanation": {
+        "en": "Section 12: Build means compiling and linking to produce an executable file. Run means executing that file.",
+        "ar": "الفقرة 12: البناء يعني الترجمة والربط لإنتاج ملف تنفيذي، والتشغيل يعني تنفيذ ذلك الملف."
+      },
+      "optionExplanations": [
+        null,
+        {
+          "en": "Saving is done with Ctrl + S, and Run does not close the file.",
+          "ar": "الحفظ يتم بالضغط على Ctrl + S، و Run لا يغلق الملف."
+        },
+        {
+          "en": "This is the reverse of the correct meaning.",
+          "ar": "هذا عكس المعنى الصحيح."
+        },
+        {
+          "en": "They are two different steps, even though F9 performs both.",
+          "ar": "هما خطوتان مختلفتان، حتى لو كان F9 ينفّذهما معاً."
+        }
+      ]
+    },
+    {
+      "type": "mcq",
+      "prompt": {
+        "en": "Which key builds and runs the project?",
+        "ar": "أي مفتاح يبني المشروع ويشغّله؟"
+      },
+      "options": [
+        {
+          "en": "Ctrl + S",
+          "ar": "⁦Ctrl + S⁩"
+        },
+        {
+          "en": "Ctrl + O",
+          "ar": "⁦Ctrl + O⁩"
+        },
+        {
+          "en": "F9",
+          "ar": "⁦F9⁩"
+        },
+        {
+          "en": "Any key",
+          "ar": "أي مفتاح"
+        }
+      ],
+      "correct": 2,
+      "explanation": {
+        "en": "Section 4: F9 builds and runs the project; the command is also in the Build menu.",
+        "ar": "الفقرة 4: F9 يبني المشروع ويشغّله، والأمر متاح أيضاً في القائمة Build."
+      },
+      "optionExplanations": [
+        {
+          "en": "Ctrl + S saves the current file.",
+          "ar": "Ctrl + S يحفظ الملف الحالي."
+        },
+        {
+          "en": "Ctrl + O opens an existing file.",
+          "ar": "Ctrl + O يفتح ملفاً موجوداً."
+        },
+        null,
+        {
+          "en": "“Press any key to continue” only closes the output window.",
+          "ar": "عبارة Press any key to continue تغلق نافذة المخرجات فقط."
+        }
+      ]
+    },
+    {
+      "type": "mcq",
+      "prompt": {
+        "en": "What is the output of:  cout << \"Hello\"; cout << \"World\";",
+        "ar": "ما مخرجات:  ⁦cout << \"Hello\"; cout << \"World\";⁩"
+      },
+      "options": [
+        {
+          "en": "Hello World (with a space)",
+          "ar": "Hello World (مع مسافة)"
+        },
+        {
+          "en": "HelloWorld",
+          "ar": "⁦HelloWorld⁩"
+        },
+        {
+          "en": "Hello and World on two lines",
+          "ar": "Hello و World في سطرين"
+        },
+        {
+          "en": "Only World",
+          "ar": "World فقط"
+        }
+      ],
+      "correct": 1,
+      "explanation": {
+        "en": "Section 14, Case 2: without endl no new line begins, and no space is inserted unless the programmer writes one.",
+        "ar": "الفقرة 14، الحالة 2: بدون endl لا يبدأ سطر جديد، ولا تُدرج مسافة ما لم يكتبها المبرمج."
+      },
+      "optionExplanations": [
+        {
+          "en": "No space is inserted unless the programmer writes it inside the quotation marks.",
+          "ar": "لا تُدرج مسافة ما لم يكتبها المبرمج داخل علامتي الاقتباس."
+        },
+        null,
+        {
+          "en": "Two lines need endl after \"Hello\", as in Case 1.",
+          "ar": "السطران يحتاجان endl بعد \"Hello\" كما في الحالة 1."
+        },
+        {
+          "en": "Sequential statements all execute, in the order written.",
+          "ar": "تُنفَّذ الجمل المتتابعة كلها بترتيب كتابتها."
+        }
+      ]
+    },
+    {
+      "type": "mcq",
+      "prompt": {
+        "en": "What does “Process returned 0” mean?",
+        "ar": "ماذا تعني العبارة Process returned 0؟"
+      },
+      "options": [
+        {
+          "en": "The program printed the number 0",
+          "ar": "طبع البرنامج الرقم 0"
+        },
+        {
+          "en": "The program has an error",
+          "ar": "يوجد خطأ في البرنامج"
+        },
+        {
+          "en": "The execution time was zero",
+          "ar": "كان وقت التنفيذ صفراً"
+        },
+        {
+          "en": "The program terminated successfully",
+          "ar": "انتهى البرنامج بنجاح"
+        }
+      ],
+      "correct": 3,
+      "explanation": {
+        "en": "Section 12: exit code 0 indicates successful program termination.",
+        "ar": "الفقرة 12: رمز الخروج 0 يدل على انتهاء البرنامج بنجاح."
+      },
+      "optionExplanations": [
+        {
+          "en": "The text printed by the program is Hello world!; 0 is the exit code.",
+          "ar": "النص الذي طبعه البرنامج هو ⁦Hello world!⁩، أما 0 فهو رمز الخروج."
+        },
+        {
+          "en": "Exit code 0 indicates success. Syntax errors appear in Build messages.",
+          "ar": "رمز الخروج 0 يدل على النجاح، وأخطاء الصياغة تظهر في Build messages."
+        },
+        {
+          "en": "The execution time is shown separately, and its value may vary.",
+          "ar": "وقت التنفيذ يظهر منفصلاً، وقد تختلف قيمته."
+        },
+        null
+      ]
+    }
+  ]
+}
