@@ -492,28 +492,35 @@ function viewLecture(S,L,keep){
  bindPlayer(S,L,keep);quiz(L);
 }
 /* ================= player ================= */
+/*narration-data*/window.AUDIO={"physics/3":{"base":"audio/03/","dur":{"en":[22.27,21.95,17.76,21.59,24.02,25.27,25.91,26.95,32.65,21.56,18.26,17.66,20.77,15.22,22.36,36.32,32.89],"ar":[27.23,22.97,21.72,27.74,32.72,35.66,35.22,35.35,39.72,24.88,23.44,22.37,21.02,18.18,31.61,47.33,40.91]},"cues":{"en":[[0,6.02,10.44,14.84],[0,7.69],[0,8.39],[0,4.97,9.05,16.45],[0,2.63,4.41,10.67,13.2,18.24,20.74],[0,7.44,9.67,13.38,20.97],[0,3.68,5.85,9.16,13.97,16.48,21.38],[0,5,8.06,11.7,15.47,20.8],[0,4.37,6.24,11.63,13.43,18.5,21.84,27.86],[0,3.73,9.8,15.02],[0,5.3,9.4,13.04],[0,6.2,12.57],[0,7.69,10.62,14.46,16.95],[0,4.88,8.85],[0,6.49,11.29,18.55],[0,2.82,6.17,9.25,14.95,19.74,25.8,29.89],[0,3.99,10.68,17.6,22.92,30.48]],"ar":[[0,6.49,11.41,17.99],[0,8.5],[0,10.35],[0,5.12,9.87,19.96],[0,2.18,4.78,13.95,24.26],[0,9.86,13.66,19.74,30.96],[0,5.8,13.09,18.11,21.92,30.5],[0,9.11,17.62,26.45],[0,6.85,15.27,21.91,26.32,33.73],[0,3.19,9.19,16.27],[0,5.96,11.72,16.75],[0,8.12,16.26],[0,8.16,11.39,14.83,17.58],[0,9.87],[0,9.91,17.1,27.93],[0,3.5,11.86,19.36,25.13,34.03,38.81],[0,5.12,12.45,20.96,28.25,37.69]]}}};/*end*/
 const P={S:null,L:null,i:0,t:0,dur:1,playing:false,sents:[],si:0,tok:0,spDone:true,voice:null,voiceOn:true,ended:false};
 let stage=null,wrap=null,ov=null;
-/* recorded narration (website video pages): window.AUDIO['subject/lecture']={base,dur:{en:[...],ar:[...]}} made by record-audio.ps1 */
-function aud(){const A=window.AUDIO,a=A&&P.S&&P.L&&A[P.S.id+'/'+P.L.id];return a&&a.dur&&a.dur[LANG]&&a.dur[LANG].length?a:null}
-const sceneDur=s=>{const a=aud(),k=a?P.L.scenes.indexOf(s):-1;return k>=0&&a.dur[LANG][k]?a.dur[LANG][k]+.8:Math.max(8,T2(s.n).length/(LANG==='ar'?12.5:14)+2.5)};
+/* recorded narration: AUDIO['subject/lecture']={base,dur:{en,ar},cues:{en,ar}} made by tools/narration */
+function aud(){const A=window.AUDIO,a=A&&!P.auBad&&P.S&&P.L&&A[P.S.id+'/'+P.L.id];return a&&a.dur[LANG]&&a.dur[LANG].length?a:null}
+const sceneDur=s=>{const a=aud(),k=a?P.L.scenes.indexOf(s):-1;return k>=0?a.dur[LANG][k]+.8:Math.max(8,T2(s.n).length/(LANG==='ar'?12.5:14)+2.5)};
 const split=n=>n.split(/(?<=[.؟!?])\s+/).map(x=>x.trim()).filter(Boolean);
 function fmt(s){s=Math.max(0,Math.round(s));return Math.floor(s/60)+':'+String(s%60).padStart(2,'0')}
 function scale(){if(!wrap||!wrap.isConnected)return;const w=wrap.clientWidth,h=wrap.clientHeight;const k=Math.min(w/960,h/540);stage.style.transform=`translate(${(w-960*k)/2}px,${(h-540*k)/2}px) scale(${k})`}
 window.addEventListener('resize',scale);document.addEventListener('fullscreenchange',()=>setTimeout(scale,60));
 function pickVoice(){if(!('speechSynthesis' in window)){P.voice=null;return}const re=LANG==='ar'?/^ar/i:/^en/i;const vs=speechSynthesis.getVoices().filter(v=>re.test(v.lang));const rank=v=>(LANG==='en'&&/\bEmma\b/i.test(v.name)?4:0)+(LANG==='ar'&&/\bRana\b/i.test(v.name)?4:0)+(LANG==='en'&&/^en-US/i.test(v.lang)?1:0)+(/natural|online/i.test(v.name)?1:0);vs.sort((a,b)=>rank(b)-rank(a));P.voice=vs[0]||null;voiceInfo()} // narrators chosen by the user: Microsoft Emma (English) and Microsoft Rana (Arabic, ar-IQ), else the best natural voice
-function voiceInfo(){const v=$('vInfo');if(!v)return;if(aud()){v.innerHTML=tx('🔊 Narration voice: <b>Emma</b> (recorded) — captions are shown in the video too.','🔊 الشرح الصوتي بصوت: <b>رنا</b> (مسجّل) — والنص يظهر أسفل الفيديو أيضاً.');return}if(!('speechSynthesis' in window)){v.textContent=tx('ℹ️ This browser has no narration support; the explanation is shown as captions.','ℹ️ المتصفح لا يدعم الشرح الصوتي؛ يظهر الشرح نصاً مكتوباً.');return}
+function voiceInfo(){const v=$('vInfo');if(!v)return;if(aud()){v.innerHTML=tx('🔊 Recorded narration (<b>Supertonic</b> computer voice) — captions are shown in the video too.','🔊 شرح صوتي مسجّل (صوت حاسوبي من <b dir="ltr">Supertonic</b>) — والنص يظهر أسفل الفيديو أيضاً.');return}if(!('speechSynthesis' in window)){v.textContent=tx('ℹ️ This browser has no narration support; the explanation is shown as captions.','ℹ️ المتصفح لا يدعم الشرح الصوتي؛ يظهر الشرح نصاً مكتوباً.');return}
  v.innerHTML=P.voice?tx(`🔊 Narration voice: <b>${esc(P.voice.name)}</b> — captions are shown in the video too.`,`🔊 الشرح الصوتي يعمل بصوت: <b dir="ltr">${esc(P.voice.name)}</b> — والنص يظهر أسفل الفيديو أيضاً.`)
  :tx('ℹ️ No English voice was found in this browser, so the explanation is shown as captions.','ℹ️ لم يُعثر على صوت عربي في هذا المتصفح، لذلك يظهر الشرح نصاً مكتوباً أسفل الفيديو. لسماع الشرح الصوتي افتح الملف في متصفح Microsoft Edge.')}
 if('speechSynthesis' in window){speechSynthesis.onvoiceschanged=pickVoice}
 const useSpeech=()=>P.voiceOn&&('speechSynthesis' in window);
 function stopSpeech(){P.tok++;if(P.au)P.au.pause();if('speechSynthesis' in window)speechSynthesis.cancel()}
-function speakFrom(k){stopSpeech();const a=aud();if(a){if(!P.voiceOn){P.spDone=true;return}P.au=P.au||new Audio();const src=a.base+LANG+'-'+String(P.i+1).padStart(2,'0')+'.mp3',tok=P.tok;if(!P.au.src.endsWith(src))P.au.src=src;P.spDone=false;P.au.onended=()=>{if(tok===P.tok)P.spDone=true};P.au.onerror=()=>{if(tok===P.tok)P.spDone=true};try{P.au.currentTime=Math.min(P.t,a.dur[LANG][P.i]||0)}catch(e){}const pr=P.au.play();if(pr&&pr.catch)pr.catch(()=>{if(tok===P.tok)P.spDone=true});return}
+function speakFrom(k){stopSpeech();const a=aud();if(a){if(!P.voiceOn||P.t>=a.dur[LANG][P.i]-.05){P.spDone=true;return}
+ P.au=P.au||new Audio();const url=i=>new URL(a.base+LANG+'-'+String(i+1).padStart(2,'0')+'.mp3',location.href).href,tok=P.tok;P.spDone=false;
+ P.au.onended=()=>{if(tok===P.tok)P.spDone=true};
+ P.au.onerror=()=>{if(tok!==P.tok)return;P.auBad=true;P.dur=sceneDur(P.L.scenes[P.i]);voiceInfo();speakFrom(P.si)}; // file missing: use the browser's voice
+ if(P.au.src!==url(P.i))P.au.src=url(P.i);P.au.currentTime=P.t;
+ const pr=P.au.play();if(pr&&pr.catch)pr.catch(e=>{if(tok===P.tok&&e.name==='NotAllowedError')P.spDone=true});
+ if(P.i+1<P.L.scenes.length){P.next=P.next||new Audio();P.next.preload='auto';if(P.next.src!==url(P.i+1))P.next.src=url(P.i+1)}return}
  if(!useSpeech()){P.spDone=true;return}const tok=P.tok;P.spDone=false;
  const go=j=>{if(tok!==P.tok)return;if(j>=P.sents.length){P.spDone=true;return}const u=new SpeechSynthesisUtterance(P.sents[j]);if(!P.voice)pickVoice();if(P.voice){u.voice=P.voice;u.lang=P.voice.lang}else{u.lang=LANG==='ar'?'ar-SA':'en-US'}u.rate=1;
   u.onstart=()=>{if(tok===P.tok){P.si=j;setCap(j)}};u.onend=()=>go(j+1);u.onerror=()=>{if(tok===P.tok){P.spDone=true}};speechSynthesis.speak(u)};go(k)}
 function setCap(j){const c=stage&&stage.querySelector('.st-cap');if(c&&c.dataset.j!=j){c.dataset.j=j;c.innerHTML=`<span>${P.sents[j]||''}</span>`}}
-function capByTime(){const tot=P.sents.reduce((a,s)=>a+s.length,0);let acc=0,j=0;const pos=P.t/P.dur*tot;for(;j<P.sents.length-1;j++){acc+=P.sents[j].length;if(acc>pos)break}P.si=j;setCap(j)}
+function capByTime(){const a=aud(),c=a&&a.cues[LANG][P.i];if(c){let j=0;while(j<c.length-1&&c[j+1]<=P.t+.05)j++;P.si=j;setCap(j);return}const tot=P.sents.reduce((a,s)=>a+s.length,0);let acc=0,j=0;const pos=P.t/P.dur*tot;for(;j<P.sents.length-1;j++){acc+=P.sents[j].length;if(acc>pos)break}P.si=j;setCap(j)}
 function svgs(f){stage.querySelectorAll('svg').forEach(s=>{try{f(s)}catch(e){}})}
 function render(i){const L=P.L,s=L.scenes[i];P.i=i;P.t=0;P.dur=sceneDur(s);P.sents=split(T2(s.n));P.si=0;
  const pg=PAGES[P.S.id+'/'+L.id];let inset='';
@@ -530,8 +537,9 @@ function pause(){P.playing=false;if(stage){stage.classList.add('paused');svgs(x=
 function go(i){i=Math.max(0,Math.min(P.L.scenes.length-1,i));P.ended=false;render(i);if(P.playing)ov.style.display='none'}
 let last=0;function tick(){const ts=performance.now();const dt=last?Math.min(.5,(ts-last)/1000):0;last=ts;
  if(!stage||!stage.isConnected||!P.L)return;
- if(P.playing){P.t+=dt;if(!useSpeech()||aud())capByTime();
-  if(P.t>=P.dur&&((!useSpeech()&&!aud())||P.spDone)){if(P.i<P.L.scenes.length-1)render(P.i+1);else{pause();P.ended=true;ov.style.display='flex';$('ovT').textContent=tx('The video has ended — play again','انتهى الفيديو — أعد التشغيل');$('ovS').textContent=tx('then try the quiz below ↓','ثم انتقل إلى الاختبار أسفل الصفحة ↓')}}}
+ if(P.playing){if(aud()&&P.voiceOn&&!P.spDone)P.t=P.au.currentTime;else P.t+=dt; // follow the recording exactly
+  if(!useSpeech()||aud())capByTime();
+  if(P.t>=P.dur&&(P.spDone||!P.voiceOn||(!useSpeech()&&!aud()))){if(P.i<P.L.scenes.length-1)render(P.i+1);else{pause();P.ended=true;ov.style.display='flex';$('ovT').textContent=tx('The video has ended — play again','انتهى الفيديو — أعد التشغيل');$('ovS').textContent=tx('then try the quiz below ↓','ثم انتقل إلى الاختبار أسفل الصفحة ↓')}}}
  const Tt=totals(),cur=Tt[P.i]+Math.min(P.t,P.dur);$('fill').style.width=(cur/Tt[Tt.length-1]*100)+'%';$('time').textContent=fmt(cur)+' / '+fmt(Tt[Tt.length-1])}
 setInterval(tick,100);
 function bindPlayer(S,L,keep){
