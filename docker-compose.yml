@@ -36,6 +36,8 @@ services:
       PORT: "4000"
       CONTENT_DIR: /repo/content
       NODE_ENV: production
+      AUTH_SECRET: ${AUTH_SECRET:?set AUTH_SECRET to a random text of at least 32 characters}
+      ADMIN_INITIAL_PASSWORD: ${ADMIN_INITIAL_PASSWORD:-}
     # The sources are mounted read-only at /src and copied (without any host node_modules) into a
     # writable /repo inside the container, so `npm ci` never touches a read-only mount or the host's
     # node_modules. Only package.json of tools/docgen is copied: the lockfile lists that workspace,

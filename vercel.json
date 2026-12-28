@@ -1,10 +1,22 @@
 {
   "$schema": "https://openapi.vercel.sh/vercel.json",
   "framework": null,
-  "installCommand": "cd app && npm ci",
+  "installCommand": "npm ci && cd app && npm ci",
   "buildCommand": "node app/scripts/build-vercel.mjs",
   "outputDirectory": "app/dist",
   "rewrites": [
-    { "source": "/((?!api/|files/|video/|_expo/|assets/).*)", "destination": "/index.html" }
-  ]
+    {
+      "source": "/api/(auth|admin)/(.*)",
+      "destination": "/api/server"
+    },
+    {
+      "source": "/((?!api/|files/|video/|_expo/|assets/).*)",
+      "destination": "/index.html"
+    }
+  ],
+  "functions": {
+    "api/server.js": {
+      "maxDuration": 30
+    }
+  }
 }

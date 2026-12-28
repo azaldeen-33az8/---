@@ -49,7 +49,23 @@ export class ApiError extends Error {
   }
 }
 
-async function request(path, { method = 'GET', body, signal, timeoutMs = 15000 } = {}) {
+let onLoginLost = null;
+/** AuthProvider registers here: async () => true when the login could be renewed and the request may be repeated. */
+export const setLoginLostHandler = (fn) => {
+  onLoginLost = fn;
+};
+
+/** `live` requests go to the real server even in static mode (login and admin). */
+async function request(path, opts = {}) {
+  try {
+    return await send(path, opts);
+  } catch (e) {
+    if (opts.live || e.status !== 401 || !onLoginLost || !(await onLoginLost())) throw e;
+    return send(path, opts);
+  }
+}
+
+async function send(path, { method = 'GET', body, signal, timeoutMs = 15000, live = false } = {}) {
   const ctrl = new AbortController();
   const timer = setTimeout(() => ctrl.abort(), timeoutMs);
   const onAbort = () => ctrl.abort();
@@ -59,8 +75,9 @@ async function request(path, { method = 'GET', body, signal, timeoutMs = 15000 }
   }
   let res;
   try {
-    res = await fetch(STATIC ? staticUrl(path) : API_BASE + path, {
+    res = await fetch(live && STATIC ? path : STATIC ? staticUrl(path) : API_BASE + path, {
       method,
+      credentials: 'include',
       headers: body !== undefined ? { 'Content-Type': 'application/json', Accept: 'application/json' } : { Accept: 'application/json' },
       body: body !== undefined ? JSON.stringify(body) : undefined,
       signal: ctrl.signal,
@@ -122,3 +139,23 @@ export function fileUrl(relative) {
 }
 
 export const api = { getHealth, getClasses, getClass, getChapter, getQuiz, checkAnswer, fileUrl, API_BASE };
+
+// --- login and admin (SPEC "Accounts") ---
+const post = (path, body = {}) => request(path, { method: 'POST', body, live: true, timeoutMs: 60000 });
+
+/** -> { username, name, role: 'admin'|'student', mustChange }. Errors: WRONG_LOGIN, TOO_MANY_TRIES, DEVICE_BLOCKED, BANNED */
+export const login = (username, password) => post('/api/auth/login', { username, password });
+export const getMe = (opts) => request('/api/auth/me', { ...opts, live: true });
+export const logout = () => post('/api/auth/logout');
+export const changePassword = (current, next) => post('/api/auth/password', { current, next });
+export const requestDevice = (username, password, reason) => post('/api/auth/device-request', { username, password, reason });
+
+export const getUsers = (opts) => request('/api/admin/users', { ...opts, live: true });
+export const getEvents = (opts) => request('/api/admin/events', { ...opts, live: true });
+export const addUser = (user) => post('/api/admin/users', user);
+export const importUsers = (rows) => post('/api/admin/users/import', { rows });
+/** action: 'ban' | 'unban' | 'password' | 'delete' */
+export const userAction = (id, action) => post(`/api/admin/users/${id}/${action}`);
+export const removeDevice = (id, deviceId) => post(`/api/admin/users/${id}/devices/${deviceId}/remove`);
+/** decision: { action: 'extra' } | { action: 'swap', removeDeviceId } | { action: 'refuse' } */
+export const decideRequest = (id, requestId, decision) => post(`/api/admin/users/${id}/requests/${requestId}`, decision);

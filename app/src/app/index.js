@@ -1,8 +1,10 @@
 import { Pressable, StyleSheet, View } from 'react-native';
+import { useRouter } from 'expo-router';
 import { useTheme } from '../theme/ThemeProvider';
 import { useLang } from '../i18n/LanguageProvider';
 import { useLayoutMode } from '../hooks/useLayoutMode';
-import { GlassCard, Icon, ScreenContainer, Txt, useDrawer } from '../components';
+import { useAuth } from '../api';
+import { Button, GlassCard, Icon, ScreenContainer, Txt, useDrawer } from '../components';
 import { LoopDiagram } from '../components/LoopDiagram';
 
 const clamp = (min, v, max) => Math.max(min, Math.min(max, v));
@@ -75,6 +77,8 @@ export default function Landing() {
   const { t } = useLang();
   const { width, height, isDesktop } = useLayoutMode();
   const { openDrawer } = useDrawer();
+  const { user, canStudy, ready } = useAuth();
+  const router = useRouter();
 
   // One-screen layout on desktop: sizes follow the viewport height (like the prototype's clamp(…vh…)).
   const h = isDesktop ? height : 700; // phones: compact fixed scale (may scroll a little)
@@ -133,19 +137,28 @@ export default function Landing() {
         ))}
       </View>
 
-      <Pressable
-        onPress={isDesktop ? undefined : openDrawer}
-        disabled={isDesktop}
-        accessibilityRole={isDesktop ? undefined : 'button'}
-        style={[styles.cta, { marginTop: sizes.gapCta }]}
-      >
-        <Txt variant="label" color="accent" weight="bold">
-          {t('ctaB')}
-        </Txt>
-        <Txt variant="body" color="muted" style={{ flexShrink: 1 }}>
-          {isDesktop ? t('cta') : t('ctaMobile')}
-        </Txt>
-      </Pressable>
+      {canStudy ? (
+        <Pressable
+          onPress={isDesktop ? undefined : openDrawer}
+          disabled={isDesktop}
+          accessibilityRole={isDesktop ? undefined : 'button'}
+          style={[styles.cta, { marginTop: sizes.gapCta }]}
+        >
+          <Txt variant="label" color="accent" weight="bold">
+            {t('ctaB')}
+          </Txt>
+          <Txt variant="body" color="muted" style={{ flexShrink: 1 }}>
+            {isDesktop ? t('cta') : t('ctaMobile')}
+          </Txt>
+        </Pressable>
+      ) : ready ? (
+        <View style={[styles.cta, { marginTop: sizes.gapCta }]}>
+          <Button title={t(user ? 'choosePassword' : 'login')} icon="lock" onPress={() => router.push(user ? '/account' : '/login')} testID="landing-login" />
+          <Txt variant="body" color="muted" style={{ flexShrink: 1 }}>
+            {t(user ? 'choosePasswordText' : 'landingLoginText')}
+          </Txt>
+        </View>
+      ) : null}
     </ScreenContainer>
   );
 }

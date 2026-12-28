@@ -3,6 +3,9 @@
 // in the same shapes the Express routes return (server/src/routes/*.js), and quiz answers are
 // checked in the browser (client.js "Static mode").
 //
+// Login: the output is protected by middleware.js, and /api/auth + /api/admin run in api/server.js. When DATABASE_URL
+// is set, this also creates or updates the login tables and the first admin (ADMIN_INITIAL_PASSWORD).
+//
 // Usage (from the repo root or app/):  node app/scripts/build-vercel.mjs     -> app/dist
 import { execSync } from 'node:child_process';
 import { cpSync, existsSync, mkdirSync, readdirSync, readFileSync, rmSync, statSync, writeFileSync } from 'node:fs';
@@ -14,6 +17,15 @@ const APP = path.resolve(path.dirname(fileURLToPath(import.meta.url)), '..');
 const ROOT = path.resolve(APP, '..');
 const CONTENT = path.join(ROOT, 'content');
 const OUT = path.join(APP, 'dist');
+
+if (process.env.DATABASE_URL) {
+  const { migrate } = await import('../../db/migrate.js');
+  const { ensureAdmin } = await import('../../server/src/auth/admin.js');
+  const { createPool } = await import('../../server/src/db.js');
+  await migrate();
+  const pool = createPool();
+  await ensureAdmin(pool).finally(() => pool.end());
+} else console.warn('vercel build: DATABASE_URL is not set, so nobody can log in to this build');
 
 // 1. web export in static mode
 rmSync(OUT, { recursive: true, force: true });

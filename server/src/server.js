@@ -1,8 +1,14 @@
 import { createApp } from './app.js';
-import { CONTENT_DIR, PORT } from './config.js';
+import { ensureAdmin } from './auth/admin.js';
+import { AUTH_SECRET, CONTENT_DIR, PORT } from './config.js';
 import { createPool } from './db.js';
 
+if (AUTH_SECRET.length < 32) {
+  console.error('api: set AUTH_SECRET to a random text of at least 32 characters');
+  process.exit(1);
+}
 const pool = createPool();
+await ensureAdmin(pool).catch((e) => console.error(`admin: ${e.message}`));
 const app = createApp(pool, { contentDir: CONTENT_DIR });
 
 const server = app.listen(PORT, () => {

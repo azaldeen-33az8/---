@@ -92,6 +92,20 @@ const ICONS = {
     </>
   ),
   code: <Path d="M8 7l-5 5 5 5M16 7l5 5-5 5" />,
+  user: (
+    <>
+      <Circle cx="12" cy="8" r="4" />
+      <Path d="M4 21c0-4.4 3.6-7 8-7s8 2.6 8 7" />
+    </>
+  ),
+  lock: (
+    <>
+      <Rect x="5" y="11" width="14" height="10" rx="2" />
+      <Path d="M8 11V8a4 4 0 0 1 8 0v3" />
+    </>
+  ),
+  shield: <Path d="M12 3l8 3v6c0 4.5-3.2 7.8-8 9-4.8-1.2-8-4.5-8-9V6z" />,
+  logout: <Path d="M10 4H5v16h5M15 8l4 4-4 4M19 12H9" />,
   // landing tiles
   network: (
     <>

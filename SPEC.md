@@ -8,7 +8,7 @@ A learning app for students of the AI & Robotics department, Al-Farahidi Univers
 2. Let students study their classes chapter by chapter and test themselves with chapter quizzes.
 3. Simplify lectures and reinforce learning.
 
-No accounts, no login. Interface is bilingual with an Arabic/English toggle (Arabic = RTL).
+Only the landing page is public; lessons, quizzes, files and videos need a login (see "Accounts"). Interface is bilingual with an Arabic/English toggle (Arabic = RTL).
 Runs on web, iOS and Android from one Expo codebase.
 
 ## Repository layout
@@ -93,7 +93,7 @@ Seed: `db/seed.js` upserts the 7 classes, then every `content/**/*.json` (valida
 npm scripts at repo root `package.json` (workspaces: db, server, tools/docgen): `db:migrate`, `db:seed`, `content:build` (docgen all), `content:validate`.
 
 ## API (server/, Express, ESM JavaScript) — base `http://localhost:4000`
-CORS open. JSON. Errors: `{ "error": { "code": "NOT_FOUND", "message": "..." } }` with proper status.
+CORS: only the origins in `CORS_ORIGINS`, with cookies. JSON. Errors: `{ "error": { "code": "NOT_FOUND", "message": "..." } }` with proper status.
 - `GET /api/health` → `{ ok: true, db: true }`
 - `GET /api/classes` → `[{ slug, name: T, icon, chapterCount }]` sorted by sort_order
 - `GET /api/classes/:slug` → `{ slug, name: T, icon, chapters: [{ number, slug, title: T, summary: T, questionCount, files: Files }] }`
@@ -132,3 +132,15 @@ Convert the two Computer Fundamentals lectures (and their quizzes) from `legacy/
 
 ## README.md must contain
 How to run (docker compose; or local: Postgres + `npm run db:migrate && npm run content:build && npm run db:seed`, `npm --workspace server start`, `cd app && npx expo start`), and a section **"Instructions for Claude: adding chapters"**: the user drops raw lecture files (PDF/PPTX/DOCX) into `classes/<class-slug>/`, one folder per class (one file or subfolder per chapter). Claude must: read every file fully; write a simplified, bilingual `content/<class>/NN-<slug>.json` per chapter following the content format (simplify, add examples/diagrams, keep every examinable fact); write 8–12 quiz questions with explanations for every wrong option; run `npm run content:validate`, `npm run content:build`, `npm run db:seed`; commit.
+
+## Accounts
+
+- Roles: `admin` (no device limit, can never be banned) and `student`. Only the admin creates accounts, one by one or from an Excel file read in the browser.
+- The first password is temporary: nothing opens until the user has chosen their own.
+- A device is a browser with our random `az_device` cookie. IP addresses are recorded, not counted. Private windows and cleared browser data count as new devices.
+- A student has 2 devices. The next new device is blocked with a warning and may ask the admin for permission; retrying on it changes nothing. One more new device bans the account until the admin unbans it. Only a correct password counts.
+- The admin answers a request with an extra device (limit +1), a swap for an old device, or a refusal.
+- Session: random `az_session` cookie, 30 days, stored hashed, checked in the database on every API request.
+- Pass: `az_pass`, signed with `AUTH_SECRET`, 10 minutes. `middleware.js` checks it in front of the static lesson files on Vercel, so a ban reaches those files within 10 minutes.
+- API: `/api/auth/{login,logout,me,password,device-request}`, `/api/admin/users…`, `/api/admin/events` (`server/src/routes/auth.js`, `admin.js`).
+- Secrets, student lists and passwords are never committed.

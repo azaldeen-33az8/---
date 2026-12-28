@@ -2,7 +2,7 @@
 
 A bilingual (English / العربية) study app for first-year students of the AI & Robotics department.
 It explains what AI and robotics are, then lets students study each class chapter by chapter, download
-slides and PDFs, and test themselves with chapter quizzes. There are no accounts and no login.
+slides and PDFs, and test themselves with chapter quizzes. Lessons need a login; the admin creates the accounts.
 It runs on web, iOS and Android from one Expo codebase.
 
 `SPEC.md` is the contract for layout, database schema, API, content format and theme. Read it before you change anything.
@@ -122,3 +122,22 @@ When asked to process them, do this for every chapter:
    Leave the raw files in `classes/` unchanged.
 
 Use `content/computer-fundamentals/01-introduction-to-computer.json` as a reference example.
+
+## Login and accounts
+
+Rules are in `SPEC.md` ("Accounts"). Settings are environment variables and never go in this repository:
+
+| Variable | What it is |
+|---|---|
+| `DATABASE_URL` | PostgreSQL address |
+| `AUTH_SECRET` | random text of 32+ characters (`openssl rand -base64 48`); needed in production and for Docker Compose |
+| `ADMIN_INITIAL_PASSWORD` | first password of the admin `AZ-Aldeen`; must be replaced at first login, then this variable can be removed |
+| `CORS_ORIGINS` | optional: web addresses that may call the API from another host |
+
+`npm run db:admin` creates the admin; the server and the Vercel build also do it.
+
+**Vercel:** set the first three variables for the project *before* deploying. Without `AUTH_SECRET` every lesson, file and video stays closed;
+without `DATABASE_URL` nobody can log in. To try the Vercel build locally:
+`node app/scripts/build-vercel.mjs && node app/scripts/preview-secure.mjs` (with the same variables), then open http://localhost:8090.
+
+This repository is public, so lesson content in `content/` and `classes/` can be read on GitHub without a login.

@@ -2,6 +2,7 @@ import { Image, Platform, Pressable, ScrollView, StyleSheet, View } from 'react-
 import { Link, usePathname } from 'expo-router';
 import { useTheme } from '../theme/ThemeProvider';
 import { useLang } from '../i18n/LanguageProvider';
+import { useAuth } from '../api/AuthProvider';
 import { useClasses } from '../api/ClassesProvider';
 import { layout, radius, space } from '../theme/tokens';
 import { Icon } from './Icon';
@@ -109,6 +110,7 @@ export function SidePanel({ onNavigate }) {
   const { colors, isDark, toggleTheme } = useTheme();
   const { t, tr, toggleLang, isRTL } = useLang();
   const { classes } = useClasses();
+  const { user, canStudy, logout } = useAuth();
   const pathname = usePathname() || '/';
   const activeSlug = pathname.startsWith('/class/') ? decodeURIComponent(pathname.split('/')[2] || '') : null;
 
@@ -129,10 +131,16 @@ export function SidePanel({ onNavigate }) {
 
       <ScrollView style={{ flex: 1 }} contentContainerStyle={{ gap: 2, paddingBottom: space.sm }}>
         <NavItem href="/" icon="home" label={t('home')} active={pathname === '/'} onNavigate={onNavigate} />
-        <Txt variant="caption" color="muted" style={[styles.section, isRTL && { letterSpacing: 0, textTransform: 'none' }]}>
-          {t('classes')}
-        </Txt>
-        {(classes || []).map((c) => (
+        {user ? null : <NavItem href="/login" icon="lock" label={t('login')} active={pathname === '/login'} onNavigate={onNavigate} />}
+        {user?.role === 'admin' && canStudy ? (
+          <NavItem href="/admin" icon="shield" label={t('adminPage')} active={pathname === '/admin'} onNavigate={onNavigate} />
+        ) : null}
+        {canStudy ? (
+          <Txt variant="caption" color="muted" style={[styles.section, isRTL && { letterSpacing: 0, textTransform: 'none' }]}>
+            {t('classes')}
+          </Txt>
+        ) : null}
+        {(canStudy ? classes || [] : []).map((c) => (
           <NavItem
             key={c.slug}
             href={`/class/${c.slug}`}
@@ -145,6 +153,23 @@ export function SidePanel({ onNavigate }) {
         ))}
       </ScrollView>
 
+      {user ? (
+        <View style={styles.tools}>
+          <Link href="/account" asChild>
+            <Pressable onPress={onNavigate} accessibilityRole="link" accessibilityLabel={`${user.name} — ${t('account')}`} style={{ flex: 1, minWidth: 0 }}>
+              <View style={[styles.tool, { borderColor: 'transparent', justifyContent: 'flex-start' }]}>
+                <Icon name="user" size={20} color={colors.accent} />
+                <Txt variant="body" numberOfLines={1} style={{ flex: 1 }}>
+                  {user.name}
+                </Txt>
+              </View>
+            </Pressable>
+          </Link>
+          <ToolButton onPress={logout} label={t('logout')} style={{ width: 52 }}>
+            {({ hovered }) => <Icon name="logout" size={20} color={hovered ? colors.heading : colors.text} strokeWidth={1.8} mirror={isRTL} />}
+          </ToolButton>
+        </View>
+      ) : null}
       <View style={styles.tools}>
         <ToolButton onPress={toggleLang} label={t('switchLang')} style={{ flex: 1 }}>
           {({ hovered }) => (

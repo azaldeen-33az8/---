@@ -81,7 +81,7 @@ export default function filesRouter(contentDir) {
       res.set('X-Content-Type-Options', 'nosniff');
       // SVGs opened directly must not run scripts on the API origin.
       res.set('Content-Security-Policy', "default-src 'none'; style-src 'unsafe-inline'; img-src data:");
-      res.set('Cache-Control', 'public, max-age=300');
+      res.set('Cache-Control', 'private, max-age=300');
       await new Promise((resolve, reject) => {
         res.sendFile(real, { dotfiles: 'deny' }, (err) => (err && !res.headersSent ? reject(err) : resolve()));
       });

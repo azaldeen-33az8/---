@@ -6,16 +6,21 @@ import os from 'node:os';
 import path from 'node:path';
 import { after, before, describe, test } from 'node:test';
 import pg from 'pg';
-import request from 'supertest';
+import supertest from 'supertest';
 import { migrate } from '../../db/migrate.js';
 import { seed } from '../../db/seed.js';
 import { createApp } from '../src/app.js';
 import { createPool } from '../src/db.js';
+import { ensureAdmin } from '../src/auth/admin.js';
 
 const ADMIN_URL = process.env.DATABASE_URL || 'postgresql://alfarabi:alfarabi@localhost:5432/alfarabi';
 const TEST_DB = 'alfarabi_test';
 const TEST_URL = (() => { const u = new URL(ADMIN_URL); u.pathname = `/${TEST_DB}`; return u.toString(); })();
 const quiet = () => {};
+const ORIGIN = 'http://localhost:8081';
+let cookies = [];
+// Every request is made by a logged-in user; login itself is covered in auth.test.js.
+const request = (a) => Object.fromEntries(['get', 'post', 'options', 'head'].map((m) => [m, (u) => supertest(a)[m](u).set('Cookie', cookies)]));
 
 const T = (en, ar) => ({ en, ar });
 const TF = [T('True', 'صح'), T('False', 'خطأ')];
@@ -94,6 +99,10 @@ before(async () => {
 
   pool = createPool(TEST_URL);
   app = createApp(pool, { contentDir });
+  await ensureAdmin(pool, { password: 'test-password-1', log: quiet });
+  await pool.query('UPDATE users SET must_change = false');
+  const login = await supertest(app).post('/api/auth/login').send({ username: 'AZ-Aldeen', password: 'test-password-1' });
+  cookies = login.headers['set-cookie'].map((c) => c.split(';')[0]);
   const { rows } = await pool.query(
     `SELECT q.id FROM quiz_questions q JOIN chapters c ON c.id = q.chapter_id
       WHERE c.slug = 'motion' ORDER BY q.position`,
@@ -121,7 +130,7 @@ describe('health + CORS', () => {
     const res = await request(app).get('/api/health').set('Origin', 'http://localhost:8081');
     assert.equal(res.status, 200);
     assert.deepEqual(res.body, { ok: true, db: true });
-    assert.equal(res.headers['access-control-allow-origin'], '*');
+    assert.equal(res.headers['access-control-allow-origin'], ORIGIN);
   });
 
   test('health reports db:false with 503 when the DB is unreachable', async () => {
@@ -139,7 +148,7 @@ describe('health + CORS', () => {
       .set('Access-Control-Request-Method', 'POST')
       .set('Access-Control-Request-Headers', 'content-type');
     assert.equal(res.status, 204);
-    assert.equal(res.headers['access-control-allow-origin'], '*');
+    assert.equal(res.headers['access-control-allow-origin'], ORIGIN);
     assert.match(res.headers['access-control-allow-methods'], /POST/);
   });
 
@@ -288,14 +297,14 @@ describe('quiz', () => {
 
 describe('files', () => {
   test('download pptx and pdf as attachments', async () => {
-    const res = await request(app).get('/files/physics/01-motion.pptx').buffer(true).parse((r, cb) => {
+    const res = await request(app).get('/files/physics/01-motion.pptx').set('Origin', ORIGIN).buffer(true).parse((r, cb) => {
       const chunks = []; r.on('data', (c) => chunks.push(c)); r.on('end', () => cb(null, Buffer.concat(chunks)));
     });
     assert.equal(res.status, 200);
     assert.match(res.headers['content-disposition'], /^attachment; filename="01-motion\.pptx"/);
     assert.equal(res.headers['content-type'], 'application/vnd.openxmlformats-officedocument.presentationml.presentation');
     assert.equal(res.body.toString(), 'PPTX-BYTES');
-    assert.equal(res.headers['access-control-allow-origin'], '*');
+    assert.equal(res.headers['access-control-allow-origin'], ORIGIN);
     assert.match(res.headers['access-control-expose-headers'], /Content-Disposition/);
 
     const pdf = await request(app).get('/files/physics/01-motion-en.pdf');
@@ -317,11 +326,11 @@ describe('files', () => {
       ['/files/physics/f.png', 'image/png'],
       ['/files/physics/top.jpg', 'image/jpeg'],
     ]) {
-      const res = await request(app).get(url);
+      const res = await request(app).get(url).set('Origin', ORIGIN);
       assert.equal(res.status, 200, url);
       assert.equal(res.headers['content-type'].split(';')[0], type, url);
       assert.match(res.headers['content-disposition'], /^inline/, url);
-      assert.equal(res.headers['access-control-allow-origin'], '*');
+      assert.equal(res.headers['access-control-allow-origin'], ORIGIN);
     }
     const svg = await request(app).get('/files/physics/images/sub/e.svg');
     assert.match(svg.headers['content-security-policy'], /default-src 'none'/);

@@ -12,7 +12,8 @@
     "db:migrate": "npm --workspace db run migrate",
     "db:seed": "npm --workspace db run seed",
     "content:validate": "npm --workspace db run validate",
-    "content:build": "npm --workspace tools/docgen run build"
+    "content:build": "npm --workspace tools/docgen run build",
+    "db:admin": "node server/src/auth/admin.js"
   },
   "engines": {
     "node": ">=20"

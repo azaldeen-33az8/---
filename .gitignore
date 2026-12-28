@@ -3,3 +3,9 @@ app/.expo
 app/dist
 *.log
 app/dist-static
+
+# secrets and student lists never go in this public repo
+.env
+.env.*
+*.xlsx
+student-passwords*.csv

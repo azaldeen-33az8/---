@@ -1,3 +1,5 @@
+// NOTE: predates the login. It copies lessons to a page WITHOUT any login, and the API now refuses it (401).
+// Kept for reference only; do not publish its output.
 // Builds a server-free copy of the web app in app/dist-static, for hosting as a test build
 // (for example as a Claude artifact) where there is no API, no database and the page lives under a sub-path.
 //

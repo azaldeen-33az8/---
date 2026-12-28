@@ -1,6 +1,6 @@
 import { useEffect, useMemo } from 'react';
 import { Platform, StyleSheet, View } from 'react-native';
-import { DarkTheme, DefaultTheme, Slot, Stack, ThemeProvider as NavThemeProvider } from 'expo-router';
+import { DarkTheme, DefaultTheme, Redirect, Slot, Stack, ThemeProvider as NavThemeProvider, usePathname } from 'expo-router';
 import { StatusBar } from 'expo-status-bar';
 import { SafeAreaProvider } from 'react-native-safe-area-context';
 import {
@@ -12,7 +12,24 @@ import {
 import { ThemeProvider, useTheme } from '../theme/ThemeProvider';
 import { LanguageProvider, useLang } from '../i18n/LanguageProvider';
 import { ClassesProvider } from '../api/ClassesProvider';
-import { AppShell, DirectionRoot, PatternBackground } from '../components';
+import { AuthProvider, useAuth } from '../api/AuthProvider';
+import { AppShell, DirectionRoot, ErrorState, Loading, PatternBackground } from '../components';
+
+/**
+ * Only the landing page and the login page are public. This decides what to SHOW; the data itself is protected
+ * by the server (requireUser) and, on the live site, by middleware.js.
+ */
+function Gate({ children }) {
+  const path = usePathname() || '/';
+  const { user, ready, canStudy, error, refresh } = useAuth();
+  if (path === '/' || path === '/login') return children;
+  if (!ready) return <Loading />;
+  if (!user) return error ? <ErrorState error={error} onRetry={refresh} /> : <Redirect href={{ pathname: '/login', params: { next: path } }} />;
+  if (path === '/account') return children;
+  if (!canStudy) return <Redirect href="/account" />;
+  if (path.startsWith('/admin') && user.role !== 'admin') return <Redirect href="/" />;
+  return children;
+}
 
 function Root() {
   const theme = useTheme();
@@ -52,25 +69,29 @@ function Root() {
       <PatternBackground />
       {ready ? (
         <DirectionRoot>
-          <ClassesProvider>
-            <AppShell>
-              <NavThemeProvider value={navTheme}>
-                {Platform.OS === 'web' ? (
-                  // Web: render only the current route. A Stack keeps every pushed screen mounted (hidden),
-                  // which leaves several h1s and stale quiz states in the DOM; browser history still works.
-                  <Slot />
-                ) : (
-                  <Stack
-                    screenOptions={{
-                      headerShown: false,
-                      contentStyle: { backgroundColor: 'transparent' },
-                      animation: 'fade',
-                    }}
-                  />
-                )}
-              </NavThemeProvider>
-            </AppShell>
-          </ClassesProvider>
+          <AuthProvider>
+            <ClassesProvider>
+              <AppShell>
+                <Gate>
+                  <NavThemeProvider value={navTheme}>
+                    {Platform.OS === 'web' ? (
+                      // Web: render only the current route. A Stack keeps every pushed screen mounted (hidden),
+                      // which leaves several h1s and stale quiz states in the DOM; browser history still works.
+                      <Slot />
+                    ) : (
+                      <Stack
+                        screenOptions={{
+                          headerShown: false,
+                          contentStyle: { backgroundColor: 'transparent' },
+                          animation: 'fade',
+                        }}
+                      />
+                    )}
+                  </NavThemeProvider>
+                </Gate>
+              </AppShell>
+            </ClassesProvider>
+          </AuthProvider>
         </DirectionRoot>
       ) : null}
       <StatusBar style={theme.statusBar} />
