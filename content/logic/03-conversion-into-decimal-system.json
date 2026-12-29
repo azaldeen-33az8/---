@@ -1,0 +1,1659 @@
+{
+  "class": "logic",
+  "number": 3,
+  "slug": "conversion-into-decimal-system",
+  "title": {
+    "en": "Lecture 3: Conversion into the Decimal System",
+    "ar": "المحاضرة 3: التحويل إلى النظام العشري"
+  },
+  "summary": {
+    "en": "Conversion of binary, octal and hexadecimal numbers into the decimal system: the technique, examples with integers and fractions, and homework.",
+    "ar": "تحويل الأعداد الثنائية والثمانية والسداسية عشرية إلى النظام العشري: الأسلوب، وأمثلة على الأعداد الصحيحة والكسرية، والواجب المنزلي."
+  },
+  "blocks": [
+    {
+      "type": "heading",
+      "level": 2,
+      "text": {
+        "en": "Lecture Outline",
+        "ar": "محتويات المحاضرة"
+      }
+    },
+    {
+      "type": "list",
+      "ordered": false,
+      "items": [
+        {
+          "en": "Conversion of Binary into a Decimal system",
+          "ar": "التحويل من النظام الثنائي إلى النظام العشري"
+        },
+        {
+          "en": "Conversion of Octal into a Decimal system",
+          "ar": "التحويل من النظام الثماني إلى النظام العشري"
+        },
+        {
+          "en": "Conversion of Hexadecimal into a Decimal system",
+          "ar": "التحويل من النظام السداسي عشر إلى النظام العشري"
+        }
+      ]
+    },
+    {
+      "type": "heading",
+      "level": 2,
+      "text": {
+        "en": "Binary – to – Decimal",
+        "ar": "من الثنائي إلى العشري"
+      }
+    },
+    {
+      "type": "paragraph",
+      "text": {
+        "en": "**Technique**",
+        "ar": "**الأسلوب**"
+      }
+    },
+    {
+      "type": "list",
+      "ordered": false,
+      "items": [
+        {
+          "en": "Multiply each bit by 2ⁿ, where n is the “weight” of the bit",
+          "ar": "اضرب كل بت في 2ⁿ، حيث n هو «وزن» البت"
+        },
+        {
+          "en": "The weight is the position of the bit, starting from 0 on the right",
+          "ar": "الوزن هو موقع البت، بدءاً من 0 من جهة اليمين"
+        },
+        {
+          "en": "Add the results",
+          "ar": "اجمع النواتج"
+        }
+      ]
+    },
+    {
+      "type": "heading",
+      "level": 3,
+      "text": {
+        "en": "Convert the following Binary numbers into Decimal numbers",
+        "ar": "حوّل الأعداد الثنائية الآتية إلى أعداد عشرية"
+      }
+    },
+    {
+      "type": "svg",
+      "xml": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 345 182\" direction=\"ltr\" ><rect x=\"0\" y=\"0\" width=\"345\" height=\"182\" rx=\"9\" fill=\"#E6EEF3\"/><rect x=\"2\" y=\"36\" width=\"341\" height=\"142\" rx=\"7\" fill=\"#fff\" stroke=\"#8fa0ac\" stroke-width=\"1.6\"/><text x=\"97.5 109 120.6 132.1 143.7 155.2\" y=\"24\" font-size=\"21\" font-weight=\"700\" fill=\"#1B3A4B\" font-family=\"Consolas,Menlo,Courier New,monospace\">101011</text><text x=\"166.8 173.9 181.1\" y=\"27\" font-size=\"13.02\" font-weight=\"700\" fill=\"#1B3A4B\" font-family=\"Consolas,Menlo,Courier New,monospace\">(2)</text><text x=\"194.3\" y=\"24\" font-size=\"21\" font-weight=\"700\" fill=\"#1B3A4B\" font-family=\"Consolas,Menlo,Courier New,monospace\">=</text><text x=\"211.8\" y=\"24\" font-size=\"21\" font-weight=\"700\" fill=\"#1B3A4B\" font-family=\"Consolas,Menlo,Courier New,monospace\">X</text><text x=\"223.4 230.5 237.7 244.8\" y=\"27\" font-size=\"13.02\" font-weight=\"700\" fill=\"#1B3A4B\" font-family=\"Consolas,Menlo,Courier New,monospace\">(10)</text><text x=\"26.7 35 43.2\" y=\"70\" font-size=\"15\" font-weight=\"600\" fill=\"#1B3A4B\" font-family=\"Consolas,Menlo,Courier New,monospace\">1×2</text><text x=\"51.5\" y=\"63.25\" font-size=\"10.05\" font-weight=\"700\" fill=\"#C0283C\" font-family=\"Consolas,Menlo,Courier New,monospace\">5</text><text x=\"33.6 41.9\" y=\"98\" font-size=\"15\" font-weight=\"600\" fill=\"#1B3A4B\" font-family=\"Consolas,Menlo,Courier New,monospace\">32</text><text x=\"63.8\" y=\"70\" font-size=\"15\" font-weight=\"600\" fill=\"#1B3A4B\" font-family=\"Consolas,Menlo,Courier New,monospace\">+</text><text x=\"79 87.2 95.5\" y=\"70\" font-size=\"15\" font-weight=\"600\" fill=\"#1B3A4B\" font-family=\"Consolas,Menlo,Courier New,monospace\">0×2</text><text x=\"103.7\" y=\"63.25\" font-size=\"10.05\" font-weight=\"700\" fill=\"#C0283C\" font-family=\"Consolas,Menlo,Courier New,monospace\">4</text><text x=\"63.8\" y=\"98\" font-size=\"15\" font-weight=\"600\" fill=\"#1B3A4B\" font-family=\"Consolas,Menlo,Courier New,monospace\">+</text><text x=\"90\" y=\"98\" font-size=\"15\" font-weight=\"600\" fill=\"#1B3A4B\" font-family=\"Consolas,Menlo,Courier New,monospace\">0</text><text x=\"116\" y=\"70\" font-size=\"15\" font-weight=\"600\" fill=\"#1B3A4B\" font-family=\"Consolas,Menlo,Courier New,monospace\">+</text><text x=\"131.2 139.5 147.7\" y=\"70\" font-size=\"15\" font-weight=\"600\" fill=\"#1B3A4B\" font-family=\"Consolas,Menlo,Courier New,monospace\">1×2</text><text x=\"156\" y=\"63.25\" font-size=\"10.05\" font-weight=\"700\" fill=\"#C0283C\" font-family=\"Consolas,Menlo,Courier New,monospace\">3</text><text x=\"116\" y=\"98\" font-size=\"15\" font-weight=\"600\" fill=\"#1B3A4B\" font-family=\"Consolas,Menlo,Courier New,monospace\">+</text><text x=\"142.3\" y=\"98\" font-size=\"15\" font-weight=\"600\" fill=\"#1B3A4B\" font-family=\"Consolas,Menlo,Courier New,monospace\">8</text><text x=\"168.3\" y=\"70\" font-size=\"15\" font-weight=\"600\" fill=\"#1B3A4B\" font-family=\"Consolas,Menlo,Courier New,monospace\">+</text><text x=\"183.5 191.7 200\" y=\"70\" font-size=\"15\" font-weight=\"600\" fill=\"#1B3A4B\" font-family=\"Consolas,Menlo,Courier New,monospace\">0×2</text><text x=\"208.2\" y=\"63.25\" font-size=\"10.05\" font-weight=\"700\" fill=\"#C0283C\" font-family=\"Consolas,Menlo,Courier New,monospace\">2</text><text x=\"168.3\" y=\"98\" font-size=\"15\" font-weight=\"600\" fill=\"#1B3A4B\" font-family=\"Consolas,Menlo,Courier New,monospace\">+</text><text x=\"194.5\" y=\"98\" font-size=\"15\" font-weight=\"600\" fill=\"#1B3A4B\" font-family=\"Consolas,Menlo,Courier New,monospace\">0</text><text x=\"220.6\" y=\"70\" font-size=\"15\" font-weight=\"600\" fill=\"#1B3A4B\" font-family=\"Consolas,Menlo,Courier New,monospace\">+</text><text x=\"235.7 244 252.2\" y=\"70\" font-size=\"15\" font-weight=\"600\" fill=\"#1B3A4B\" font-family=\"Consolas,Menlo,Courier New,monospace\">1×2</text><text x=\"260.5\" y=\"63.25\" font-size=\"10.05\" font-weight=\"700\" fill=\"#C0283C\" font-family=\"Consolas,Menlo,Courier New,monospace\">1</text><text x=\"220.6\" y=\"98\" font-size=\"15\" font-weight=\"600\" fill=\"#1B3A4B\" font-family=\"Consolas,Menlo,Courier New,monospace\">+</text><text x=\"246.8\" y=\"98\" font-size=\"15\" font-weight=\"600\" fill=\"#1B3A4B\" font-family=\"Consolas,Menlo,Courier New,monospace\">2</text><text x=\"272.8\" y=\"70\" font-size=\"15\" font-weight=\"600\" fill=\"#1B3A4B\" font-family=\"Consolas,Menlo,Courier New,monospace\">+</text><text x=\"288 296.2 304.5\" y=\"70\" font-size=\"15\" font-weight=\"600\" fill=\"#1B3A4B\" font-family=\"Consolas,Menlo,Courier New,monospace\">1×2</text><text x=\"312.7\" y=\"63.25\" font-size=\"10.05\" font-weight=\"700\" fill=\"#C0283C\" font-family=\"Consolas,Menlo,Courier New,monospace\">0</text><text x=\"272.8\" y=\"98\" font-size=\"15\" font-weight=\"600\" fill=\"#1B3A4B\" font-family=\"Consolas,Menlo,Courier New,monospace\">+</text><text x=\"299\" y=\"98\" font-size=\"15\" font-weight=\"600\" fill=\"#1B3A4B\" font-family=\"Consolas,Menlo,Courier New,monospace\">1</text><text x=\"24 33.4 42.7 52\" y=\"134\" font-size=\"17\" font-weight=\"600\" fill=\"#1B3A4B\" font-family=\"Consolas,Menlo,Courier New,monospace\">= 43</text><text x=\"24 34.5 44.9 55.4 65.8 76.3\" y=\"164\" font-size=\"19\" font-weight=\"700\" fill=\"#1B3A4B\" font-family=\"Consolas,Menlo,Courier New,monospace\">101011</text><text x=\"86.7 93.2 99.7\" y=\"167\" font-size=\"11.78\" font-weight=\"700\" fill=\"#1B3A4B\" font-family=\"Consolas,Menlo,Courier New,monospace\">(2)</text><text x=\"112.1\" y=\"164\" font-size=\"19\" font-weight=\"700\" fill=\"#1B3A4B\" font-family=\"Consolas,Menlo,Courier New,monospace\">=</text><text x=\"128.6 139\" y=\"164\" font-size=\"19\" font-weight=\"700\" fill=\"#1B3A4B\" font-family=\"Consolas,Menlo,Courier New,monospace\">43</text><text x=\"149.5 156 162.4 168.9\" y=\"167\" font-size=\"11.78\" font-weight=\"700\" fill=\"#1B3A4B\" font-family=\"Consolas,Menlo,Courier New,monospace\">(10)</text></svg>"
+    },
+    {
+      "type": "svg",
+      "xml": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 345 182\" direction=\"ltr\" ><rect x=\"0\" y=\"0\" width=\"345\" height=\"182\" rx=\"9\" fill=\"#E6EEF3\"/><rect x=\"2\" y=\"36\" width=\"341\" height=\"142\" rx=\"7\" fill=\"#fff\" stroke=\"#8fa0ac\" stroke-width=\"1.6\"/><text x=\"103.3 114.8 126.3 137.9 149.4\" y=\"24\" font-size=\"21\" font-weight=\"700\" fill=\"#1B3A4B\" font-family=\"Consolas,Menlo,Courier New,monospace\">10110</text><text x=\"161 168.2 175.3\" y=\"27\" font-size=\"13.02\" font-weight=\"700\" fill=\"#1B3A4B\" font-family=\"Consolas,Menlo,Courier New,monospace\">(2)</text><text x=\"188.5\" y=\"24\" font-size=\"21\" font-weight=\"700\" fill=\"#1B3A4B\" font-family=\"Consolas,Menlo,Courier New,monospace\">=</text><text x=\"206\" y=\"24\" font-size=\"21\" font-weight=\"700\" fill=\"#1B3A4B\" font-family=\"Consolas,Menlo,Courier New,monospace\">X</text><text x=\"217.6 224.7 231.9 239.1\" y=\"27\" font-size=\"13.02\" font-weight=\"700\" fill=\"#1B3A4B\" font-family=\"Consolas,Menlo,Courier New,monospace\">(10)</text><text x=\"52.9 61.1 69.4\" y=\"70\" font-size=\"15\" font-weight=\"600\" fill=\"#1B3A4B\" font-family=\"Consolas,Menlo,Courier New,monospace\">1×2</text><text x=\"77.6\" y=\"63.25\" font-size=\"10.05\" font-weight=\"700\" fill=\"#C0283C\" font-family=\"Consolas,Menlo,Courier New,monospace\">4</text><text x=\"59.7 68\" y=\"98\" font-size=\"15\" font-weight=\"600\" fill=\"#1B3A4B\" font-family=\"Consolas,Menlo,Courier New,monospace\">16</text><text x=\"89.9\" y=\"70\" font-size=\"15\" font-weight=\"600\" fill=\"#1B3A4B\" font-family=\"Consolas,Menlo,Courier New,monospace\">+</text><text x=\"105.1 113.4 121.6\" y=\"70\" font-size=\"15\" font-weight=\"600\" fill=\"#1B3A4B\" font-family=\"Consolas,Menlo,Courier New,monospace\">0×2</text><text x=\"129.9\" y=\"63.25\" font-size=\"10.05\" font-weight=\"700\" fill=\"#C0283C\" font-family=\"Consolas,Menlo,Courier New,monospace\">3</text><text x=\"89.9\" y=\"98\" font-size=\"15\" font-weight=\"600\" fill=\"#1B3A4B\" font-family=\"Consolas,Menlo,Courier New,monospace\">+</text><text x=\"116.1\" y=\"98\" font-size=\"15\" font-weight=\"600\" fill=\"#1B3A4B\" font-family=\"Consolas,Menlo,Courier New,monospace\">0</text><text x=\"142.2\" y=\"70\" font-size=\"15\" font-weight=\"600\" fill=\"#1B3A4B\" font-family=\"Consolas,Menlo,Courier New,monospace\">+</text><text x=\"157.4 165.6 173.9\" y=\"70\" font-size=\"15\" font-weight=\"600\" fill=\"#1B3A4B\" font-family=\"Consolas,Menlo,Courier New,monospace\">1×2</text><text x=\"182.1\" y=\"63.25\" font-size=\"10.05\" font-weight=\"700\" fill=\"#C0283C\" font-family=\"Consolas,Menlo,Courier New,monospace\">2</text><text x=\"142.2\" y=\"98\" font-size=\"15\" font-weight=\"600\" fill=\"#1B3A4B\" font-family=\"Consolas,Menlo,Courier New,monospace\">+</text><text x=\"168.4\" y=\"98\" font-size=\"15\" font-weight=\"600\" fill=\"#1B3A4B\" font-family=\"Consolas,Menlo,Courier New,monospace\">4</text><text x=\"194.4\" y=\"70\" font-size=\"15\" font-weight=\"600\" fill=\"#1B3A4B\" font-family=\"Consolas,Menlo,Courier New,monospace\">+</text><text x=\"209.6 217.9 226.1\" y=\"70\" font-size=\"15\" font-weight=\"600\" fill=\"#1B3A4B\" font-family=\"Consolas,Menlo,Courier New,monospace\">1×2</text><text x=\"234.4\" y=\"63.25\" font-size=\"10.05\" font-weight=\"700\" fill=\"#C0283C\" font-family=\"Consolas,Menlo,Courier New,monospace\">1</text><text x=\"194.4\" y=\"98\" font-size=\"15\" font-weight=\"600\" fill=\"#1B3A4B\" font-family=\"Consolas,Menlo,Courier New,monospace\">+</text><text x=\"220.6\" y=\"98\" font-size=\"15\" font-weight=\"600\" fill=\"#1B3A4B\" font-family=\"Consolas,Menlo,Courier New,monospace\">2</text><text x=\"246.7\" y=\"70\" font-size=\"15\" font-weight=\"600\" fill=\"#1B3A4B\" font-family=\"Consolas,Menlo,Courier New,monospace\">+</text><text x=\"261.9 270.1 278.4\" y=\"70\" font-size=\"15\" font-weight=\"600\" fill=\"#1B3A4B\" font-family=\"Consolas,Menlo,Courier New,monospace\">0×2</text><text x=\"286.6\" y=\"63.25\" font-size=\"10.05\" font-weight=\"700\" fill=\"#C0283C\" font-family=\"Consolas,Menlo,Courier New,monospace\">0</text><text x=\"246.7\" y=\"98\" font-size=\"15\" font-weight=\"600\" fill=\"#1B3A4B\" font-family=\"Consolas,Menlo,Courier New,monospace\">+</text><text x=\"272.9\" y=\"98\" font-size=\"15\" font-weight=\"600\" fill=\"#1B3A4B\" font-family=\"Consolas,Menlo,Courier New,monospace\">0</text><text x=\"24 33.4 42.7 52\" y=\"134\" font-size=\"17\" font-weight=\"600\" fill=\"#1B3A4B\" font-family=\"Consolas,Menlo,Courier New,monospace\">= 22</text><text x=\"24 34.5 44.9 55.4 65.8\" y=\"164\" font-size=\"19\" font-weight=\"700\" fill=\"#1B3A4B\" font-family=\"Consolas,Menlo,Courier New,monospace\">10110</text><text x=\"76.3 82.7 89.2\" y=\"167\" font-size=\"11.78\" font-weight=\"700\" fill=\"#1B3A4B\" font-family=\"Consolas,Menlo,Courier New,monospace\">(2)</text><text x=\"101.7\" y=\"164\" font-size=\"19\" font-weight=\"700\" fill=\"#1B3A4B\" font-family=\"Consolas,Menlo,Courier New,monospace\">=</text><text x=\"118.1 128.6\" y=\"164\" font-size=\"19\" font-weight=\"700\" fill=\"#1B3A4B\" font-family=\"Consolas,Menlo,Courier New,monospace\">22</text><text x=\"139 145.5 152 158.5\" y=\"167\" font-size=\"11.78\" font-weight=\"700\" fill=\"#1B3A4B\" font-family=\"Consolas,Menlo,Courier New,monospace\">(10)</text></svg>"
+    },
+    {
+      "type": "heading",
+      "level": 3,
+      "text": {
+        "en": "Convert 1010.011₂ into Decimal number",
+        "ar": "حوّل 1010.011₂ إلى عدد عشري"
+      }
+    },
+    {
+      "type": "svg",
+      "xml": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 520 212\" direction=\"ltr\" ><rect x=\"0\" y=\"0\" width=\"520\" height=\"212\" rx=\"9\" fill=\"#E6EEF3\"/><rect x=\"2\" y=\"36\" width=\"516\" height=\"172\" rx=\"7\" fill=\"#fff\" stroke=\"#8fa0ac\" stroke-width=\"1.6\"/><text x=\"173.4 185 196.5 208.1 219.6 231.2 242.7 254.3\" y=\"24\" font-size=\"21\" font-weight=\"700\" fill=\"#1B3A4B\" font-family=\"Consolas,Menlo,Courier New,monospace\">1010.011</text><text x=\"265.8 273 280.1\" y=\"27\" font-size=\"13.02\" font-weight=\"700\" fill=\"#1B3A4B\" font-family=\"Consolas,Menlo,Courier New,monospace\">(2)</text><text x=\"293.3\" y=\"24\" font-size=\"21\" font-weight=\"700\" fill=\"#1B3A4B\" font-family=\"Consolas,Menlo,Courier New,monospace\">=</text><text x=\"310.9\" y=\"24\" font-size=\"21\" font-weight=\"700\" fill=\"#1B3A4B\" font-family=\"Consolas,Menlo,Courier New,monospace\">X</text><text x=\"322.4 329.6 336.7 343.9\" y=\"27\" font-size=\"13.02\" font-weight=\"700\" fill=\"#1B3A4B\" font-family=\"Consolas,Menlo,Courier New,monospace\">(10)</text><text x=\"61.9\" y=\"62\" font-size=\"18.975\" font-weight=\"800\" fill=\"#0E7C6B\" font-family=\"Consolas,Menlo,Courier New,monospace\">1</text><text x=\"49.7 59.2 68.7\" y=\"92\" font-size=\"17.25\" font-weight=\"600\" fill=\"#1B3A4B\" font-family=\"Consolas,Menlo,Courier New,monospace\">1×2</text><text x=\"78.1\" y=\"84.2375\" font-size=\"11.557500000000001\" font-weight=\"700\" fill=\"#C0283C\" font-family=\"Consolas,Menlo,Courier New,monospace\">3</text><text x=\"62.3\" y=\"128\" font-size=\"17.25\" font-weight=\"600\" fill=\"#1B3A4B\" font-family=\"Consolas,Menlo,Courier New,monospace\">8</text><text x=\"122\" y=\"62\" font-size=\"18.975\" font-weight=\"800\" fill=\"#0E7C6B\" font-family=\"Consolas,Menlo,Courier New,monospace\">0</text><text x=\"92.3\" y=\"92\" font-size=\"17.25\" font-weight=\"600\" fill=\"#1B3A4B\" font-family=\"Consolas,Menlo,Courier New,monospace\">+</text><text x=\"109.8 119.3 128.7\" y=\"92\" font-size=\"17.25\" font-weight=\"600\" fill=\"#1B3A4B\" font-family=\"Consolas,Menlo,Courier New,monospace\">0×2</text><text x=\"138.2\" y=\"84.2375\" font-size=\"11.557500000000001\" font-weight=\"700\" fill=\"#C0283C\" font-family=\"Consolas,Menlo,Courier New,monospace\">2</text><text x=\"92.3\" y=\"128\" font-size=\"17.25\" font-weight=\"600\" fill=\"#1B3A4B\" font-family=\"Consolas,Menlo,Courier New,monospace\">+</text><text x=\"122.4\" y=\"128\" font-size=\"17.25\" font-weight=\"600\" fill=\"#1B3A4B\" font-family=\"Consolas,Menlo,Courier New,monospace\">0</text><text x=\"182.1\" y=\"62\" font-size=\"18.975\" font-weight=\"800\" fill=\"#0E7C6B\" font-family=\"Consolas,Menlo,Courier New,monospace\">1</text><text x=\"152.4\" y=\"92\" font-size=\"17.25\" font-weight=\"600\" fill=\"#1B3A4B\" font-family=\"Consolas,Menlo,Courier New,monospace\">+</text><text x=\"169.9 179.3 188.8\" y=\"92\" font-size=\"17.25\" font-weight=\"600\" fill=\"#1B3A4B\" font-family=\"Consolas,Menlo,Courier New,monospace\">1×2</text><text x=\"198.3\" y=\"84.2375\" font-size=\"11.557500000000001\" font-weight=\"700\" fill=\"#C0283C\" font-family=\"Consolas,Menlo,Courier New,monospace\">1</text><text x=\"152.4\" y=\"128\" font-size=\"17.25\" font-weight=\"600\" fill=\"#1B3A4B\" font-family=\"Consolas,Menlo,Courier New,monospace\">+</text><text x=\"182.5\" y=\"128\" font-size=\"17.25\" font-weight=\"600\" fill=\"#1B3A4B\" font-family=\"Consolas,Menlo,Courier New,monospace\">2</text><text x=\"242.2\" y=\"62\" font-size=\"18.975\" font-weight=\"800\" fill=\"#0E7C6B\" font-family=\"Consolas,Menlo,Courier New,monospace\">0</text><text x=\"212.5\" y=\"92\" font-size=\"17.25\" font-weight=\"600\" fill=\"#1B3A4B\" font-family=\"Consolas,Menlo,Courier New,monospace\">+</text><text x=\"229.9 239.4 248.9\" y=\"92\" font-size=\"17.25\" font-weight=\"600\" fill=\"#1B3A4B\" font-family=\"Consolas,Menlo,Courier New,monospace\">0×2</text><text x=\"258.4\" y=\"84.2375\" font-size=\"11.557500000000001\" font-weight=\"700\" fill=\"#C0283C\" font-family=\"Consolas,Menlo,Courier New,monospace\">0</text><text x=\"212.5\" y=\"128\" font-size=\"17.25\" font-weight=\"600\" fill=\"#1B3A4B\" font-family=\"Consolas,Menlo,Courier New,monospace\">+</text><text x=\"242.6\" y=\"128\" font-size=\"17.25\" font-weight=\"600\" fill=\"#1B3A4B\" font-family=\"Consolas,Menlo,Courier New,monospace\">0</text><text x=\"305.4\" y=\"62\" font-size=\"18.975\" font-weight=\"800\" fill=\"#0E7C6B\" font-family=\"Consolas,Menlo,Courier New,monospace\">0</text><text x=\"274.1\" y=\"62\" font-size=\"18.975\" font-weight=\"800\" fill=\"#0E7C6B\" font-family=\"Consolas,Menlo,Courier New,monospace\">.</text><text x=\"272.6\" y=\"92\" font-size=\"17.25\" font-weight=\"600\" fill=\"#1B3A4B\" font-family=\"Consolas,Menlo,Courier New,monospace\">+</text><text x=\"290 299.5 309\" y=\"92\" font-size=\"17.25\" font-weight=\"600\" fill=\"#1B3A4B\" font-family=\"Consolas,Menlo,Courier New,monospace\">0×2</text><text x=\"318.5 324.8\" y=\"84.2375\" font-size=\"11.557500000000001\" font-weight=\"700\" fill=\"#C0283C\" font-family=\"Consolas,Menlo,Courier New,monospace\">-1</text><text x=\"272.6\" y=\"128\" font-size=\"17.25\" font-weight=\"600\" fill=\"#1B3A4B\" font-family=\"Consolas,Menlo,Courier New,monospace\">+</text><text x=\"305.9\" y=\"128\" font-size=\"17.25\" font-weight=\"600\" fill=\"#1B3A4B\" font-family=\"Consolas,Menlo,Courier New,monospace\">0</text><text x=\"371.8\" y=\"62\" font-size=\"18.975\" font-weight=\"800\" fill=\"#0E7C6B\" font-family=\"Consolas,Menlo,Courier New,monospace\">1</text><text x=\"339\" y=\"92\" font-size=\"17.25\" font-weight=\"600\" fill=\"#1B3A4B\" font-family=\"Consolas,Menlo,Courier New,monospace\">+</text><text x=\"356.4 365.9 375.4\" y=\"92\" font-size=\"17.25\" font-weight=\"600\" fill=\"#1B3A4B\" font-family=\"Consolas,Menlo,Courier New,monospace\">1×2</text><text x=\"384.9 391.2\" y=\"84.2375\" font-size=\"11.557500000000001\" font-weight=\"700\" fill=\"#C0283C\" font-family=\"Consolas,Menlo,Courier New,monospace\">-2</text><text x=\"339\" y=\"128\" font-size=\"17.25\" font-weight=\"600\" fill=\"#1B3A4B\" font-family=\"Consolas,Menlo,Courier New,monospace\">+</text><text x=\"358 367.5 377 386.5\" y=\"128\" font-size=\"17.25\" font-weight=\"600\" fill=\"#1B3A4B\" font-family=\"Consolas,Menlo,Courier New,monospace\">0.25</text><text x=\"441.4\" y=\"62\" font-size=\"18.975\" font-weight=\"800\" fill=\"#0E7C6B\" font-family=\"Consolas,Menlo,Courier New,monospace\">1</text><text x=\"405.4\" y=\"92\" font-size=\"17.25\" font-weight=\"600\" fill=\"#1B3A4B\" font-family=\"Consolas,Menlo,Courier New,monospace\">+</text><text x=\"426 435.5 445\" y=\"92\" font-size=\"17.25\" font-weight=\"600\" fill=\"#1B3A4B\" font-family=\"Consolas,Menlo,Courier New,monospace\">1×2</text><text x=\"454.5 460.8\" y=\"84.2375\" font-size=\"11.557500000000001\" font-weight=\"700\" fill=\"#C0283C\" font-family=\"Consolas,Menlo,Courier New,monospace\">-3</text><text x=\"405.4\" y=\"128\" font-size=\"17.25\" font-weight=\"600\" fill=\"#1B3A4B\" font-family=\"Consolas,Menlo,Courier New,monospace\">+</text><text x=\"422.9 432.4 441.8 451.3 460.8\" y=\"128\" font-size=\"17.25\" font-weight=\"600\" fill=\"#1B3A4B\" font-family=\"Consolas,Menlo,Courier New,monospace\">0.125</text><text x=\"24 33.4 42.7 52 61.4 70.8 80.1 89.5\" y=\"164\" font-size=\"17\" font-weight=\"600\" fill=\"#1B3A4B\" font-family=\"Consolas,Menlo,Courier New,monospace\">= 10.375</text><text x=\"24 34.5 44.9 55.4 65.8 76.3 86.7 97.2\" y=\"194\" font-size=\"19\" font-weight=\"700\" fill=\"#1B3A4B\" font-family=\"Consolas,Menlo,Courier New,monospace\">1010.011</text><text x=\"107.6 114.1 120.6\" y=\"197\" font-size=\"11.78\" font-weight=\"700\" fill=\"#1B3A4B\" font-family=\"Consolas,Menlo,Courier New,monospace\">(2)</text><text x=\"133\" y=\"194\" font-size=\"19\" font-weight=\"700\" fill=\"#1B3A4B\" font-family=\"Consolas,Menlo,Courier New,monospace\">=</text><text x=\"149.5 159.9 170.4 180.8 191.3 201.7\" y=\"194\" font-size=\"19\" font-weight=\"700\" fill=\"#1B3A4B\" font-family=\"Consolas,Menlo,Courier New,monospace\">10.375</text><text x=\"212.2 218.7 225.1 231.6\" y=\"197\" font-size=\"11.78\" font-weight=\"700\" fill=\"#1B3A4B\" font-family=\"Consolas,Menlo,Courier New,monospace\">(10)</text></svg>"
+    },
+    {
+      "type": "heading",
+      "level": 2,
+      "text": {
+        "en": "Octal – to – Decimal",
+        "ar": "من الثماني إلى العشري"
+      }
+    },
+    {
+      "type": "paragraph",
+      "text": {
+        "en": "**Technique**",
+        "ar": "**الأسلوب**"
+      }
+    },
+    {
+      "type": "list",
+      "ordered": false,
+      "items": [
+        {
+          "en": "Multiply each bit by 8ⁿ, where n is the “weight” of the bit",
+          "ar": "اضرب كل بت في 8ⁿ، حيث n هو «وزن» البت"
+        },
+        {
+          "en": "The weight is the position of the bit, starting from 0 on the right",
+          "ar": "الوزن هو موقع البت، بدءاً من 0 من جهة اليمين"
+        },
+        {
+          "en": "Add the results",
+          "ar": "اجمع النواتج"
+        }
+      ]
+    },
+    {
+      "type": "heading",
+      "level": 3,
+      "text": {
+        "en": "Ex. Convert the following Octal numbers into Decimal numbers",
+        "ar": "مثال: حوّل الأعداد الثمانية الآتية إلى أعداد عشرية"
+      }
+    },
+    {
+      "type": "svg",
+      "xml": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 345 182\" direction=\"ltr\" ><rect x=\"0\" y=\"0\" width=\"345\" height=\"182\" rx=\"9\" fill=\"#E6EEF3\"/><rect x=\"2\" y=\"36\" width=\"341\" height=\"142\" rx=\"7\" fill=\"#fff\" stroke=\"#8fa0ac\" stroke-width=\"1.6\"/><text x=\"114.8 126.3 137.9\" y=\"24\" font-size=\"21\" font-weight=\"700\" fill=\"#1B3A4B\" font-family=\"Consolas,Menlo,Courier New,monospace\">724</text><text x=\"149.4 156.6 163.8\" y=\"27\" font-size=\"13.02\" font-weight=\"700\" fill=\"#1B3A4B\" font-family=\"Consolas,Menlo,Courier New,monospace\">(8)</text><text x=\"176.9\" y=\"24\" font-size=\"21\" font-weight=\"700\" fill=\"#1B3A4B\" font-family=\"Consolas,Menlo,Courier New,monospace\">=</text><text x=\"194.5\" y=\"24\" font-size=\"21\" font-weight=\"700\" fill=\"#1B3A4B\" font-family=\"Consolas,Menlo,Courier New,monospace\">X</text><text x=\"206 213.2 220.4 227.5\" y=\"27\" font-size=\"13.02\" font-weight=\"700\" fill=\"#1B3A4B\" font-family=\"Consolas,Menlo,Courier New,monospace\">(10)</text><text x=\"105.1 113.4 121.6\" y=\"70\" font-size=\"15\" font-weight=\"600\" fill=\"#1B3A4B\" font-family=\"Consolas,Menlo,Courier New,monospace\">7×8</text><text x=\"129.9\" y=\"63.25\" font-size=\"10.05\" font-weight=\"700\" fill=\"#C0283C\" font-family=\"Consolas,Menlo,Courier New,monospace\">2</text><text x=\"107.9 116.1 124.4\" y=\"98\" font-size=\"15\" font-weight=\"600\" fill=\"#1B3A4B\" font-family=\"Consolas,Menlo,Courier New,monospace\">448</text><text x=\"142.2\" y=\"70\" font-size=\"15\" font-weight=\"600\" fill=\"#1B3A4B\" font-family=\"Consolas,Menlo,Courier New,monospace\">+</text><text x=\"157.4 165.6 173.9\" y=\"70\" font-size=\"15\" font-weight=\"600\" fill=\"#1B3A4B\" font-family=\"Consolas,Menlo,Courier New,monospace\">2×8</text><text x=\"182.1\" y=\"63.25\" font-size=\"10.05\" font-weight=\"700\" fill=\"#C0283C\" font-family=\"Consolas,Menlo,Courier New,monospace\">1</text><text x=\"142.2\" y=\"98\" font-size=\"15\" font-weight=\"600\" fill=\"#1B3A4B\" font-family=\"Consolas,Menlo,Courier New,monospace\">+</text><text x=\"164.3 172.5\" y=\"98\" font-size=\"15\" font-weight=\"600\" fill=\"#1B3A4B\" font-family=\"Consolas,Menlo,Courier New,monospace\">16</text><text x=\"194.4\" y=\"70\" font-size=\"15\" font-weight=\"600\" fill=\"#1B3A4B\" font-family=\"Consolas,Menlo,Courier New,monospace\">+</text><text x=\"209.6 217.9 226.1\" y=\"70\" font-size=\"15\" font-weight=\"600\" fill=\"#1B3A4B\" font-family=\"Consolas,Menlo,Courier New,monospace\">4×8</text><text x=\"234.4\" y=\"63.25\" font-size=\"10.05\" font-weight=\"700\" fill=\"#C0283C\" font-family=\"Consolas,Menlo,Courier New,monospace\">0</text><text x=\"194.4\" y=\"98\" font-size=\"15\" font-weight=\"600\" fill=\"#1B3A4B\" font-family=\"Consolas,Menlo,Courier New,monospace\">+</text><text x=\"220.6\" y=\"98\" font-size=\"15\" font-weight=\"600\" fill=\"#1B3A4B\" font-family=\"Consolas,Menlo,Courier New,monospace\">4</text><text x=\"24 33.4 42.7 52 61.4\" y=\"134\" font-size=\"17\" font-weight=\"600\" fill=\"#1B3A4B\" font-family=\"Consolas,Menlo,Courier New,monospace\">= 468</text><text x=\"24 34.5 44.9\" y=\"164\" font-size=\"19\" font-weight=\"700\" fill=\"#1B3A4B\" font-family=\"Consolas,Menlo,Courier New,monospace\">724</text><text x=\"55.4 61.8 68.3\" y=\"167\" font-size=\"11.78\" font-weight=\"700\" fill=\"#1B3A4B\" font-family=\"Consolas,Menlo,Courier New,monospace\">(8)</text><text x=\"80.8\" y=\"164\" font-size=\"19\" font-weight=\"700\" fill=\"#1B3A4B\" font-family=\"Consolas,Menlo,Courier New,monospace\">=</text><text x=\"97.2 107.7 118.1\" y=\"164\" font-size=\"19\" font-weight=\"700\" fill=\"#1B3A4B\" font-family=\"Consolas,Menlo,Courier New,monospace\">468</text><text x=\"128.6 135.1 141.5 148\" y=\"167\" font-size=\"11.78\" font-weight=\"700\" fill=\"#1B3A4B\" font-family=\"Consolas,Menlo,Courier New,monospace\">(10)</text></svg>"
+    },
+    {
+      "type": "svg",
+      "xml": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 345 182\" direction=\"ltr\" ><rect x=\"0\" y=\"0\" width=\"345\" height=\"182\" rx=\"9\" fill=\"#E6EEF3\"/><rect x=\"2\" y=\"36\" width=\"341\" height=\"142\" rx=\"7\" fill=\"#fff\" stroke=\"#8fa0ac\" stroke-width=\"1.6\"/><text x=\"109 120.6 132.1 143.7\" y=\"24\" font-size=\"21\" font-weight=\"700\" fill=\"#1B3A4B\" font-family=\"Consolas,Menlo,Courier New,monospace\">3462</text><text x=\"155.2 162.4 169.5\" y=\"27\" font-size=\"13.02\" font-weight=\"700\" fill=\"#1B3A4B\" font-family=\"Consolas,Menlo,Courier New,monospace\">(8)</text><text x=\"182.7\" y=\"24\" font-size=\"21\" font-weight=\"700\" fill=\"#1B3A4B\" font-family=\"Consolas,Menlo,Courier New,monospace\">=</text><text x=\"200.3\" y=\"24\" font-size=\"21\" font-weight=\"700\" fill=\"#1B3A4B\" font-family=\"Consolas,Menlo,Courier New,monospace\">X</text><text x=\"211.8 219 226.1 233.3\" y=\"27\" font-size=\"13.02\" font-weight=\"700\" fill=\"#1B3A4B\" font-family=\"Consolas,Menlo,Courier New,monospace\">(10)</text><text x=\"79 87.2 95.5\" y=\"70\" font-size=\"15\" font-weight=\"600\" fill=\"#1B3A4B\" font-family=\"Consolas,Menlo,Courier New,monospace\">3×8</text><text x=\"103.7\" y=\"63.25\" font-size=\"10.05\" font-weight=\"700\" fill=\"#C0283C\" font-family=\"Consolas,Menlo,Courier New,monospace\">3</text><text x=\"77.6 85.9 94.1 102.4\" y=\"98\" font-size=\"15\" font-weight=\"600\" fill=\"#1B3A4B\" font-family=\"Consolas,Menlo,Courier New,monospace\">1536</text><text x=\"117.4\" y=\"70\" font-size=\"15\" font-weight=\"600\" fill=\"#1B3A4B\" font-family=\"Consolas,Menlo,Courier New,monospace\">+</text><text x=\"132.6 140.9 149.1\" y=\"70\" font-size=\"15\" font-weight=\"600\" fill=\"#1B3A4B\" font-family=\"Consolas,Menlo,Courier New,monospace\">4×8</text><text x=\"157.4\" y=\"63.25\" font-size=\"10.05\" font-weight=\"700\" fill=\"#C0283C\" font-family=\"Consolas,Menlo,Courier New,monospace\">2</text><text x=\"117.4\" y=\"98\" font-size=\"15\" font-weight=\"600\" fill=\"#1B3A4B\" font-family=\"Consolas,Menlo,Courier New,monospace\">+</text><text x=\"135.4 143.6 151.9\" y=\"98\" font-size=\"15\" font-weight=\"600\" fill=\"#1B3A4B\" font-family=\"Consolas,Menlo,Courier New,monospace\">256</text><text x=\"169.7\" y=\"70\" font-size=\"15\" font-weight=\"600\" fill=\"#1B3A4B\" font-family=\"Consolas,Menlo,Courier New,monospace\">+</text><text x=\"184.9 193.1 201.4\" y=\"70\" font-size=\"15\" font-weight=\"600\" fill=\"#1B3A4B\" font-family=\"Consolas,Menlo,Courier New,monospace\">6×8</text><text x=\"209.6\" y=\"63.25\" font-size=\"10.05\" font-weight=\"700\" fill=\"#C0283C\" font-family=\"Consolas,Menlo,Courier New,monospace\">1</text><text x=\"169.7\" y=\"98\" font-size=\"15\" font-weight=\"600\" fill=\"#1B3A4B\" font-family=\"Consolas,Menlo,Courier New,monospace\">+</text><text x=\"191.8 200\" y=\"98\" font-size=\"15\" font-weight=\"600\" fill=\"#1B3A4B\" font-family=\"Consolas,Menlo,Courier New,monospace\">48</text><text x=\"221.9\" y=\"70\" font-size=\"15\" font-weight=\"600\" fill=\"#1B3A4B\" font-family=\"Consolas,Menlo,Courier New,monospace\">+</text><text x=\"237.1 245.4 253.6\" y=\"70\" font-size=\"15\" font-weight=\"600\" fill=\"#1B3A4B\" font-family=\"Consolas,Menlo,Courier New,monospace\">2×8</text><text x=\"261.9\" y=\"63.25\" font-size=\"10.05\" font-weight=\"700\" fill=\"#C0283C\" font-family=\"Consolas,Menlo,Courier New,monospace\">0</text><text x=\"221.9\" y=\"98\" font-size=\"15\" font-weight=\"600\" fill=\"#1B3A4B\" font-family=\"Consolas,Menlo,Courier New,monospace\">+</text><text x=\"248.1\" y=\"98\" font-size=\"15\" font-weight=\"600\" fill=\"#1B3A4B\" font-family=\"Consolas,Menlo,Courier New,monospace\">2</text><text x=\"24 33.4 42.7 52 61.4 70.8\" y=\"134\" font-size=\"17\" font-weight=\"600\" fill=\"#1B3A4B\" font-family=\"Consolas,Menlo,Courier New,monospace\">= 1842</text><text x=\"24 34.5 44.9 55.4\" y=\"164\" font-size=\"19\" font-weight=\"700\" fill=\"#1B3A4B\" font-family=\"Consolas,Menlo,Courier New,monospace\">3462</text><text x=\"65.8 72.3 78.8\" y=\"167\" font-size=\"11.78\" font-weight=\"700\" fill=\"#1B3A4B\" font-family=\"Consolas,Menlo,Courier New,monospace\">(8)</text><text x=\"91.2\" y=\"164\" font-size=\"19\" font-weight=\"700\" fill=\"#1B3A4B\" font-family=\"Consolas,Menlo,Courier New,monospace\">=</text><text x=\"107.7 118.1 128.6 139\" y=\"164\" font-size=\"19\" font-weight=\"700\" fill=\"#1B3A4B\" font-family=\"Consolas,Menlo,Courier New,monospace\">1842</text><text x=\"149.5 156 162.4 168.9\" y=\"167\" font-size=\"11.78\" font-weight=\"700\" fill=\"#1B3A4B\" font-family=\"Consolas,Menlo,Courier New,monospace\">(10)</text></svg>"
+    },
+    {
+      "type": "heading",
+      "level": 3,
+      "text": {
+        "en": "Convert the fractional Octal 362.35₈ into Decimal number",
+        "ar": "حوّل العدد الثماني الكسري 362.35₈ إلى عدد عشري"
+      }
+    },
+    {
+      "type": "svg",
+      "xml": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 520 212\" direction=\"ltr\" ><rect x=\"0\" y=\"0\" width=\"520\" height=\"212\" rx=\"9\" fill=\"#E6EEF3\"/><rect x=\"2\" y=\"36\" width=\"516\" height=\"172\" rx=\"7\" fill=\"#fff\" stroke=\"#8fa0ac\" stroke-width=\"1.6\"/><text x=\"185 196.5 208.1 219.6 231.2 242.7\" y=\"24\" font-size=\"21\" font-weight=\"700\" fill=\"#1B3A4B\" font-family=\"Consolas,Menlo,Courier New,monospace\">362.35</text><text x=\"254.3 261.4 268.6\" y=\"27\" font-size=\"13.02\" font-weight=\"700\" fill=\"#1B3A4B\" font-family=\"Consolas,Menlo,Courier New,monospace\">(8)</text><text x=\"281.8\" y=\"24\" font-size=\"21\" font-weight=\"700\" fill=\"#1B3A4B\" font-family=\"Consolas,Menlo,Courier New,monospace\">=</text><text x=\"299.3\" y=\"24\" font-size=\"21\" font-weight=\"700\" fill=\"#1B3A4B\" font-family=\"Consolas,Menlo,Courier New,monospace\">X</text><text x=\"310.9 318 325.2 332.3\" y=\"27\" font-size=\"13.02\" font-weight=\"700\" fill=\"#1B3A4B\" font-family=\"Consolas,Menlo,Courier New,monospace\">(10)</text><text x=\"107.8\" y=\"62\" font-size=\"18.975\" font-weight=\"800\" fill=\"#0E7C6B\" font-family=\"Consolas,Menlo,Courier New,monospace\">3</text><text x=\"95.5 105 114.5\" y=\"92\" font-size=\"17.25\" font-weight=\"600\" fill=\"#1B3A4B\" font-family=\"Consolas,Menlo,Courier New,monospace\">3×8</text><text x=\"124\" y=\"84.2375\" font-size=\"11.557500000000001\" font-weight=\"700\" fill=\"#C0283C\" font-family=\"Consolas,Menlo,Courier New,monospace\">2</text><text x=\"98.7 108.2 117.7\" y=\"128\" font-size=\"17.25\" font-weight=\"600\" fill=\"#1B3A4B\" font-family=\"Consolas,Menlo,Courier New,monospace\">192</text><text x=\"167.9\" y=\"62\" font-size=\"18.975\" font-weight=\"800\" fill=\"#0E7C6B\" font-family=\"Consolas,Menlo,Courier New,monospace\">6</text><text x=\"138.2\" y=\"92\" font-size=\"17.25\" font-weight=\"600\" fill=\"#1B3A4B\" font-family=\"Consolas,Menlo,Courier New,monospace\">+</text><text x=\"155.6 165.1 174.6\" y=\"92\" font-size=\"17.25\" font-weight=\"600\" fill=\"#1B3A4B\" font-family=\"Consolas,Menlo,Courier New,monospace\">6×8</text><text x=\"184.1\" y=\"84.2375\" font-size=\"11.557500000000001\" font-weight=\"700\" fill=\"#C0283C\" font-family=\"Consolas,Menlo,Courier New,monospace\">1</text><text x=\"138.2\" y=\"128\" font-size=\"17.25\" font-weight=\"600\" fill=\"#1B3A4B\" font-family=\"Consolas,Menlo,Courier New,monospace\">+</text><text x=\"163.5 173\" y=\"128\" font-size=\"17.25\" font-weight=\"600\" fill=\"#1B3A4B\" font-family=\"Consolas,Menlo,Courier New,monospace\">48</text><text x=\"227.9\" y=\"62\" font-size=\"18.975\" font-weight=\"800\" fill=\"#0E7C6B\" font-family=\"Consolas,Menlo,Courier New,monospace\">2</text><text x=\"198.2\" y=\"92\" font-size=\"17.25\" font-weight=\"600\" fill=\"#1B3A4B\" font-family=\"Consolas,Menlo,Courier New,monospace\">+</text><text x=\"215.7 225.2 234.7\" y=\"92\" font-size=\"17.25\" font-weight=\"600\" fill=\"#1B3A4B\" font-family=\"Consolas,Menlo,Courier New,monospace\">2×8</text><text x=\"244.2\" y=\"84.2375\" font-size=\"11.557500000000001\" font-weight=\"700\" fill=\"#C0283C\" font-family=\"Consolas,Menlo,Courier New,monospace\">0</text><text x=\"198.2\" y=\"128\" font-size=\"17.25\" font-weight=\"600\" fill=\"#1B3A4B\" font-family=\"Consolas,Menlo,Courier New,monospace\">+</text><text x=\"228.4\" y=\"128\" font-size=\"17.25\" font-weight=\"600\" fill=\"#1B3A4B\" font-family=\"Consolas,Menlo,Courier New,monospace\">2</text><text x=\"294.4\" y=\"62\" font-size=\"18.975\" font-weight=\"800\" fill=\"#0E7C6B\" font-family=\"Consolas,Menlo,Courier New,monospace\">3</text><text x=\"261.5\" y=\"62\" font-size=\"18.975\" font-weight=\"800\" fill=\"#0E7C6B\" font-family=\"Consolas,Menlo,Courier New,monospace\">.</text><text x=\"258.3\" y=\"92\" font-size=\"17.25\" font-weight=\"600\" fill=\"#1B3A4B\" font-family=\"Consolas,Menlo,Courier New,monospace\">+</text><text x=\"278.9 288.4 297.9\" y=\"92\" font-size=\"17.25\" font-weight=\"600\" fill=\"#1B3A4B\" font-family=\"Consolas,Menlo,Courier New,monospace\">3×8</text><text x=\"307.4 313.8\" y=\"84.2375\" font-size=\"11.557500000000001\" font-weight=\"700\" fill=\"#C0283C\" font-family=\"Consolas,Menlo,Courier New,monospace\">-1</text><text x=\"258.3\" y=\"128\" font-size=\"17.25\" font-weight=\"600\" fill=\"#1B3A4B\" font-family=\"Consolas,Menlo,Courier New,monospace\">+</text><text x=\"275.8 285.3 294.8 304.3 313.8\" y=\"128\" font-size=\"17.25\" font-weight=\"600\" fill=\"#1B3A4B\" font-family=\"Consolas,Menlo,Courier New,monospace\">0.375</text><text x=\"381.3\" y=\"62\" font-size=\"18.975\" font-weight=\"800\" fill=\"#0E7C6B\" font-family=\"Consolas,Menlo,Courier New,monospace\">5</text><text x=\"331.1\" y=\"92\" font-size=\"17.25\" font-weight=\"600\" fill=\"#1B3A4B\" font-family=\"Consolas,Menlo,Courier New,monospace\">+</text><text x=\"365.9 375.4 384.9\" y=\"92\" font-size=\"17.25\" font-weight=\"600\" fill=\"#1B3A4B\" font-family=\"Consolas,Menlo,Courier New,monospace\">5×8</text><text x=\"394.4 400.7\" y=\"84.2375\" font-size=\"11.557500000000001\" font-weight=\"700\" fill=\"#C0283C\" font-family=\"Consolas,Menlo,Courier New,monospace\">-2</text><text x=\"331.1\" y=\"128\" font-size=\"17.25\" font-weight=\"600\" fill=\"#1B3A4B\" font-family=\"Consolas,Menlo,Courier New,monospace\">+</text><text x=\"348.5 358 367.5 377 386.5 396 405.5 415\" y=\"128\" font-size=\"17.25\" font-weight=\"600\" fill=\"#1B3A4B\" font-family=\"Consolas,Menlo,Courier New,monospace\">0.078125</text><text x=\"24 33.4 42.7 52 61.4 70.8 80.1 89.5 98.8 108.2 117.5 126.9\" y=\"164\" font-size=\"17\" font-weight=\"600\" fill=\"#1B3A4B\" font-family=\"Consolas,Menlo,Courier New,monospace\">= 242.453125</text><text x=\"24 34.5 44.9 55.4 65.8 76.3\" y=\"194\" font-size=\"19\" font-weight=\"700\" fill=\"#1B3A4B\" font-family=\"Consolas,Menlo,Courier New,monospace\">362.35</text><text x=\"86.7 93.2 99.7\" y=\"197\" font-size=\"11.78\" font-weight=\"700\" fill=\"#1B3A4B\" font-family=\"Consolas,Menlo,Courier New,monospace\">(8)</text><text x=\"112.1\" y=\"194\" font-size=\"19\" font-weight=\"700\" fill=\"#1B3A4B\" font-family=\"Consolas,Menlo,Courier New,monospace\">=</text><text x=\"128.6 139 149.5 159.9 170.4 180.8 191.3 201.7 212.2 222.6\" y=\"194\" font-size=\"19\" font-weight=\"700\" fill=\"#1B3A4B\" font-family=\"Consolas,Menlo,Courier New,monospace\">242.453125</text><text x=\"233.1 239.6 246 252.5\" y=\"197\" font-size=\"11.78\" font-weight=\"700\" fill=\"#1B3A4B\" font-family=\"Consolas,Menlo,Courier New,monospace\">(10)</text></svg>"
+    },
+    {
+      "type": "heading",
+      "level": 2,
+      "text": {
+        "en": "Hexadecimal – to – Decimal",
+        "ar": "من السداسي عشر إلى العشري"
+      }
+    },
+    {
+      "type": "paragraph",
+      "text": {
+        "en": "**Technique**",
+        "ar": "**الأسلوب**"
+      }
+    },
+    {
+      "type": "list",
+      "ordered": false,
+      "items": [
+        {
+          "en": "Multiply each bit by 16ⁿ, where n is the “weight” of the bit",
+          "ar": "اضرب كل بت في 16ⁿ، حيث n هو «وزن» البت"
+        },
+        {
+          "en": "The weight is the position of the bit, starting from 0 on the right",
+          "ar": "الوزن هو موقع البت، بدءاً من 0 من جهة اليمين"
+        },
+        {
+          "en": "Add the results",
+          "ar": "اجمع النواتج"
+        }
+      ]
+    },
+    {
+      "type": "heading",
+      "level": 3,
+      "text": {
+        "en": "Convert the following Hexadecimal numbers into Decimal numbers",
+        "ar": "حوّل الأعداد السداسية عشرية الآتية إلى أعداد عشرية"
+      }
+    },
+    {
+      "type": "svg",
+      "xml": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 345 210\" direction=\"ltr\" ><rect x=\"0\" y=\"0\" width=\"345\" height=\"210\" rx=\"9\" fill=\"#E6EEF3\"/><rect x=\"2\" y=\"36\" width=\"341\" height=\"170\" rx=\"7\" fill=\"#fff\" stroke=\"#8fa0ac\" stroke-width=\"1.6\"/><text x=\"114.8 126.3 137.9\" y=\"24\" font-size=\"21\" font-weight=\"700\" fill=\"#1B3A4B\" font-family=\"Consolas,Menlo,Courier New,monospace\">ABC</text><text x=\"149.4 156.6 163.8 170.9\" y=\"27\" font-size=\"13.02\" font-weight=\"700\" fill=\"#1B3A4B\" font-family=\"Consolas,Menlo,Courier New,monospace\">(16)</text><text x=\"184.1\" y=\"24\" font-size=\"21\" font-weight=\"700\" fill=\"#1B3A4B\" font-family=\"Consolas,Menlo,Courier New,monospace\">=</text><text x=\"201.6\" y=\"24\" font-size=\"21\" font-weight=\"700\" fill=\"#1B3A4B\" font-family=\"Consolas,Menlo,Courier New,monospace\">X</text><text x=\"213.2 220.4 227.5 234.7\" y=\"27\" font-size=\"13.02\" font-weight=\"700\" fill=\"#1B3A4B\" font-family=\"Consolas,Menlo,Courier New,monospace\">(10)</text><text x=\"84.5 92.7 101 109.2\" y=\"70\" font-size=\"15\" font-weight=\"600\" fill=\"#1B3A4B\" font-family=\"Consolas,Menlo,Courier New,monospace\">A×16</text><text x=\"117.5\" y=\"63.25\" font-size=\"10.05\" font-weight=\"700\" fill=\"#C0283C\" font-family=\"Consolas,Menlo,Courier New,monospace\">2</text><text x=\"80.4 88.6 96.9 105.1 113.4\" y=\"98\" font-size=\"15\" font-weight=\"600\" fill=\"#1B3A4B\" font-family=\"Consolas,Menlo,Courier New,monospace\">10×16</text><text x=\"121.6\" y=\"91.25\" font-size=\"10.05\" font-weight=\"700\" fill=\"#C0283C\" font-family=\"Consolas,Menlo,Courier New,monospace\">2</text><text x=\"87.3 95.5 103.8 112\" y=\"126\" font-size=\"15\" font-weight=\"600\" fill=\"#1B3A4B\" font-family=\"Consolas,Menlo,Courier New,monospace\">2560</text><text x=\"133.9\" y=\"70\" font-size=\"15\" font-weight=\"600\" fill=\"#1B3A4B\" font-family=\"Consolas,Menlo,Courier New,monospace\">+</text><text x=\"153.2 161.5 169.7 178\" y=\"70\" font-size=\"15\" font-weight=\"600\" fill=\"#1B3A4B\" font-family=\"Consolas,Menlo,Courier New,monospace\">B×16</text><text x=\"186.2\" y=\"63.25\" font-size=\"10.05\" font-weight=\"700\" fill=\"#C0283C\" font-family=\"Consolas,Menlo,Courier New,monospace\">1</text><text x=\"133.9\" y=\"98\" font-size=\"15\" font-weight=\"600\" fill=\"#1B3A4B\" font-family=\"Consolas,Menlo,Courier New,monospace\">+</text><text x=\"149.1 157.4 165.6 173.9 182.1\" y=\"98\" font-size=\"15\" font-weight=\"600\" fill=\"#1B3A4B\" font-family=\"Consolas,Menlo,Courier New,monospace\">11×16</text><text x=\"190.4\" y=\"91.25\" font-size=\"10.05\" font-weight=\"700\" fill=\"#C0283C\" font-family=\"Consolas,Menlo,Courier New,monospace\">1</text><text x=\"133.9\" y=\"126\" font-size=\"15\" font-weight=\"600\" fill=\"#1B3A4B\" font-family=\"Consolas,Menlo,Courier New,monospace\">+</text><text x=\"160.1 168.4 176.6\" y=\"126\" font-size=\"15\" font-weight=\"600\" fill=\"#1B3A4B\" font-family=\"Consolas,Menlo,Courier New,monospace\">176</text><text x=\"202.7\" y=\"70\" font-size=\"15\" font-weight=\"600\" fill=\"#1B3A4B\" font-family=\"Consolas,Menlo,Courier New,monospace\">+</text><text x=\"222 230.2 238.5 246.7\" y=\"70\" font-size=\"15\" font-weight=\"600\" fill=\"#1B3A4B\" font-family=\"Consolas,Menlo,Courier New,monospace\">C×16</text><text x=\"255\" y=\"63.25\" font-size=\"10.05\" font-weight=\"700\" fill=\"#C0283C\" font-family=\"Consolas,Menlo,Courier New,monospace\">0</text><text x=\"202.7\" y=\"98\" font-size=\"15\" font-weight=\"600\" fill=\"#1B3A4B\" font-family=\"Consolas,Menlo,Courier New,monospace\">+</text><text x=\"217.9 226.1 234.4 242.6 250.9\" y=\"98\" font-size=\"15\" font-weight=\"600\" fill=\"#1B3A4B\" font-family=\"Consolas,Menlo,Courier New,monospace\">12×16</text><text x=\"259.1\" y=\"91.25\" font-size=\"10.05\" font-weight=\"700\" fill=\"#C0283C\" font-family=\"Consolas,Menlo,Courier New,monospace\">0</text><text x=\"202.7\" y=\"126\" font-size=\"15\" font-weight=\"600\" fill=\"#1B3A4B\" font-family=\"Consolas,Menlo,Courier New,monospace\">+</text><text x=\"233 241.3\" y=\"126\" font-size=\"15\" font-weight=\"600\" fill=\"#1B3A4B\" font-family=\"Consolas,Menlo,Courier New,monospace\">12</text><text x=\"24 33.4 42.7 52 61.4 70.8\" y=\"162\" font-size=\"17\" font-weight=\"600\" fill=\"#1B3A4B\" font-family=\"Consolas,Menlo,Courier New,monospace\">= 2748</text><text x=\"24 34.5 44.9\" y=\"192\" font-size=\"19\" font-weight=\"700\" fill=\"#1B3A4B\" font-family=\"Consolas,Menlo,Courier New,monospace\">ABC</text><text x=\"55.4 61.8 68.3 74.8\" y=\"195\" font-size=\"11.78\" font-weight=\"700\" fill=\"#1B3A4B\" font-family=\"Consolas,Menlo,Courier New,monospace\">(16)</text><text x=\"87.3\" y=\"192\" font-size=\"19\" font-weight=\"700\" fill=\"#1B3A4B\" font-family=\"Consolas,Menlo,Courier New,monospace\">=</text><text x=\"103.7 114.2 124.6 135.1\" y=\"192\" font-size=\"19\" font-weight=\"700\" fill=\"#1B3A4B\" font-family=\"Consolas,Menlo,Courier New,monospace\">2748</text><text x=\"145.5 152 158.5 165\" y=\"195\" font-size=\"11.78\" font-weight=\"700\" fill=\"#1B3A4B\" font-family=\"Consolas,Menlo,Courier New,monospace\">(10)</text></svg>"
+    },
+    {
+      "type": "svg",
+      "xml": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 345 210\" direction=\"ltr\" ><rect x=\"0\" y=\"0\" width=\"345\" height=\"210\" rx=\"9\" fill=\"#E6EEF3\"/><rect x=\"2\" y=\"36\" width=\"341\" height=\"170\" rx=\"7\" fill=\"#fff\" stroke=\"#8fa0ac\" stroke-width=\"1.6\"/><text x=\"109 120.6 132.1 143.7\" y=\"24\" font-size=\"21\" font-weight=\"700\" fill=\"#1B3A4B\" font-family=\"Consolas,Menlo,Courier New,monospace\">3F4D</text><text x=\"155.2 162.4 169.5 176.7\" y=\"27\" font-size=\"13.02\" font-weight=\"700\" fill=\"#1B3A4B\" font-family=\"Consolas,Menlo,Courier New,monospace\">(16)</text><text x=\"189.9\" y=\"24\" font-size=\"21\" font-weight=\"700\" fill=\"#1B3A4B\" font-family=\"Consolas,Menlo,Courier New,monospace\">=</text><text x=\"207.4\" y=\"24\" font-size=\"21\" font-weight=\"700\" fill=\"#1B3A4B\" font-family=\"Consolas,Menlo,Courier New,monospace\">X</text><text x=\"219 226.1 233.3 240.5\" y=\"27\" font-size=\"13.02\" font-weight=\"700\" fill=\"#1B3A4B\" font-family=\"Consolas,Menlo,Courier New,monospace\">(10)</text><text x=\"54.2 62.5 70.7 79\" y=\"70\" font-size=\"15\" font-weight=\"600\" fill=\"#1B3A4B\" font-family=\"Consolas,Menlo,Courier New,monospace\">3×16</text><text x=\"87.2\" y=\"63.25\" font-size=\"10.05\" font-weight=\"700\" fill=\"#C0283C\" font-family=\"Consolas,Menlo,Courier New,monospace\">3</text><text x=\"54.2 62.5 70.7 79\" y=\"98\" font-size=\"15\" font-weight=\"600\" fill=\"#1B3A4B\" font-family=\"Consolas,Menlo,Courier New,monospace\">3×16</text><text x=\"87.2\" y=\"91.25\" font-size=\"10.05\" font-weight=\"700\" fill=\"#C0283C\" font-family=\"Consolas,Menlo,Courier New,monospace\">3</text><text x=\"52.9 61.1 69.4 77.6 85.9\" y=\"126\" font-size=\"15\" font-weight=\"600\" fill=\"#1B3A4B\" font-family=\"Consolas,Menlo,Courier New,monospace\">12288</text><text x=\"100.9\" y=\"70\" font-size=\"15\" font-weight=\"600\" fill=\"#1B3A4B\" font-family=\"Consolas,Menlo,Courier New,monospace\">+</text><text x=\"120.2 128.5 136.7 145\" y=\"70\" font-size=\"15\" font-weight=\"600\" fill=\"#1B3A4B\" font-family=\"Consolas,Menlo,Courier New,monospace\">F×16</text><text x=\"153.2\" y=\"63.25\" font-size=\"10.05\" font-weight=\"700\" fill=\"#C0283C\" font-family=\"Consolas,Menlo,Courier New,monospace\">2</text><text x=\"100.9\" y=\"98\" font-size=\"15\" font-weight=\"600\" fill=\"#1B3A4B\" font-family=\"Consolas,Menlo,Courier New,monospace\">+</text><text x=\"116.1 124.4 132.6 140.9 149.1\" y=\"98\" font-size=\"15\" font-weight=\"600\" fill=\"#1B3A4B\" font-family=\"Consolas,Menlo,Courier New,monospace\">15×16</text><text x=\"157.4\" y=\"91.25\" font-size=\"10.05\" font-weight=\"700\" fill=\"#C0283C\" font-family=\"Consolas,Menlo,Courier New,monospace\">2</text><text x=\"100.9\" y=\"126\" font-size=\"15\" font-weight=\"600\" fill=\"#1B3A4B\" font-family=\"Consolas,Menlo,Courier New,monospace\">+</text><text x=\"123 131.3 139.5 147.8\" y=\"126\" font-size=\"15\" font-weight=\"600\" fill=\"#1B3A4B\" font-family=\"Consolas,Menlo,Courier New,monospace\">3840</text><text x=\"169.7\" y=\"70\" font-size=\"15\" font-weight=\"600\" fill=\"#1B3A4B\" font-family=\"Consolas,Menlo,Courier New,monospace\">+</text><text x=\"184.9 193.1 201.4 209.6\" y=\"70\" font-size=\"15\" font-weight=\"600\" fill=\"#1B3A4B\" font-family=\"Consolas,Menlo,Courier New,monospace\">4×16</text><text x=\"217.9\" y=\"63.25\" font-size=\"10.05\" font-weight=\"700\" fill=\"#C0283C\" font-family=\"Consolas,Menlo,Courier New,monospace\">1</text><text x=\"169.7\" y=\"98\" font-size=\"15\" font-weight=\"600\" fill=\"#1B3A4B\" font-family=\"Consolas,Menlo,Courier New,monospace\">+</text><text x=\"184.9 193.1 201.4 209.6\" y=\"98\" font-size=\"15\" font-weight=\"600\" fill=\"#1B3A4B\" font-family=\"Consolas,Menlo,Courier New,monospace\">4×16</text><text x=\"217.9\" y=\"91.25\" font-size=\"10.05\" font-weight=\"700\" fill=\"#C0283C\" font-family=\"Consolas,Menlo,Courier New,monospace\">1</text><text x=\"169.7\" y=\"126\" font-size=\"15\" font-weight=\"600\" fill=\"#1B3A4B\" font-family=\"Consolas,Menlo,Courier New,monospace\">+</text><text x=\"195.9 204.1\" y=\"126\" font-size=\"15\" font-weight=\"600\" fill=\"#1B3A4B\" font-family=\"Consolas,Menlo,Courier New,monospace\">64</text><text x=\"230.2\" y=\"70\" font-size=\"15\" font-weight=\"600\" fill=\"#1B3A4B\" font-family=\"Consolas,Menlo,Courier New,monospace\">+</text><text x=\"249.5 257.7 266 274.2\" y=\"70\" font-size=\"15\" font-weight=\"600\" fill=\"#1B3A4B\" font-family=\"Consolas,Menlo,Courier New,monospace\">D×16</text><text x=\"282.5\" y=\"63.25\" font-size=\"10.05\" font-weight=\"700\" fill=\"#C0283C\" font-family=\"Consolas,Menlo,Courier New,monospace\">0</text><text x=\"230.2\" y=\"98\" font-size=\"15\" font-weight=\"600\" fill=\"#1B3A4B\" font-family=\"Consolas,Menlo,Courier New,monospace\">+</text><text x=\"245.4 253.6 261.9 270.1 278.4\" y=\"98\" font-size=\"15\" font-weight=\"600\" fill=\"#1B3A4B\" font-family=\"Consolas,Menlo,Courier New,monospace\">13×16</text><text x=\"286.6\" y=\"91.25\" font-size=\"10.05\" font-weight=\"700\" fill=\"#C0283C\" font-family=\"Consolas,Menlo,Courier New,monospace\">0</text><text x=\"230.2\" y=\"126\" font-size=\"15\" font-weight=\"600\" fill=\"#1B3A4B\" font-family=\"Consolas,Menlo,Courier New,monospace\">+</text><text x=\"260.5 268.8\" y=\"126\" font-size=\"15\" font-weight=\"600\" fill=\"#1B3A4B\" font-family=\"Consolas,Menlo,Courier New,monospace\">13</text><text x=\"24 33.4 42.7 52 61.4 70.8 80.1\" y=\"162\" font-size=\"17\" font-weight=\"600\" fill=\"#1B3A4B\" font-family=\"Consolas,Menlo,Courier New,monospace\">= 16205</text><text x=\"24 34.5 44.9 55.4\" y=\"192\" font-size=\"19\" font-weight=\"700\" fill=\"#1B3A4B\" font-family=\"Consolas,Menlo,Courier New,monospace\">3F4D</text><text x=\"65.8 72.3 78.8 85.2\" y=\"195\" font-size=\"11.78\" font-weight=\"700\" fill=\"#1B3A4B\" font-family=\"Consolas,Menlo,Courier New,monospace\">(16)</text><text x=\"97.7\" y=\"192\" font-size=\"19\" font-weight=\"700\" fill=\"#1B3A4B\" font-family=\"Consolas,Menlo,Courier New,monospace\">=</text><text x=\"114.2 124.6 135.1 145.5 156\" y=\"192\" font-size=\"19\" font-weight=\"700\" fill=\"#1B3A4B\" font-family=\"Consolas,Menlo,Courier New,monospace\">16205</text><text x=\"166.4 172.9 179.4 185.9\" y=\"195\" font-size=\"11.78\" font-weight=\"700\" fill=\"#1B3A4B\" font-family=\"Consolas,Menlo,Courier New,monospace\">(10)</text></svg>"
+    },
+    {
+      "type": "heading",
+      "level": 3,
+      "text": {
+        "en": "Ex. Convert the fractional Hexadecimal 42A.12₁₆ into Decimal number",
+        "ar": "مثال: حوّل العدد السداسي عشر الكسري 42A.12₁₆ إلى عدد عشري"
+      }
+    },
+    {
+      "type": "svg",
+      "xml": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 520 212\" direction=\"ltr\" ><rect x=\"0\" y=\"0\" width=\"520\" height=\"212\" rx=\"9\" fill=\"#E6EEF3\"/><rect x=\"2\" y=\"36\" width=\"516\" height=\"172\" rx=\"7\" fill=\"#fff\" stroke=\"#8fa0ac\" stroke-width=\"1.6\"/><text x=\"185 196.5 208.1 219.6 231.2 242.7\" y=\"24\" font-size=\"21\" font-weight=\"700\" fill=\"#1B3A4B\" font-family=\"Consolas,Menlo,Courier New,monospace\">42A.12</text><text x=\"254.3 261.4 268.6 275.8\" y=\"27\" font-size=\"13.02\" font-weight=\"700\" fill=\"#1B3A4B\" font-family=\"Consolas,Menlo,Courier New,monospace\">(16)</text><text x=\"288.9\" y=\"24\" font-size=\"21\" font-weight=\"700\" fill=\"#1B3A4B\" font-family=\"Consolas,Menlo,Courier New,monospace\">=</text><text x=\"306.5\" y=\"24\" font-size=\"21\" font-weight=\"700\" fill=\"#1B3A4B\" font-family=\"Consolas,Menlo,Courier New,monospace\">X</text><text x=\"318 325.2 332.3 339.5\" y=\"27\" font-size=\"13.02\" font-weight=\"700\" fill=\"#1B3A4B\" font-family=\"Consolas,Menlo,Courier New,monospace\">(10)</text><text x=\"84.1\" y=\"62\" font-size=\"18.975\" font-weight=\"800\" fill=\"#0E7C6B\" font-family=\"Consolas,Menlo,Courier New,monospace\">4</text><text x=\"67.1 76.6 86 95.5\" y=\"92\" font-size=\"17.25\" font-weight=\"600\" fill=\"#1B3A4B\" font-family=\"Consolas,Menlo,Courier New,monospace\">4×16</text><text x=\"105\" y=\"84.2375\" font-size=\"11.557500000000001\" font-weight=\"700\" fill=\"#C0283C\" font-family=\"Consolas,Menlo,Courier New,monospace\">2</text><text x=\"70.3 79.7 89.2 98.7\" y=\"128\" font-size=\"17.25\" font-weight=\"600\" fill=\"#1B3A4B\" font-family=\"Consolas,Menlo,Courier New,monospace\">1024</text><text x=\"153.6\" y=\"62\" font-size=\"18.975\" font-weight=\"800\" fill=\"#0E7C6B\" font-family=\"Consolas,Menlo,Courier New,monospace\">2</text><text x=\"119.2\" y=\"92\" font-size=\"17.25\" font-weight=\"600\" fill=\"#1B3A4B\" font-family=\"Consolas,Menlo,Courier New,monospace\">+</text><text x=\"136.6 146.1 155.6 165.1\" y=\"92\" font-size=\"17.25\" font-weight=\"600\" fill=\"#1B3A4B\" font-family=\"Consolas,Menlo,Courier New,monospace\">2×16</text><text x=\"174.6\" y=\"84.2375\" font-size=\"11.557500000000001\" font-weight=\"700\" fill=\"#C0283C\" font-family=\"Consolas,Menlo,Courier New,monospace\">1</text><text x=\"119.2\" y=\"128\" font-size=\"17.25\" font-weight=\"600\" fill=\"#1B3A4B\" font-family=\"Consolas,Menlo,Courier New,monospace\">+</text><text x=\"149.3 158.8\" y=\"128\" font-size=\"17.25\" font-weight=\"600\" fill=\"#1B3A4B\" font-family=\"Consolas,Menlo,Courier New,monospace\">32</text><text x=\"227.9\" y=\"62\" font-size=\"18.975\" font-weight=\"800\" fill=\"#0E7C6B\" font-family=\"Consolas,Menlo,Courier New,monospace\">A</text><text x=\"188.8\" y=\"92\" font-size=\"17.25\" font-weight=\"600\" fill=\"#1B3A4B\" font-family=\"Consolas,Menlo,Courier New,monospace\">+</text><text x=\"206.2 215.7 225.2 234.7 244.2\" y=\"92\" font-size=\"17.25\" font-weight=\"600\" fill=\"#1B3A4B\" font-family=\"Consolas,Menlo,Courier New,monospace\">10×16</text><text x=\"253.7\" y=\"84.2375\" font-size=\"11.557500000000001\" font-weight=\"700\" fill=\"#C0283C\" font-family=\"Consolas,Menlo,Courier New,monospace\">0</text><text x=\"188.8\" y=\"128\" font-size=\"17.25\" font-weight=\"600\" fill=\"#1B3A4B\" font-family=\"Consolas,Menlo,Courier New,monospace\">+</text><text x=\"223.6 233.1\" y=\"128\" font-size=\"17.25\" font-weight=\"600\" fill=\"#1B3A4B\" font-family=\"Consolas,Menlo,Courier New,monospace\">10</text><text x=\"308.6\" y=\"62\" font-size=\"18.975\" font-weight=\"800\" fill=\"#0E7C6B\" font-family=\"Consolas,Menlo,Courier New,monospace\">1</text><text x=\"268.6\" y=\"62\" font-size=\"18.975\" font-weight=\"800\" fill=\"#0E7C6B\" font-family=\"Consolas,Menlo,Courier New,monospace\">.</text><text x=\"267.8\" y=\"92\" font-size=\"17.25\" font-weight=\"600\" fill=\"#1B3A4B\" font-family=\"Consolas,Menlo,Courier New,monospace\">+</text><text x=\"288.4 297.9 307.4 316.9\" y=\"92\" font-size=\"17.25\" font-weight=\"600\" fill=\"#1B3A4B\" font-family=\"Consolas,Menlo,Courier New,monospace\">1×16</text><text x=\"326.4 332.7\" y=\"84.2375\" font-size=\"11.557500000000001\" font-weight=\"700\" fill=\"#C0283C\" font-family=\"Consolas,Menlo,Courier New,monospace\">-1</text><text x=\"267.8\" y=\"128\" font-size=\"17.25\" font-weight=\"600\" fill=\"#1B3A4B\" font-family=\"Consolas,Menlo,Courier New,monospace\">+</text><text x=\"285.3 294.8 304.3 313.8 323.2 332.7\" y=\"128\" font-size=\"17.25\" font-weight=\"600\" fill=\"#1B3A4B\" font-family=\"Consolas,Menlo,Courier New,monospace\">0.0625</text><text x=\"405\" y=\"62\" font-size=\"18.975\" font-weight=\"800\" fill=\"#0E7C6B\" font-family=\"Consolas,Menlo,Courier New,monospace\">2</text><text x=\"350\" y=\"92\" font-size=\"17.25\" font-weight=\"600\" fill=\"#1B3A4B\" font-family=\"Consolas,Menlo,Courier New,monospace\">+</text><text x=\"384.9 394.4 403.9 413.3\" y=\"92\" font-size=\"17.25\" font-weight=\"600\" fill=\"#1B3A4B\" font-family=\"Consolas,Menlo,Courier New,monospace\">2×16</text><text x=\"422.8 429.2\" y=\"84.2375\" font-size=\"11.557500000000001\" font-weight=\"700\" fill=\"#C0283C\" font-family=\"Consolas,Menlo,Courier New,monospace\">-2</text><text x=\"350\" y=\"128\" font-size=\"17.25\" font-weight=\"600\" fill=\"#1B3A4B\" font-family=\"Consolas,Menlo,Courier New,monospace\">+</text><text x=\"367.5 377 386.5 396 405.5 415 424.4 433.9 443.4\" y=\"128\" font-size=\"17.25\" font-weight=\"600\" fill=\"#1B3A4B\" font-family=\"Consolas,Menlo,Courier New,monospace\">0.0078125</text><text x=\"24 33.4 42.7 52 61.4 70.8 80.1 89.5 98.8 108.2 117.5 126.9 136.2 145.6\" y=\"164\" font-size=\"17\" font-weight=\"600\" fill=\"#1B3A4B\" font-family=\"Consolas,Menlo,Courier New,monospace\">= 1066.0703125</text><text x=\"24 34.5 44.9 55.4 65.8 76.3\" y=\"194\" font-size=\"19\" font-weight=\"700\" fill=\"#1B3A4B\" font-family=\"Consolas,Menlo,Courier New,monospace\">42A.12</text><text x=\"86.7 93.2 99.7 106.1\" y=\"197\" font-size=\"11.78\" font-weight=\"700\" fill=\"#1B3A4B\" font-family=\"Consolas,Menlo,Courier New,monospace\">(16)</text><text x=\"118.6\" y=\"194\" font-size=\"19\" font-weight=\"700\" fill=\"#1B3A4B\" font-family=\"Consolas,Menlo,Courier New,monospace\">=</text><text x=\"135.1 145.5 156 166.4 176.9 187.3 197.8 208.2 218.7 229.1 239.6 250\" y=\"194\" font-size=\"19\" font-weight=\"700\" fill=\"#1B3A4B\" font-family=\"Consolas,Menlo,Courier New,monospace\">1066.0703125</text><text x=\"260.5 266.9 273.4 279.9\" y=\"197\" font-size=\"11.78\" font-weight=\"700\" fill=\"#1B3A4B\" font-family=\"Consolas,Menlo,Courier New,monospace\">(10)</text></svg>"
+    },
+    {
+      "type": "heading",
+      "level": 2,
+      "text": {
+        "en": "Homework",
+        "ar": "الواجب المنزلي"
+      }
+    },
+    {
+      "type": "paragraph",
+      "text": {
+        "en": "**Convert To...**",
+        "ar": "**حوّل إلى...**"
+      }
+    },
+    {
+      "type": "table",
+      "headers": [
+        {
+          "en": "System",
+          "ar": "النظام"
+        },
+        {
+          "en": "System",
+          "ar": "النظام"
+        },
+        {
+          "en": "System",
+          "ar": "النظام"
+        },
+        {
+          "en": "System",
+          "ar": "النظام"
+        },
+        {
+          "en": "Decimal",
+          "ar": "العشري"
+        },
+        {
+          "en": "Decimal",
+          "ar": "العشري"
+        },
+        {
+          "en": "Decimal",
+          "ar": "العشري"
+        }
+      ],
+      "rows": [
+        [
+          {
+            "en": "Binary",
+            "ar": "الثنائي"
+          },
+          {
+            "en": "100101",
+            "ar": "100101"
+          },
+          {
+            "en": "1001.101",
+            "ar": "1001.101"
+          },
+          {
+            "en": "1000.01",
+            "ar": "1000.01"
+          },
+          {
+            "en": "…",
+            "ar": "…"
+          },
+          {
+            "en": "…",
+            "ar": "…"
+          },
+          {
+            "en": "…",
+            "ar": "…"
+          }
+        ],
+        [
+          {
+            "en": "Octal",
+            "ar": "الثماني"
+          },
+          {
+            "en": "3245",
+            "ar": "3245"
+          },
+          {
+            "en": "32.57",
+            "ar": "32.57"
+          },
+          {
+            "en": "44.172",
+            "ar": "44.172"
+          },
+          {
+            "en": "…",
+            "ar": "…"
+          },
+          {
+            "en": "…",
+            "ar": "…"
+          },
+          {
+            "en": "…",
+            "ar": "…"
+          }
+        ],
+        [
+          {
+            "en": "Hexadecimal",
+            "ar": "السداسي عشر"
+          },
+          {
+            "en": "5C9",
+            "ar": "5C9"
+          },
+          {
+            "en": "4A2.D",
+            "ar": "4A2.D"
+          },
+          {
+            "en": "9FF.4C",
+            "ar": "9FF.4C"
+          },
+          {
+            "en": "…",
+            "ar": "…"
+          },
+          {
+            "en": "…",
+            "ar": "…"
+          },
+          {
+            "en": "…",
+            "ar": "…"
+          }
+        ]
+      ]
+    },
+    {
+      "type": "paragraph",
+      "text": {
+        "en": "**Don’t use a calculator!**",
+        "ar": "**لا تستخدم الآلة الحاسبة!**"
+      }
+    }
+  ],
+  "quiz": [
+    {
+      "type": "mcq",
+      "prompt": {
+        "en": "What is the first step when converting a binary number into decimal?",
+        "ar": "ما الخطوة الأولى عند تحويل عدد ثنائي إلى عشري؟"
+      },
+      "options": [
+        {
+          "en": "Divide the number by 2",
+          "ar": "نقسم العدد على 2"
+        },
+        {
+          "en": "Multiply each bit by 2ⁿ",
+          "ar": "نضرب كل بت في 2ⁿ"
+        },
+        {
+          "en": "Add all the bits together",
+          "ar": "نجمع كل البتات معاً"
+        },
+        {
+          "en": "Multiply each bit by 10",
+          "ar": "نضرب كل بت في 10"
+        }
+      ],
+      "correct": 1,
+      "explanation": {
+        "en": "The technique starts by multiplying each bit by 2ⁿ, where n is the weight of the bit.",
+        "ar": "يبدأ الأسلوب بضرب كل بت في 2ⁿ، حيث n هو وزن البت."
+      },
+      "optionExplanations": [
+        {
+          "en": "Dividing by 2 is for the opposite direction, decimal to binary.",
+          "ar": "القسمة على 2 هي للاتجاه المعاكس، من العشري إلى الثنائي."
+        },
+        null,
+        {
+          "en": "Adding the bits alone ignores the value of each place.",
+          "ar": "جمع البتات وحدها يهمل قيمة كل مرتبة."
+        },
+        {
+          "en": "We multiply by powers of the base of the given number, which is 2.",
+          "ar": "نضرب في قوى أساس العدد المعطى، وهو 2."
+        }
+      ]
+    },
+    {
+      "type": "mcq",
+      "prompt": {
+        "en": "What is the “weight” of a bit?",
+        "ar": "ما هو «وزن» البت؟"
+      },
+      "options": [
+        {
+          "en": "Whether it is 0 or 1",
+          "ar": "كونه 0 أو 1"
+        },
+        {
+          "en": "The number of bits in the number",
+          "ar": "عدد البتات في العدد"
+        },
+        {
+          "en": "The sum of the bits before it",
+          "ar": "مجموع البتات التي قبله"
+        },
+        {
+          "en": "Its position in the number",
+          "ar": "موقعه في العدد"
+        }
+      ],
+      "correct": 3,
+      "explanation": {
+        "en": "The weight is the position of the bit, starting from 0 on the right.",
+        "ar": "الوزن هو موقع البت، بدءاً من 0 من جهة اليمين."
+      },
+      "optionExplanations": [
+        {
+          "en": "That is the value of the bit itself, not its weight.",
+          "ar": "هذه قيمة البت نفسه وليست وزنه."
+        },
+        {
+          "en": "The number of bits is one for the whole number, but each bit has its own weight.",
+          "ar": "عدد البتات واحد للعدد كله، بينما لكل بت وزنه الخاص."
+        },
+        {
+          "en": "The weight does not depend on the other bits.",
+          "ar": "الوزن لا يعتمد على البتات الأخرى."
+        },
+        null
+      ]
+    },
+    {
+      "type": "mcq",
+      "prompt": {
+        "en": "Where does the weight 0 begin in an integer?",
+        "ar": "من أين يبدأ الوزن 0 في العدد الصحيح؟"
+      },
+      "options": [
+        {
+          "en": "From the first digit on the right",
+          "ar": "من أول رقم في اليمين"
+        },
+        {
+          "en": "From the first digit on the left",
+          "ar": "من أول رقم في اليسار"
+        },
+        {
+          "en": "From the middle digit",
+          "ar": "من الرقم الأوسط"
+        },
+        {
+          "en": "From the first digit that is not zero",
+          "ar": "من أول رقم ليس صفراً"
+        }
+      ],
+      "correct": 0,
+      "explanation": {
+        "en": "The positions are counted starting from 0 on the right.",
+        "ar": "تُعدّ المواقع بدءاً من 0 من جهة اليمين."
+      },
+      "optionExplanations": [
+        null,
+        {
+          "en": "The digit on the left has the biggest weight.",
+          "ar": "الرقم الذي في اليسار له أكبر وزن."
+        },
+        {
+          "en": "The middle has no special role in counting the weights.",
+          "ar": "ليس للوسط دور خاص في عدّ الأوزان."
+        },
+        {
+          "en": "Zeros also take a place and a weight.",
+          "ar": "الأصفار أيضاً تشغل مرتبة ولها وزن."
+        }
+      ]
+    },
+    {
+      "type": "truefalse",
+      "prompt": {
+        "en": "A bit whose value is 0 adds nothing to the decimal sum.",
+        "ar": "البت الذي قيمته 0 لا يضيف شيئاً إلى المجموع العشري."
+      },
+      "options": [
+        {
+          "en": "True",
+          "ar": "صح"
+        },
+        {
+          "en": "False",
+          "ar": "خطأ"
+        }
+      ],
+      "correct": 0,
+      "explanation": {
+        "en": "0 multiplied by any power of 2 is 0.",
+        "ar": "0 مضروباً في أي قوة للعدد 2 يساوي 0."
+      },
+      "optionExplanations": [
+        null,
+        {
+          "en": "0 × 2ⁿ is always 0, so the bit really adds nothing.",
+          "ar": "ناتج 0 × 2ⁿ هو 0 دائماً، فالبت لا يضيف شيئاً فعلاً."
+        }
+      ]
+    },
+    {
+      "type": "mcq",
+      "prompt": {
+        "en": "101011₂ equals which decimal number?",
+        "ar": "العدد 101011₂ يساوي أي عدد عشري؟"
+      },
+      "options": [
+        {
+          "en": "22",
+          "ar": "22"
+        },
+        {
+          "en": "86",
+          "ar": "86"
+        },
+        {
+          "en": "43",
+          "ar": "43"
+        },
+        {
+          "en": "53",
+          "ar": "53"
+        }
+      ],
+      "correct": 2,
+      "explanation": {
+        "en": "32 + 0 + 8 + 0 + 2 + 1 = 43.",
+        "ar": "32 + 0 + 8 + 0 + 2 + 1 = 43."
+      },
+      "optionExplanations": [
+        {
+          "en": "22 is the result of 10110₂.",
+          "ar": "22 هو ناتج 10110₂."
+        },
+        {
+          "en": "86 comes from starting the weights from 1 instead of 0.",
+          "ar": "نحصل على 86 إذا بدأنا الأوزان من 1 بدل 0."
+        },
+        null,
+        {
+          "en": "53 is what you get if you count the weights from the left.",
+          "ar": "نحصل على 53 إذا عددنا الأوزان من جهة اليسار."
+        }
+      ]
+    },
+    {
+      "type": "mcq",
+      "prompt": {
+        "en": "In 10110₂, what is the weight of the first bit on the left?",
+        "ar": "في العدد 10110₂، ما وزن أول بت من جهة اليسار؟"
+      },
+      "options": [
+        {
+          "en": "5",
+          "ar": "5"
+        },
+        {
+          "en": "16",
+          "ar": "16"
+        },
+        {
+          "en": "0",
+          "ar": "0"
+        },
+        {
+          "en": "4",
+          "ar": "4"
+        }
+      ],
+      "correct": 3,
+      "explanation": {
+        "en": "There are five bits, so the weights are 4, 3, 2, 1, 0.",
+        "ar": "فيه خمسة بتات، فالأوزان هي 4 و3 و2 و1 و0."
+      },
+      "optionExplanations": [
+        {
+          "en": "5 is the number of bits; the weights start from 0, so the biggest is 4.",
+          "ar": "5 هو عدد البتات، والأوزان تبدأ من 0، فأكبرها 4."
+        },
+        {
+          "en": "16 is the value 2⁴, not the weight.",
+          "ar": "16 هو القيمة 2⁴ وليس الوزن."
+        },
+        {
+          "en": "The weight 0 belongs to the last bit on the right.",
+          "ar": "الوزن 0 هو لآخر بت في اليمين."
+        },
+        null
+      ]
+    },
+    {
+      "type": "mcq",
+      "prompt": {
+        "en": "The first bit after the point in a binary number is multiplied by:",
+        "ar": "أول بت بعد الفاصلة في العدد الثنائي يُضرب في:"
+      },
+      "options": [
+        {
+          "en": "2⁰",
+          "ar": "2⁰"
+        },
+        {
+          "en": "2⁻¹",
+          "ar": "2⁻¹"
+        },
+        {
+          "en": "2¹",
+          "ar": "2¹"
+        },
+        {
+          "en": "2⁻²",
+          "ar": "2⁻²"
+        }
+      ],
+      "correct": 1,
+      "explanation": {
+        "en": "After weight 0 the weights continue with −1, −2, −3.",
+        "ar": "بعد الوزن 0 تستمر الأوزان: سالب 1، سالب 2، سالب 3."
+      },
+      "optionExplanations": [
+        {
+          "en": "2⁰ belongs to the bit just before the point.",
+          "ar": "2⁰ هو للبت الذي قبل الفاصلة مباشرة."
+        },
+        null,
+        {
+          "en": "2¹ belongs to the second bit before the point.",
+          "ar": "2¹ هو للبت الثاني قبل الفاصلة."
+        },
+        {
+          "en": "2⁻² belongs to the second bit after the point.",
+          "ar": "2⁻² هو للبت الثاني بعد الفاصلة."
+        }
+      ]
+    },
+    {
+      "type": "mcq",
+      "prompt": {
+        "en": "What does the part .011 add in 1010.011₂?",
+        "ar": "كم يضيف الجزء الكسري ‎.011 في العدد 1010.011₂؟"
+      },
+      "options": [
+        {
+          "en": "0.11",
+          "ar": "0.11"
+        },
+        {
+          "en": "0.75",
+          "ar": "0.75"
+        },
+        {
+          "en": "0.375",
+          "ar": "0.375"
+        },
+        {
+          "en": "3",
+          "ar": "3"
+        }
+      ],
+      "correct": 2,
+      "explanation": {
+        "en": "0 + 0.25 + 0.125 = 0.375.",
+        "ar": "0 + 0.25 + 0.125 = 0.375."
+      },
+      "optionExplanations": [
+        {
+          "en": "The bits cannot be copied as decimal digits.",
+          "ar": "لا يمكن نقل البتات كأنها أرقام عشرية."
+        },
+        {
+          "en": "0.75 is .11, without the 0 after the point.",
+          "ar": "0.75 هو ناتج إهمال الصفر الذي بعد الفاصلة."
+        },
+        null,
+        {
+          "en": "011 before the point is 3, but after the point the weights are negative.",
+          "ar": "011 قبل الفاصلة يساوي 3، لكن الأوزان بعد الفاصلة سالبة."
+        }
+      ]
+    },
+    {
+      "type": "mcq",
+      "prompt": {
+        "en": "Which value equals 2⁻³?",
+        "ar": "أي قيمة تساوي 2⁻³؟"
+      },
+      "options": [
+        {
+          "en": "0.125",
+          "ar": "0.125"
+        },
+        {
+          "en": "−8",
+          "ar": "سالب 8"
+        },
+        {
+          "en": "0.25",
+          "ar": "0.25"
+        },
+        {
+          "en": "−6",
+          "ar": "سالب 6"
+        }
+      ],
+      "correct": 0,
+      "explanation": {
+        "en": "2⁻³ = 1 ÷ 8 = 0.125.",
+        "ar": "2⁻³ = 1 ÷ 8 = 0.125."
+      },
+      "optionExplanations": [
+        null,
+        {
+          "en": "A negative power does not give a negative number.",
+          "ar": "القوة السالبة لا تعطي عدداً سالباً."
+        },
+        {
+          "en": "0.25 is 2⁻².",
+          "ar": "0.25 هو 2⁻²."
+        },
+        {
+          "en": "A power is not a multiplication of 2 by 3.",
+          "ar": "القوة ليست ضرب 2 في 3."
+        }
+      ]
+    },
+    {
+      "type": "truefalse",
+      "prompt": {
+        "en": "In a binary integer, a last bit of 1 means the decimal number is odd.",
+        "ar": "في العدد الثنائي الصحيح، إذا كان البت الأخير 1 فالعدد العشري فردي."
+      },
+      "options": [
+        {
+          "en": "True",
+          "ar": "صح"
+        },
+        {
+          "en": "False",
+          "ar": "خطأ"
+        }
+      ],
+      "correct": 0,
+      "explanation": {
+        "en": "The last bit is worth 1 and all the other places are even: 2, 4, 8, 16 …",
+        "ar": "البت الأخير يساوي 1، وكل المراتب الأخرى زوجية: 2 و4 و8 و16."
+      },
+      "optionExplanations": [
+        null,
+        {
+          "en": "All places except the last are even, so a final 1 always makes the sum odd.",
+          "ar": "كل المراتب عدا الأخيرة زوجية، فالواحد في النهاية يجعل المجموع فردياً دائماً."
+        }
+      ]
+    },
+    {
+      "type": "mcq",
+      "prompt": {
+        "en": "What is the largest decimal value of a 4-bit binary integer?",
+        "ar": "ما أكبر قيمة عشرية لعدد ثنائي صحيح من 4 بتات؟"
+      },
+      "options": [
+        {
+          "en": "16",
+          "ar": "16"
+        },
+        {
+          "en": "15",
+          "ar": "15"
+        },
+        {
+          "en": "8",
+          "ar": "8"
+        },
+        {
+          "en": "1111",
+          "ar": "1111"
+        }
+      ],
+      "correct": 1,
+      "explanation": {
+        "en": "1111₂ = 8 + 4 + 2 + 1 = 15.",
+        "ar": "1111₂ = 8 + 4 + 2 + 1 = 15."
+      },
+      "optionExplanations": [
+        {
+          "en": "16 is 10000₂, which needs five bits.",
+          "ar": "16 هو 10000₂ ويحتاج خمسة بتات."
+        },
+        null,
+        {
+          "en": "8 is only the value of the first bit, 1000₂.",
+          "ar": "8 هي قيمة البت الأول فقط، 1000₂."
+        },
+        {
+          "en": "1111 is how it is written in binary, not its decimal value.",
+          "ar": "1111 هي كتابته بالثنائي وليست قيمته العشرية."
+        }
+      ]
+    },
+    {
+      "type": "mcq",
+      "prompt": {
+        "en": "Which of these cannot be a binary number?",
+        "ar": "أي مما يأتي لا يمكن أن يكون عدداً ثنائياً؟"
+      },
+      "options": [
+        {
+          "en": "1001.101",
+          "ar": "1001.101"
+        },
+        {
+          "en": "100101",
+          "ar": "100101"
+        },
+        {
+          "en": "1000.01",
+          "ar": "1000.01"
+        },
+        {
+          "en": "1021",
+          "ar": "1021"
+        }
+      ],
+      "correct": 3,
+      "explanation": {
+        "en": "A binary number uses only the digits 0 and 1.",
+        "ar": "العدد الثنائي يستخدم الرقمين 0 و1 فقط."
+      },
+      "optionExplanations": [
+        {
+          "en": "It uses only 0 and 1; a point is allowed.",
+          "ar": "فيه 0 و1 فقط، والفاصلة مسموحة."
+        },
+        {
+          "en": "It uses only 0 and 1.",
+          "ar": "فيه 0 و1 فقط."
+        },
+        {
+          "en": "It uses only 0 and 1; a point is allowed.",
+          "ar": "فيه 0 و1 فقط، والفاصلة مسموحة."
+        },
+        null
+      ]
+    },
+    {
+      "type": "mcq",
+      "prompt": {
+        "en": "In octal-to-decimal conversion, each digit is multiplied by:",
+        "ar": "عند التحويل من الثماني إلى العشري، يُضرب كل رقم في:"
+      },
+      "options": [
+        {
+          "en": "8ⁿ",
+          "ar": "8ⁿ"
+        },
+        {
+          "en": "2ⁿ",
+          "ar": "2ⁿ"
+        },
+        {
+          "en": "16ⁿ",
+          "ar": "16ⁿ"
+        },
+        {
+          "en": "n⁸",
+          "ar": "n⁸"
+        }
+      ],
+      "correct": 0,
+      "explanation": {
+        "en": "The base of octal is 8, so the places are powers of 8.",
+        "ar": "أساس الثماني هو 8، فالمراتب هي قوى العدد 8."
+      },
+      "optionExplanations": [
+        null,
+        {
+          "en": "2ⁿ is for binary.",
+          "ar": "2ⁿ هي للثنائي."
+        },
+        {
+          "en": "16ⁿ is for hexadecimal.",
+          "ar": "16ⁿ هي للسداسي عشر."
+        },
+        {
+          "en": "The base is raised to the weight, not the opposite.",
+          "ar": "الأساس هو الذي يُرفع لقوة الوزن، وليس العكس."
+        }
+      ]
+    },
+    {
+      "type": "mcq",
+      "prompt": {
+        "en": "How much does the digit 7 contribute in 724₈?",
+        "ar": "كم يساهم الرقم 7 في العدد 724₈؟"
+      },
+      "options": [
+        {
+          "en": "700",
+          "ar": "700"
+        },
+        {
+          "en": "56",
+          "ar": "56"
+        },
+        {
+          "en": "448",
+          "ar": "448"
+        },
+        {
+          "en": "112",
+          "ar": "112"
+        }
+      ],
+      "correct": 2,
+      "explanation": {
+        "en": "7 × 8² = 7 × 64 = 448.",
+        "ar": "7 × 8² = 7 × 64 = 448."
+      },
+      "optionExplanations": [
+        {
+          "en": "700 would be its value in the decimal system.",
+          "ar": "700 هي قيمته لو كان العدد عشرياً."
+        },
+        {
+          "en": "56 is 7 × 8¹, but the weight of the 7 is 2.",
+          "ar": "56 هو 7 × 8¹، لكن وزن الرقم 7 هو 2."
+        },
+        null,
+        {
+          "en": "8² means 8 × 8 = 64, not 8 × 2 = 16.",
+          "ar": "8² تعني 8 × 8 = 64، وليس 8 × 2 = 16."
+        }
+      ]
+    },
+    {
+      "type": "mcq",
+      "prompt": {
+        "en": "What is the correct decimal value of 724₈?",
+        "ar": "ما القيمة العشرية الصحيحة للعدد 724₈؟"
+      },
+      "options": [
+        {
+          "en": "43",
+          "ar": "43"
+        },
+        {
+          "en": "464",
+          "ar": "464"
+        },
+        {
+          "en": "724",
+          "ar": "724"
+        },
+        {
+          "en": "468",
+          "ar": "468"
+        }
+      ],
+      "correct": 3,
+      "explanation": {
+        "en": "448 + 16 + 4 = 468.",
+        "ar": "448 + 16 + 4 = 468."
+      },
+      "optionExplanations": [
+        {
+          "en": "43 is the result of 101011₂; it is printed here in the booklet by mistake.",
+          "ar": "43 هو ناتج 101011₂، وقد طُبع هنا في الملزمة بالخطأ."
+        },
+        {
+          "en": "464 is 448 + 16, without the last digit 4.",
+          "ar": "464 هو 448 + 16 دون الرقم الأخير 4."
+        },
+        {
+          "en": "The digits stay the same only if the base is also 10.",
+          "ar": "تبقى الأرقام كما هي فقط إذا كان الأساس 10."
+        },
+        null
+      ]
+    },
+    {
+      "type": "mcq",
+      "prompt": {
+        "en": "In 3462₈, which term gives 1536?",
+        "ar": "في العدد 3462₈، أي حد يعطي 1536؟"
+      },
+      "options": [
+        {
+          "en": "4 × 8²",
+          "ar": "4 × 8²"
+        },
+        {
+          "en": "3 × 8³",
+          "ar": "3 × 8³"
+        },
+        {
+          "en": "6 × 8¹",
+          "ar": "6 × 8¹"
+        },
+        {
+          "en": "3 × 8⁴",
+          "ar": "3 × 8⁴"
+        }
+      ],
+      "correct": 1,
+      "explanation": {
+        "en": "3 × 512 = 1536.",
+        "ar": "3 × 512 = 1536."
+      },
+      "optionExplanations": [
+        {
+          "en": "4 × 64 = 256.",
+          "ar": "4 × 64 = 256."
+        },
+        null,
+        {
+          "en": "6 × 8 = 48.",
+          "ar": "6 × 8 = 48."
+        },
+        {
+          "en": "3 × 4096 = 12288; the first of four digits has the weight 3, not 4.",
+          "ar": "3 × 4096 = 12288، ووزن الرقم الأول من أربعة أرقام هو 3 وليس 4."
+        }
+      ]
+    },
+    {
+      "type": "mcq",
+      "prompt": {
+        "en": "Which of these cannot be an octal number?",
+        "ar": "أي مما يأتي لا يمكن أن يكون عدداً ثمانياً؟"
+      },
+      "options": [
+        {
+          "en": "3245",
+          "ar": "3245"
+        },
+        {
+          "en": "44.172",
+          "ar": "44.172"
+        },
+        {
+          "en": "385",
+          "ar": "385"
+        },
+        {
+          "en": "101",
+          "ar": "101"
+        }
+      ],
+      "correct": 2,
+      "explanation": {
+        "en": "Octal digits go from 0 to 7, and 385 contains an 8.",
+        "ar": "أرقام الثماني من 0 إلى 7، والعدد 385 فيه الرقم 8."
+      },
+      "optionExplanations": [
+        {
+          "en": "All its digits are smaller than 8.",
+          "ar": "كل أرقامه أصغر من 8."
+        },
+        {
+          "en": "All its digits are smaller than 8.",
+          "ar": "كل أرقامه أصغر من 8."
+        },
+        null,
+        {
+          "en": "0 and 1 are octal digits too.",
+          "ar": "0 و1 من أرقام الثماني أيضاً."
+        }
+      ]
+    },
+    {
+      "type": "mcq",
+      "prompt": {
+        "en": "What is 8⁻¹ in decimal?",
+        "ar": "كم يساوي 8⁻¹ بالعشري؟"
+      },
+      "options": [
+        {
+          "en": "0.125",
+          "ar": "0.125"
+        },
+        {
+          "en": "0.8",
+          "ar": "0.8"
+        },
+        {
+          "en": "0.015625",
+          "ar": "0.015625"
+        },
+        {
+          "en": "−8",
+          "ar": "سالب 8"
+        }
+      ],
+      "correct": 0,
+      "explanation": {
+        "en": "8⁻¹ = 1 ÷ 8 = 0.125.",
+        "ar": "8⁻¹ = 1 ÷ 8 = 0.125."
+      },
+      "optionExplanations": [
+        null,
+        {
+          "en": "0.8 is 8 ÷ 10, not 1 ÷ 8.",
+          "ar": "0.8 هو 8 ÷ 10 وليس 1 ÷ 8."
+        },
+        {
+          "en": "0.015625 is 8⁻².",
+          "ar": "0.015625 هو 8⁻²."
+        },
+        {
+          "en": "The minus sign is in the power; it means one divided by 8.",
+          "ar": "الإشارة السالبة في الأس، وتعني واحداً مقسوماً على 8."
+        }
+      ]
+    },
+    {
+      "type": "mcq",
+      "prompt": {
+        "en": "What is the integer part of 362.35₈ in decimal?",
+        "ar": "ما الجزء الصحيح من 362.35₈ بالعشري؟"
+      },
+      "options": [
+        {
+          "en": "362",
+          "ar": "362"
+        },
+        {
+          "en": "242",
+          "ar": "242"
+        },
+        {
+          "en": "240",
+          "ar": "240"
+        },
+        {
+          "en": "453125",
+          "ar": "453125"
+        }
+      ],
+      "correct": 1,
+      "explanation": {
+        "en": "192 + 48 + 2 = 242.",
+        "ar": "192 + 48 + 2 = 242."
+      },
+      "optionExplanations": [
+        {
+          "en": "362 is still in octal.",
+          "ar": "362 ما زال بالثماني."
+        },
+        null,
+        {
+          "en": "240 is 192 + 48, without the last digit 2.",
+          "ar": "240 هو 192 + 48 دون الرقم الأخير 2."
+        },
+        {
+          "en": "These are digits of the fractional part, 0.453125.",
+          "ar": "هذه أرقام الجزء الكسري 0.453125."
+        }
+      ]
+    },
+    {
+      "type": "truefalse",
+      "prompt": {
+        "en": "8⁰ equals 0.",
+        "ar": "8⁰ يساوي 0."
+      },
+      "options": [
+        {
+          "en": "True",
+          "ar": "صح"
+        },
+        {
+          "en": "False",
+          "ar": "خطأ"
+        }
+      ],
+      "correct": 1,
+      "explanation": {
+        "en": "Any base to the power 0 is 1, so 8⁰ = 1.",
+        "ar": "أي أساس مرفوع للقوة 0 يساوي 1، إذن 8⁰ = 1."
+      },
+      "optionExplanations": [
+        {
+          "en": "A power of 0 gives 1, not 0.",
+          "ar": "القوة 0 تعطي 1 وليس 0."
+        },
+        null
+      ]
+    },
+    {
+      "type": "mcq",
+      "prompt": {
+        "en": "In a hexadecimal integer, the third digit from the right is multiplied by:",
+        "ar": "في العدد السداسي عشر الصحيح، يُضرب الرقم الثالث من اليمين في:"
+      },
+      "options": [
+        {
+          "en": "16",
+          "ar": "16"
+        },
+        {
+          "en": "4096",
+          "ar": "4096"
+        },
+        {
+          "en": "48",
+          "ar": "48"
+        },
+        {
+          "en": "256",
+          "ar": "256"
+        }
+      ],
+      "correct": 3,
+      "explanation": {
+        "en": "Its weight is 2, and 16² = 256.",
+        "ar": "وزنه 2، و16² = 256."
+      },
+      "optionExplanations": [
+        {
+          "en": "16 is for the second digit, with weight 1.",
+          "ar": "16 هو للرقم الثاني، ووزنه 1."
+        },
+        {
+          "en": "4096 = 16³ is for the fourth digit.",
+          "ar": "4096 = 16³ هو للرقم الرابع."
+        },
+        {
+          "en": "48 is 16 × 3; we need a power, not a multiplication by the position.",
+          "ar": "48 هو 16 × 3، ونحن نحتاج إلى قوة وليس الضرب في الموقع."
+        },
+        null
+      ]
+    },
+    {
+      "type": "mcq",
+      "prompt": {
+        "en": "Which number replaces B before multiplying?",
+        "ar": "أي عدد يحلّ محل B قبل الضرب؟"
+      },
+      "options": [
+        {
+          "en": "11",
+          "ar": "11"
+        },
+        {
+          "en": "2",
+          "ar": "2"
+        },
+        {
+          "en": "12",
+          "ar": "12"
+        },
+        {
+          "en": "13",
+          "ar": "13"
+        }
+      ],
+      "correct": 0,
+      "explanation": {
+        "en": "A = 10, so B = 11.",
+        "ar": "بما أن A = 10 فإن B = 11."
+      },
+      "optionExplanations": [
+        null,
+        {
+          "en": "2 is its order in the alphabet, but the letters start from 10.",
+          "ar": "2 هو ترتيبه في الأبجدية، لكن الحروف تبدأ من 10."
+        },
+        {
+          "en": "12 is C.",
+          "ar": "12 هو C."
+        },
+        {
+          "en": "13 is D.",
+          "ar": "13 هو D."
+        }
+      ]
+    },
+    {
+      "type": "mcq",
+      "prompt": {
+        "en": "ABC₁₆ equals which decimal number?",
+        "ar": "العدد ABC₁₆ يساوي أي عدد عشري؟"
+      },
+      "options": [
+        {
+          "en": "101112",
+          "ar": "101112"
+        },
+        {
+          "en": "33",
+          "ar": "33"
+        },
+        {
+          "en": "2748",
+          "ar": "2748"
+        },
+        {
+          "en": "2736",
+          "ar": "2736"
+        }
+      ],
+      "correct": 2,
+      "explanation": {
+        "en": "2560 + 176 + 12 = 2748.",
+        "ar": "2560 + 176 + 12 = 2748."
+      },
+      "optionExplanations": [
+        {
+          "en": "Writing 10, 11, 12 beside each other is not a conversion.",
+          "ar": "كتابة 10 و11 و12 بجانب بعضها ليست تحويلاً."
+        },
+        {
+          "en": "33 is 10 + 11 + 12, without the place values.",
+          "ar": "33 هو 10 + 11 + 12 دون قيم المراتب."
+        },
+        null,
+        {
+          "en": "2736 is 2560 + 176, without C.",
+          "ar": "2736 هو 2560 + 176 دون C."
+        }
+      ]
+    },
+    {
+      "type": "mcq",
+      "prompt": {
+        "en": "In 3F4D₁₆, how much does the F contribute?",
+        "ar": "في العدد 3F4D₁₆، كم يساهم الحرف F؟"
+      },
+      "options": [
+        {
+          "en": "15",
+          "ar": "15"
+        },
+        {
+          "en": "240",
+          "ar": "240"
+        },
+        {
+          "en": "12288",
+          "ar": "12288"
+        },
+        {
+          "en": "3840",
+          "ar": "3840"
+        }
+      ],
+      "correct": 3,
+      "explanation": {
+        "en": "F = 15 with weight 2: 15 × 256 = 3840.",
+        "ar": "F = 15 ووزنه 2: 15 × 256 = 3840."
+      },
+      "optionExplanations": [
+        {
+          "en": "15 is the value of F before multiplying by its place.",
+          "ar": "15 هي قيمة F قبل الضرب في مرتبته."
+        },
+        {
+          "en": "240 is 15 × 16, but the weight of F is 2, not 1.",
+          "ar": "240 هو 15 × 16، لكن وزن F هو 2 وليس 1."
+        },
+        {
+          "en": "12288 comes from the 3: 3 × 4096.",
+          "ar": "12288 يأتي من الرقم 3: 3 × 4096."
+        },
+        null
+      ]
+    },
+    {
+      "type": "mcq",
+      "prompt": {
+        "en": "How much does the last digit 2 add in 42A.12₁₆?",
+        "ar": "كم يضيف الرقم الأخير 2 في العدد 42A.12₁₆؟"
+      },
+      "options": [
+        {
+          "en": "0.02",
+          "ar": "0.02"
+        },
+        {
+          "en": "0.0078125",
+          "ar": "0.0078125"
+        },
+        {
+          "en": "32",
+          "ar": "32"
+        },
+        {
+          "en": "0.0625",
+          "ar": "0.0625"
+        }
+      ],
+      "correct": 1,
+      "explanation": {
+        "en": "2 × 16⁻² = 2 ÷ 256 = 0.0078125.",
+        "ar": "2 × 16⁻² = 2 ÷ 256 = 0.0078125."
+      },
+      "optionExplanations": [
+        {
+          "en": "0.02 is its value in decimal, where the place is 1/100.",
+          "ar": "0.02 هي قيمته في العشري حيث المرتبة جزء من 100."
+        },
+        null,
+        {
+          "en": "32 comes from the 2 before the point: 2 × 16.",
+          "ar": "32 يأتي من الرقم 2 الذي قبل الفاصلة: 2 × 16."
+        },
+        {
+          "en": "0.0625 comes from the digit 1: 1 × 16⁻¹.",
+          "ar": "0.0625 يأتي من الرقم 1: 1 × 16⁻¹."
+        }
+      ]
+    },
+    {
+      "type": "truefalse",
+      "prompt": {
+        "en": "In hexadecimal, a letter must be changed into its number before multiplying.",
+        "ar": "في السداسي عشر، يجب تحويل الحرف إلى عدده قبل الضرب."
+      },
+      "options": [
+        {
+          "en": "True",
+          "ar": "صح"
+        },
+        {
+          "en": "False",
+          "ar": "خطأ"
+        }
+      ],
+      "correct": 0,
+      "explanation": {
+        "en": "In the lecture A × 16² becomes 10 × 16² first.",
+        "ar": "في المحاضرة يصبح A × 16² أولاً 10 × 16²."
+      },
+      "optionExplanations": [
+        null,
+        {
+          "en": "We cannot multiply a letter; its value is needed first.",
+          "ar": "لا يمكن ضرب حرف، بل نحتاج إلى قيمته أولاً."
+        }
+      ]
+    },
+    {
+      "type": "mcq",
+      "prompt": {
+        "en": "What is the decimal value of 10₁₆?",
+        "ar": "ما القيمة العشرية للعدد 10₁₆؟"
+      },
+      "options": [
+        {
+          "en": "10",
+          "ar": "10"
+        },
+        {
+          "en": "2",
+          "ar": "2"
+        },
+        {
+          "en": "16",
+          "ar": "16"
+        },
+        {
+          "en": "8",
+          "ar": "8"
+        }
+      ],
+      "correct": 2,
+      "explanation": {
+        "en": "1 × 16 + 0 × 1 = 16.",
+        "ar": "1 × 16 + 0 × 1 = 16."
+      },
+      "optionExplanations": [
+        {
+          "en": "10 is its value only if the base is 10; in hexadecimal ten is written A.",
+          "ar": "قيمته 10 فقط إذا كان الأساس 10، وفي السداسي عشر تُكتب العشرة A."
+        },
+        {
+          "en": "2 is the value of 10₂.",
+          "ar": "2 هي قيمة 10₂."
+        },
+        null,
+        {
+          "en": "8 is the value of 10₈.",
+          "ar": "8 هي قيمة 10₈."
+        }
+      ]
+    },
+    {
+      "type": "mcq",
+      "prompt": {
+        "en": "The digits 101 are written in three bases. Which one is the largest?",
+        "ar": "كُتبت الأرقام 101 بثلاثة أسس. أيها الأكبر؟"
+      },
+      "options": [
+        {
+          "en": "101₁₆",
+          "ar": "101₁₆"
+        },
+        {
+          "en": "101₂",
+          "ar": "101₂"
+        },
+        {
+          "en": "101₈",
+          "ar": "101₈"
+        },
+        {
+          "en": "They are all equal",
+          "ar": "كلها متساوية"
+        }
+      ],
+      "correct": 0,
+      "explanation": {
+        "en": "101₁₆ = 257, while 101₈ = 65 and 101₂ = 5.",
+        "ar": "101₁₆ = 257، بينما 101₈ = 65 و101₂ = 5."
+      },
+      "optionExplanations": [
+        null,
+        {
+          "en": "101₂ = 5, the smallest one.",
+          "ar": "101₂ = 5، وهو الأصغر."
+        },
+        {
+          "en": "101₈ = 65, smaller than 257.",
+          "ar": "101₈ = 65، وهو أصغر من 257."
+        },
+        {
+          "en": "The digits are the same, but the base changes the value of each place.",
+          "ar": "الأرقام نفسها، لكن الأساس يغيّر قيمة كل مرتبة."
+        }
+      ]
+    },
+    {
+      "type": "mcq",
+      "prompt": {
+        "en": "A student writes 724₈ = 7 × 8³ + 2 × 8² + 4 × 8¹. What is the mistake?",
+        "ar": "كتب طالب 724₈ = 7 × 8³ + 2 × 8² + 4 × 8¹. ما الخطأ؟"
+      },
+      "options": [
+        {
+          "en": "The base must be 10",
+          "ar": "يجب أن يكون الأساس 10"
+        },
+        {
+          "en": "The weights must start from 0, not 1",
+          "ar": "يجب أن تبدأ الأوزان من 0 وليس 1"
+        },
+        {
+          "en": "The results must be subtracted",
+          "ar": "يجب طرح النواتج"
+        },
+        {
+          "en": "The digits are in the wrong order",
+          "ar": "ترتيب الأرقام خاطئ"
+        }
+      ],
+      "correct": 1,
+      "explanation": {
+        "en": "The correct form is 7 × 8² + 2 × 8¹ + 4 × 8⁰.",
+        "ar": "الصيغة الصحيحة هي 7 × 8² + 2 × 8¹ + 4 × 8⁰."
+      },
+      "optionExplanations": [
+        {
+          "en": "The number is octal, so the base 8 is right.",
+          "ar": "العدد ثماني، فالأساس 8 صحيح."
+        },
+        null,
+        {
+          "en": "The results are added, so the plus signs are right.",
+          "ar": "النواتج تُجمع، فإشارات الجمع صحيحة."
+        },
+        {
+          "en": "The order 7, 2, 4 is right; only the powers are wrong.",
+          "ar": "الترتيب 7 ثم 2 ثم 4 صحيح، والخطأ في القوى فقط."
+        }
+      ]
+    },
+    {
+      "type": "mcq",
+      "prompt": {
+        "en": "What is the last step in all three conversions of this lecture?",
+        "ar": "ما الخطوة الأخيرة في التحويلات الثلاثة في هذه المحاضرة؟"
+      },
+      "options": [
+        {
+          "en": "Read the remainders from last to first",
+          "ar": "نقرأ البواقي من الأخير إلى الأول"
+        },
+        {
+          "en": "Divide the results by the base",
+          "ar": "نقسم النواتج على الأساس"
+        },
+        {
+          "en": "Write the results beside each other",
+          "ar": "نكتب النواتج بجانب بعضها"
+        },
+        {
+          "en": "Add the results",
+          "ar": "نجمع النواتج"
+        }
+      ],
+      "correct": 3,
+      "explanation": {
+        "en": "The technique ends with: add the results.",
+        "ar": "ينتهي الأسلوب بـ: اجمع النواتج."
+      },
+      "optionExplanations": [
+        {
+          "en": "That belongs to the conversion from decimal, by division.",
+          "ar": "هذا يخص التحويل من العشري بالقسمة."
+        },
+        {
+          "en": "No division is needed after multiplying.",
+          "ar": "لا نحتاج إلى قسمة بعد الضرب."
+        },
+        {
+          "en": "The results are values, so they must be added.",
+          "ar": "النواتج هي قيم، فيجب جمعها."
+        },
+        null
+      ]
+    }
+  ]
+}

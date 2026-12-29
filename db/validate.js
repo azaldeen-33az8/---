@@ -16,9 +16,9 @@ export const TRUEFALSE_OPTIONS = [
   { en: 'False', ar: 'خطأ' },
 ];
 
-// SPEC / README: every chapter has 8–12 quiz questions. Callers (tests) may relax this with
+// SPEC / README: every chapter has 30 quiz questions. Callers (tests) may relax this with
 // { quizRange: null }.
-export const QUIZ_RANGE = [8, 12];
+export const QUIZ_RANGE = [30, 30];
 
 const BLOCK_FIELDS = {
   heading: { required: ['text', 'level'], optional: [] },
@@ -43,7 +43,7 @@ const isObj = (v) => typeOf(v) === 'object';
  * @param {any} doc parsed JSON
  * @param {{ fileName?: string, classSlug?: string, classDir?: string, quizRange?: [number, number] | null }} ctx
  *   fileName/classSlug: checked against doc.number/slug/class; classDir: used to check image src exists;
- *   quizRange: allowed number of quiz questions (default QUIZ_RANGE = 8..12; null = no limit).
+ *   quizRange: allowed number of quiz questions (default QUIZ_RANGE = exactly 30; null = no limit).
  * @returns {{ errors: {path:string,message:string}[], warnings: {path:string,message:string}[] }}
  */
 export function validateChapter(doc, ctx = {}) {
@@ -194,7 +194,7 @@ export function validateChapter(doc, ctx = {}) {
     if (range) {
       const [lo, hi] = range;
       if (doc.quiz.length < lo || doc.quiz.length > hi) {
-        err('$.quiz', `must have ${lo}–${hi} questions, has ${doc.quiz.length}`);
+        err('$.quiz', `must have ${lo === hi ? lo : `${lo}–${hi}`} questions, has ${doc.quiz.length}`);
       }
     } else if (doc.quiz.length === 0) warn('$.quiz', 'chapter has no quiz questions');
     doc.quiz.forEach((q, i) => validateQuestion(q, `$.quiz[${i}]`));
