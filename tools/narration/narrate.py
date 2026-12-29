@@ -8,17 +8,20 @@ Finished scenes are skipped, so it can be stopped and restarted. See README.md.
 import difflib, glob, json, os, re, subprocess, sys, unicodedata
 import numpy as np
 import sherpa_onnx as so
-from speech_text import speech_text
+from speech_text import speech_text, terms
 
 VOICE = {'en': 0, 'ar': 5}      # Supertonic speaker ids: 0-4 female, 5-9 male
+# LANGS=en records one language only (needs less memory); THREADS speeds up a single process
+VOICE = {l: VOICE[l] for l in os.environ.get('LANGS', 'en,ar').split(',')}
+THREADS = int(os.environ.get('THREADS', 1))
 SPEED, GAP, GOOD, TRIES = 1.1, 0.28, float(os.environ.get('GOOD', 0.85)), int(os.environ.get('TRIES', 3))
 scripts, models, work = sys.argv[1:4]
 shard, shards = map(int, (sys.argv[4] if len(sys.argv) > 4 else '0/1').split('/'))
 ROOT = os.path.abspath(os.path.join(os.path.dirname(__file__), '../../content'))
 os.makedirs(work, exist_ok=True)
 
-d = glob.glob(models + '/**/vector_estimator.int8.onnx', recursive=True)[0].rsplit('/', 1)[0] + '/'
-c = so.OfflineTtsConfig(); c.model.num_threads = 1
+d = os.path.dirname(glob.glob(models + '/**/vector_estimator.int8.onnx', recursive=True)[0]) + "/"
+c = so.OfflineTtsConfig(); c.model.num_threads = THREADS
 m = c.model.supertonic
 m.duration_predictor, m.text_encoder = d + 'duration_predictor.int8.onnx', d + 'text_encoder.int8.onnx'
 m.vector_estimator, m.vocoder = d + 'vector_estimator.int8.onnx', d + 'vocoder.int8.onnx'
@@ -26,7 +29,7 @@ m.tts_json, m.unicode_indexer, m.voice_style = d + 'tts.json', d + 'unicode_inde
 tts = so.OfflineTts(c)
 w = glob.glob(models + '/**/small-encoder.int8.onnx', recursive=True)[0].replace('encoder.int8.onnx', '')
 asr = {l: so.OfflineRecognizer.from_whisper(encoder=w + 'encoder.int8.onnx', decoder=w + 'decoder.int8.onnx',
-                                           tokens=w + 'tokens.txt', language=l, num_threads=1) for l in VOICE}
+                                           tokens=w + 'tokens.txt', language=l, num_threads=THREADS) for l in VOICE}
 
 
 EN1 = 'zero one two three four five six seven eight nine ten eleven twelve thirteen fourteen fifteen sixteen seventeen eighteen nineteen'.split()
@@ -49,6 +52,7 @@ def en_number(m):
 
 def norm(x, lang):
     """Same words -> same string, however the recogniser chose to write them. For scoring only."""
+    x = terms(x, lang)
     for a, b in WRITTEN[lang].items():
         x = x.replace(a, b)
     x = speech_text(re.sub(r'(?<=\d),(?=\d{3})', '', x), lang).lower()

@@ -75,7 +75,7 @@ Question:
   "explanation": T,                       // why the correct answer is correct
   "optionExplanations": [T|null] }        // per option: why it is wrong (null for the correct one)
 ```
-Each chapter has 8–12 quiz questions (`content:validate` fails otherwise).
+Each chapter has 30 different quiz questions (`content:validate` fails otherwise).
 truefalse options are always `[{"en":"True","ar":"صح"},{"en":"False","ar":"خطأ"}]`.
 
 Generated downloads (by tools/docgen) for chapter `NN-slug`:
@@ -131,4 +131,4 @@ A theme switch (sun/moon icon button next to the language toggle at the bottom o
 Convert the two Computer Fundamentals lectures (and their quizzes) from `legacy/index.html` into content JSON (chapters 1 and 2), keeping both languages. Other classes start empty.
 
 ## README.md must contain
-How to run (docker compose; or local: Postgres + `npm run db:migrate && npm run content:build && npm run db:seed`, `npm --workspace server start`, `cd app && npx expo start`), and a section **"Instructions for Claude: adding chapters"**: the user drops raw lecture files (PDF/PPTX/DOCX) into `classes/<class-slug>/`, one folder per class (one file or subfolder per chapter). Claude must: read every file fully; write a simplified, bilingual `content/<class>/NN-<slug>.json` per chapter following the content format (simplify, add examples/diagrams, keep every examinable fact); write 8–12 quiz questions with explanations for every wrong option; run `npm run content:validate`, `npm run content:build`, `npm run db:seed`; commit.
+How to run (docker compose; or local: Postgres + `npm run db:migrate && npm run content:build && npm run db:seed`, `npm --workspace server start`, `cd app && npx expo start`), and a section **"Instructions for Claude: adding chapters"**: the user drops raw lecture files (PDF/PPTX/DOCX) into `classes/<class-slug>/`, one folder per class (one file or subfolder per chapter). Claude must: read every file fully; write a simplified, bilingual `content/<class>/NN-<slug>.json` per chapter following the content format (simplify, add examples/diagrams, keep every examinable fact); write 30 different quiz questions with explanations for every wrong option; run `npm run content:validate`, `npm run content:build`, `npm run db:seed`; commit.

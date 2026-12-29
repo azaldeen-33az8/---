@@ -105,14 +105,14 @@ When asked to process them, do this for every chapter:
    - **Keep every examinable fact**: every definition, list, number, formula and classification from the
      lecture must appear. Simplifying must not drop content.
    - `title` and `summary` are short. `paragraph` text may use `**bold**` and nothing else.
-3. **Write 8–12 quiz questions** per chapter in `quiz`. Mix `mcq` and `truefalse`, and cover the whole chapter.
+3. **Write 30 different quiz questions** per chapter in `quiz`. Mix `mcq` and `truefalse`, and cover the whole chapter.
    Each question has `correct` (a 0-based index), an `explanation` of why the answer is correct, and
    `optionExplanations` with one entry per option: `null` for the correct option, and a bilingual
    explanation of **why that option is wrong** for every other option. `truefalse` options are always
    `[{"en":"True","ar":"صح"},{"en":"False","ar":"خطأ"}]`.
 4. **Validate, build, seed** from the repo root, and fix every error:
    ```bash
-   npm run content:validate     # must report 0 errors (8–12 questions, bilingual strings, image files exist, …)
+   npm run content:validate     # must report 0 errors (30 questions, bilingual strings, image files exist, …)
    npm run content:build        # PPTX + English PDF + Arabic PDF in content/<class>/files/
    npm run db:seed              # loads the chapters, quizzes and files into PostgreSQL
    ```

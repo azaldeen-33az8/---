@@ -89,7 +89,7 @@ before(async () => {
   fs.writeFileSync(path.join(physics, 'files', 'f.png'), PNG);
   fs.writeFileSync(path.join(physics, 'top.jpg'), 'JPEG');
 
-  // fixtures use 0–2 questions to test the API edge cases, so the 8–12 authoring rule is relaxed
+  // fixtures use 0–2 questions to test the API edge cases, so the 30-question authoring rule is relaxed
   await seed({ connectionString: TEST_URL, contentDir, log: quiet, quizRange: null });
 
   pool = createPool(TEST_URL);

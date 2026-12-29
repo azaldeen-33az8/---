@@ -322,8 +322,8 @@ const styles = StyleSheet.create({
   head: { flexDirection: 'row', alignItems: 'center', gap: space.sm },
   card: { padding: space.xl, gap: space.lg },
   progressRow: { gap: space.sm },
-  dots: { flexDirection: 'row', gap: 4, alignSelf: 'stretch', justifyContent: 'flex-start' },
-  dot: { flexGrow: 1, flexBasis: 0, maxWidth: 24, minWidth: 6, height: 6, borderRadius: 3, borderWidth: 1 },
+  dots: { flexDirection: 'row', gap: 3, alignSelf: 'stretch', justifyContent: 'flex-start' },
+  dot: { flexGrow: 1, flexBasis: 0, maxWidth: 24, minWidth: 4, height: 6, borderRadius: 3, borderWidth: 1 },
   options: { gap: space.sm },
   option: {
     flexDirection: 'row',

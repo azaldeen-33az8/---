@@ -26,7 +26,23 @@ def ar_number(m):
     return z + (' فاصلة ' + ' '.join(O[int(c)] for c in b) if b else '')
 
 
+# course terms, applied before the general symbol rules
+TERMS = {'en': [('C++', 'C plus plus'), ('G++', 'G plus plus'), ('Code::Blocks', 'Code Blocks'), ('std::', 'S T D '), ('input/output', 'input output'),
+                ('.cpp', ' dot C P P'), ('.cbp', ' dot C B P'), ('\u2019', "'"), ('Ctrl + ', 'Control '), ('Tools+', 'Tools plus'), (' (+)', '')],
+         'ar': [('\u2066', ''), ('\u2069', ''), ('C++', 'سي بلس بلس'), ('G++', 'جي بلس بلس'), ('Code::Blocks', 'Code Blocks'), ('std::', 'S T D '),
+                ('.cpp', ' دوت سي بي بي'), ('.cbp', ' دوت سي بي بي'), ('«', ''), ('»', ''), ('\ufd3e', ''), ('\ufd3f', ''), ('Ctrl + ', 'كنترول '), ('Tools+', 'Tools plus'), (' (+)', '')]}
+WORDS = {'en': {'cout': 'C out', 'endl': 'end L', 'mingw': 'min G W', 'gcc': 'G C C'},
+         'ar': {'cout': 'سي آوت', 'endl': 'إند إل', 'mingw': 'مين جي دبليو', 'gcc': 'جي سي سي'}}
+
+
+def terms(t, lang):
+    for a, b in TERMS[lang]:
+        t = t.replace(a, b)
+    return re.sub(r'(?<![A-Za-z])(cout|endl|mingw|gcc)(?![A-Za-z])', lambda m: WORDS[lang][m[1].lower()], t, flags=re.I)
+
+
 def speech_text(t, lang):
+    t = terms(t, lang)
     for a, b in SYM[lang]:
         t = t.replace(a, b)
     if lang == 'en':
@@ -34,7 +50,7 @@ def speech_text(t, lang):
         t = re.sub(r'(\d+)\.(\d+)', lambda m: m[1] + ' point ' + ' '.join(EN[int(c)] for c in m[2]), t)
     if lang == 'ar':
         t = re.sub(r'(?<![A-Za-z-])([A-Z])-(?=\d)', r'\1 ', t)   # G-15
-        t = re.sub(r'(?<![A-Za-z-])([A-Za-z])(?![A-Za-z])', lambda m: L[m[1].upper()], t)
+        t = re.sub(r'(?<![A-Za-z-])(?![aI] [a-z]{3})([A-Za-z])(?![A-Za-z])', lambda m: L[m[1].upper()], t)
         t = re.sub(r'\d+(?:\.\d+)?', ar_number, t)
     # binary numbers written as words: a short pause after each digit, so repeated digits can be counted
     t = re.sub(BITS[lang], lambda m: m[0].replace(' ', '، ' if lang == 'ar' else ', '), t)
