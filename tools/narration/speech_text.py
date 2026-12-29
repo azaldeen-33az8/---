@@ -41,6 +41,17 @@ def terms(t, lang):
     return re.sub(r'(?<![A-Za-z])(cout|endl|mingw|gcc)(?![A-Za-z])', lambda m: WORDS[lang][m[1].lower()], t, flags=re.I)
 
 
+E1 = 'zero one two three four five six seven eight nine ten eleven twelve thirteen fourteen fifteen sixteen seventeen eighteen nineteen'.split()
+E10 = 'x x twenty thirty forty fifty sixty seventy eighty ninety'.split()
+
+
+def en_words(n):
+    if n < 20: return E1[n]
+    if n < 100: return E10[n // 10] + ('-' + E1[n % 10] if n % 10 else '')
+    k, w = (1000, 'thousand') if n >= 1000 else (100, 'hundred')
+    return en_words(n // k) + ' ' + w + (' ' + en_words(n % k) if n % k else '')
+
+
 def speech_text(t, lang):
     t = terms(t, lang)
     for a, b in SYM[lang]:
@@ -48,6 +59,8 @@ def speech_text(t, lang):
     if lang == 'en':
         t = re.sub(r'^([A-D]), ', r'Option \1: ', t)   # quiz choices, too short to be clear alone
         t = re.sub(r'(\d+)\.(\d+)', lambda m: m[1] + ' point ' + ' '.join(EN[int(c)] for c in m[2]), t)
+        # the English voice garbles large numbers written as digits; 0/1 strings are binary and stay as they are
+        t = re.sub(r'(?<![\w.])(?![01]+\b)\d{3,6}(?![\w])', lambda m: en_words(int(m[0])), t)
     if lang == 'ar':
         t = re.sub(r'(?<![A-Za-z-])([A-Z])-(?=\d)', r'\1 ', t)   # G-15
         t = re.sub(r'(?<![A-Za-z-])(?![aI] [a-z]{3})([A-Za-z])(?![A-Za-z])', lambda m: L[m[1].upper()], t)
