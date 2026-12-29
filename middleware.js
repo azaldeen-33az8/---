@@ -1,5 +1,5 @@
 // Vercel gate: runs before every request and refuses lesson data, downloads and videos without a valid login pass.
-import { PASS_COOKIE, readCookie, verifyPass } from './server/src/auth/pass.js';
+import { PASS_COOKIE, passSecret, readCookie, verifyPass } from './server/src/auth/pass.js';
 
 export const config = { matcher: '/(.*)' };
 
@@ -24,8 +24,8 @@ export const isProtected = (path) =>
 
 export default async function middleware(request) {
   if (!isProtected(cleanPath(new URL(request.url).pathname))) return undefined;
-  const secret = process.env.AUTH_SECRET;
-  if (!secret || secret.length < 32) return refuse(503, 'LOGIN_NOT_SET_UP', 'Login is not set up on this site yet');
+  const secret = passSecret({ AUTH_SECRET: process.env.AUTH_SECRET, DATABASE_URL: process.env.DATABASE_URL });
+  if (secret.length < 32) return refuse(503, 'LOGIN_NOT_SET_UP', 'Login is not set up on this site yet');
   const pass = await verifyPass(readCookie(request.headers.get('cookie'), PASS_COOKIE), secret);
   return pass ? undefined : refuse(401, 'LOGIN_REQUIRED', 'Please log in');
 }

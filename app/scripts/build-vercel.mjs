@@ -22,7 +22,8 @@ if (process.env.DATABASE_URL) {
   const { migrate } = await import('../../db/migrate.js');
   const { ensureAdmin } = await import('../../server/src/auth/admin.js');
   const { createPool } = await import('../../server/src/db.js');
-  await migrate();
+  // Neon's DATABASE_URL goes through a pooler, which does not support the migration lock.
+  await migrate({ connectionString: process.env.DATABASE_URL_UNPOOLED || process.env.DATABASE_URL });
   const pool = createPool();
   await ensureAdmin(pool).finally(() => pool.end());
 } else console.warn('vercel build: DATABASE_URL is not set, so nobody can log in to this build');

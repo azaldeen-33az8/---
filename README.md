@@ -130,14 +130,16 @@ Rules are in `SPEC.md` ("Accounts"). Settings are environment variables and neve
 | Variable | What it is |
 |---|---|
 | `DATABASE_URL` | PostgreSQL address |
-| `AUTH_SECRET` | random text of 32+ characters (`openssl rand -base64 48`); needed in production and for Docker Compose |
+| `AUTH_SECRET` | random text of 32+ characters (`openssl rand -base64 48`); needed for Docker Compose and other servers; optional on Vercel, where the database address is used as the key |
 | `ADMIN_INITIAL_PASSWORD` | first password of the admin `AZ-Aldeen`; must be replaced at first login, then this variable can be removed |
 | `CORS_ORIGINS` | optional: web addresses that may call the API from another host |
 
 `npm run db:admin` creates the admin; the server and the Vercel build also do it.
 
-**Vercel:** set the first three variables for the project *before* deploying. Without `AUTH_SECRET` every lesson, file and video stays closed;
-without `DATABASE_URL` nobody can log in. To try the Vercel build locally:
-`node app/scripts/build-vercel.mjs && node app/scripts/preview-secure.mjs` (with the same variables), then open http://localhost:8090.
+**Vercel:** in the project, open **Storage**, create a **Neon** database and connect it to all environments (this adds `DATABASE_URL`).
+Then add `ADMIN_INITIAL_PASSWORD` under **Settings > Environment Variables** and redeploy. The build creates the tables and the admin.
+Without the database every lesson, file and video stays closed and nobody can log in, so do this before merging to `main`.
+To try the Vercel build locally:
+`node app/scripts/build-vercel.mjs && node app/scripts/preview-secure.mjs` (with `DATABASE_URL` and `AUTH_SECRET` set), then open http://localhost:8090.
 
 This repository is public, so lesson content in `content/` and `classes/` can be read on GitHub without a login.

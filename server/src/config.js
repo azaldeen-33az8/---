@@ -1,5 +1,6 @@
 import path from 'node:path';
 import { fileURLToPath } from 'node:url';
+import { passSecret } from './auth/pass.js';
 
 export const SERVER_DIR = path.resolve(path.dirname(fileURLToPath(import.meta.url)), '..');
 
@@ -14,8 +15,8 @@ export const CONTENT_DIR = path.resolve(SERVER_DIR, process.env.CONTENT_DIR || '
 
 const production = process.env.NODE_ENV === 'production' || Boolean(process.env.VERCEL);
 
-// Signs the login pass. Must be set (32+ characters) in production.
-export const AUTH_SECRET = process.env.AUTH_SECRET || (production ? '' : 'local-development-secret-not-for-production');
+// Signs the login pass. Must be set (32+ characters) in production, except on Vercel (see passSecret).
+export const AUTH_SECRET = (process.env.VERCEL ? passSecret(process.env) : process.env.AUTH_SECRET) || (production ? '' : 'local-development-secret-not-for-production');
 
 // Web origins that may call the API from another address, comma separated.
 export const CORS_ORIGINS = (process.env.CORS_ORIGINS || 'http://localhost:8080,http://localhost:8081').split(',').map((s) => s.trim()).filter(Boolean);

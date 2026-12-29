@@ -7,7 +7,7 @@ import { migrate } from '../../db/migrate.js';
 import middleware, { cleanPath, isProtected } from '../../middleware.js';
 import { createApp } from '../src/app.js';
 import { ensureAdmin } from '../src/auth/admin.js';
-import { signPass, verifyPass } from '../src/auth/pass.js';
+import { passSecret, signPass, verifyPass } from '../src/auth/pass.js';
 import { createPool } from '../src/db.js';
 
 const ADMIN_URL = process.env.DATABASE_URL || 'postgresql://alfarabi:alfarabi@localhost:5432/alfarabi';
@@ -184,8 +184,15 @@ describe('Vercel gate', () => {
     for (const bad of ['', 'a.b', b, `${b}.`, `${other.split('.')[0]}.${s}`, other]) assert.equal(await verifyPass(bad, SECRET), null);
     assert.equal(await verifyPass(pass, SECRET, Date.now() + 11 * 60_000), null);
     delete process.env.AUTH_SECRET;
+    const db = process.env.DATABASE_URL;
+    process.env.DATABASE_URL = 'postgresql://u:long-random-password@host/db'; // Vercel without AUTH_SECRET: the key comes from the database address
+    const fromDb = await signPass({ id: 1, role: 'student' }, passSecret(process.env));
+    assert.equal(await go('/files/a.pdf', `az_pass=${fromDb}`), undefined);
+    assert.equal((await go('/files/a.pdf', `az_pass=${pass}`)).status, 401);
+    delete process.env.DATABASE_URL;
     assert.equal((await go('/files/a.pdf', `az_pass=${pass}`)).status, 503);
     process.env.AUTH_SECRET = SECRET;
+    if (db) process.env.DATABASE_URL = db;
     assert.equal(isProtected(cleanPath('/apix')), false);
   });
 });

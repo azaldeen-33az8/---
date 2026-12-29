@@ -16,7 +16,8 @@
   ],
   "functions": {
     "api/server.js": {
-      "maxDuration": 30
+      "maxDuration": 30,
+      "excludeFiles": "{content,classes,app,prototype,tools}/**"
     }
   }
 }

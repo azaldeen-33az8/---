@@ -4,6 +4,12 @@
 export const PASS_COOKIE = 'az_pass';
 export const PASS_SECONDS = 10 * 60; // a ban reaches the static files within this time
 
+/**
+ * The signing key. Vercel: when AUTH_SECRET is not set, the database address (which holds a long random password) is
+ * used, so connecting the database is enough. Whoever knows that address controls the accounts anyway.
+ */
+export const passSecret = (env) => env.AUTH_SECRET || (env.DATABASE_URL ? `az-pass-v1:${env.DATABASE_URL}` : '');
+
 const enc = new TextEncoder();
 const b64 = (bytes) => btoa(String.fromCharCode(...bytes)).replace(/\+/g, '-').replace(/\//g, '_').replace(/=+$/, '');
 const unb64 = (s) => Uint8Array.from(atob(s.replace(/-/g, '+').replace(/_/g, '/')), (c) => c.charCodeAt(0));
