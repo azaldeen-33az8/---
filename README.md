@@ -138,7 +138,7 @@ Rules are in `SPEC.md` ("Accounts"). Settings are environment variables and neve
 
 **Vercel:** in the project, open **Storage**, create a **Neon** database and connect it to all environments (this adds `DATABASE_URL`).
 Then add `ADMIN_INITIAL_PASSWORD` under **Settings > Environment Variables** and redeploy. The build creates the tables and the admin.
-Without the database every lesson, file and video stays closed and nobody can log in, so do this before merging to `main`.
+Without the database every lesson, file and video stays closed and nobody can log in, so a production build without a working database and admin account stops, and Vercel keeps the old live site.
 To try the Vercel build locally:
 `node app/scripts/build-vercel.mjs && node app/scripts/preview-secure.mjs` (with `DATABASE_URL` and `AUTH_SECRET` set), then open http://localhost:8090.
 

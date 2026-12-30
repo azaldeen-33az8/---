@@ -1,9 +1,10 @@
 import { createContext, useCallback, useContext, useEffect, useMemo, useRef, useState } from 'react';
 import { Animated, Easing, Platform, Pressable, StyleSheet, View } from 'react-native';
-import { usePathname } from 'expo-router';
+import { usePathname, useRouter } from 'expo-router';
 import { useSafeAreaInsets } from 'react-native-safe-area-context';
 import { useTheme } from '../theme/ThemeProvider';
 import { useLang } from '../i18n/LanguageProvider';
+import { useAuth } from '../api/AuthProvider';
 import { useLayoutMode } from '../hooks/useLayoutMode';
 import { layout, space } from '../theme/tokens';
 import { Glass } from './Glass';
@@ -35,6 +36,30 @@ function MobileTopBar({ onMenu }) {
         {t('dept')}
       </Txt>
     </Glass>
+  );
+}
+
+/** Top bar of the pages without a menu: site name (link to the landing page), language and theme. */
+function PlainTopBar() {
+  const { colors, isDark, toggleTheme } = useTheme();
+  const { t, toggleLang, isRTL } = useLang();
+  const router = useRouter();
+  const insets = useSafeAreaInsets();
+  return (
+    <View style={[styles.plainBar, { paddingTop: insets.top + 12 }]}>
+      <Pressable onPress={() => router.push('/')} accessibilityRole="link" accessibilityLabel={t('goHome')} style={styles.brand}>
+        <Logo size={36} variant="emblem" />
+        <Txt variant="label" color="heading" numberOfLines={1} style={{ flexShrink: 1 }}>
+          {t('dept')}
+        </Txt>
+      </Pressable>
+      <Pressable onPress={toggleLang} accessibilityRole="button" accessibilityLabel={t('switchLang')} style={[styles.lang, { borderColor: colors.glassLine }]} testID="plain-lang">
+        <Txt variant="label" color="heading">
+          {isRTL ? 'English' : 'العربية'}
+        </Txt>
+      </Pressable>
+      <IconButton icon={isDark ? 'sun' : 'moon'} label={isDark ? t('toLight') : t('toDark')} onPress={toggleTheme} />
+    </View>
   );
 }
 
@@ -111,6 +136,9 @@ export function AppShell({ children }) {
   const { colors } = useTheme();
   const { isDesktop } = useLayoutMode();
   const pathname = usePathname();
+  const { user } = useAuth();
+  // Login, and choosing the first password, are plain full pages without the app menu.
+  const bare = pathname === '/login' || (pathname === '/account' && Boolean(user?.mustChange));
   const [open, setOpen] = useState(false);
   const openDrawer = useCallback(() => setOpen(true), []);
   const closeDrawer = useCallback(() => setOpen(false), []);
@@ -122,7 +150,12 @@ export function AppShell({ children }) {
 
   return (
     <DrawerContext.Provider value={ctx}>
-      {isDesktop ? (
+      {bare ? (
+        <View style={{ flex: 1 }}>
+          <PlainTopBar />
+          <View style={styles.main}>{children}</View>
+        </View>
+      ) : isDesktop ? (
         <View style={styles.row}>
           <Glass
             color={colors.glass}
@@ -157,6 +190,9 @@ const styles = StyleSheet.create({
     borderBottomWidth: 1,
     zIndex: 5,
   },
+  plainBar: { flexDirection: 'row', alignItems: 'center', gap: space.md, paddingHorizontal: 20, paddingBottom: 8 },
+  brand: { flex: 1, minWidth: 0, flexDirection: 'row', alignItems: 'center', gap: space.md, minHeight: layout.minTouch },
+  lang: { minHeight: layout.minTouch, paddingHorizontal: 14, borderWidth: 1, borderRadius: 12, justifyContent: 'center' },
   drawer: { position: 'absolute', top: 0, bottom: 0, start: 0 },
   drawerClose: { position: 'absolute', top: 12, end: 12, zIndex: 2 },
 });

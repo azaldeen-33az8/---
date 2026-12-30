@@ -1,4 +1,4 @@
-import { useState } from 'react';
+import { createElement, useState } from 'react';
 import { Platform, StyleSheet, TextInput, View } from 'react-native';
 import { useTheme } from '../theme/ThemeProvider';
 import { useLang } from '../i18n/LanguageProvider';
@@ -58,3 +58,9 @@ const styles = StyleSheet.create({
   input: { minHeight: layout.minTouch + 2, borderWidth: 1, borderRadius: radius.md, paddingHorizontal: 12, fontSize: 16 },
   notice: { flexDirection: 'row', gap: 10, borderWidth: 1, borderRadius: radius.md, padding: 12, alignItems: 'flex-start' },
 });
+
+/** Groups inputs. On the web it is a real <form>, so browsers offer to save and fill in the password. */
+export function Form({ children, gap = 16 }) {
+  if (Platform.OS !== 'web') return <View style={{ gap }}>{children}</View>;
+  return createElement('form', { onSubmit: (e) => e.preventDefault(), style: { display: 'flex', flexDirection: 'column', gap, margin: 0 } }, children);
+}

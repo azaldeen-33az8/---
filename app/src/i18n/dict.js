@@ -119,6 +119,8 @@ export const dict = {
     // login and admin
     login: "Log in",
     logout: "Log out",
+    showPassword: "Show password",
+    hidePassword: "Hide password",
     loginText: "Use the username and password you got from the admin.",
     loginPrivacy: "Each student can use 2 devices. We save your device type, IP address and login times. A private window, or clearing browser data, counts as a new device.",
     landingLoginText: "Log in to open the lessons, quizzes and videos.",
@@ -325,6 +327,8 @@ export const dict = {
     // login and admin
     login: "تسجيل الدخول",
     logout: "تسجيل الخروج",
+    showPassword: "إظهار كلمة المرور",
+    hidePassword: "إخفاء كلمة المرور",
     loginText: "استخدم اسم المستخدم وكلمة المرور اللذين أعطاك إياهما المشرف.",
     loginPrivacy: "يمكن لكل طالب استخدام جهازين. نحفظ نوع جهازك وعنوان IP وأوقات الدخول. نافذة التصفح الخفي أو مسح بيانات المتصفح يُحسب جهازاً جديداً.",
     landingLoginText: "سجّل الدخول لفتح الدروس والاختبارات ومقاطع الفيديو.",

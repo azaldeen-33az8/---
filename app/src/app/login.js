@@ -1,8 +1,8 @@
 import { useState } from 'react';
-import { View } from 'react-native';
+import { Pressable, View } from 'react-native';
 import { Redirect, useLocalSearchParams, useRouter } from 'expo-router';
 import { requestDevice, useAuth } from '../api';
-import { Button, Field, GlassCard, Logo, Notice, ScreenContainer, Txt } from '../components';
+import { Button, Field, Form, GlassCard, Logo, Notice, ScreenContainer, Txt } from '../components';
 import { useLang } from '../i18n';
 import { errorText } from '../i18n/errors';
 
@@ -18,6 +18,7 @@ export default function Login() {
   const [password, setPassword] = useState('');
   const [reason, setReason] = useState('');
   const [error, setError] = useState(null);
+  const [shown, setShown] = useState(false);
   const [busy, setBusy] = useState(false);
   const [sent, setSent] = useState(false);
 
@@ -50,7 +51,7 @@ export default function Login() {
   return (
     <ScreenContainer center maxWidth={440}>
       <GlassCard padding={26}>
-        <View style={{ gap: 16 }}>
+        <Form>
           <View style={{ alignItems: 'center', gap: 8 }}>
             <Logo size={72} variant="emblem" />
             <Txt variant="h1" size={26} align="center" accessibilityRole="header" aria-level={1}>
@@ -61,7 +62,12 @@ export default function Login() {
             </Txt>
           </View>
           <Field label={t('username')} value={username} onChangeText={setUsername} autoCapitalize="none" autoCorrect={false} autoComplete="username" onSubmitEditing={submit} testID="login-username" />
-          <Field label={t('password')} value={password} onChangeText={setPassword} secureTextEntry ltr autoCapitalize="none" autoComplete="current-password" onSubmitEditing={submit} testID="login-password" />
+          <Field label={t('password')} value={password} onChangeText={setPassword} secureTextEntry={!shown} ltr autoCapitalize="none" autoComplete="current-password" onSubmitEditing={submit} testID="login-password" />
+          <Pressable onPress={() => setShown(!shown)} accessibilityRole="checkbox" accessibilityState={{ checked: shown }} aria-checked={shown} style={{ minHeight: 32, justifyContent: 'center' }}>
+            <Txt variant="label" color="accent" size={14}>
+              {t(shown ? 'hidePassword' : 'showPassword')}
+            </Txt>
+          </Pressable>
           {error ? <Notice tone="danger">{errorText(error, t)}</Notice> : null}
           {sent ? <Notice>{t('requestSent')}</Notice> : null}
           {blocked ? (
@@ -76,7 +82,7 @@ export default function Login() {
           <Txt variant="caption" align="center">
             {t('loginPrivacy')}
           </Txt>
-        </View>
+        </Form>
       </GlassCard>
     </ScreenContainer>
   );

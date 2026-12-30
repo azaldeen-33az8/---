@@ -18,6 +18,12 @@ const ROOT = path.resolve(APP, '..');
 const CONTENT = path.join(ROOT, 'content');
 const OUT = path.join(APP, 'dist');
 
+// The live site must never replace the old one while nobody can log in: then the build fails and Vercel keeps the old site.
+const cannotLogIn = (why) => {
+  if (process.env.VERCEL_ENV !== 'production') return console.warn(`vercel build: ${why}, so nobody can log in to this build`);
+  console.error(`vercel build: STOPPED, the live site was not changed: ${why}. See README "Login and accounts".`);
+  return process.exit(1);
+};
 if (process.env.DATABASE_URL) {
   const { migrate } = await import('../../db/migrate.js');
   const { ensureAdmin } = await import('../../server/src/auth/admin.js');
@@ -25,8 +31,12 @@ if (process.env.DATABASE_URL) {
   // Neon's DATABASE_URL goes through a pooler, which does not support the migration lock.
   await migrate({ connectionString: process.env.DATABASE_URL_UNPOOLED || process.env.DATABASE_URL });
   const pool = createPool();
-  await ensureAdmin(pool).finally(() => pool.end());
-} else console.warn('vercel build: DATABASE_URL is not set, so nobody can log in to this build');
+  await ensureAdmin(pool);
+  const { rows } = await pool.query(`SELECT 1 FROM users WHERE role = 'admin' LIMIT 1`);
+  await pool.end();
+  if (!rows.length) cannotLogIn('there is no admin account (ADMIN_INITIAL_PASSWORD is not set)');
+  else console.log('vercel build: login is ready');
+} else cannotLogIn('DATABASE_URL is not set');
 
 // 1. web export in static mode
 rmSync(OUT, { recursive: true, force: true });

@@ -7,4 +7,4 @@ export { DirectionRoot } from './DirectionRoot';
 export { GlassCard, Button, IconButton, Badge, ScreenContainer, Loading, ErrorState, EmptyState, focusRing } from './primitives';
 export { SidePanel, Logo } from './SidePanel';
 export { AppShell, useDrawer } from './AppShell';
-export { Field, Notice } from './Field';
+export { Field, Form, Notice } from './Field';
