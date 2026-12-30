@@ -29,7 +29,7 @@ if (process.env.DATABASE_URL) {
   const { ensureAdmin } = await import('../../server/src/auth/admin.js');
   const { createPool } = await import('../../server/src/db.js');
   // Neon's DATABASE_URL goes through a pooler, which does not support the migration lock.
-  await migrate({ connectionString: process.env.DATABASE_URL_UNPOOLED || process.env.DATABASE_URL });
+  await migrate({ connectionString: process.env.DATABASE_URL_UNPOOLED || process.env.DATABASE_URL.replace(/-pooler(?=\.[^@/]*neon\.tech)/, '') });
   const pool = createPool();
   await ensureAdmin(pool);
   const { rows } = await pool.query(`SELECT 1 FROM users WHERE role = 'admin' LIMIT 1`);
