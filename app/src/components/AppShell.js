@@ -2,14 +2,14 @@ import { createContext, useCallback, useContext, useEffect, useMemo, useRef, use
 import { Animated, Easing, Platform, Pressable, StyleSheet, View } from 'react-native';
 import { usePathname, useRouter } from 'expo-router';
 import { useSafeAreaInsets } from 'react-native-safe-area-context';
-import { useTheme } from '../theme/ThemeProvider';
+import { OnBackground, useTheme } from '../theme/ThemeProvider';
 import { useLang } from '../i18n/LanguageProvider';
 import { useAuth } from '../api/AuthProvider';
 import { useLayoutMode } from '../hooks/useLayoutMode';
 import { layout, space } from '../theme/tokens';
 import { Glass } from './Glass';
 import { SidePanel, Logo } from './SidePanel';
-import { IconButton } from './primitives';
+import { Button, IconButton } from './primitives';
 import { Txt } from './Txt';
 
 const isWeb = Platform.OS === 'web';
@@ -40,7 +40,7 @@ function MobileTopBar({ onMenu }) {
 }
 
 /** Top bar of the pages without a menu: site name (link to the landing page), language and theme. */
-function PlainTopBar() {
+function PlainTopBar({ showLogin }) {
   const { colors, isDark, toggleTheme } = useTheme();
   const { t, toggleLang, isRTL } = useLang();
   const router = useRouter();
@@ -59,6 +59,7 @@ function PlainTopBar() {
         </Txt>
       </Pressable>
       <IconButton icon={isDark ? 'sun' : 'moon'} label={isDark ? t('toLight') : t('toDark')} onPress={toggleTheme} />
+      {showLogin ? <Button size="sm" icon="lock" title={t('login')} onPress={() => router.push('/?login=1')} testID="top-login" /> : null}
     </View>
   );
 }
@@ -136,9 +137,9 @@ export function AppShell({ children }) {
   const { colors } = useTheme();
   const { isDesktop } = useLayoutMode();
   const pathname = usePathname();
-  const { user } = useAuth();
-  // Login, and choosing the first password, are plain full pages without the app menu.
-  const bare = pathname === '/login' || (pathname === '/account' && Boolean(user?.mustChange));
+  // The menu lists the lessons, so it exists only for logged-in users. Visitors get a plain top bar.
+  const { user, canStudy } = useAuth();
+  const bare = !canStudy;
   const [open, setOpen] = useState(false);
   const openDrawer = useCallback(() => setOpen(true), []);
   const closeDrawer = useCallback(() => setOpen(false), []);
@@ -152,7 +153,9 @@ export function AppShell({ children }) {
     <DrawerContext.Provider value={ctx}>
       {bare ? (
         <View style={{ flex: 1 }}>
-          <PlainTopBar />
+          <OnBackground>
+            <PlainTopBar showLogin={isDesktop && !user} />
+          </OnBackground>
           <View style={styles.main}>{children}</View>
         </View>
       ) : isDesktop ? (

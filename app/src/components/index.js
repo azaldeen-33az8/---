@@ -8,3 +8,4 @@ export { GlassCard, Button, IconButton, Badge, ScreenContainer, Loading, ErrorSt
 export { SidePanel, Logo } from './SidePanel';
 export { AppShell, useDrawer } from './AppShell';
 export { Field, Form, Notice } from './Field';
+export { LoginPanel } from './LoginPanel';

@@ -110,7 +110,7 @@ export function SidePanel({ onNavigate }) {
   const { colors, isDark, toggleTheme } = useTheme();
   const { t, tr, toggleLang, isRTL } = useLang();
   const { classes } = useClasses();
-  const { user, canStudy, logout } = useAuth();
+  const { user, logout } = useAuth();
   const pathname = usePathname() || '/';
   const activeSlug = pathname.startsWith('/class/') ? decodeURIComponent(pathname.split('/')[2] || '') : null;
 
@@ -131,16 +131,13 @@ export function SidePanel({ onNavigate }) {
 
       <ScrollView style={{ flex: 1 }} contentContainerStyle={{ gap: 2, paddingBottom: space.sm }}>
         <NavItem href="/" icon="home" label={t('home')} active={pathname === '/'} onNavigate={onNavigate} />
-        {user ? null : <NavItem href="/login" icon="lock" label={t('login')} active={pathname === '/login'} onNavigate={onNavigate} />}
-        {user?.role === 'admin' && canStudy ? (
+        {user?.role === 'admin' ? (
           <NavItem href="/admin" icon="shield" label={t('adminPage')} active={pathname === '/admin'} onNavigate={onNavigate} />
         ) : null}
-        {canStudy ? (
-          <Txt variant="caption" color="muted" style={[styles.section, isRTL && { letterSpacing: 0, textTransform: 'none' }]}>
-            {t('classes')}
-          </Txt>
-        ) : null}
-        {(canStudy ? classes || [] : []).map((c) => (
+        <Txt variant="caption" color="muted" style={[styles.section, isRTL && { letterSpacing: 0, textTransform: 'none' }]}>
+          {t('classes')}
+        </Txt>
+        {(classes || []).map((c) => (
           <NavItem
             key={c.slug}
             href={`/class/${c.slug}`}

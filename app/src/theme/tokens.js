@@ -41,6 +41,7 @@ export const themes = {
       success: CYAN,
       // chrome
       drawer: 'rgba(30,31,34,0.92)', // mobile drawer (more opaque than the fixed panel)
+      dialog: '#1C1D20', // login panel (solid)
       topbar: 'rgba(10,10,11,0.78)',
       backdrop: 'rgba(0,0,0,0.5)',
       logoBadge: 'transparent', // logo has white text: dark bg already
@@ -49,6 +50,8 @@ export const themes = {
     // Directly on the black background the surface tokens already read well (headings #FFFFFF,
     // body #D6D9DE, cyan accents), so nothing is overridden.
     onBackground: {},
+    // the robot arm on the landing page; glow marks the active part
+    art: { steel: '#C9CED6', shine: '#FFFFFF', shade: '#7E8792', dark: '#2B2E34', floor: 'rgba(220,224,230,0.08)', box: '#F0A24B', boxShade: '#B8712A', glow: CYAN },
     patternOpacity: 0.075,
     blurTint: 'dark',
     statusBar: 'light',
@@ -79,6 +82,7 @@ export const themes = {
       dangerLine: 'rgba(255,107,107,0.5)',
       success: LIGHT_GRAY,
       drawer: 'rgba(10,10,11,0.94)',
+      dialog: BLACK,
       topbar: 'rgba(10,10,11,0.88)',
       backdrop: 'rgba(0,0,0,0.35)',
       logoBadge: 'transparent', // logo has white text: it already sits on black surfaces
@@ -101,6 +105,7 @@ export const themes = {
       dangerLine: 'rgba(179,38,30,0.45)',
       success: BLACK,
     },
+    art: { steel: '#F3F5F7', shine: '#FFFFFF', shade: '#8C97A3', dark: BLACK, floor: 'rgba(10,10,11,0.16)', box: '#F0A24B', boxShade: '#B8712A', glow: '#FFFFFF' },
     patternOpacity: 0.2,
     blurTint: 'dark',
     statusBar: 'light',

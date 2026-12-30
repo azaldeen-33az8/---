@@ -48,6 +48,7 @@ export default function Account() {
             {t(user.mustChange ? 'choosePassword' : 'account')}
           </Txt>
           <Txt variant="muted">{user.mustChange ? t('choosePasswordText') : `${user.name} · ${user.username}`}</Txt>
+          {user.role === 'student' ? <Txt variant="caption">{t('deviceRule')}</Txt> : null}
           <Field label={t('currentPassword')} value={current} onChangeText={setCurrent} secureTextEntry ltr autoComplete="current-password" testID="pw-current" />
           <Field label={t('newPassword')} value={next} onChangeText={setNext} secureTextEntry ltr autoComplete="new-password" testID="pw-next" />
           <Field label={t('repeatPassword')} value={again} onChangeText={setAgain} secureTextEntry ltr autoComplete="new-password" onSubmitEditing={save} testID="pw-again" />
