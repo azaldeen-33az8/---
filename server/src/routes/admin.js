@@ -2,17 +2,16 @@ import { Router } from 'express';
 import { asyncHandler, badRequest, HttpError, notFound, parsePositiveInt } from '../errors.js';
 import { requireUser } from '../auth/http.js';
 import { hashPassword, makePassword } from '../auth/password.js';
-import { logEvent, MIN_PASSWORD, tx } from '../auth/service.js';
+import { logEvent, MIN_PASSWORD, tx, USERNAME_RE } from '../auth/service.js';
 
 const MAX_IMPORT = 50; // per request: hashing is slow on purpose; the app sends a class list in parts
-const NAME_RE = /^[\p{L}\p{N}][\p{L}\p{N}._@ -]{1,59}$/u;
 const str = (v) => (v == null ? '' : String(v)).normalize('NFKC').trim();
 
 async function addStudent(db, row) {
   const username = str(row?.username);
   const name = str(row?.name).slice(0, 120) || username;
   const given = str(row?.password);
-  if (!NAME_RE.test(username)) return { username, name, error: 'BAD_USERNAME' };
+  if (!USERNAME_RE.test(username)) return { username, name, error: 'BAD_USERNAME' };
   if (given && given.length < MIN_PASSWORD) return { username, name, error: 'PASSWORD_SHORT' };
   const password = given || makePassword();
   const { rows: [u] } = await db.query(
@@ -42,7 +41,7 @@ export default function adminRouter(pool) {
   r.get('/users', asyncHandler(async (req, res) => {
     const { rows } = await pool.query(`
       SELECT u.id, u.username, u.display_name AS name, u.role, u.status, u.ban_reason AS "banReason", u.device_limit AS "deviceLimit",
-             u.must_change AS "mustChange", u.last_login_at AS "lastLogin",
+             u.phone, u.study_group AS "group", u.profile_done AS "profileDone", u.must_change AS "mustChange", u.last_login_at AS "lastLogin",
              COALESCE((SELECT json_agg(json_build_object('id', d.id, 'label', d.label, 'status', d.status, 'ip', d.last_ip,
                          'firstSeen', d.first_seen, 'lastSeen', d.last_seen) ORDER BY d.first_seen) FROM devices d WHERE d.user_id = u.id), '[]') AS devices,
              COALESCE((SELECT json_agg(json_build_object('id', q.id, 'deviceId', q.device_id, 'reason', q.reason, 'at', q.created_at) ORDER BY q.created_at)

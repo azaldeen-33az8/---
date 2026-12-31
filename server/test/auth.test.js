@@ -20,6 +20,8 @@ let pool; let app; let admin; let sara;
 const browser = () => supertest.agent(app); // one agent = one device (keeps its cookies)
 const login = (b, username, password) => b.post('/api/auth/login').send({ username, password });
 const code = (res, status, c) => { assert.equal(res.status, status, JSON.stringify(res.body)); assert.equal(res.body.error.code, c); };
+const DETAILS = { username: 'sara', name: 'Sara Ali', phone: '+964 770 123 4567', group: 'A' };
+const save = (b, more) => b.post('/api/auth/profile').send({ ...DETAILS, ...more });
 const row = async (id) => (await admin.get('/api/admin/users')).body.find((u) => u.id === id);
 
 before(async () => {
@@ -39,7 +41,7 @@ beforeEach(async () => {
   await ensureAdmin(pool, { username: 'AZ-Aldeen', password: FIRST, log() {} });
   admin = browser();
   await login(admin, 'AZ-Aldeen', FIRST);
-  await admin.post('/api/auth/password').send({ current: FIRST, next: ADMIN_PW });
+  await admin.post('/api/auth/profile').send({ username: 'AZ-Aldeen', name: 'Admin', current: FIRST, next: ADMIN_PW });
   sara = (await admin.post('/api/admin/users').send({ username: 'sara', name: 'Sara' })).body;
 });
 
@@ -52,17 +54,54 @@ describe('login', () => {
   test('the first password must be replaced before anything opens', async () => {
     const b = browser();
     const res = await login(b, 'SARA', sara.password); // names ignore upper/lower case
-    assert.deepEqual(res.body, { username: 'sara', name: 'Sara', role: 'student', mustChange: true });
+    assert.deepEqual(res.body, { username: 'sara', name: 'Sara', role: 'student', mustChange: true, needsProfile: true, phone: '', group: '' });
     assert.ok(!res.headers['set-cookie'].some((c) => /^az_pass=[^;]/.test(c)));
     for (const c of res.headers['set-cookie']) assert.match(c, /HttpOnly; SameSite=Lax/);
     code(await b.get('/api/classes'), 403, 'CHANGE_PASSWORD');
-    code(await b.post('/api/auth/password').send({ current: sara.password, next: 'short' }), 400, 'PASSWORD_SHORT');
-    code(await b.post('/api/auth/password').send({ current: 'nope', next: 'long-enough' }), 403, 'WRONG_PASSWORD');
-    assert.equal((await b.post('/api/auth/password').send({ current: sara.password, next: 'long-enough' })).status, 200);
+    code(await save(b, { current: sara.password, next: 'short' }), 400, 'PASSWORD_SHORT');
+    code(await save(b, { current: 'nope', next: 'long-enough' }), 403, 'WRONG_PASSWORD');
+    assert.equal((await save(b, { current: sara.password, next: 'long-enough' })).status, 200);
     assert.equal((await b.get('/api/classes')).status, 200);
     code(await b.get('/api/admin/users'), 403, 'ADMIN_ONLY');
     await b.post('/api/auth/logout');
     code(await b.get('/api/auth/me'), 401, 'LOGIN_REQUIRED');
+  });
+
+  test('a student fills in the details once; the admin sees them', async () => {
+    const b = browser(); await login(b, 'sara', sara.password);
+    const pw = { current: sara.password, next: 'long-enough' };
+    code(await save(b, { ...pw, name: ' ' }), 400, 'BAD_NAME');
+    for (const phone of ['', 'abc', '123', '1'.repeat(16)]) code(await save(b, { ...pw, phone }), 400, 'BAD_PHONE');
+    code(await save(b, { ...pw, group: '' }), 400, 'BAD_GROUP');
+    code(await save(b, { current: sara.password }), 400, 'BAD_REQUEST'); // the first password must go
+    const res = await save(b, { ...pw, phone: '٠٧٧٠ ١٢٣ ٤٥٦٧' });
+    assert.deepEqual(res.body, { username: 'sara', name: 'Sara Ali', role: 'student', mustChange: false, needsProfile: false, phone: '07701234567', group: 'A' });
+    assert.ok(res.headers['set-cookie'].some((c) => /^az_pass=[^;]/.test(c)));
+    const u = await row(sara.id);
+    assert.deepEqual([u.name, u.phone, u.group, u.profileDone], ['Sara Ali', '07701234567', 'A', true]);
+    await pool.query('UPDATE users SET profile_done = false WHERE id = $1', [sara.id]);
+    code(await b.get('/api/classes'), 403, 'PROFILE_NEEDED');
+    assert.ok(!(await b.get('/api/auth/me')).headers['set-cookie'].some((c) => /^az_pass=[^;]/.test(c)));
+    assert.equal((await save(b)).status, 200); // details alone need no password
+    assert.equal((await b.get('/api/classes')).status, 200);
+  });
+
+  test('changing the username needs the password, and the name must be free', async () => {
+    await admin.post('/api/admin/users').send({ username: 'omar', name: 'Omar' });
+    const b = browser(); const phone2 = browser();
+    await login(b, 'sara', sara.password); await login(phone2, 'sara', sara.password);
+    await save(b, { current: sara.password, next: 'long-enough' });
+    code(await phone2.get('/api/auth/me'), 401, 'LOGIN_REQUIRED'); // a new password logs the other device out
+    code(await save(b, { username: 'sara.ali' }), 400, 'PASSWORD_NEEDED');
+    code(await save(b, { username: 'sara.ali', current: 'wrong-one' }), 403, 'WRONG_PASSWORD');
+    code(await save(b, { username: 'Long-Enough', current: 'long-enough' }), 400, 'PASSWORD_NAME');
+    code(await save(b, { username: '!', current: 'long-enough' }), 400, 'BAD_USERNAME');
+    for (const taken of ['OMAR', 'az-aldeen']) code(await save(b, { username: taken, current: 'long-enough' }), 409, 'EXISTS');
+    assert.equal((await save(b, { username: 'sara.ali', current: 'long-enough', role: 'admin', id: 1 })).body.role, 'student');
+    code(await login(browser(), 'sara', 'long-enough'), 401, 'WRONG_LOGIN');
+    assert.equal((await login(b, 'sara.ali', 'long-enough')).status, 200);
+    assert.equal((await row(sara.id)).devices.length, 2); // same account, same devices
+    assert.ok((await admin.get('/api/admin/events')).body.some((e) => e.kind === 'username_changed' && e.username === 'sara → sara.ali'));
   });
 
   test('wrong name and wrong password look the same; guessing is stopped', async () => {

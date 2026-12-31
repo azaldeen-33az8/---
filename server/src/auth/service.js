@@ -5,11 +5,14 @@ import { checkPassword, hashPassword } from './password.js';
 
 export const SESSION_DAYS = 30;
 export const MIN_PASSWORD = 8;
+export const USERNAME_RE = /^[\p{L}\p{N}][\p{L}\p{N}._@ -]{1,59}$/u;
 const TRIES = 5; // wrong passwords for one name from one address per WINDOW
 const TRIES_ALL = 50; // ... from all addresses together (ignored on a device the account already uses)
 const WINDOW = '15 minutes';
 
 export const sha = (s) => createHash('sha256').update(s).digest('hex');
+const clean = (v) => (v == null ? '' : String(v)).normalize('NFKC').replace(/\s+/g, ' ').trim();
+const latinDigits = (s) => s.replace(/[٠-٩۰-۹]/g, (d) => d.charCodeAt(0) & 15); // Arabic and Persian keyboards
 export const newToken = () => randomBytes(32).toString('base64url');
 
 export async function tx(pool, fn) {
@@ -142,16 +145,52 @@ export async function userForSession(pool, token) {
   return u || null;
 }
 
-export async function changePassword(pool, user, sessionToken, { current, next }) {
-  if (typeof current !== 'string' || typeof next !== 'string' || next.length > 200) throw new HttpError(400, 'BAD_REQUEST', 'Enter both passwords');
-  if (next.length < MIN_PASSWORD) throw new HttpError(400, 'PASSWORD_SHORT', `Use at least ${MIN_PASSWORD} characters`);
-  if (next === current) throw new HttpError(400, 'PASSWORD_SAME', 'Choose a different password');
-  if (next.toLowerCase() === user.username.toLowerCase()) throw new HttpError(400, 'PASSWORD_NAME', 'The password cannot be your username');
-  if (!(await checkPassword(current, user.password_hash))) throw new HttpError(403, 'WRONG_PASSWORD', 'The current password is wrong');
-  const hash = await hashPassword(next);
-  await tx(pool, async (c) => {
-    await c.query('UPDATE users SET password_hash = $2, must_change = false WHERE id = $1', [user.id, hash]);
-    await c.query('DELETE FROM sessions WHERE user_id = $1 AND token_hash <> $2', [user.id, sha(sessionToken)]);
-    await logEvent(c, 'password_changed', { userId: user.id, username: user.username });
-  });
+/** Lessons stay closed until a student has filled in their details. The admin has none to fill in. */
+export const needsProfile = (u) => u.role === 'student' && !u.profile_done;
+
+const fail = (status, code, message) => { throw new HttpError(status, code, message); };
+
+/**
+ * The panel after the first login, and "My account" later: details, username and password in one step.
+ * A new username or password needs the current password; the first password must be replaced.
+ */
+export async function saveProfile(pool, user, sessionToken, input) {
+  const username = clean(input?.username);
+  const name = clean(input?.name);
+  const phone = latinDigits(clean(input?.phone)).replace(/[\s().-]/g, '');
+  const group = clean(input?.group);
+  const { current, next } = input || {};
+  if (name.length < 2 || name.length > 120) fail(400, 'BAD_NAME', 'Enter your full name');
+  if (user.role === 'student') {
+    if (!/^\+?\d{7,15}$/.test(phone)) fail(400, 'BAD_PHONE', 'Enter a valid phone number');
+    if (!group || group.length > 30) fail(400, 'BAD_GROUP', 'Enter your group');
+  }
+  if (!USERNAME_RE.test(username)) fail(400, 'BAD_USERNAME', 'Use 2 to 60 letters or numbers');
+  const renamed = username !== user.username;
+  const newPassword = user.must_change || Boolean(next);
+  if (newPassword) {
+    if (typeof current !== 'string' || typeof next !== 'string' || next.length > 200) fail(400, 'BAD_REQUEST', 'Enter both passwords');
+    if (next.length < MIN_PASSWORD) fail(400, 'PASSWORD_SHORT', `Use at least ${MIN_PASSWORD} characters`);
+    if (next === current) fail(400, 'PASSWORD_SAME', 'Choose a different password');
+  }
+  if (newPassword || renamed) {
+    if (typeof current !== 'string' || !current || current.length > 200) fail(400, 'PASSWORD_NEEDED', 'Enter your current password');
+    if ((newPassword ? next : current).toLowerCase() === username.toLowerCase()) fail(400, 'PASSWORD_NAME', 'The password cannot be your username');
+    if (!(await checkPassword(current, user.password_hash))) fail(403, 'WRONG_PASSWORD', 'The current password is wrong');
+  }
+  const hash = newPassword ? await hashPassword(next) : user.password_hash;
+  return tx(pool, async (c) => {
+    // password_hash in WHERE: a reset by the admin at the same moment wins.
+    const { rows: [saved] } = await c.query(
+      `UPDATE users SET username = $2, display_name = $3, phone = $4, study_group = $5, password_hash = $6, must_change = false, profile_done = true
+        WHERE id = $1 AND password_hash = $7 RETURNING *`,
+      [user.id, username, name, user.role === 'student' ? phone : user.phone, user.role === 'student' ? group : user.study_group, hash, user.password_hash]);
+    if (!saved) fail(401, 'LOGIN_REQUIRED', 'Please log in');
+    if (renamed) await logEvent(c, 'username_changed', { userId: user.id, username: `${user.username} → ${username}` });
+    if (newPassword) {
+      await c.query('DELETE FROM sessions WHERE user_id = $1 AND token_hash <> $2', [user.id, sha(sessionToken)]);
+      await logEvent(c, 'password_changed', { userId: user.id, username });
+    }
+    return saved;
+  }).catch((e) => (e.code === '23505' ? fail(409, 'EXISTS', 'This username is taken') : Promise.reject(e)));
 }

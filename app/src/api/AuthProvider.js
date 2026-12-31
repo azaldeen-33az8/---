@@ -64,13 +64,13 @@ export function AuthProvider({ children }) {
   }, [setUser, refresh]);
 
   const value = useMemo(
-    () => ({ ...state, canStudy: Boolean(state.user && !state.user.mustChange), refresh, login, logout, setUser }),
+    () => ({ ...state, canStudy: Boolean(state.user && !state.user.mustChange && !state.user.needsProfile), refresh, login, logout, setUser }),
     [state, refresh, login, logout, setUser],
   );
   return <AuthContext.Provider value={value}>{children}</AuthContext.Provider>;
 }
 
-/** { user, ready, canStudy, error, login, logout, refresh, setUser } — canStudy: logged in and own password chosen. */
+/** { user, ready, canStudy, error, login, logout, refresh, setUser } — canStudy: logged in, own password chosen and details filled in. */
 export function useAuth() {
   const ctx = useContext(AuthContext);
   if (!ctx) throw new Error('useAuth must be used inside <AuthProvider>');

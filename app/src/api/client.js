@@ -143,11 +143,12 @@ export const api = { getHealth, getClasses, getClass, getChapter, getQuiz, check
 // --- login and admin (SPEC "Accounts") ---
 const post = (path, body = {}) => request(path, { method: 'POST', body, live: true, timeoutMs: 60000 });
 
-/** -> { username, name, role: 'admin'|'student', mustChange }. Errors: WRONG_LOGIN, TOO_MANY_TRIES, DEVICE_BLOCKED, BANNED */
+/** -> { username, name, role: 'admin'|'student', mustChange, needsProfile, phone, group }. Errors: WRONG_LOGIN, TOO_MANY_TRIES, DEVICE_BLOCKED, BANNED */
 export const login = (username, password) => post('/api/auth/login', { username, password });
 export const getMe = (opts) => request('/api/auth/me', { ...opts, live: true });
 export const logout = () => post('/api/auth/logout');
-export const changePassword = (current, next) => post('/api/auth/password', { current, next });
+/** { name, phone, group, username, current, next } -> the user. current: only for a new username or password; next: '' keeps the password. */
+export const saveProfile = (details) => post('/api/auth/profile', details);
 export const requestDevice = (username, password, reason) => post('/api/auth/device-request', { username, password, reason });
 
 export const getUsers = (opts) => request('/api/admin/users', { ...opts, live: true });

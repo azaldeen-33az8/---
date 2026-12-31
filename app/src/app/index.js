@@ -144,7 +144,7 @@ function Story({ isDesktop }) {
   );
 }
 
-/** Log in / choose password / choose a class: whatever is next for this visitor. */
+/** Log in / fill in the details / choose a class: whatever is next for this visitor. */
 function NextStep({ onLogin, testID }) {
   const { t } = useLang();
   const { user, canStudy, ready } = useAuth();
@@ -161,13 +161,13 @@ function NextStep({ onLogin, testID }) {
       <Button title={t('ctaB')} icon="menu" onPress={openDrawer} />
     );
   }
-  return <Button title={t(user ? 'choosePassword' : 'login')} icon="lock" onPress={user ? () => router.push('/account') : onLogin} testID={testID} style={{ minWidth: 180 }} />;
+  return <Button title={t(user ? 'completeProfile' : 'login')} icon="lock" onPress={user ? () => router.push('/account') : onLogin} testID={testID} style={{ minWidth: 180 }} />;
 }
 
 export default function Landing() {
   const { t } = useLang();
   const { width, height, isDesktop } = useLayoutMode();
-  const { user } = useAuth();
+  const { user, canStudy } = useAuth();
   const router = useRouter();
   const params = useLocalSearchParams();
   const [step, setStep] = useState('sense');
@@ -176,7 +176,7 @@ export default function Landing() {
   const openLogin = useCallback(() => router.setParams({ login: '1' }), [router]);
   const closeLogin = useCallback(() => router.replace('/'), [router]);
 
-  if (open && user) return <Redirect href={user.mustChange ? '/account' : safeNext(params.next)} />;
+  if (open && user) return <Redirect href={!canStudy ? '/account' : safeNext(params.next)} />;
 
   const h2 = isDesktop ? 34 : 26;
   const third = width >= 1000 ? '30%' : width >= 620 ? '45%' : '100%';

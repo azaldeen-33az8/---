@@ -137,10 +137,11 @@ How to run (docker compose; or local: Postgres + `npm run db:migrate && npm run 
 
 - Roles: `admin` (no device limit, can never be banned) and `student`. Only the admin creates accounts, one by one or from an Excel file read in the browser.
 - The first password is temporary: nothing opens until the user has chosen their own.
+- The first page after login asks a student for full name, phone number and group (required once, `profile_done`). The same page, "My account", later changes these, the username and the password. A new username or password needs the current password. Only the admin sees phone numbers and groups.
 - A device is a browser with our random `az_device` cookie. IP addresses are recorded, not counted. Private windows and cleared browser data count as new devices.
 - A student has 2 devices. The next new device is blocked with a warning and may ask the admin for permission; retrying on it changes nothing. One more new device bans the account until the admin unbans it. Only a correct password counts.
 - The admin answers a request with an extra device (limit +1), a swap for an old device, or a refusal.
 - Session: random `az_session` cookie, 30 days, stored hashed, checked in the database on every API request.
 - Pass: `az_pass`, signed with `AUTH_SECRET`, 10 minutes. `middleware.js` checks it in front of the static lesson files on Vercel, so a ban reaches those files within 10 minutes.
-- API: `/api/auth/{login,logout,me,password,device-request}`, `/api/admin/users…`, `/api/admin/events` (`server/src/routes/auth.js`, `admin.js`).
+- API: `/api/auth/{login,logout,me,profile,device-request}`, `/api/admin/users…`, `/api/admin/events` (`server/src/routes/auth.js`, `admin.js`).
 - Secrets, student lists and passwords are never committed.

@@ -185,6 +185,11 @@ function Student({ user, act, open, onToggle }) {
         <View style={{ gap: 12, paddingBottom: 14 }}>
           {user.status === 'banned' ? <Notice tone="danger">{t(user.banReason === 'devices' ? 'bannedDevices' : 'bannedAdmin')}</Notice> : null}
           {user.requests.map((q) => <RequestBox key={q.id} user={user} request={q} act={act} />)}
+          {isAdmin ? null : (
+            <Txt selectable testID="details">
+              {user.profileDone ? `${t('phone')}: \u2066${user.phone}\u2069 · ${t('group')}: ${user.group}` : t('profileMissing')}
+            </Txt>
+          )}
           {user.devices.length ? null : <Txt variant="muted">{t('noDevices')}</Txt>}
           {user.devices.map((d) => (
             <View key={d.id} style={styles.row}>
@@ -253,7 +258,7 @@ export default function Admin() {
   const list = useMemo(() => {
     const q = query.trim().toLowerCase();
     const rank = (u) => (u.requests.length ? 0 : u.status === 'banned' ? 1 : 2);
-    return (data || []).filter((u) => !q || `${u.name} ${u.username}`.toLowerCase().includes(q)).sort((a, b) => rank(a) - rank(b));
+    return (data || []).filter((u) => !q || `${u.name} ${u.username} ${u.phone} ${u.group}`.toLowerCase().includes(q)).sort((a, b) => rank(a) - rank(b));
   }, [data, query]);
   const waiting = (data || []).filter((u) => u.requests.length).length;
 
