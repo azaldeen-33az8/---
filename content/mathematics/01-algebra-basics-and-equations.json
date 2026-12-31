@@ -156,207 +156,34 @@
     } }
   ],
   "quiz": [
-    {
-      "type": "mcq",
-      "prompt": { "en": "What is the expansion of (a + b)²?", "ar": "ما مفكوك (a + b)²؟" },
-      "options": [
-        { "en": "a² + b²", "ar": "a² + b²" },
-        { "en": "a² + 2ab + b²", "ar": "a² + 2ab + b²" },
-        { "en": "a² − 2ab + b²", "ar": "a² − 2ab + b²" },
-        { "en": "2a + 2b", "ar": "2a + 2b" }
-      ],
-      "correct": 1,
-      "explanation": { "en": "(a + b)(a + b) = a² + ab + ab + b² = a² + 2ab + b².", "ar": "(a + b)(a + b) = a² + ab + ab + b² = a² + 2ab + b²." },
-      "optionExplanations": [
-        { "en": "This forgets the middle term 2ab.", "ar": "هذا يُهمل الحد الأوسط 2ab." },
-        null,
-        { "en": "This is the expansion of (a − b)², not (a + b)².", "ar": "هذا مفكوك (a − b)² وليس (a + b)²." },
-        { "en": "Squaring is not multiplying by 2; (a + b)² means (a + b)(a + b).", "ar": "التربيع ليس ضرباً في 2؛ (a + b)² تعني (a + b)(a + b)." }
-      ]
-    },
-    {
-      "type": "mcq",
-      "prompt": { "en": "Which factorisation is the difference of two squares a² − b²?", "ar": "ما تحليل فرق المربعين a² − b²؟" },
-      "options": [
-        { "en": "(a + b)(a − b)", "ar": "(a + b)(a − b)" },
-        { "en": "(a − b)²", "ar": "(a − b)²" },
-        { "en": "(a + b)²", "ar": "(a + b)²" },
-        { "en": "(a − b)(a² + ab + b²)", "ar": "(a − b)(a² + ab + b²)" }
-      ],
-      "correct": 0,
-      "explanation": { "en": "(a + b)(a − b) = a² − ab + ab − b² = a² − b².", "ar": "(a + b)(a − b) = a² − ab + ab − b² = a² − b²." },
-      "optionExplanations": [
-        null,
-        { "en": "(a − b)² = a² − 2ab + b², which has a middle term.", "ar": "(a − b)² = a² − 2ab + b² وفيه حد أوسط." },
-        { "en": "(a + b)² = a² + 2ab + b², which is a sum, not a difference.", "ar": "(a + b)² = a² + 2ab + b² وهو ليس فرقاً." },
-        { "en": "This is the factorisation of a³ − b³ (difference of two cubes).", "ar": "هذا تحليل فرق مكعبين a³ − b³." }
-      ]
-    },
-    {
-      "type": "mcq",
-      "prompt": { "en": "a³ − b³ equals:", "ar": "a³ − b³ يساوي:" },
-      "options": [
-        { "en": "(a + b)(a² − ab + b²)", "ar": "(a + b)(a² − ab + b²)" },
-        { "en": "(a − b)³", "ar": "(a − b)³" },
-        { "en": "(a − b)(a² + ab + b²)", "ar": "(a − b)(a² + ab + b²)" },
-        { "en": "(a − b)(a² − ab + b²)", "ar": "(a − b)(a² − ab + b²)" }
-      ],
-      "correct": 2,
-      "explanation": { "en": "Difference of two cubes: a³ − b³ = (a − b)(a² + ab + b²).", "ar": "فرق مكعبين: a³ − b³ = (a − b)(a² + ab + b²)." },
-      "optionExplanations": [
-        { "en": "This is the sum of two cubes a³ + b³.", "ar": "هذا مجموع مكعبين a³ + b³." },
-        { "en": "(a − b)³ has extra terms −3a²b + 3ab².", "ar": "(a − b)³ فيه حدود إضافية −3a²b + 3ab²." },
-        null,
-        { "en": "The sign of ab in the second bracket must be + for a difference of cubes.", "ar": "إشارة ab في القوس الثاني يجب أن تكون + في فرق المكعبين." }
-      ]
-    },
-    {
-      "type": "mcq",
-      "prompt": { "en": "When factoring x² + ax + b by trial, if the last sign is negative, then:", "ar": "عند تحليل x² + ax + b بالتجربة، إذا كانت الإشارة الأخيرة سالب فإن:" },
-      "options": [
-        { "en": "Both brackets are positive", "ar": "القوسان موجبان" },
-        { "en": "Both brackets are negative", "ar": "القوسان سالبان" },
-        { "en": "The brackets have the same sign", "ar": "إشارة القوسين متساوية" },
-        { "en": "The brackets have different signs", "ar": "إشارة القوسين مختلفة" }
-      ],
-      "correct": 3,
-      "explanation": { "en": "A negative last term comes from multiplying a positive by a negative, so the signs differ; the middle sign then tells which number is larger.", "ar": "الحد الأخير السالب ناتج عن ضرب موجب في سالب، لذا الإشارتان مختلفتان، والإشارة الوسط تحدد العدد الكبير." },
-      "optionExplanations": [
-        { "en": "Two positives multiply to a positive last term.", "ar": "حاصل ضرب موجبين يعطي حداً أخيراً موجباً." },
-        { "en": "Two negatives also multiply to a positive last term.", "ar": "حاصل ضرب سالبين يعطي أيضاً حداً أخيراً موجباً." },
-        { "en": "Equal signs are the rule when the last sign is positive.", "ar": "تساوي الإشارتين هو القاعدة عندما تكون الإشارة الأخيرة موجب." },
-        null
-      ]
-    },
-    {
-      "type": "truefalse",
-      "prompt": { "en": "If the discriminant b² − 4ac = 0, the equation has two equal roots, each equal to −b/2a.", "ar": "إذا كان المميز b² − 4ac = 0 فللمعادلة جذران متساويان، كل منهما يساوي −b/2a." },
-      "options": [ { "en": "True", "ar": "صح" }, { "en": "False", "ar": "خطأ" } ],
-      "correct": 0,
-      "explanation": { "en": "With Δ = 0 the ± part vanishes, so x = −b/2a twice.", "ar": "عندما يكون المميز = 0 يختفي الجزء ± فيكون x = −b/2a مرتين." },
-      "optionExplanations": [
-        null,
-        { "en": "It is true: the square root of 0 is 0, leaving only −b/2a.", "ar": "العبارة صحيحة: جذر الصفر صفر، فيبقى −b/2a فقط." }
-      ]
-    },
-    {
-      "type": "mcq",
-      "prompt": { "en": "Solve by elimination: 2x + 3y = 10 and 5x − 3y = 4.", "ar": "حل بالحذف: 2x + 3y = 10 و 5x − 3y = 4." },
-      "options": [
-        { "en": "S = {(2, 1)}", "ar": "S = {(2, 1)}" },
-        { "en": "S = {(2, 2)}", "ar": "S = {(2, 2)}" },
-        { "en": "S = {(1, 2)}", "ar": "S = {(1, 2)}" },
-        { "en": "S = {(−7, 4)}", "ar": "S = {(−7, 4)}" }
-      ],
-      "correct": 1,
-      "explanation": { "en": "Adding gives 7x = 14, so x = 2; then 4 + 3y = 10, so y = 2.", "ar": "بالجمع 7x = 14 فيكون x = 2، ثم 4 + 3y = 10 فيكون y = 2." },
-      "optionExplanations": [
-        { "en": "With y = 1, 2(2) + 3(1) = 7, not 10.", "ar": "إذا كان y = 1 فإن 2(2) + 3(1) = 7 وليس 10." },
-        null,
-        { "en": "x and y are swapped: 2(1) + 3(2) = 8, not 10.", "ar": "تم تبديل x و y: 2(1) + 3(2) = 8 وليس 10." },
-        { "en": "This is the solution of a different example (2x + 5y = 6, 2x + 9y = 22).", "ar": "هذا حل مثال آخر (2x + 5y = 6 و 2x + 9y = 22)." }
-      ]
-    },
-    {
-      "type": "mcq",
-      "prompt": { "en": "Solve: 2x + 5y = 6 and 2x + 9y = 22.", "ar": "حل: 2x + 5y = 6 و 2x + 9y = 22." },
-      "options": [
-        { "en": "S = {(3, 5)}", "ar": "S = {(3, 5)}" },
-        { "en": "S = {(2, 2)}", "ar": "S = {(2, 2)}" },
-        { "en": "S = {(−7, 4)}", "ar": "S = {(−7, 4)}" },
-        { "en": "S = {(4, −7)}", "ar": "S = {(4, −7)}" }
-      ],
-      "correct": 2,
-      "explanation": { "en": "Multiply the second by −1 and add: −4y = −16, y = 4; then 2x + 20 = 6, x = −7.", "ar": "نضرب الثانية في −1 ونجمع: −4y = −16 فيكون y = 4، ثم 2x + 20 = 6 فيكون x = −7." },
-      "optionExplanations": [
-        { "en": "2(3) + 5(5) = 31, not 6.", "ar": "2(3) + 5(5) = 31 وليس 6." },
-        { "en": "2(2) + 5(2) = 14, not 6.", "ar": "2(2) + 5(2) = 14 وليس 6." },
-        null,
-        { "en": "x and y are swapped: the ordered pair is (x, y) = (−7, 4).", "ar": "تم تبديل x و y: الزوج المرتب (x, y) = (−7, 4)." }
-      ]
-    },
-    {
-      "type": "mcq",
-      "prompt": { "en": "Solve by substitution: y = 4x and y = x + 6.", "ar": "حل بالتعويض: y = 4x و y = x + 6." },
-      "options": [
-        { "en": "S = {(6, 2)}", "ar": "S = {(6, 2)}" },
-        { "en": "S = {(2, 6)}", "ar": "S = {(2, 6)}" },
-        { "en": "S = {(8, 2)}", "ar": "S = {(8, 2)}" },
-        { "en": "S = {(2, 8)}", "ar": "S = {(2, 8)}" }
-      ],
-      "correct": 3,
-      "explanation": { "en": "4x = x + 6 → 3x = 6 → x = 2; y = 4(2) = 8.", "ar": "4x = x + 6 ← 3x = 6 ← x = 2؛ y = 4(2) = 8." },
-      "optionExplanations": [
-        { "en": "With x = 6, y = 4x = 24, not 2.", "ar": "إذا كان x = 6 فإن y = 4x = 24 وليس 2." },
-        { "en": "x = 2 is right, but y = 4(2) = 8, not 6.", "ar": "x = 2 صحيح، لكن y = 4(2) = 8 وليس 6." },
-        { "en": "x and y are swapped.", "ar": "تم تبديل x و y." },
-        null
-      ]
-    },
-    {
-      "type": "mcq",
-      "prompt": { "en": "Solve by factoring: x² + 2x − 15 = 0.", "ar": "حل بالتحليل: x² + 2x − 15 = 0." },
-      "options": [
-        { "en": "S = {3, −5}", "ar": "S = {3, −5}" },
-        { "en": "S = {−3, 5}", "ar": "S = {−3, 5}" },
-        { "en": "S = {3, 5}", "ar": "S = {3, 5}" },
-        { "en": "S = {−3, −5}", "ar": "S = {−3, −5}" }
-      ],
-      "correct": 0,
-      "explanation": { "en": "x² + 2x − 15 = (x − 3)(x + 5) = 0, so x = 3 or x = −5.", "ar": "x² + 2x − 15 = (x − 3)(x + 5) = 0، إذن x = 3 أو x = −5." },
-      "optionExplanations": [
-        null,
-        { "en": "(x + 3)(x − 5) = x² − 2x − 15: the middle sign is wrong.", "ar": "(x + 3)(x − 5) = x² − 2x − 15: إشارة الحد الأوسط خاطئة." },
-        { "en": "The last sign is negative, so the roots must have different signs.", "ar": "الإشارة الأخيرة سالب، لذا يجب أن تختلف إشارتا الجذرين." },
-        { "en": "Two negative roots would give a positive last term (+15).", "ar": "جذران سالبان يعطيان حداً أخيراً موجباً (+15)." }
-      ]
-    },
-    {
-      "type": "mcq",
-      "prompt": { "en": "To complete the square in x² − 6x = 13, what do we add to both sides?", "ar": "لإكمال المربع في x² − 6x = 13، ماذا نضيف للطرفين؟" },
-      "options": [
-        { "en": "6", "ar": "6" },
-        { "en": "9", "ar": "9" },
-        { "en": "36", "ar": "36" },
-        { "en": "3", "ar": "3" }
-      ],
-      "correct": 1,
-      "explanation": { "en": "We add (½ × b)² = (½ × 6)² = 9, giving (x − 3)² = 22.", "ar": "نضيف (½ × b)² = (½ × 6)² = 9 فتصبح (x − 3)² = 22." },
-      "optionExplanations": [
-        { "en": "6 is b itself; we need (½ × b)².", "ar": "6 هو b نفسه، والمطلوب (½ × b)²." },
-        null,
-        { "en": "36 is b², but we must halve b before squaring.", "ar": "36 هو b²، لكن يجب أخذ نصف b قبل التربيع." },
-        { "en": "3 is ½ × b, but it still has to be squared.", "ar": "3 هو ½ × b، لكن يجب تربيعه." }
-      ]
-    },
-    {
-      "type": "truefalse",
-      "prompt": { "en": "Before using the quadratic formula on x² = 3x + 5, we can read a = 1, b = 3, c = 5 directly.", "ar": "قبل استخدام الدستور في x² = 3x + 5 يمكن أخذ a = 1 و b = 3 و c = 5 مباشرة." },
-      "options": [ { "en": "True", "ar": "صح" }, { "en": "False", "ar": "خطأ" } ],
-      "correct": 1,
-      "explanation": { "en": "All terms must first be on one side: x² − 3x − 5 = 0, so a = 1, b = −3, c = −5.", "ar": "يجب أولاً جعل جميع الحدود في طرف واحد: x² − 3x − 5 = 0، فيكون a = 1 و b = −3 و c = −5." },
-      "optionExplanations": [
-        { "en": "The equation is not yet in the form ax² + bx + c = 0, so the signs of b and c would be wrong.", "ar": "المعادلة ليست بعد بالصورة ax² + bx + c = 0، فتكون إشارتا b و c خاطئتين." },
-        null
-      ]
-    },
-    {
-      "type": "mcq",
-      "prompt": { "en": "Using the quadratic formula, the solutions of x² − 3x − 5 = 0 are:", "ar": "باستخدام الدستور، حلول x² − 3x − 5 = 0 هي:" },
-      "options": [
-        { "en": "x = (−3 ± √29) / 2", "ar": "x = (−3 ± √29) / 2" },
-        { "en": "x = (3 ± √11) / 2", "ar": "x = (3 ± √11) / 2" },
-        { "en": "x = (3 ± √29) / 2", "ar": "x = (3 ± √29) / 2" },
-        { "en": "x = 3 ± √29", "ar": "x = 3 ± √29" }
-      ],
-      "correct": 2,
-      "explanation": { "en": "a = 1, b = −3, c = −5: x = (3 ± √(9 + 20)) / 2 = (3 ± √29) / 2.", "ar": "a = 1، b = −3، c = −5: x = (3 ± √(9 + 20)) / 2 = (3 ± √29) / 2." },
-      "optionExplanations": [
-        { "en": "−b = −(−3) = +3, not −3.", "ar": "−b = −(−3) = +3 وليس −3." },
-        { "en": "−4ac = −4(1)(−5) = +20, so the root is √(9 + 20), not √(9 − 20) or √11.", "ar": "−4ac = −4(1)(−5) = +20، فالجذر √(9 + 20) وليس √11." },
-        null,
-        { "en": "The whole numerator must be divided by 2a = 2.", "ar": "يجب قسمة البسط كله على 2a = 2." }
-      ]
-    }
-  ]
+{"type":"mcq","prompt":{"en":"What is the expansion of (a + b)²?","ar":"ما مفكوك (a + b)²؟"},"options":[{"en":"a² + b²","ar":"a² + b²"},{"en":"a² + 2ab + b²","ar":"a² + 2ab + b²"},{"en":"a² − 2ab + b²","ar":"a² − 2ab + b²"},{"en":"2a + 2b","ar":"2a + 2b"}],"correct":1,"explanation":{"en":"(a + b)(a + b) = a² + ab + ab + b² = a² + 2ab + b².","ar":"(a + b)(a + b) = a² + ab + ab + b² = a² + 2ab + b²."},"optionExplanations":[{"en":"This forgets the middle term 2ab.","ar":"هذا يُهمل الحد الأوسط 2ab."},null,{"en":"This is the expansion of (a − b)², not (a + b)².","ar":"هذا مفكوك (a − b)² وليس (a + b)²."},{"en":"Squaring is not multiplying by 2; (a + b)² means (a + b)(a + b).","ar":"التربيع ليس ضرباً في 2؛ (a + b)² تعني (a + b)(a + b)."}]},
+{"type":"mcq","prompt":{"en":"Which factorisation is the difference of two squares a² − b²?","ar":"ما تحليل فرق المربعين a² − b²؟"},"options":[{"en":"(a + b)(a − b)","ar":"(a + b)(a − b)"},{"en":"(a − b)²","ar":"(a − b)²"},{"en":"(a + b)²","ar":"(a + b)²"},{"en":"(a − b)(a² + ab + b²)","ar":"(a − b)(a² + ab + b²)"}],"correct":0,"explanation":{"en":"(a + b)(a − b) = a² − ab + ab − b² = a² − b².","ar":"(a + b)(a − b) = a² − ab + ab − b² = a² − b²."},"optionExplanations":[null,{"en":"(a − b)² = a² − 2ab + b², which has a middle term.","ar":"(a − b)² = a² − 2ab + b² وفيه حد أوسط."},{"en":"(a + b)² = a² + 2ab + b², which is a sum, not a difference.","ar":"(a + b)² = a² + 2ab + b² وهو ليس فرقاً."},{"en":"This is the factorisation of a³ − b³ (difference of two cubes).","ar":"هذا تحليل فرق مكعبين a³ − b³."}]},
+{"type":"mcq","prompt":{"en":"a³ − b³ equals:","ar":"a³ − b³ يساوي:"},"options":[{"en":"(a + b)(a² − ab + b²)","ar":"(a + b)(a² − ab + b²)"},{"en":"(a − b)³","ar":"(a − b)³"},{"en":"(a − b)(a² + ab + b²)","ar":"(a − b)(a² + ab + b²)"},{"en":"(a − b)(a² − ab + b²)","ar":"(a − b)(a² − ab + b²)"}],"correct":2,"explanation":{"en":"Difference of two cubes: a³ − b³ = (a − b)(a² + ab + b²).","ar":"فرق مكعبين: a³ − b³ = (a − b)(a² + ab + b²)."},"optionExplanations":[{"en":"This is the sum of two cubes a³ + b³.","ar":"هذا مجموع مكعبين a³ + b³."},{"en":"(a − b)³ has extra terms −3a²b + 3ab².","ar":"(a − b)³ فيه حدود إضافية −3a²b + 3ab²."},null,{"en":"The sign of ab in the second bracket must be + for a difference of cubes.","ar":"إشارة ab في القوس الثاني يجب أن تكون + في فرق المكعبين."}]},
+{"type":"mcq","prompt":{"en":"When factoring x² + ax + b by trial, if the last sign is negative, then:","ar":"عند تحليل x² + ax + b بالتجربة، إذا كانت الإشارة الأخيرة سالب فإن:"},"options":[{"en":"Both brackets are positive","ar":"القوسان موجبان"},{"en":"Both brackets are negative","ar":"القوسان سالبان"},{"en":"The brackets have the same sign","ar":"إشارة القوسين متساوية"},{"en":"The brackets have different signs","ar":"إشارة القوسين مختلفة"}],"correct":3,"explanation":{"en":"A negative last term comes from multiplying a positive by a negative, so the signs differ; the middle sign then tells which number is larger.","ar":"الحد الأخير السالب ناتج عن ضرب موجب في سالب، لذا الإشارتان مختلفتان، والإشارة الوسط تحدد العدد الكبير."},"optionExplanations":[{"en":"Two positives multiply to a positive last term.","ar":"حاصل ضرب موجبين يعطي حداً أخيراً موجباً."},{"en":"Two negatives also multiply to a positive last term.","ar":"حاصل ضرب سالبين يعطي أيضاً حداً أخيراً موجباً."},{"en":"Equal signs are the rule when the last sign is positive.","ar":"تساوي الإشارتين هو القاعدة عندما تكون الإشارة الأخيرة موجب."},null]},
+{"type":"truefalse","prompt":{"en":"If the discriminant b² − 4ac = 0, the equation has two equal roots, each equal to −b/2a.","ar":"إذا كان المميز b² − 4ac = 0 فللمعادلة جذران متساويان، كل منهما يساوي −b/2a."},"options":[{"en":"True","ar":"صح"},{"en":"False","ar":"خطأ"}],"correct":0,"explanation":{"en":"With Δ = 0 the ± part vanishes, so x = −b/2a twice.","ar":"عندما يكون المميز = 0 يختفي الجزء ± فيكون x = −b/2a مرتين."},"optionExplanations":[null,{"en":"It is true: the square root of 0 is 0, leaving only −b/2a.","ar":"العبارة صحيحة: جذر الصفر صفر، فيبقى −b/2a فقط."}]},
+{"type":"mcq","prompt":{"en":"Solve by elimination: 2x + 3y = 10 and 5x − 3y = 4.","ar":"حل بالحذف: 2x + 3y = 10 و 5x − 3y = 4."},"options":[{"en":"S = {(2, 1)}","ar":"S = {(2, 1)}"},{"en":"S = {(2, 2)}","ar":"S = {(2, 2)}"},{"en":"S = {(1, 2)}","ar":"S = {(1, 2)}"},{"en":"S = {(−7, 4)}","ar":"S = {(−7, 4)}"}],"correct":1,"explanation":{"en":"Adding gives 7x = 14, so x = 2; then 4 + 3y = 10, so y = 2.","ar":"بالجمع 7x = 14 فيكون x = 2، ثم 4 + 3y = 10 فيكون y = 2."},"optionExplanations":[{"en":"With y = 1, 2(2) + 3(1) = 7, not 10.","ar":"إذا كان y = 1 فإن 2(2) + 3(1) = 7 وليس 10."},null,{"en":"x and y are swapped: 2(1) + 3(2) = 8, not 10.","ar":"تم تبديل x و y: 2(1) + 3(2) = 8 وليس 10."},{"en":"This is the solution of a different example (2x + 5y = 6, 2x + 9y = 22).","ar":"هذا حل مثال آخر (2x + 5y = 6 و 2x + 9y = 22)."}]},
+{"type":"mcq","prompt":{"en":"Solve: 2x + 5y = 6 and 2x + 9y = 22.","ar":"حل: 2x + 5y = 6 و 2x + 9y = 22."},"options":[{"en":"S = {(3, 5)}","ar":"S = {(3, 5)}"},{"en":"S = {(2, 2)}","ar":"S = {(2, 2)}"},{"en":"S = {(−7, 4)}","ar":"S = {(−7, 4)}"},{"en":"S = {(4, −7)}","ar":"S = {(4, −7)}"}],"correct":2,"explanation":{"en":"Multiply the second by −1 and add: −4y = −16, y = 4; then 2x + 20 = 6, x = −7.","ar":"نضرب الثانية في −1 ونجمع: −4y = −16 فيكون y = 4، ثم 2x + 20 = 6 فيكون x = −7."},"optionExplanations":[{"en":"2(3) + 5(5) = 31, not 6.","ar":"2(3) + 5(5) = 31 وليس 6."},{"en":"2(2) + 5(2) = 14, not 6.","ar":"2(2) + 5(2) = 14 وليس 6."},null,{"en":"x and y are swapped: the ordered pair is (x, y) = (−7, 4).","ar":"تم تبديل x و y: الزوج المرتب (x, y) = (−7, 4)."}]},
+{"type":"mcq","prompt":{"en":"Solve by substitution: y = 4x and y = x + 6.","ar":"حل بالتعويض: y = 4x و y = x + 6."},"options":[{"en":"S = {(6, 2)}","ar":"S = {(6, 2)}"},{"en":"S = {(2, 6)}","ar":"S = {(2, 6)}"},{"en":"S = {(8, 2)}","ar":"S = {(8, 2)}"},{"en":"S = {(2, 8)}","ar":"S = {(2, 8)}"}],"correct":3,"explanation":{"en":"4x = x + 6 → 3x = 6 → x = 2; y = 4(2) = 8.","ar":"4x = x + 6 ← 3x = 6 ← x = 2؛ y = 4(2) = 8."},"optionExplanations":[{"en":"With x = 6, y = 4x = 24, not 2.","ar":"إذا كان x = 6 فإن y = 4x = 24 وليس 2."},{"en":"x = 2 is right, but y = 4(2) = 8, not 6.","ar":"x = 2 صحيح، لكن y = 4(2) = 8 وليس 6."},{"en":"x and y are swapped.","ar":"تم تبديل x و y."},null]},
+{"type":"mcq","prompt":{"en":"Solve by factoring: x² + 2x − 15 = 0.","ar":"حل بالتحليل: x² + 2x − 15 = 0."},"options":[{"en":"S = {3, −5}","ar":"S = {3, −5}"},{"en":"S = {−3, 5}","ar":"S = {−3, 5}"},{"en":"S = {3, 5}","ar":"S = {3, 5}"},{"en":"S = {−3, −5}","ar":"S = {−3, −5}"}],"correct":0,"explanation":{"en":"x² + 2x − 15 = (x − 3)(x + 5) = 0, so x = 3 or x = −5.","ar":"x² + 2x − 15 = (x − 3)(x + 5) = 0، إذن x = 3 أو x = −5."},"optionExplanations":[null,{"en":"(x + 3)(x − 5) = x² − 2x − 15: the middle sign is wrong.","ar":"(x + 3)(x − 5) = x² − 2x − 15: إشارة الحد الأوسط خاطئة."},{"en":"The last sign is negative, so the roots must have different signs.","ar":"الإشارة الأخيرة سالب، لذا يجب أن تختلف إشارتا الجذرين."},{"en":"Two negative roots would give a positive last term (+15).","ar":"جذران سالبان يعطيان حداً أخيراً موجباً (+15)."}]},
+{"type":"mcq","prompt":{"en":"To complete the square in x² − 6x = 13, what do we add to both sides?","ar":"لإكمال المربع في x² − 6x = 13، ماذا نضيف للطرفين؟"},"options":[{"en":"6","ar":"6"},{"en":"9","ar":"9"},{"en":"36","ar":"36"},{"en":"3","ar":"3"}],"correct":1,"explanation":{"en":"We add (½ × b)² = (½ × 6)² = 9, giving (x − 3)² = 22.","ar":"نضيف (½ × b)² = (½ × 6)² = 9 فتصبح (x − 3)² = 22."},"optionExplanations":[{"en":"6 is b itself; we need (½ × b)².","ar":"6 هو b نفسه، والمطلوب (½ × b)²."},null,{"en":"36 is b², but we must halve b before squaring.","ar":"36 هو b²، لكن يجب أخذ نصف b قبل التربيع."},{"en":"3 is ½ × b, but it still has to be squared.","ar":"3 هو ½ × b، لكن يجب تربيعه."}]},
+{"type":"truefalse","prompt":{"en":"Before using the quadratic formula on x² = 3x + 5, we can read a = 1, b = 3, c = 5 directly.","ar":"قبل استخدام الدستور في x² = 3x + 5 يمكن أخذ a = 1 و b = 3 و c = 5 مباشرة."},"options":[{"en":"True","ar":"صح"},{"en":"False","ar":"خطأ"}],"correct":1,"explanation":{"en":"All terms must first be on one side: x² − 3x − 5 = 0, so a = 1, b = −3, c = −5.","ar":"يجب أولاً جعل جميع الحدود في طرف واحد: x² − 3x − 5 = 0، فيكون a = 1 و b = −3 و c = −5."},"optionExplanations":[{"en":"The equation is not yet in the form ax² + bx + c = 0, so the signs of b and c would be wrong.","ar":"المعادلة ليست بعد بالصورة ax² + bx + c = 0، فتكون إشارتا b و c خاطئتين."},null]},
+{"type":"mcq","prompt":{"en":"Using the quadratic formula, the solutions of x² − 3x − 5 = 0 are:","ar":"باستخدام الدستور، حلول x² − 3x − 5 = 0 هي:"},"options":[{"en":"x = (−3 ± √29) / 2","ar":"x = (−3 ± √29) / 2"},{"en":"x = (3 ± √11) / 2","ar":"x = (3 ± √11) / 2"},{"en":"x = (3 ± √29) / 2","ar":"x = (3 ± √29) / 2"},{"en":"x = 3 ± √29","ar":"x = 3 ± √29"}],"correct":2,"explanation":{"en":"a = 1, b = −3, c = −5: x = (3 ± √(9 + 20)) / 2 = (3 ± √29) / 2.","ar":"a = 1، b = −3، c = −5: x = (3 ± √(9 + 20)) / 2 = (3 ± √29) / 2."},"optionExplanations":[{"en":"−b = −(−3) = +3, not −3.","ar":"−b = −(−3) = +3 وليس −3."},{"en":"−4ac = −4(1)(−5) = +20, so the root is √(9 + 20), not √(9 − 20) or √11.","ar":"−4ac = −4(1)(−5) = +20، فالجذر √(9 + 20) وليس √11."},null,{"en":"The whole numerator must be divided by 2a = 2.","ar":"يجب قسمة البسط كله على 2a = 2."}]},
+{"type":"mcq","prompt":{"en":"Factor x³ + 64.","ar":"حلّل ⁦x³ + 64⁩."},"options":[{"en":"(x + 4)(x² + 4x + 16)","ar":"⁦(x + 4)(x² + 4x + 16)⁩"},{"en":"(x − 4)(x² + 4x + 16)","ar":"⁦(x − 4)(x² + 4x + 16)⁩"},{"en":"(x + 4)(x² − 4x + 16)","ar":"⁦(x + 4)(x² − 4x + 16)⁩"},{"en":"(x + 4)(x² − 8x + 16)","ar":"⁦(x + 4)(x² − 8x + 16)⁩"}],"correct":2,"explanation":{"en":"64 = 4³, so use the sum of two cubes: (x + 4)(x² − 4x + 16).","ar":"⁦64 = 4³⁩، فنستعمل مجموع مكعبين: ⁦(x + 4)(x² − 4x + 16)⁩."},"optionExplanations":[{"en":"The middle sign must be opposite to the first bracket.","ar":"الإشارة الوسطى يجب أن تعاكس إشارة القوس الأول."},{"en":"This is x³ − 64, the difference of two cubes.","ar":"هذا يساوي ⁦x³ − 64⁩، أي فرق مكعبين."},null,{"en":"The middle term is the product 4x, not twice it.","ar":"الحد الأوسط هو حاصل الضرب ⁦4x⁩ وليس ضعفه."}]},
+{"type":"mcq","prompt":{"en":"A student writes (x − 5)² = x² + 25. What is the mistake?","ar":"كتب طالب ⁦(x − 5)² = x² + 25⁩. ما الخطأ؟"},"options":[{"en":"The last term should be −25","ar":"الحد الأخير يجب أن يكون ⁦−25⁩"},{"en":"The middle term −10x is missing","ar":"الحد الأوسط ⁦−10x⁩ ناقص"},{"en":"The middle term +10x is missing","ar":"الحد الأوسط ⁦+10x⁩ ناقص"},{"en":"The first term should be 2x","ar":"الحد الأول يجب أن يكون ⁦2x⁩"}],"correct":1,"explanation":{"en":"(x − 5)² = x² − 10x + 25; the middle term −2(5)x is missing.","ar":"⁦(x − 5)² = x² − 10x + 25⁩؛ أي إن الحد الأوسط ⁦−2(5)x⁩ ناقص."},"optionExplanations":[{"en":"(−5)² = +25, so the last term is right.","ar":"⁦(−5)² = +25⁩، إذن الحد الأخير صحيح."},null,{"en":"The middle term takes the sign inside the bracket, which is minus.","ar":"الحد الأوسط يأخذ إشارة القوس، وهي السالب."},{"en":"x squared is x², not 2x.","ar":"مربع ⁦x⁩ هو ⁦x²⁩ وليس ⁦2x⁩."}]},
+{"type":"mcq","prompt":{"en":"Factor by trial: x² − 11x + 24.","ar":"حلّل بالتجربة: ⁦x² − 11x + 24⁩."},"options":[{"en":"(x − 3)(x − 8)","ar":"⁦(x − 3)(x − 8)⁩"},{"en":"(x − 4)(x − 6)","ar":"⁦(x − 4)(x − 6)⁩"},{"en":"(x + 3)(x + 8)","ar":"⁦(x + 3)(x + 8)⁩"},{"en":"(x − 2)(x − 12)","ar":"⁦(x − 2)(x − 12)⁩"}],"correct":0,"explanation":{"en":"Product 24 and sum 11 give 3 and 8; the middle sign makes both negative.","ar":"حاصل الضرب 24 والمجموع 11 يعطيان 3 و8؛ والإشارة الوسطى تجعلهما سالبين."},"optionExplanations":[null,{"en":"4 + 6 = 10, so the middle term is −10x.","ar":"⁦4 + 6 = 10⁩، فيكون الحد الأوسط ⁦−10x⁩."},{"en":"This gives +11x, not −11x.","ar":"هذا يعطي ⁦+11x⁩ وليس ⁦−11x⁩."},{"en":"2 + 12 = 14, so the middle term is −14x.","ar":"⁦2 + 12 = 14⁩، فيكون الحد الأوسط ⁦−14x⁩."}]},
+{"type":"mcq","prompt":{"en":"Find the discriminant of 3x² − 2x − 4 = 0.","ar":"احسب مميز المعادلة ⁦3x² − 2x − 4 = 0⁩."},"options":[{"en":"−44","ar":"⁦−44⁩"},{"en":"16","ar":"⁦16⁩"},{"en":"46","ar":"⁦46⁩"},{"en":"52","ar":"⁦52⁩"}],"correct":3,"explanation":{"en":"Δ = (−2)² − 4(3)(−4) = 4 + 48 = 52.","ar":"⁦Δ = (−2)² − 4(3)(−4) = 4 + 48 = 52⁩."},"optionExplanations":[{"en":"This uses c = 4; here c = −4, so 48 is added.","ar":"هذا يستعمل ⁦c = 4⁩؛ والصحيح ⁦c = −4⁩ فنجمع 48."},{"en":"This forgets the 4 in 4ac.","ar":"هذا ينسى العدد 4 في ⁦4ac⁩."},{"en":"This uses b instead of b².","ar":"هذا يستعمل ⁦b⁩ بدلاً من ⁦b²⁩."},null]},
+{"type":"mcq","prompt":{"en":"Which positive value of k gives x² + kx + 9 = 0 two equal roots?","ar":"ما قيمة ⁦k⁩ الموجبة التي تجعل للمعادلة ⁦x² + kx + 9 = 0⁩ جذرين متساويين؟"},"options":[{"en":"3","ar":"⁦3⁩"},{"en":"6","ar":"⁦6⁩"},{"en":"9","ar":"⁦9⁩"},{"en":"12","ar":"⁦12⁩"}],"correct":1,"explanation":{"en":"Equal roots need Δ = 0: k² − 36 = 0, so k = 6.","ar":"الجذران المتساويان يحتاجان إلى ⁦Δ = 0⁩: أي ⁦k² − 36 = 0⁩، إذن ⁦k = 6⁩."},"optionExplanations":[{"en":"Then Δ = 9 − 36 = −27, not 0.","ar":"عندها ⁦Δ = 9 − 36 = −27⁩ وليس 0."},null,{"en":"Then Δ = 81 − 36 = 45, not 0.","ar":"عندها ⁦Δ = 81 − 36 = 45⁩ وليس 0."},{"en":"Then Δ = 144 − 36 = 108, not 0.","ar":"عندها ⁦Δ = 144 − 36 = 108⁩ وليس 0."}]},
+{"type":"mcq","prompt":{"en":"Which of these is a first-degree equation?","ar":"أي مما يأتي معادلة من الدرجة الأولى؟"},"options":[{"en":"7 + 2 = 9","ar":"⁦7 + 2 = 9⁩"},{"en":"x² + 1 = 5","ar":"⁦x² + 1 = 5⁩"},{"en":"4x − 3 = 9","ar":"⁦4x − 3 = 9⁩"},{"en":"(x − 2)² = 4","ar":"⁦(x − 2)² = 4⁩"}],"correct":2,"explanation":{"en":"The highest power of x in 4x − 3 = 9 is 1.","ar":"أعلى قوة لـ ⁦x⁩ في ⁦4x − 3 = 9⁩ هي 1."},"optionExplanations":[{"en":"It has no unknown, so it is an arithmetic equation.","ar":"لا مجهول فيها، فهي معادلة حسابية."},{"en":"It contains x², so it is quadratic.","ar":"فيها ⁦x²⁩، فهي تربيعية."},null,{"en":"Expanding the bracket gives x², so it is quadratic.","ar":"فك القوس يعطي ⁦x²⁩، فهي تربيعية."}]},
+{"type":"mcq","prompt":{"en":"Which pair satisfies both x + 2y = 8 and 3x − y = 3?","ar":"أي زوج يحقق المعادلتين ⁦x + 2y = 8⁩ و ⁦3x − y = 3⁩ معاً؟"},"options":[{"en":"(4, 2)","ar":"⁦(4, 2)⁩"},{"en":"(3, 6)","ar":"⁦(3, 6)⁩"},{"en":"(0, 4)","ar":"⁦(0, 4)⁩"},{"en":"(2, 3)","ar":"⁦(2, 3)⁩"}],"correct":3,"explanation":{"en":"2 + 2(3) = 8 and 3(2) − 3 = 3, so both are true.","ar":"⁦2 + 2(3) = 8⁩ و ⁦3(2) − 3 = 3⁩، فالمعادلتان صحيحتان."},"optionExplanations":[{"en":"The first is true, but 3(4) − 2 = 10.","ar":"الأولى صحيحة، لكن ⁦3(4) − 2 = 10⁩."},{"en":"The second is true, but 3 + 2(6) = 15.","ar":"الثانية صحيحة، لكن ⁦3 + 2(6) = 15⁩."},{"en":"The first is true, but 3(0) − 4 = −4.","ar":"الأولى صحيحة، لكن ⁦3(0) − 4 = −4⁩."},null]},
+{"type":"mcq","prompt":{"en":"To eliminate y from 4x + 5y = 7 and 3x + 5y = 4, what is the easiest first step?","ar":"لحذف ⁦y⁩ من ⁦4x + 5y = 7⁩ و ⁦3x + 5y = 4⁩، ما أسهل خطوة أولى؟"},"options":[{"en":"Multiply one equation by −1, then add","ar":"نضرب إحدى المعادلتين في ⁦−1⁩ ثم نجمع"},{"en":"Add the two equations as they are","ar":"نجمع المعادلتين كما هما"},{"en":"Multiply both equations by −1, then add","ar":"نضرب المعادلتين كلتيهما في ⁦−1⁩ ثم نجمع"},{"en":"Multiply both equations by 5, then add","ar":"نضرب المعادلتين كلتيهما في 5 ثم نجمع"}],"correct":0,"explanation":{"en":"The terms 5y are equal with the same sign, so one must become −5y.","ar":"الحدان ⁦5y⁩ متساويان بالإشارة نفسها، فيجب أن يصبح أحدهما ⁦−5y⁩."},"optionExplanations":[null,{"en":"This gives 10y; y does not cancel.","ar":"هذا يعطي ⁦10y⁩، فلا يُحذف ⁦y⁩."},{"en":"Both become −5y, so they still have the same sign.","ar":"يصبح كلاهما ⁦−5y⁩، فتبقى الإشارتان متساويتين."},{"en":"The terms become 25y and 25y and do not cancel.","ar":"يصبح الحدان ⁦25y⁩ و ⁦25y⁩ فلا يُحذفان."}]},
+{"type":"mcq","prompt":{"en":"Three notebooks and two pens cost 13. One notebook and two pens cost 7. What does one pen cost?","ar":"ثلاثة دفاتر وقلمان سعرها 13. ودفتر واحد وقلمان سعرها 7. ما سعر القلم الواحد؟"},"options":[{"en":"3","ar":"3"},{"en":"2","ar":"2"},{"en":"4","ar":"4"},{"en":"6","ar":"6"}],"correct":1,"explanation":{"en":"Subtracting: 2 notebooks cost 6, so a notebook is 3; then 2 pens cost 4 and a pen is 2.","ar":"بالطرح: دفتران سعرهما 6، فالدفتر 3؛ ثم قلمان سعرهما 4، فالقلم 2."},"optionExplanations":[{"en":"This is the price of a notebook.","ar":"هذا سعر الدفتر."},null,{"en":"This is the price of two pens.","ar":"هذا سعر قلمين."},{"en":"This is the price of two notebooks.","ar":"هذا سعر دفترين."}]},
+{"type":"mcq","prompt":{"en":"Put y = x − 4 into 3x − y = 10. Which line is correct after removing the brackets?","ar":"عوّض ⁦y = x − 4⁩ في ⁦3x − y = 10⁩. أي سطر صحيح بعد فتح القوسين؟"},"options":[{"en":"3x − x − 4 = 10","ar":"⁦3x − x − 4 = 10⁩"},{"en":"3x + x − 4 = 10","ar":"⁦3x + x − 4 = 10⁩"},{"en":"3x − x + 4 = 10","ar":"⁦3x − x + 4 = 10⁩"},{"en":"3x + x + 4 = 10","ar":"⁦3x + x + 4 = 10⁩"}],"correct":2,"explanation":{"en":"3x − (x − 4) = 3x − x + 4; the minus changes both signs.","ar":"⁦3x − (x − 4) = 3x − x + 4⁩؛ فالسالب يغير الإشارتين."},"optionExplanations":[{"en":"The sign of 4 was not changed.","ar":"لم تتغير إشارة العدد 4."},{"en":"This adds y instead of subtracting it.","ar":"هذا يجمع ⁦y⁩ بدلاً من طرحه."},null,{"en":"The sign of x must become minus.","ar":"إشارة ⁦x⁩ يجب أن تصبح سالبة."}]},
+{"type":"mcq","prompt":{"en":"Which two points are used to draw the line 2x + 5y = 10?","ar":"ما النقطتان اللتان نرسم بهما المستقيم ⁦2x + 5y = 10⁩؟"},"options":[{"en":"(0, 2) and (5, 0)","ar":"⁦(0, 2)⁩ و ⁦(5, 0)⁩"},{"en":"(0, 5) and (2, 0)","ar":"⁦(0, 5)⁩ و ⁦(2, 0)⁩"},{"en":"(0, 10) and (10, 0)","ar":"⁦(0, 10)⁩ و ⁦(10, 0)⁩"},{"en":"(0, −2) and (−5, 0)","ar":"⁦(0, −2)⁩ و ⁦(−5, 0)⁩"}],"correct":0,"explanation":{"en":"x = 0 gives y = 2, and y = 0 gives x = 5.","ar":"⁦x = 0⁩ يعطي ⁦y = 2⁩، و ⁦y = 0⁩ يعطي ⁦x = 5⁩."},"optionExplanations":[null,{"en":"The two values are swapped: 5(5) = 25, not 10.","ar":"القيمتان متبادلتان: ⁦5(5) = 25⁩ وليس 10."},{"en":"This forgets to divide by 5 and by 2.","ar":"هذا ينسى القسمة على 5 وعلى 2."},{"en":"These points give −10, not 10.","ar":"هاتان النقطتان تعطيان ⁦−10⁩ وليس 10."}]},
+{"type":"mcq","prompt":{"en":"What is the solution set of x² = 7x?","ar":"ما مجموعة حل المعادلة ⁦x² = 7x⁩؟"},"options":[{"en":"{7}","ar":"⁦{7}⁩"},{"en":"{−7, 7}","ar":"⁦{−7, 7}⁩"},{"en":"{0, −7}","ar":"⁦{0, −7}⁩"},{"en":"{0, 7}","ar":"⁦{0, 7}⁩"}],"correct":3,"explanation":{"en":"x² − 7x = 0, so x(x − 7) = 0 and x = 0 or x = 7.","ar":"⁦x² − 7x = 0⁩ أي ⁦x(x − 7) = 0⁩، إذن ⁦x = 0⁩ أو ⁦x = 7⁩."},"optionExplanations":[{"en":"Dividing by x lost the root 0.","ar":"القسمة على ⁦x⁩ أضاعت الجذر 0."},{"en":"This solves x² = 49.","ar":"هذا حل ⁦x² = 49⁩."},{"en":"(−7)² = 49, but 7(−7) = −49.","ar":"⁦(−7)² = 49⁩، لكن ⁦7(−7) = −49⁩."},null]},
+{"type":"mcq","prompt":{"en":"The equation 3x² + 5x − 2 = 0 factors into (3x − 1)(x + 2) = 0. What are its roots?","ar":"المعادلة ⁦3x² + 5x − 2 = 0⁩ تتحلل إلى ⁦(3x − 1)(x + 2) = 0⁩. ما جذراها؟"},"options":[{"en":"−1/3 and 2","ar":"⁦−1/3⁩ و ⁦2⁩"},{"en":"1/3 and −2","ar":"⁦1/3⁩ و ⁦−2⁩"},{"en":"1 and −2","ar":"⁦1⁩ و ⁦−2⁩"},{"en":"3 and −2","ar":"⁦3⁩ و ⁦−2⁩"}],"correct":1,"explanation":{"en":"3x − 1 = 0 gives x = 1/3, and x + 2 = 0 gives x = −2.","ar":"⁦3x − 1 = 0⁩ يعطي ⁦x = 1/3⁩، و ⁦x + 2 = 0⁩ يعطي ⁦x = −2⁩."},"optionExplanations":[{"en":"Both signs are reversed.","ar":"الإشارتان معكوستان."},null,{"en":"3x = 1 must still be divided by 3.","ar":"يجب قسمة ⁦3x = 1⁩ على 3."},{"en":"3x = 1 gives 1/3, not 3.","ar":"⁦3x = 1⁩ يعطي ⁦1/3⁩ وليس 3."}]},
+{"type":"mcq","prompt":{"en":"Solve by taking square roots: (x − 3)² = 20.","ar":"حل بأخذ الجذر: ⁦(x − 3)² = 20⁩."},"options":[{"en":"x = 3 ± 4√5","ar":"⁦x = 3 ± 4√5⁩"},{"en":"x = −3 ± 2√5","ar":"⁦x = −3 ± 2√5⁩"},{"en":"x = 3 ± 2√5","ar":"⁦x = 3 ± 2√5⁩"},{"en":"x = 3 ± 10","ar":"⁦x = 3 ± 10⁩"}],"correct":2,"explanation":{"en":"√20 = √(4 × 5) = 2√5, so x − 3 = ±2√5.","ar":"⁦√20 = √(4 × 5) = 2√5⁩، إذن ⁦x − 3 = ±2√5⁩."},"optionExplanations":[{"en":"The root of 4 is 2, so 2 comes out, not 4.","ar":"جذر 4 هو 2، فيخرج 2 وليس 4."},{"en":"Moving −3 to the other side makes it +3.","ar":"نقل ⁦−3⁩ إلى الطرف الآخر يجعلها ⁦+3⁩."},null,{"en":"This halves 20 instead of taking its root.","ar":"هذا يأخذ نصف 20 بدلاً من جذره."}]},
+{"type":"mcq","prompt":{"en":"What is the first step in completing the square for 3x² − 12x − 6 = 0?","ar":"ما الخطوة الأولى لإكمال المربع في ⁦3x² − 12x − 6 = 0⁩؟"},"options":[{"en":"Divide every term by 3","ar":"نقسم كل حد على 3"},{"en":"Add 36 to both sides","ar":"نضيف 36 للطرفين"},{"en":"Take the root of both sides","ar":"نأخذ جذر الطرفين"},{"en":"Divide only 3x² by 3","ar":"نقسم ⁦3x²⁩ وحده على 3"}],"correct":0,"explanation":{"en":"The coefficient of x² must be 1, so every term is divided by 3.","ar":"يجب أن يكون معامل ⁦x²⁩ واحداً، لذلك نقسم كل حد على 3."},"optionExplanations":[null,{"en":"The added number is found only after the coefficient becomes 1.","ar":"العدد المضاف يُحسب بعد أن يصبح المعامل واحداً."},{"en":"The left side is not a square yet.","ar":"الطرف الأيسر ليس مربعاً بعد."},{"en":"Every term must be divided, or the equation changes.","ar":"يجب قسمة كل الحدود وإلا تغيرت المعادلة."}]},
+{"type":"mcq","prompt":{"en":"After completing the square, x² + 10x − 3 = 0 becomes:","ar":"بعد إكمال المربع تصبح ⁦x² + 10x − 3 = 0⁩:"},"options":[{"en":"(x + 5)² = 22","ar":"⁦(x + 5)² = 22⁩"},{"en":"(x + 5)² = 3","ar":"⁦(x + 5)² = 3⁩"},{"en":"(x + 10)² = 28","ar":"⁦(x + 10)² = 28⁩"},{"en":"(x + 5)² = 28","ar":"⁦(x + 5)² = 28⁩"}],"correct":3,"explanation":{"en":"x² + 10x + 25 = 3 + 25, so (x + 5)² = 28.","ar":"⁦x² + 10x + 25 = 3 + 25⁩، إذن ⁦(x + 5)² = 28⁩."},"optionExplanations":[{"en":"−3 becomes +3 on the other side: 3 + 25 = 28.","ar":"تصبح ⁦−3⁩ في الطرف الآخر ⁦+3⁩: ⁦3 + 25 = 28⁩."},{"en":"25 was added to the left side only.","ar":"أُضيف 25 إلى الطرف الأيسر فقط."},{"en":"The bracket takes half of 10, which is 5.","ar":"القوس يأخذ نصف 10، أي 5."},null]},
+{"type":"mcq","prompt":{"en":"Use the formula to find the solution set of 2x² + 3x − 2 = 0.","ar":"استعمل الدستور لإيجاد مجموعة حل ⁦2x² + 3x − 2 = 0⁩."},"options":[{"en":"{−1/2, 2}","ar":"⁦{−1/2, 2}⁩"},{"en":"{1/2, −2}","ar":"⁦{1/2, −2}⁩"},{"en":"{1, −4}","ar":"⁦{1, −4}⁩"},{"en":"{2, −8}","ar":"⁦{2, −8}⁩"}],"correct":1,"explanation":{"en":"Δ = 9 + 16 = 25, so x = (−3 ± 5)/4, which gives 1/2 and −2.","ar":"⁦Δ = 9 + 16 = 25⁩، إذن ⁦x = (−3 ± 5)/4⁩، وهذا يعطي ⁦1/2⁩ و ⁦−2⁩."},"optionExplanations":[{"en":"This uses +3 instead of −b = −3.","ar":"هذا يستعمل ⁦+3⁩ بدلاً من ⁦−b = −3⁩."},null,{"en":"This divides by 2 instead of 2a = 4.","ar":"هذا يقسم على 2 بدلاً من ⁦2a = 4⁩."},{"en":"This forgets to divide by 2a.","ar":"هذا ينسى القسمة على ⁦2a⁩."}]},
+{"type":"truefalse","prompt":{"en":"From (x − 2)(x − 3) = 6 we can conclude that x − 2 = 6 or x − 3 = 6.","ar":"من ⁦(x − 2)(x − 3) = 6⁩ نستنتج أن ⁦x − 2 = 6⁩ أو ⁦x − 3 = 6⁩."},"options":[{"en":"True","ar":"صح"},{"en":"False","ar":"خطأ"}],"correct":1,"explanation":{"en":"Only a product equal to zero can be split this way; first move 6 and make one side zero.","ar":"لا يصح هذا الفصل إلا إذا كان حاصل الضرب صفراً؛ ننقل 6 أولاً ليصبح أحد الطرفين صفراً."},"optionExplanations":[{"en":"It is false: 6 can also be 2 × 3 or 1 × 6, so neither bracket has to be 6.","ar":"العبارة خاطئة: قد يكون 6 ناتجاً عن ⁦2 × 3⁩ أو ⁦1 × 6⁩، فلا يلزم أن يساوي أحد القوسين 6."},null]}]
 }
