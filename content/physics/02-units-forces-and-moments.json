@@ -235,203 +235,34 @@
     }
   ],
   "quiz": [
-    {
-      "type": "mcq",
-      "prompt": { "en": "Convert 680 mm to metres.", "ar": "حوّل 680 mm إلى متر." },
-      "options": [
-        { "en": "6.8 m", "ar": "6.8 m" },
-        { "en": "0.68 m", "ar": "0.68 m" },
-        { "en": "0.068 m", "ar": "0.068 m" },
-        { "en": "680,000 m", "ar": "680,000 m" }
-      ],
-      "correct": 1,
-      "explanation": { "en": "1 m = 1000 mm, so 680 / 1000 = 0.68 m.", "ar": "1 m = 1000 mm، إذن 680 / 1000 = 0.68 m." },
-      "optionExplanations": [
-        { "en": "That divides by 100, but millimetres need a division by 1000.", "ar": "هذا قسمة على 100، لكن المليمتر يحتاج القسمة على 1000." },
-        null,
-        { "en": "That divides by 10,000; one metre is only 1000 mm.", "ar": "هذا قسمة على 10000؛ المتر يساوي 1000 mm فقط." },
-        { "en": "That multiplies instead of dividing; metres are bigger than millimetres, so the number must get smaller.", "ar": "هذا ضرب بدل القسمة؛ المتر أكبر من المليمتر، فيجب أن يصغر الرقم." }
-      ]
-    },
-    {
-      "type": "mcq",
-      "prompt": { "en": "Convert 850 cm³ to m³.", "ar": "حوّل 850 cm³ إلى m³." },
-      "options": [
-        { "en": "8.5 m³", "ar": "8.5 m³" },
-        { "en": "0.085 m³", "ar": "0.085 m³" },
-        { "en": "0.00085 m³", "ar": "0.00085 m³" },
-        { "en": "0.0085 m³", "ar": "0.0085 m³" }
-      ],
-      "correct": 2,
-      "explanation": { "en": "For volume the factor is cubed: 850 × (0.01)³ = 850 × 10⁻⁶ = 0.00085 m³.", "ar": "في الحجم يُكعَّب المعامل: 850 × (0.01)³ = 850 × 10⁻⁶ = 0.00085 m³." },
-      "optionExplanations": [
-        { "en": "That uses 0.01 only once; a volume needs (0.01)³.", "ar": "هذا استخدم 0.01 مرة واحدة فقط؛ الحجم يحتاج (0.01)³." },
-        { "en": "That uses (0.01)², which is the factor for area, not volume.", "ar": "هذا استخدم (0.01)²، وهو معامل المساحة لا الحجم." },
-        null,
-        { "en": "Off by a factor of 10; 850 × 10⁻⁶ = 0.00085.", "ar": "الخطأ بمقدار 10 أضعاف؛ 850 × 10⁻⁶ = 0.00085." }
-      ]
-    },
-    {
-      "type": "mcq",
-      "prompt": { "en": "Convert 36 km/h to m/s.", "ar": "حوّل 36 km/h إلى m/s." },
-      "options": [
-        { "en": "10 m/s", "ar": "10 m/s" },
-        { "en": "129.6 m/s", "ar": "129.6 m/s" },
-        { "en": "36,000 m/s", "ar": "36,000 m/s" },
-        { "en": "0.6 m/s", "ar": "0.6 m/s" }
-      ],
-      "correct": 0,
-      "explanation": { "en": "36 × 1000 / 3600 = 10 m/s.", "ar": "36 × 1000 / 3600 = 10 m/s." },
-      "optionExplanations": [
-        null,
-        { "en": "That multiplies by 3.6; to go from km/h to m/s we divide by 3.6.", "ar": "هذا ضرب في 3.6؛ للتحويل من km/h إلى m/s نقسم على 3.6." },
-        { "en": "That converts kilometres to metres but forgets to divide by 3600 seconds.", "ar": "هذا حوّل الكيلومتر إلى متر ونسي القسمة على 3600 ثانية." },
-        { "en": "That divides by 60 only; an hour has 3600 seconds and 1 km = 1000 m.", "ar": "هذا قسمة على 60 فقط؛ الساعة فيها 3600 ثانية و 1 km = 1000 m." }
-      ]
-    },
-    {
-      "type": "mcq",
-      "prompt": { "en": "Convert 20 °C to kelvin.", "ar": "حوّل 20 °C إلى كلفن." },
-      "options": [
-        { "en": "253.15 K", "ar": "253.15 K" },
-        { "en": "20 K", "ar": "20 K" },
-        { "en": "5460 K", "ar": "5460 K" },
-        { "en": "293.15 K", "ar": "293.15 K" }
-      ],
-      "correct": 3,
-      "explanation": { "en": "K = °C + 273.15 = 20 + 273.15 = 293.15 K.", "ar": "K = °C + 273.15 = 20 + 273.15 = 293.15 K." },
-      "optionExplanations": [
-        { "en": "That subtracts 20 instead of adding 273.15 to 20.", "ar": "هذا طرح 20 بدل إضافة 273.15 إلى 20." },
-        { "en": "Kelvin is shifted from Celsius by 273.15; the numbers are not the same.", "ar": "الكلفن مُزاح عن السيليزي بمقدار 273.15؛ الرقمان غير متساويين." },
-        { "en": "The conversion is an addition, not a multiplication.", "ar": "التحويل جمع وليس ضرباً." },
-        null
-      ]
-    },
-    {
-      "type": "mcq",
-      "prompt": { "en": "Convert 45° to radians.", "ar": "حوّل 45° إلى راديان." },
-      "options": [
-        { "en": "π/2 rad", "ar": "π/2 rad" },
-        { "en": "π/4 rad", "ar": "π/4 rad" },
-        { "en": "4π rad", "ar": "4π rad" },
-        { "en": "45π rad", "ar": "45π rad" }
-      ],
-      "correct": 1,
-      "explanation": { "en": "45 × π / 180 = π/4 rad.", "ar": "45 × π / 180 = π/4 rad." },
-      "optionExplanations": [
-        { "en": "π/2 rad is 90°, as in the worked example.", "ar": "π/2 rad تساوي 90°، كما في المثال المحلول." },
-        null,
-        { "en": "That inverts the factor; multiply by π/180, not by 180/π.", "ar": "هذا قلب المعامل؛ نضرب في π/180 لا في 180/π." },
-        { "en": "You must also divide by 180.", "ar": "يجب أيضاً القسمة على 180." }
-      ]
-    },
-    {
-      "type": "mcq",
-      "prompt": { "en": "What is the weight of a 2.5 kg object? (g = 9.81 m/s²)", "ar": "ما وزن جسم كتلته 2.5 kg؟ (g = 9.81 m/s²)" },
-      "options": [
-        { "en": "2.5 N", "ar": "2.5 N" },
-        { "en": "0.255 N", "ar": "0.255 N" },
-        { "en": "24.525 N", "ar": "24.525 N" },
-        { "en": "24.525 kg", "ar": "24.525 kg" }
-      ],
-      "correct": 2,
-      "explanation": { "en": "W = mg = 2.5 × 9.81 = 24.525 N (as in Q4).", "ar": "W = mg = 2.5 × 9.81 = 24.525 N (كما في س4)." },
-      "optionExplanations": [
-        { "en": "That is the mass value; weight is mass × g.", "ar": "هذه قيمة الكتلة؛ الوزن = الكتلة × g." },
-        { "en": "That divides by g; weight multiplies by g.", "ar": "هذا قسمة على g؛ الوزن ضرب في g." },
-        null,
-        { "en": "The number is right but weight is a force, measured in newtons, not kilograms.", "ar": "الرقم صحيح لكن الوزن قوة تقاس بالنيوتن لا بالكيلوغرام." }
-      ]
-    },
-    {
-      "type": "mcq",
-      "prompt": { "en": "A downward force of 0.25 kN acts 32 cm to the right of a hinge. What is the moment?", "ar": "قوة متجهة إلى الأسفل مقدارها 0.25 kN تؤثر على بعد 32 cm يمين مفصل. ما مقدار العزم؟" },
-      "options": [
-        { "en": "80 N·m clockwise", "ar": "80 N·m باتجاه عقارب الساعة" },
-        { "en": "8000 N·m clockwise", "ar": "8000 N·m باتجاه عقارب الساعة" },
-        { "en": "0.08 N·m clockwise", "ar": "0.08 N·m باتجاه عقارب الساعة" },
-        { "en": "80 N·m anticlockwise", "ar": "80 N·m عكس عقارب الساعة" }
-      ],
-      "correct": 0,
-      "explanation": { "en": "F = 250 N, d = 0.32 m, M = 250 × 0.32 = 80 N·m; a downward force to the right of the hinge turns clockwise.", "ar": "F = 250 N، d = 0.32 m، M = 250 × 0.32 = 80 N·m؛ القوة المتجهة إلى الأسفل يمين المفصل تدير باتجاه عقارب الساعة." },
-      "optionExplanations": [
-        null,
-        { "en": "The distance was left in cm; convert 32 cm to 0.32 m first.", "ar": "بقيت المسافة بالسنتيمتر؛ حوّل 32 cm إلى 0.32 m أولاً." },
-        { "en": "The force was left in kN; 0.25 kN = 250 N.", "ar": "بقيت القوة بالكيلونيوتن؛ 0.25 kN = 250 N." },
-        { "en": "The value is right, but a downward force to the right of the hinge turns the arm clockwise.", "ar": "القيمة صحيحة، لكن القوة المتجهة إلى الأسفل يمين المفصل تدير الذراع باتجاه عقارب الساعة." }
-      ]
-    },
-    {
-      "type": "mcq",
-      "prompt": { "en": "A motor gives a holding torque of 18 N·m. The load is 0.40 m from the hinge. What is the maximum load force?", "ar": "محرك يوفر عزم تثبيت 18 N·m. الحمل على بعد 0.40 m من المفصل. ما أقصى قوة للحمل؟" },
-      "options": [
-        { "en": "7.2 N", "ar": "7.2 N" },
-        { "en": "4.59 N", "ar": "4.59 N" },
-        { "en": "0.045 N", "ar": "0.045 N" },
-        { "en": "45 N", "ar": "45 N" }
-      ],
-      "correct": 3,
-      "explanation": { "en": "F d = M, so F = 18 / 0.40 = 45 N (like Q7).", "ar": "F d = M، إذن F = 18 / 0.40 = 45 N (مثل س7)." },
-      "optionExplanations": [
-        { "en": "That multiplies 18 × 0.40; to find the force we divide M by d.", "ar": "هذا ضرب 18 × 0.40؛ لإيجاد القوة نقسم M على d." },
-        { "en": "4.59 is the maximum mass in kg (45 / 9.81), not the force.", "ar": "4.59 هي أقصى كتلة بالكيلوغرام (45 / 9.81)، وليست القوة." },
-        { "en": "That used 400 mm without converting it to metres.", "ar": "هذا استخدم 400 mm دون تحويلها إلى متر." },
-        null
-      ]
-    },
-    {
-      "type": "mcq",
-      "prompt": { "en": "A force of 200 N acts on an area of 20 cm × 10 cm. What is the pressure?", "ar": "قوة مقدارها 200 N تؤثر على مساحة 20 cm × 10 cm. ما الضغط؟" },
-      "options": [
-        { "en": "1 Pa", "ar": "1 Pa" },
-        { "en": "10,000 Pa = 10 kPa", "ar": "10,000 Pa = 10 kPa" },
-        { "en": "4 Pa", "ar": "4 Pa" },
-        { "en": "100 kPa", "ar": "100 kPa" }
-      ],
-      "correct": 1,
-      "explanation": { "en": "A = 0.20 × 0.10 = 0.02 m², p = 200 / 0.02 = 10,000 Pa = 10 kPa.", "ar": "A = 0.20 × 0.10 = 0.02 m²، p = 200 / 0.02 = 10,000 Pa = 10 kPa." },
-      "optionExplanations": [
-        { "en": "That used the area in cm² (200 cm²); convert the area to m² first.", "ar": "هذا استخدم المساحة بالسنتيمتر المربع (200 cm²)؛ حوّل المساحة إلى m² أولاً." },
-        null,
-        { "en": "Pressure is force divided by area, not area multiplied by force.", "ar": "الضغط قوة على مساحة، وليس مساحة مضروبة في قوة." },
-        { "en": "Off by a factor of 10; 200 / 0.02 = 10,000 Pa = 10 kPa.", "ar": "الخطأ بمقدار 10 أضعاف؛ 200 / 0.02 = 10,000 Pa = 10 kPa." }
-      ]
-    },
-    {
-      "type": "mcq",
-      "prompt": { "en": "If the distance of a load from the hinge is doubled and the force stays the same, the moment:", "ar": "إذا تضاعفت مسافة الحمل عن المفصل وبقيت القوة ثابتة، فإن العزم:" },
-      "options": [
-        { "en": "Stays the same", "ar": "يبقى كما هو" },
-        { "en": "Halves", "ar": "ينقص إلى النصف" },
-        { "en": "Doubles", "ar": "يتضاعف" },
-        { "en": "Becomes four times larger", "ar": "يصبح أربعة أضعاف" }
-      ],
-      "correct": 2,
-      "explanation": { "en": "M = F d, so the moment is proportional to d: doubling d doubles M.", "ar": "M = F d، فالعزم يتناسب مع d: مضاعفة d تضاعف M." },
-      "optionExplanations": [
-        { "en": "The moment depends on the distance as well as the force.", "ar": "العزم يعتمد على المسافة إضافة إلى القوة." },
-        { "en": "Increasing the distance increases the moment; it does not reduce it.", "ar": "زيادة المسافة تزيد العزم ولا تنقصه." },
-        null,
-        { "en": "M is proportional to d, not to d²; it only doubles.", "ar": "M يتناسب مع d وليس مع d²؛ لذا يتضاعف فقط." }
-      ]
-    },
-    {
-      "type": "mcq",
-      "prompt": { "en": "A 2400 g robot accelerates at 1.5 m/s². What is the net horizontal force?", "ar": "روبوت كتلته 2400 g يتسارع بمعدل 1.5 m/s². ما القوة الأفقية المحصلة؟" },
-      "options": [
-        { "en": "3600 N", "ar": "3600 N" },
-        { "en": "23.5 N", "ar": "23.5 N" },
-        { "en": "1.6 N", "ar": "1.6 N" },
-        { "en": "3.6 N", "ar": "3.6 N" }
-      ],
-      "correct": 3,
-      "explanation": { "en": "m = 2.4 kg, F = ma = 2.4 × 1.5 = 3.6 N.", "ar": "m = 2.4 kg، F = ma = 2.4 × 1.5 = 3.6 N." },
-      "optionExplanations": [
-        { "en": "The mass was left in grams; convert 2400 g to 2.4 kg first.", "ar": "بقيت الكتلة بالغرام؛ حوّل 2400 g إلى 2.4 kg أولاً." },
-        { "en": "That is the weight (2.4 × 9.81), not the net horizontal force.", "ar": "هذا هو الوزن (2.4 × 9.81)، وليس القوة الأفقية المحصلة." },
-        { "en": "That divides m by a; Newton’s second law multiplies them.", "ar": "هذا قسمة m على a؛ قانون نيوتن الثاني يضربهما." },
-        null
-      ]
-    }
-  ]
+{"type":"mcq","prompt":{"en":"Convert 680 mm to metres.","ar":"حوّل 680 mm إلى متر."},"options":[{"en":"6.8 m","ar":"6.8 m"},{"en":"0.68 m","ar":"0.68 m"},{"en":"0.068 m","ar":"0.068 m"},{"en":"680,000 m","ar":"680,000 m"}],"correct":1,"explanation":{"en":"1 m = 1000 mm, so 680 / 1000 = 0.68 m.","ar":"1 m = 1000 mm، إذن 680 / 1000 = 0.68 m."},"optionExplanations":[{"en":"That divides by 100, but millimetres need a division by 1000.","ar":"هذا قسمة على 100، لكن المليمتر يحتاج القسمة على 1000."},null,{"en":"That divides by 10,000; one metre is only 1000 mm.","ar":"هذا قسمة على 10000؛ المتر يساوي 1000 mm فقط."},{"en":"That multiplies instead of dividing; metres are bigger than millimetres, so the number must get smaller.","ar":"هذا ضرب بدل القسمة؛ المتر أكبر من المليمتر، فيجب أن يصغر الرقم."}]},
+{"type":"mcq","prompt":{"en":"Convert 850 cm³ to m³.","ar":"حوّل 850 cm³ إلى m³."},"options":[{"en":"8.5 m³","ar":"8.5 m³"},{"en":"0.085 m³","ar":"0.085 m³"},{"en":"0.00085 m³","ar":"0.00085 m³"},{"en":"0.0085 m³","ar":"0.0085 m³"}],"correct":2,"explanation":{"en":"For volume the factor is cubed: 850 × (0.01)³ = 850 × 10⁻⁶ = 0.00085 m³.","ar":"في الحجم يُكعَّب المعامل: 850 × (0.01)³ = 850 × 10⁻⁶ = 0.00085 m³."},"optionExplanations":[{"en":"That uses 0.01 only once; a volume needs (0.01)³.","ar":"هذا استخدم 0.01 مرة واحدة فقط؛ الحجم يحتاج (0.01)³."},{"en":"That uses (0.01)², which is the factor for area, not volume.","ar":"هذا استخدم (0.01)²، وهو معامل المساحة لا الحجم."},null,{"en":"Off by a factor of 10; 850 × 10⁻⁶ = 0.00085.","ar":"الخطأ بمقدار 10 أضعاف؛ 850 × 10⁻⁶ = 0.00085."}]},
+{"type":"mcq","prompt":{"en":"Convert 36 km/h to m/s.","ar":"حوّل 36 km/h إلى m/s."},"options":[{"en":"10 m/s","ar":"10 m/s"},{"en":"129.6 m/s","ar":"129.6 m/s"},{"en":"36,000 m/s","ar":"36,000 m/s"},{"en":"0.6 m/s","ar":"0.6 m/s"}],"correct":0,"explanation":{"en":"36 × 1000 / 3600 = 10 m/s.","ar":"36 × 1000 / 3600 = 10 m/s."},"optionExplanations":[null,{"en":"That multiplies by 3.6; to go from km/h to m/s we divide by 3.6.","ar":"هذا ضرب في 3.6؛ للتحويل من km/h إلى m/s نقسم على 3.6."},{"en":"That converts kilometres to metres but forgets to divide by 3600 seconds.","ar":"هذا حوّل الكيلومتر إلى متر ونسي القسمة على 3600 ثانية."},{"en":"That divides by 60 only; an hour has 3600 seconds and 1 km = 1000 m.","ar":"هذا قسمة على 60 فقط؛ الساعة فيها 3600 ثانية و 1 km = 1000 m."}]},
+{"type":"mcq","prompt":{"en":"Convert 20 °C to kelvin.","ar":"حوّل 20 °C إلى كلفن."},"options":[{"en":"253.15 K","ar":"253.15 K"},{"en":"20 K","ar":"20 K"},{"en":"5460 K","ar":"5460 K"},{"en":"293.15 K","ar":"293.15 K"}],"correct":3,"explanation":{"en":"K = °C + 273.15 = 20 + 273.15 = 293.15 K.","ar":"K = °C + 273.15 = 20 + 273.15 = 293.15 K."},"optionExplanations":[{"en":"That subtracts 20 instead of adding 273.15 to 20.","ar":"هذا طرح 20 بدل إضافة 273.15 إلى 20."},{"en":"Kelvin is shifted from Celsius by 273.15; the numbers are not the same.","ar":"الكلفن مُزاح عن السيليزي بمقدار 273.15؛ الرقمان غير متساويين."},{"en":"The conversion is an addition, not a multiplication.","ar":"التحويل جمع وليس ضرباً."},null]},
+{"type":"mcq","prompt":{"en":"Convert 45° to radians.","ar":"حوّل 45° إلى راديان."},"options":[{"en":"π/2 rad","ar":"π/2 rad"},{"en":"π/4 rad","ar":"π/4 rad"},{"en":"4π rad","ar":"4π rad"},{"en":"45π rad","ar":"45π rad"}],"correct":1,"explanation":{"en":"45 × π / 180 = π/4 rad.","ar":"45 × π / 180 = π/4 rad."},"optionExplanations":[{"en":"π/2 rad is 90°, as in the worked example.","ar":"π/2 rad تساوي 90°، كما في المثال المحلول."},null,{"en":"That inverts the factor; multiply by π/180, not by 180/π.","ar":"هذا قلب المعامل؛ نضرب في π/180 لا في 180/π."},{"en":"You must also divide by 180.","ar":"يجب أيضاً القسمة على 180."}]},
+{"type":"mcq","prompt":{"en":"What is the weight of a 2.5 kg object? (g = 9.81 m/s²)","ar":"ما وزن جسم كتلته 2.5 kg؟ (g = 9.81 m/s²)"},"options":[{"en":"2.5 N","ar":"2.5 N"},{"en":"0.255 N","ar":"0.255 N"},{"en":"24.525 N","ar":"24.525 N"},{"en":"24.525 kg","ar":"24.525 kg"}],"correct":2,"explanation":{"en":"W = mg = 2.5 × 9.81 = 24.525 N (as in Q4).","ar":"W = mg = 2.5 × 9.81 = 24.525 N (كما في س4)."},"optionExplanations":[{"en":"That is the mass value; weight is mass × g.","ar":"هذه قيمة الكتلة؛ الوزن = الكتلة × g."},{"en":"That divides by g; weight multiplies by g.","ar":"هذا قسمة على g؛ الوزن ضرب في g."},null,{"en":"The number is right but weight is a force, measured in newtons, not kilograms.","ar":"الرقم صحيح لكن الوزن قوة تقاس بالنيوتن لا بالكيلوغرام."}]},
+{"type":"mcq","prompt":{"en":"A downward force of 0.25 kN acts 32 cm to the right of a hinge. What is the moment?","ar":"قوة متجهة إلى الأسفل مقدارها 0.25 kN تؤثر على بعد 32 cm يمين مفصل. ما مقدار العزم؟"},"options":[{"en":"80 N·m clockwise","ar":"80 N·m باتجاه عقارب الساعة"},{"en":"8000 N·m clockwise","ar":"8000 N·m باتجاه عقارب الساعة"},{"en":"0.08 N·m clockwise","ar":"0.08 N·m باتجاه عقارب الساعة"},{"en":"80 N·m anticlockwise","ar":"80 N·m عكس عقارب الساعة"}],"correct":0,"explanation":{"en":"F = 250 N, d = 0.32 m, M = 250 × 0.32 = 80 N·m; a downward force to the right of the hinge turns clockwise.","ar":"F = 250 N، d = 0.32 m، M = 250 × 0.32 = 80 N·m؛ القوة المتجهة إلى الأسفل يمين المفصل تدير باتجاه عقارب الساعة."},"optionExplanations":[null,{"en":"The distance was left in cm; convert 32 cm to 0.32 m first.","ar":"بقيت المسافة بالسنتيمتر؛ حوّل 32 cm إلى 0.32 m أولاً."},{"en":"The force was left in kN; 0.25 kN = 250 N.","ar":"بقيت القوة بالكيلونيوتن؛ 0.25 kN = 250 N."},{"en":"The value is right, but a downward force to the right of the hinge turns the arm clockwise.","ar":"القيمة صحيحة، لكن القوة المتجهة إلى الأسفل يمين المفصل تدير الذراع باتجاه عقارب الساعة."}]},
+{"type":"mcq","prompt":{"en":"A motor gives a holding torque of 18 N·m. The load is 0.40 m from the hinge. What is the maximum load force?","ar":"محرك يوفر عزم تثبيت 18 N·m. الحمل على بعد 0.40 m من المفصل. ما أقصى قوة للحمل؟"},"options":[{"en":"7.2 N","ar":"7.2 N"},{"en":"4.59 N","ar":"4.59 N"},{"en":"0.045 N","ar":"0.045 N"},{"en":"45 N","ar":"45 N"}],"correct":3,"explanation":{"en":"F d = M, so F = 18 / 0.40 = 45 N (like Q7).","ar":"F d = M، إذن F = 18 / 0.40 = 45 N (مثل س7)."},"optionExplanations":[{"en":"That multiplies 18 × 0.40; to find the force we divide M by d.","ar":"هذا ضرب 18 × 0.40؛ لإيجاد القوة نقسم M على d."},{"en":"4.59 is the maximum mass in kg (45 / 9.81), not the force.","ar":"4.59 هي أقصى كتلة بالكيلوغرام (45 / 9.81)، وليست القوة."},{"en":"That used 400 mm without converting it to metres.","ar":"هذا استخدم 400 mm دون تحويلها إلى متر."},null]},
+{"type":"mcq","prompt":{"en":"A force of 200 N acts on an area of 20 cm × 10 cm. What is the pressure?","ar":"قوة مقدارها 200 N تؤثر على مساحة 20 cm × 10 cm. ما الضغط؟"},"options":[{"en":"1 Pa","ar":"1 Pa"},{"en":"10,000 Pa = 10 kPa","ar":"10,000 Pa = 10 kPa"},{"en":"4 Pa","ar":"4 Pa"},{"en":"100 kPa","ar":"100 kPa"}],"correct":1,"explanation":{"en":"A = 0.20 × 0.10 = 0.02 m², p = 200 / 0.02 = 10,000 Pa = 10 kPa.","ar":"A = 0.20 × 0.10 = 0.02 m²، p = 200 / 0.02 = 10,000 Pa = 10 kPa."},"optionExplanations":[{"en":"That used the area in cm² (200 cm²); convert the area to m² first.","ar":"هذا استخدم المساحة بالسنتيمتر المربع (200 cm²)؛ حوّل المساحة إلى m² أولاً."},null,{"en":"Pressure is force divided by area, not area multiplied by force.","ar":"الضغط قوة على مساحة، وليس مساحة مضروبة في قوة."},{"en":"Off by a factor of 10; 200 / 0.02 = 10,000 Pa = 10 kPa.","ar":"الخطأ بمقدار 10 أضعاف؛ 200 / 0.02 = 10,000 Pa = 10 kPa."}]},
+{"type":"mcq","prompt":{"en":"If the distance of a load from the hinge is doubled and the force stays the same, the moment:","ar":"إذا تضاعفت مسافة الحمل عن المفصل وبقيت القوة ثابتة، فإن العزم:"},"options":[{"en":"Stays the same","ar":"يبقى كما هو"},{"en":"Halves","ar":"ينقص إلى النصف"},{"en":"Doubles","ar":"يتضاعف"},{"en":"Becomes four times larger","ar":"يصبح أربعة أضعاف"}],"correct":2,"explanation":{"en":"M = F d, so the moment is proportional to d: doubling d doubles M.","ar":"M = F d، فالعزم يتناسب مع d: مضاعفة d تضاعف M."},"optionExplanations":[{"en":"The moment depends on the distance as well as the force.","ar":"العزم يعتمد على المسافة إضافة إلى القوة."},{"en":"Increasing the distance increases the moment; it does not reduce it.","ar":"زيادة المسافة تزيد العزم ولا تنقصه."},null,{"en":"M is proportional to d, not to d²; it only doubles.","ar":"M يتناسب مع d وليس مع d²؛ لذا يتضاعف فقط."}]},
+{"type":"mcq","prompt":{"en":"A 2400 g robot accelerates at 1.5 m/s². What is the net horizontal force?","ar":"روبوت كتلته 2400 g يتسارع بمعدل 1.5 m/s². ما القوة الأفقية المحصلة؟"},"options":[{"en":"3600 N","ar":"3600 N"},{"en":"23.5 N","ar":"23.5 N"},{"en":"1.6 N","ar":"1.6 N"},{"en":"3.6 N","ar":"3.6 N"}],"correct":3,"explanation":{"en":"m = 2.4 kg, F = ma = 2.4 × 1.5 = 3.6 N.","ar":"m = 2.4 kg، F = ma = 2.4 × 1.5 = 3.6 N."},"optionExplanations":[{"en":"The mass was left in grams; convert 2400 g to 2.4 kg first.","ar":"بقيت الكتلة بالغرام؛ حوّل 2400 g إلى 2.4 kg أولاً."},{"en":"That is the weight (2.4 × 9.81), not the net horizontal force.","ar":"هذا هو الوزن (2.4 × 9.81)، وليس القوة الأفقية المحصلة."},{"en":"That divides m by a; Newton’s second law multiplies them.","ar":"هذا قسمة m على a؛ قانون نيوتن الثاني يضربهما."},null]},
+{"type":"mcq","prompt":{"en":"Why does multiplying by 1 m / 1000 mm not change the length itself?","ar":"لماذا لا يغيّر الضرب في 1 m / 1000 mm الطول نفسه؟"},"options":[{"en":"Because the factor is less than 1","ar":"لأن المعامل أقل من 1"},{"en":"Because the factor is equal to 1","ar":"لأن المعامل يساوي 1"},{"en":"Because millimetres are an SI base unit","ar":"لأن المليمتر وحدة أساسية في النظام الدولي"},{"en":"Because lengths never need converting","ar":"لأن الأطوال لا تحتاج إلى تحويل"}],"correct":1,"explanation":{"en":"1 m and 1000 mm are the same length, so their ratio is 1 and only the unit changes.","ar":"1 m و 1000 mm طول واحد، فنسبتهما 1 وتتغير الوحدة فقط."},"optionExplanations":[{"en":"The number 1/1000 is small, but with its units the ratio equals exactly 1.","ar":"العدد 1/1000 صغير، لكن النسبة مع وحداتها تساوي 1 تماماً."},null,{"en":"The SI base unit of length is the metre, and this is not the reason anyway.","ar":"الوحدة الأساسية للطول هي المتر، وليس هذا هو السبب أصلاً."},{"en":"Lengths must be converted to metres before using the equations.","ar":"يجب تحويل الأطوال إلى المتر قبل استعمال المعادلات."}]},
+{"type":"mcq","prompt":{"en":"What is 0.03 m² in cm²?","ar":"كم تساوي 0.03 m² بوحدة cm²؟"},"options":[{"en":"3 cm²","ar":"3 cm²"},{"en":"30,000 cm²","ar":"30,000 cm²"},{"en":"30 cm²","ar":"30 cm²"},{"en":"300 cm²","ar":"300 cm²"}],"correct":3,"explanation":{"en":"1 m² = 100 × 100 = 10,000 cm², so 0.03 × 10,000 = 300 cm².","ar":"1 m² = 100 × 100 = 10,000 cm²، إذن 0.03 × 10,000 = 300 cm²."},"optionExplanations":[{"en":"That multiplies by 100 only; an area needs 100².","ar":"هذا ضرب في 100 فقط؛ المساحة تحتاج 100²."},{"en":"That multiplies by 1,000,000, the factor for a volume.","ar":"هذا ضرب في 1,000,000، وهو معامل الحجم."},{"en":"That multiplies by 1000, which is the factor between metres and millimetres.","ar":"هذا ضرب في 1000، وهو المعامل بين المتر والمليمتر."},null]},
+{"type":"mcq","prompt":{"en":"What is 0.6 MPa in kilopascals?","ar":"كم تساوي 0.6 MPa بالكيلوباسكال؟"},"options":[{"en":"600 kPa","ar":"600 kPa"},{"en":"600,000 kPa","ar":"600,000 kPa"},{"en":"6 kPa","ar":"6 kPa"},{"en":"0.0006 kPa","ar":"0.0006 kPa"}],"correct":0,"explanation":{"en":"0.6 MPa = 600,000 Pa, and dividing by 1000 gives 600 kPa.","ar":"0.6 MPa = 600,000 Pa، وبالقسمة على 1000 نحصل على 600 kPa."},"optionExplanations":[null,{"en":"600,000 is the value in pascals, not in kilopascals.","ar":"600,000 هي القيمة بالباسكال وليست بالكيلوباسكال."},{"en":"That multiplies by 10; one megapascal is 1000 kilopascals.","ar":"هذا ضرب في 10؛ الميغاباسكال يساوي 1000 كيلوباسكال."},{"en":"That divides by 1000, but the kilopascal is the smaller unit, so the number must grow.","ar":"هذا قسمة على 1000، لكن الكيلوباسكال وحدة أصغر فيجب أن يكبر العدد."}]},
+{"type":"mcq","prompt":{"en":"One pascal is the same as:","ar":"الباسكال الواحد يساوي:"},"options":[{"en":"1 N·m","ar":"1 N·m"},{"en":"1 kg/m³","ar":"1 kg/m³"},{"en":"1 N/m²","ar":"1 N/m²"},{"en":"1 kg·m/s²","ar":"1 kg·m/s²"}],"correct":2,"explanation":{"en":"Pressure is force over area, so its unit is one newton on one square metre.","ar":"الضغط قوة على مساحة، فوحدته نيوتن واحد على متر مربع واحد."},"optionExplanations":[{"en":"The newton metre is force times distance, the unit of a moment.","ar":"النيوتن متر قوة في مسافة، وهو وحدة العزم."},{"en":"That is mass over volume, the unit of density.","ar":"هذه كتلة على حجم، أي وحدة الكثافة."},null,{"en":"That is mass times acceleration, which is one newton.","ar":"هذه كتلة في تسارع، أي نيوتن واحد."}]},
+{"type":"truefalse","prompt":{"en":"The mass of a robot is measured in newtons.","ar":"تُقاس كتلة الروبوت بالنيوتن."},"options":[{"en":"True","ar":"صح"},{"en":"False","ar":"خطأ"}],"correct":1,"explanation":{"en":"Mass is measured in kilograms; the newton measures forces such as weight.","ar":"تُقاس الكتلة بالكيلوغرام؛ أما النيوتن فيقيس القوى مثل الوزن."},"optionExplanations":[{"en":"The newton is the unit of the weight of the robot, not of its mass.","ar":"النيوتن وحدة وزن الروبوت وليس وحدة كتلته."},null]},
+{"type":"mcq","prompt":{"en":"A load weighs 147.15 N. What is its mass? (g = 9.81 m/s²)","ar":"حمل وزنه 147.15 N. ما كتلته؟ (g = 9.81 m/s²)"},"options":[{"en":"15 kg","ar":"15 kg"},{"en":"147.15 kg","ar":"147.15 kg"},{"en":"1443.5 kg","ar":"1443.5 kg"},{"en":"1.5 kg","ar":"1.5 kg"}],"correct":0,"explanation":{"en":"m = W / g = 147.15 / 9.81 = 15 kg.","ar":"m = W / g = 147.15 / 9.81 = 15 kg."},"optionExplanations":[null,{"en":"This only changes the unit; the weight must be divided by g.","ar":"هذا غيّر الوحدة فقط؛ يجب قسمة الوزن على g."},{"en":"That multiplies by g instead of dividing by it.","ar":"هذا ضرب في g بدل القسمة عليها."},{"en":"The decimal point slipped: 1.5 kg would weigh only 14.7 N.","ar":"انزلقت الفاصلة العشرية: 1.5 kg تزن 14.7 N فقط."}]},
+{"type":"mcq","prompt":{"en":"An 80 N force must produce a moment of 20 N·m. How far from the hinge should it act?","ar":"يجب أن تولّد قوة 80 N عزماً مقداره 20 N·m. على أي بعد من المفصل تؤثر؟"},"options":[{"en":"4 cm","ar":"4 cm"},{"en":"1600 cm","ar":"1600 cm"},{"en":"25 cm","ar":"25 cm"},{"en":"2.5 cm","ar":"2.5 cm"}],"correct":2,"explanation":{"en":"d = M / F = 20 / 80 = 0.25 m = 25 cm.","ar":"d = M / F = 20 / 80 = 0.25 m = 25 cm."},"optionExplanations":[{"en":"That is F / M = 4, the upside-down ratio, and its unit is not a length.","ar":"هذا F / M = 4، أي النسبة مقلوبة، ووحدتها ليست طولاً."},{"en":"That multiplies 80 by 20; the distance needs a division.","ar":"هذا ضرب 80 في 20؛ والمسافة تحتاج قسمة."},null,{"en":"0.25 m was changed wrongly; one metre is 100 cm, not 10.","ar":"حُوّلت 0.25 m خطأً؛ المتر 100 cm وليس 10."}]},
+{"type":"mcq","prompt":{"en":"An upward force acts on an arm to the left of its hinge. How does it tend to turn the arm?","ar":"تؤثر قوة إلى الأعلى على ذراع يسار مفصلها. كيف تميل إلى تدويرها؟"},"options":[{"en":"Anticlockwise","ar":"عكس عقارب الساعة"},{"en":"It does not turn it","ar":"لا تديرها"},{"en":"It depends on the mass only","ar":"يعتمد على الكتلة فقط"},{"en":"Clockwise","ar":"مع عقارب الساعة"}],"correct":3,"explanation":{"en":"The left side goes up and the right side goes down, which is a clockwise turn.","ar":"يرتفع الجانب الأيسر ويهبط الأيمن، وهذا دوران مع عقارب الساعة."},"optionExplanations":[{"en":"That happens when the force on the left points downward.","ar":"يحدث هذا عندما تتجه القوة على اليسار إلى الأسفل."},{"en":"The force has a distance from the hinge, so it has a moment.","ar":"للقوة مسافة عن المفصل، فلها عزم."},{"en":"The direction depends on the side and on where the force points.","ar":"الاتجاه يعتمد على الجهة وعلى اتجاه القوة."},null]},
+{"type":"mcq","prompt":{"en":"A 40 N load hangs 0.5 m right of a hinge and a 30 N counterweight 0.4 m left of it. What motor torque balances the arm?","ar":"حمل 40 N معلّق على بعد 0.5 m يمين مفصل وثقل موازن 30 N على بعد 0.4 m يساره. أي عزم محرك يوازن الذراع؟"},"options":[{"en":"8 N·m clockwise","ar":"8 N·m مع عقارب الساعة"},{"en":"8 N·m anticlockwise","ar":"8 N·m عكس عقارب الساعة"},{"en":"32 N·m anticlockwise","ar":"32 N·m عكس عقارب الساعة"},{"en":"10 N·m anticlockwise","ar":"10 N·m عكس عقارب الساعة"}],"correct":1,"explanation":{"en":"Right: 40 × 0.5 = 20 N·m clockwise. Left: 30 × 0.4 = 12 N·m anticlockwise. 8 N·m clockwise is left, so the motor gives 8 N·m anticlockwise.","ar":"اليمين: 40 × 0.5 = 20 N·m مع عقارب الساعة. اليسار: 30 × 0.4 = 12 N·m عكسها. يبقى 8 N·m مع عقارب الساعة، فيعطي المحرك 8 N·m عكسها."},"optionExplanations":[{"en":"That is the direction of the leftover load moment; the motor must oppose it.","ar":"هذا اتجاه عزم الحمل المتبقي؛ والمحرك يجب أن يعاكسه."},null,{"en":"That adds the two moments, but they turn the arm in opposite directions.","ar":"هذا جمع العزمين، لكنهما يديران الذراع باتجاهين متعاكسين."},{"en":"That is only the difference of the weights, without the distances.","ar":"هذا فرق الوزنين فقط من دون المسافات."}]},
+{"type":"mcq","prompt":{"en":"A 50 N force pulls along an arm, and its line passes through the hinge. What is its moment about the hinge?","ar":"قوة 50 N تسحب على امتداد ذراع، وخطها يمر بالمفصل. ما عزمها حول المفصل؟"},"options":[{"en":"Zero","ar":"صفر"},{"en":"50 N·m","ar":"50 N·m"},{"en":"50 N times the arm length","ar":"50 N في طول الذراع"},{"en":"It cannot be known","ar":"لا يمكن معرفته"}],"correct":0,"explanation":{"en":"The perpendicular distance from the hinge to the line of the force is zero, so M = 50 × 0 = 0.","ar":"المسافة العمودية من المفصل إلى خط القوة صفر، إذن M = 50 × 0 = 0."},"optionExplanations":[null,{"en":"This would need a perpendicular distance of 1 m.","ar":"هذا يحتاج إلى مسافة عمودية مقدارها 1 m."},{"en":"The arm length counts only if the force is perpendicular to the arm.","ar":"يُحسب طول الذراع فقط إذا كانت القوة عمودية عليها."},{"en":"It is known, because the line of the force passes through the hinge.","ar":"يمكن معرفته، لأن خط القوة يمر بالمفصل."}]},
+{"type":"mcq","prompt":{"en":"A motor drives a 3 kg robot forward with 14 N while friction pulls back with 5 N. What is its acceleration?","ar":"محرك يدفع روبوتاً كتلته 3 kg إلى الأمام بقوة 14 N والاحتكاك يسحبه إلى الخلف بقوة 5 N. ما تسارعه؟"},"options":[{"en":"4.67 m/s²","ar":"4.67 m/s²"},{"en":"6.33 m/s²","ar":"6.33 m/s²"},{"en":"3 m/s²","ar":"3 m/s²"},{"en":"27 m/s²","ar":"27 m/s²"}],"correct":2,"explanation":{"en":"Net force = 14 − 5 = 9 N, and a = 9 / 3 = 3 m/s².","ar":"القوة المحصلة = 14 − 5 = 9 N، و a = 9 / 3 = 3 m/s²."},"optionExplanations":[{"en":"That uses the 14 N alone and forgets the friction.","ar":"هذا استعمل 14 N وحدها ونسي الاحتكاك."},{"en":"That adds the two forces, but they are opposite.","ar":"هذا جمع القوتين، لكنهما متعاكستان."},null,{"en":"That multiplies the net force by the mass instead of dividing.","ar":"هذا ضرب القوة المحصلة في الكتلة بدل القسمة."}]},
+{"type":"mcq","prompt":{"en":"A student writes: 400 cm² = 400 × 0.01 = 4 m². What is the mistake?","ar":"كتب طالب: 400 cm² = 400 × 0.01 = 4 m². ما الخطأ؟"},"options":[{"en":"He should have multiplied by 100","ar":"كان يجب أن يضرب في 100"},{"en":"1 cm is not 0.01 m","ar":"1 cm لا يساوي 0.01 m"},{"en":"The factor 0.01 was not cubed","ar":"لم يُكعَّب المعامل 0.01"},{"en":"The factor 0.01 was not squared","ar":"لم يُربَّع المعامل 0.01"}],"correct":3,"explanation":{"en":"For an area we multiply by (0.01)², so the right answer is 0.04 m².","ar":"في المساحة نضرب في (0.01)²، فالجواب الصحيح 0.04 m²."},"optionExplanations":[{"en":"Square metres are bigger pieces, so the number must become smaller.","ar":"المتر المربع قطعة أكبر، فيجب أن يصغر العدد."},{"en":"That part is right: one centimetre is 0.01 m.","ar":"هذا الجزء صحيح: السنتيمتر يساوي 0.01 m."},{"en":"Cubing is for volumes; this is an area.","ar":"التكعيب للحجوم؛ وهذه مساحة."},null]},
+{"type":"mcq","prompt":{"en":"A part has a mass of 300 g and a volume of 0.0002 m³. What is its density?","ar":"قطعة كتلتها 300 g وحجمها 0.0002 m³. ما كثافتها؟"},"options":[{"en":"1,500,000 kg/m³","ar":"1,500,000 kg/m³"},{"en":"1500 kg/m³","ar":"1500 kg/m³"},{"en":"0.00006 kg/m³","ar":"0.00006 kg/m³"},{"en":"150 kg/m³","ar":"150 kg/m³"}],"correct":1,"explanation":{"en":"m = 0.3 kg, so ρ = 0.3 / 0.0002 = 1500 kg/m³.","ar":"m = 0.3 kg، إذن ρ = 0.3 / 0.0002 = 1500 kg/m³."},"optionExplanations":[{"en":"The mass was left in grams; use 0.3 kg.","ar":"بقيت الكتلة بالغرام؛ استعمل 0.3 kg."},null,{"en":"That multiplies mass by volume; density is mass divided by volume.","ar":"هذا ضرب الكتلة في الحجم؛ والكثافة كتلة على حجم."},{"en":"A factor of ten is missing: 0.3 / 0.0002 is 1500.","ar":"نقص معامل عشرة: 0.3 / 0.0002 تساوي 1500."}]},
+{"type":"mcq","prompt":{"en":"A robot covers 45 m in 10 s. What is its average speed in km/h?","ar":"يقطع روبوت 45 m في 10 s. ما متوسط سرعته بوحدة km/h؟"},"options":[{"en":"16.2 km/h","ar":"16.2 km/h"},{"en":"4.5 km/h","ar":"4.5 km/h"},{"en":"1.25 km/h","ar":"1.25 km/h"},{"en":"0.8 km/h","ar":"0.8 km/h"}],"correct":0,"explanation":{"en":"v = 45 / 10 = 4.5 m/s, and 4.5 × 3.6 = 16.2 km/h.","ar":"v = 45 / 10 = 4.5 m/s، و 4.5 × 3.6 = 16.2 km/h."},"optionExplanations":[null,{"en":"4.5 is the speed in metres per second, not yet converted.","ar":"4.5 هي السرعة بالمتر في الثانية قبل التحويل."},{"en":"That divides 4.5 by 3.6; from m/s to km/h we multiply.","ar":"هذا قسم 4.5 على 3.6؛ من m/s إلى km/h نضرب."},{"en":"That is time over distance (0.22) times 3.6; speed is distance over time.","ar":"هذا الزمن على المسافة (0.22) في 3.6؛ والسرعة مسافة على زمن."}]},
+{"type":"mcq","prompt":{"en":"Each foot below presses with the same 100 N. Which one gives the smallest pressure?","ar":"كل قدم أدناه تضغط بالقوة نفسها 100 N. أيها تعطي أقل ضغط؟"},"options":[{"en":"5 cm × 5 cm","ar":"5 cm × 5 cm"},{"en":"20 cm × 4 cm","ar":"20 cm × 4 cm"},{"en":"10 cm × 10 cm","ar":"10 cm × 10 cm"},{"en":"12 cm × 5 cm","ar":"12 cm × 5 cm"}],"correct":2,"explanation":{"en":"With the same force, the largest area gives the smallest pressure: 100 cm² is the largest.","ar":"مع ثبات القوة تعطي أكبر مساحة أقل ضغط: 100 cm² هي الأكبر."},"optionExplanations":[{"en":"Its area is only 25 cm², so its pressure is the largest here.","ar":"مساحتها 25 cm² فقط، فضغطها هو الأكبر هنا."},{"en":"It is long, but its area is 80 cm², less than 100 cm².","ar":"هي طويلة، لكن مساحتها 80 cm² أي أقل من 100 cm²."},null,{"en":"Its area is 60 cm², less than 100 cm².","ar":"مساحتها 60 cm²، أي أقل من 100 cm²."}]},
+{"type":"mcq","prompt":{"en":"Which set gives the three equations of static equilibrium in two dimensions?","ar":"أي مجموعة تمثل معادلات الاتزان السكوني الثلاث في بعدين؟"},"options":[{"en":"ΣFx = 0 , ΣFy = 0 , Σm = 0","ar":"ΣFx = 0 , ΣFy = 0 , Σm = 0"},{"en":"ΣFx = ma , ΣFy = ma , ΣM = 0","ar":"ΣFx = ma , ΣFy = ma , ΣM = 0"},{"en":"W = mg , F = ma , M = Fd","ar":"W = mg , F = ma , M = Fd"},{"en":"ΣFx = 0 , ΣFy = 0 , ΣM = 0","ar":"ΣFx = 0 , ΣFy = 0 , ΣM = 0"}],"correct":3,"explanation":{"en":"No net horizontal force, no net vertical force and no net moment: the body neither moves nor turns.","ar":"لا محصلة أفقية ولا محصلة عمودية ولا محصلة عزوم: فالجسم لا يتحرك ولا يدور."},"optionExplanations":[{"en":"Small m is mass; the third condition is about the moments M.","ar":"الحرف m هو الكتلة؛ والشرط الثالث يخص العزوم M."},{"en":"A body in static equilibrium has no acceleration, so the forces sum to zero.","ar":"الجسم المتزن سكونياً بلا تسارع، فمجموع القوى صفر."},{"en":"These define weight, net force and moment; they are not balance conditions.","ar":"هذه تعرّف الوزن والقوة المحصلة والعزم، وليست شروط اتزان."},null]},
+{"type":"mcq","prompt":{"en":"A robot holds a still 60 N load. What support force does it apply to the load?","ar":"يحمل روبوت حملاً ساكناً وزنه 60 N. ما قوة الإسناد التي يؤثر بها في الحمل؟"},"options":[{"en":"60 N downward","ar":"60 N إلى الأسفل"},{"en":"60 N upward","ar":"60 N إلى الأعلى"},{"en":"588.6 N upward","ar":"588.6 N إلى الأعلى"},{"en":"0 N","ar":"0 N"}],"correct":1,"explanation":{"en":"The load does not move vertically, so the net vertical force is zero: 60 N up balances 60 N down.","ar":"الحمل لا يتحرك عمودياً، فالمحصلة العمودية صفر: 60 N إلى الأعلى توازن 60 N إلى الأسفل."},"optionExplanations":[{"en":"That would add to the weight instead of balancing it.","ar":"هذا يضاف إلى الوزن بدل أن يوازنه."},null,{"en":"60 N is already a weight; do not multiply it by g again.","ar":"60 N وزن أصلاً؛ فلا تضربه في g مرة أخرى."},{"en":"The net force is zero, but the support force itself is not.","ar":"المحصلة صفر، أما قوة الإسناد نفسها فليست صفراً."}]},
+{"type":"mcq","prompt":{"en":"A motor can hold 15 N·m. Can it hold a 25 N load 0.7 m from the hinge?","ar":"يستطيع محرك تثبيت 15 N·m. هل يثبّت حملاً مقداره 25 N على بعد 0.7 m من المفصل؟"},"options":[{"en":"Yes, the load needs only 10.5 N·m","ar":"نعم، يحتاج الحمل إلى 10.5 N·m فقط"},{"en":"No, because 25 is greater than 15","ar":"لا، لأن 25 أكبر من 15"},{"en":"No, the load needs 17.5 N·m","ar":"لا، يحتاج الحمل إلى 17.5 N·m"},{"en":"Yes, any motor can hold a still load","ar":"نعم، أي محرك يثبّت حملاً ساكناً"}],"correct":2,"explanation":{"en":"M = 25 × 0.7 = 17.5 N·m, which is more than 15 N·m.","ar":"M = 25 × 0.7 = 17.5 N·m، وهذا أكبر من 15 N·m."},"optionExplanations":[{"en":"10.5 is 15 × 0.7; the load moment is 25 × 0.7.","ar":"10.5 هي 15 × 0.7؛ أما عزم الحمل فهو 25 × 0.7."},{"en":"A force in N cannot be compared with a moment in N·m.","ar":"لا يمكن مقارنة قوة بوحدة N بعزم بوحدة N·m."},null,{"en":"A still load still has a moment that the motor must balance.","ar":"للحمل الساكن عزم يجب أن يوازنه المحرك."}]},
+{"type":"mcq","prompt":{"en":"Why may a wheeled robot slide on a smooth surface?","ar":"لماذا قد ينزلق روبوت ذو عجلات على سطح أملس؟"},"options":[{"en":"There is little friction to give grip","ar":"الاحتكاك قليل فلا يوفر تماسكاً"},{"en":"Its weight becomes zero there","ar":"يصبح وزنه صفراً هناك"},{"en":"Its mass becomes larger there","ar":"تصبح كتلته أكبر هناك"},{"en":"The floor gives too much friction","ar":"تعطي الأرض احتكاكاً كبيراً جداً"}],"correct":0,"explanation":{"en":"Friction lets the wheels grip the floor; a smooth surface gives little of it.","ar":"الاحتكاك يجعل العجلات تتماسك مع الأرض؛ والسطح الأملس يعطي القليل منه."},"optionExplanations":[null,{"en":"The weight mg does not depend on how smooth the floor is.","ar":"الوزن mg لا يعتمد على ملوسة الأرض."},{"en":"The mass of the robot does not change with the surface.","ar":"كتلة الروبوت لا تتغير بتغير السطح."},{"en":"Large friction prevents sliding; a smooth surface has little.","ar":"الاحتكاك الكبير يمنع الانزلاق؛ والسطح الأملس احتكاكه قليل."}]}]
 }
