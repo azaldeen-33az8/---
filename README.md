@@ -136,6 +136,8 @@ Rules are in `SPEC.md` ("Accounts"). Settings are environment variables and neve
 
 `npm run db:admin` creates the admin; the server and the Vercel build also do it.
 
+After each deploy, `node app/scripts/check-live.mjs https://the-address` checks that visitors without a login get no lessons.
+
 **Vercel:** in the project, open **Storage**, create a **Neon** database and connect it to all environments (this adds `DATABASE_URL`).
 Then add `ADMIN_INITIAL_PASSWORD` under **Settings > Environment Variables** and redeploy. The build creates the tables and the admin.
 A database made on neon.tech works too: add its address yourself as `DATABASE_URL` (Production and Preview). If it already has an admin account,
