@@ -406,6 +406,20 @@ const l2Chips=(cs,z=24,w=0)=>`<div dir="ltr" style="display:flex;flex-wrap:wrap;
 const l2Cap=(en,ar,j)=>`<div data-s="${j}" dir="${tx('ltr','rtl')}" style="font:700 19px/1.5 ${L2.f};color:${L2.t};text-align:center;padding:0 8px">${tx(en,ar)}</div>`;
 const Y2='#FBE6B8',G2='#CFEFE3',B2='#CFE3F5',P2='#F6D3D3';
 
+/* extra worked examples (not in the booklet), same box format */
+Object.assign(CV.X,{
+ d45:{k:'div',l:'45',b:2,tags:1,rl:1,rows:[['45','22.5','22','1'],['22','11','11','0'],['11','5.5','5','1'],['5','2.5','2','1'],['2','1','1','0'],['1','0.5','0','1']],res:['45','101101']},
+ p45:{k:'pow',l:'45',b:2,pw:6,use:[32,8,4,1],sum:'32 + 8 + 4 + 1 = 45',res:['45','101101']},
+ m375:{k:'mul',l:'0.375',b:2,rr:1,rows:[['0.375','0.75','0.75','0'],['0.75','1.5','0.5','1'],['0.5','1','0','1']],res:['0.375','0.011']},
+ o500:{k:'div',l:'500',b:8,tags:1,rl:1,rows:[['500','62.5','62','4'],['62','7.75','7','6'],['7','0.875','0','7']],res:['500','764']},
+ h700:{k:'div',l:'700',b:16,rl:1,rows:[['700','43.75','43','12'],['43','2.6875','2','11'],['2','0.125','0','2']],res:['700','2BC']}
+});
+/* table that opens with the voice: rows = [[cell, ...], line]; a cell may be [text, line] to open later */
+const l2Tab=(head,rows,z=22)=>`<table dir="ltr" style="border-collapse:collapse;direction:ltr;background:#fff;font:700 ${z}px/1.5 ${L2.f};color:${L2.n}"><tr>${head.map(h=>`<th style="background:#1F2F3A;color:#fff;padding:4px 18px;font-size:${z-3}px">${T2(h)}</th>`).join('')}</tr>${rows.map(([r,j])=>`<tr data-s="${j}">${r.map(c=>`<td style="border:1px solid #c9d3da;text-align:center;padding:3px 18px">${c&&c.s!==undefined?`<span data-s="${c.at}">${T2(c.s)}</span>`:T2(c)}</td>`).join('')}</tr>`).join('')}</table>`;
+/* l2Box where some steps share a caption: same = {step: line} */
+const l2BoxM=(key,same)=>(d,lines)=>{const e=CV.fix(CV.X[key]);CV.setEtc(tx('en','ar'));const at=k=>same[k]!==undefined?same[k]:lines.findIndex(l=>l[2]===k);
+ const b=CV.box(e,(k,s)=>`<g data-s="${at(k)}">${s}</g>`);return CV.svg(345,b.h+2,b.s,'style="width:100%;max-height:298px;flex:none"')+l2Strip(lines)};
+
 addLecture('logic',{id:2,title:['Lecture 2: Conversion of Decimal Numbers','المحاضرة 2: تحويل الأعداد العشرية'],
 scenes:[
 l2S(['Conversion of Decimal Numbers','تحويل الأعداد العشرية'],null,[
@@ -433,6 +447,13 @@ l2S(['Decimal to binary: technique','من العشري إلى الثنائي: ا
 ['The second remainder is bit one, and so on.','والباقي الثاني هو البت واحد، وهكذا.'],
 ['We keep dividing until the result becomes zero.','ونستمر بالقسمة حتى يصبح الناتج صفراً.']],
  l2Rows([['÷ 2','Divide by two, keep track of the remainder.','اقسم على اثنين، مع تتبّع الباقي.',0],['R = 0, 1','The remainder is always a binary digit.','الباقي دائماً رقم ثنائي.',2,Y2],['bit 0','First remainder (LSB, least-significant bit).','الباقي الأول، البت الأقل أهمية.',3],['bit 1','Second remainder.','الباقي الثاني.',4],['0','Stop when the result is zero.','نتوقف عندما يصبح الناتج صفراً.',5,P2]],460)),
+l2S(['What is a remainder?','ما هو الباقي؟'],null,[
+['Let us understand the remainder with a simple example: we have 13 coins and we put them in pairs.','لنفهم الباقي بمثال بسيط: لدينا 13 قطعة نقود، ونرتّبها أزواجاً.'],
+['We get 6 full pairs, and one coin stays alone.','نحصل على 6 أزواج كاملة، وتبقى قطعة واحدة وحدها.'],
+['So 13 divided by 2 is 6, and the remainder is 1.','إذن 13 تقسيم 2 يساوي 6، والباقي 1.'],
+['With 12 coins no coin stays alone, so the remainder is 0.','ومع 12 قطعة لا تبقى أي قطعة وحدها، فالباقي 0.'],
+['This tells us something useful: an odd number always ends in 1 in binary, and an even number ends in 0.','وهذا يعطينا فائدة: العدد الفردي ينتهي دائماً بالرقم 1 في الثنائي، والعدد الزوجي ينتهي بالرقم 0.']],
+ ()=>`<svg viewBox="0 0 640 120" style="width:88%;max-height:130px;flex:none" direction="ltr">${Array.from({length:6},(_,i)=>`<g data-s="1"><rect x="${14+i*88}" y="8" width="76" height="100" rx="14" fill="#CFEFE3" stroke="${L2.t}" stroke-width="2"/></g><g data-s="0"><circle cx="${52+i*88}" cy="34" r="19" fill="#E8A317" stroke="${L2.n}" stroke-width="2.5"/><circle cx="${52+i*88}" cy="82" r="19" fill="#E8A317" stroke="${L2.n}" stroke-width="2.5"/></g>`).join('')}<g data-s="0"><circle cx="592" cy="58" r="19" fill="#E8A317" stroke="${L2.n}" stroke-width="2.5"/></g><g data-s="1"><circle cx="592" cy="58" r="28" fill="none" stroke="${L2.r}" stroke-width="4"/></g></svg>`+l2Chips([['13 ÷ 2 = 6','R 1',2,P2],['12 ÷ 2 = 6','R 0',3,G2]],27)+l2Cap('Odd → ends in 1 &nbsp; | &nbsp; Even → ends in 0','فردي ← ينتهي بـ 1 &nbsp; | &nbsp; زوجي ← ينتهي بـ 0',4)),
 l2S(['Method 1: 125 into binary','الطريقة 1: العدد 125 إلى ثنائي'],[3,.05,.43],[
 ['Method one: 125 divided by 2 is 62.5, so we keep the whole part, 62.','الطريقة الأولى: 125 تقسيم 2 يساوي 62.5، فنأخذ الجزء الصحيح 62.',0,'125 ÷ 2 = 62.5'],
 ['62 times 2 is 124, so 1 is left over: the first remainder is 1, and it is the LSB.','62 ضرب 2 يساوي 124، فيبقى 1: الباقي الأول هو 1، وهو LSB.',null,'125 − 62 × 2 = 1'],
@@ -457,6 +478,14 @@ l2S(['Method 1: 30 into binary','الطريقة 1: العدد 30 إلى ثنائ
 ['3 gives 1, remainder 1.','3 يعطي 1 والباقي 1.',3,'3 − 1 × 2 = 1'],
 ['1 gives 0, remainder 1, and this is the MSB.','1 يعطي 0 والباقي 1، وهو MSB.',4,'1 − 0 × 2 = 1'],
 ['From the last to the first, 30 is: one one one one zero.','من الأخير إلى الأول، 30 يساوي: واحد واحد واحد واحد صفر.',5,'16 + 8 + 4 + 2 = 30 ✓']],l2Box('d30')),
+l2S(['Pause and try: 45 by Method 1','أوقف الفيديو وجرّب: 45 بالطريقة 1'],null,[
+['Now your turn: stop the video, convert 45 with method one, and then compare your steps with mine.','والآن دورك: أوقف الفيديو وحوّل 45 بالطريقة الأولى، ثم قارن خطواتك بخطواتي.'],
+['45 is odd, so it gives 22 and the first remainder is 1.','العدد 45 فردي، فيعطي 22 والباقي الأول 1.',0,'45 − 22 × 2 = 1'],
+['22 is even, so it gives 11 with remainder 0.','والعدد 22 زوجي، فيعطي 11 والباقي 0.',1,'22 − 11 × 2 = 0'],
+['11 gives 5 with remainder 1, and 5 gives 2 with remainder 1.','11 يعطي 5 والباقي 1، و5 يعطي 2 والباقي 1.',2,'11 − 10 = 1 , 5 − 4 = 1'],
+['2 gives 1 with remainder 0, and this zero must not be forgotten.','2 يعطي 1 والباقي 0، ويجب ألا ننسى هذا الصفر.',4,'2 − 1 × 2 = 0'],
+['The last step is 1, which gives 0 with remainder 1.','وفي الخطوة الأخيرة، 1 يعطي 0 والباقي 1.',5,'1 − 0 × 2 = 1'],
+['From the last to the first: one zero one one zero one.','من الأخير إلى الأول: واحد صفر واحد واحد صفر واحد.',6,'32 + 8 + 4 + 1 = 45 ✓']],l2BoxM('d45',{3:3})),
 l2S(['Method 2: 34 into binary','الطريقة 2: العدد 34 إلى ثنائي'],[3,.53,.83],[
 ['Method two uses the powers of two instead of division, so let us convert 34.','الطريقة الثانية تستخدم قوى العدد اثنين بدل القسمة، فلنحوّل العدد 34.'],
 ['We write the powers from right to left: 1, 2, 4, 8, 16, 32, and stop, because 64 is bigger than 34.','نكتب القوى من اليمين إلى اليسار: 1 و2 و4 و8 و16 و32، ونتوقف لأن 64 أكبر من 34.',0],
@@ -469,6 +498,26 @@ l2S(['Method 2: 19 into binary','الطريقة 2: العدد 19 إلى ثنائ
 ['19 minus 16 leaves 3.','19 ناقص 16 يبقى 3.',null,'19 − 16 = 3'],
 ['8 and 4 do not fit, but 2 and 1 do, so 19 is 16 plus 2 plus 1.','8 و4 لا تدخلان، لكن 2 و1 تدخلان، إذن 19 هو 16 زائد 2 زائد 1.',1,'3 − 2 − 1 = 0'],
 ['Used is 1 and skipped is 0, so the answer is: one zero zero one one.','المستخدمة 1 والمتروكة 0، فالجواب: واحد صفر صفر واحد واحد.',2]],l2Box('p19')),
+l2S(['The same 45 by Method 2','العدد 45 نفسه بالطريقة 2'],null,[
+['Let us solve the same 45 with method two, to be sure that both methods agree.','لنحلّ العدد 45 نفسه بالطريقة الثانية، لنتأكد أن الطريقتين متفقتان.'],
+['The biggest power that fits is 32, because 64 is too big.','أكبر قوة تدخل فيه هي 32، لأن 64 أكبر منه.',0],
+['45 minus 32 leaves 13, so 16 does not fit, but 8 does, and 5 is left.','45 ناقص 32 يبقى 13، فلا تدخل 16، لكن 8 تدخل ويبقى 5.',null,'45 − 32 = 13 → 13 − 8 = 5'],
+['From 5 we take 4, then 1 is left, and it is a power of two as well.','من 5 نأخذ 4 فيبقى 1، وهو أيضاً من قوى العدد اثنين.',1,'5 − 4 − 1 = 0'],
+['Under 16 and under 2 we write 0, and we get one zero one one zero one again.','نكتب 0 تحت 16 وتحت 2، فنحصل مرة أخرى على واحد صفر واحد واحد صفر واحد.',2]],l2Box('p45')),
+l2S(['Which method should I choose?','أيّ طريقة أختار؟'],null,[
+['Both methods give the same answer, so when do we use each one?','الطريقتان تعطيان الجواب نفسه، فمتى نستخدم كل واحدة؟'],
+['Method one is a fixed routine: it works for any number, but the steps can be many.','الطريقة الأولى روتين ثابت: تصلح لأي عدد، لكن خطواتها قد تكون كثيرة.'],
+['Method two is quick for small numbers, but you must know the powers of two.','والطريقة الثانية سريعة مع الأعداد الصغيرة، لكن يجب أن تعرف قوى العدد اثنين.'],
+['The best habit is to solve with one method and check with the other.','وأفضل عادة أن تحلّ بطريقة وتتحقق بالأخرى.'],
+['There is also a quick test: adding the values under the ones must give back the original number.','وهناك اختبار سريع أيضاً: جمع القيم التي تحت الآحاد يجب أن يعيد العدد الأصلي.']],
+ ()=>l2Tab([['Compare','المقارنة'],['Method 1','الطريقة 1'],['Method 2','الطريقة 2']],[[[['Idea','الفكرة'],['divide by 2, keep remainders','نقسم على 2 ونتتبّع الباقي'],['subtract powers of 2','نطرح قوى العدد 2']],0],[[['Good for','تناسب'],{s:['any number','أي عدد'],at:1},{s:['small numbers','الأعداد الصغيرة'],at:2}],0],[[['Be careful','انتبه'],{s:['reading order','ترتيب القراءة'],at:1},{s:['write 0 for a skipped power','اكتب 0 للقوة المتروكة'],at:2}],0]],20)+l2Cap('Solve with one, check with the other','حلّ بواحدة وتحقّق بالأخرى',3)+l2Cap('<bdi dir="ltr">101101 → 32 + 8 + 4 + 1 = 45 ✓</bdi>','<bdi dir="ltr">101101 → 32 + 8 + 4 + 1 = 45 ✓</bdi>',4)),
+l2S(['Three common mistakes','ثلاثة أخطاء شائعة'],null,[
+['Let us look at three mistakes that lose marks, using the number 19.','لنتعرّف على ثلاثة أخطاء تُضيّع الدرجات، باستخدام العدد 19.'],
+['The first mistake is reading the remainders from top to bottom: that gives 25 instead of 19.','الخطأ الأول قراءة البواقي من الأعلى إلى الأسفل: وهذا يعطي 25 بدلاً من 19.'],
+['The second is stopping when the result is 1: then the MSB is lost, and only 3 remains.','والثاني التوقف عندما يصبح الناتج 1: فيضيع البت الأكثر أهمية ولا يبقى إلا 3.'],
+['The third is dropping a zero from the middle: one zero one one is only 11.','والثالث حذف صفر من الوسط: واحد صفر واحد واحد يساوي 11 فقط.'],
+['A quick check by adding the place values would discover all three.','والتحقق السريع بجمع قيم المراتب يكشف الأخطاء الثلاثة كلها.']],
+ ()=>l2Tab([['Mistake','الخطأ'],['Written','المكتوب'],['Its value','قيمته']],[[[['Correct answer','الجواب الصحيح'],'10011','16 + 2 + 1 = 19 ✓'],0],[[['Read top to bottom','القراءة من الأعلى'],'11001','16 + 8 + 1 = 25 ✗'],1],[[['Stopped at 1','التوقف عند 1'],'0011','2 + 1 = 3 ✗'],2],[[['A zero was dropped','حذف صفر'],'1011','8 + 2 + 1 = 11 ✗'],3]],22)+l2Cap('Always check: add the values of the places','تحقّق دائماً: اجمع قيم المراتب',4)),
 l2S(['Fractional conversion','التحويل الكسري'],[4,.03,.18],[
 ['So far we have dealt with integer numbers only.','تعاملنا حتى الآن مع الأعداد الصحيحة فقط.'],
 ['If the number contains a fractional part, we split it and deal with each part in a different way.','فإذا احتوى العدد على جزء كسري، نفصله ونتعامل مع كل جزء بطريقة مختلفة.'],
@@ -500,6 +549,22 @@ l2S(['42.6 into binary: 0.6','42.6 إلى ثنائي: الكسر 0.6'],[4,.51,.8
 ['But 0.6 is where we started, so in binary this fraction repeats forever.','لكن 0.6 هو الكسر الذي بدأنا به، فهذا الكسر يتكرر في الثنائي إلى ما لا نهاية.',4,'0.6 → 0.2 → 0.4 → 0.8 → 0.6 …'],
 ['We stop after five digits: zero point one zero zero one one.','نتوقف بعد خمسة أرقام: صفر فاصلة واحد صفر صفر واحد واحد.',5],
 ['Joining the two parts gives the final result.','وبجمع الجزأين نحصل على النتيجة النهائية.','fin']],l2Box('m6',['42.6','101010.10011'],2)),
+l2S(['When does a fraction end?','متى ينتهي الكسر؟'],null,[
+['Why did 0.625 end after three digits, while 0.6 never ends?','لماذا انتهى 0.625 بعد ثلاثة أرقام، بينما 0.6 لا ينتهي أبداً؟'],
+['0.625 is one half plus one eighth, so binary places can build it exactly.','لأن 0.625 هو نصف زائد ثُمن، فتستطيع المراتب الثنائية بناءه بدقة.'],
+['But 0.6 cannot be built exactly from halves, quarters and eighths, so the digits go on forever.','أما 0.6 فلا يمكن بناؤه بدقة من الأنصاف والأرباع والأثمان، فتستمر الأرقام بلا نهاية.'],
+['With five digits we wrote one half, one sixteenth and one thirty-second, which is 0.59375.','وبخمسة أرقام كتبنا نصفاً وواحداً من ستة عشر وواحداً من اثنين وثلاثين، أي 0.59375.'],
+['This is very close to 0.6, and every extra digit can bring us closer.','وهذا قريب جداً من 0.6، وكل رقم إضافي يمكن أن يقرّبنا أكثر.'],
+['So when the fraction repeats, stop after the number of digits you are asked for.','لذلك عندما يتكرر الكسر، توقّف بعد عدد الأرقام المطلوب منك.']],
+ ()=>l2Tab([['Fraction','الكسر'],['Binary','الثنائي'],['Value','القيمة'],['Result','النتيجة']],[[['0.625','0.101','0.5 + 0.125',{s:['exact ✓','دقيق ✓'],at:1}],1],[['0.6','0.10011…',{s:'0.5 + 0.0625 + 0.03125',at:3},{s:'≈ 0.59375',at:3}],2]],22)+l2Chips([['½','0.5',3,B2],['1/16','0.0625',3,B2],['1/32','0.03125',3,B2]],22,80)+l2Cap('Repeating fraction: stop after the required number of digits','كسر متكرر: توقّف بعد عدد الأرقام المطلوب',5)),
+l2S(['Pause and try: 13.375','أوقف الفيديو وجرّب: 13.375'],null,[
+['Try a complete example alone: convert 13.375 into binary, then continue the video.','جرّب مثالاً كاملاً وحدك: حوّل 13.375 إلى ثنائي، ثم أكمل الفيديو.'],
+['The integer part 13 is 8 plus 4 plus 1, so it is one one zero one.','الجزء الصحيح 13 هو 8 زائد 4 زائد 1، فهو واحد واحد صفر واحد.',null,'13 = 8 + 4 + 1 → 1101'],
+['For the fraction, 0.375 times 2 is 0.75, so the first digit is 0, and we must write it.','وفي الكسر، 0.375 ضرب 2 يساوي 0.75، فالرقم الأول 0، ويجب أن نكتبه.',0],
+['0.75 times 2 is 1.5, so the digit is 1, and 0.5 continues.','0.75 ضرب 2 يساوي 1.5، فالرقم 1، ونكمل بالكسر 0.5.',1],
+['0.5 times 2 is exactly 1, so the last digit is 1 and nothing is left.','0.5 ضرب 2 يساوي 1 تماماً، فالرقم الأخير 1 ولم يبقَ شيء.',2],
+['The fraction is zero one one after the point, and a quarter plus an eighth confirms it.','إذن الكسر هو صفر واحد واحد بعد الفاصلة، وربع زائد ثُمن يؤكد ذلك.',3,'0.25 + 0.125 = 0.375 ✓'],
+['The complete answer is one one zero one, point, zero one one.','والجواب الكامل هو واحد واحد صفر واحد، فاصلة، صفر واحد واحد.','fin']],l2Box('m375',['13.375','1101.011'],2)),
 l2S(['Decimal to octal: technique','من العشري إلى الثماني: الأسلوب'],[5,.07,.25],[
 ['For decimal to octal only the base changes: divide by 8.','من العشري إلى الثماني لا يتغيّر إلا الأساس: اقسم على 8.'],
 ['Keep track of the remainder.','وتتبّع الباقي.'],
@@ -519,6 +584,20 @@ l2S(['1750 into octal','العدد 1750 إلى ثماني'],[5,.53,.84],[
 ['27 gives 3, remainder 3.','27 يعطي 3 والباقي 3.',2,'0.375 × 8 = 3'],
 ['3 gives 0, remainder 3, the MSB.','3 يعطي 0 والباقي 3، وهو MSB.',3,'0.375 × 8 = 3'],
 ['So 1750 in octal is: three three two six.','إذن 1750 في الثماني يساوي: ثلاثة ثلاثة اثنان ستة.',4]],l2Box('o1750')),
+l2S(['Is 2322 really 1234?','هل 2322 تساوي فعلاً 1234؟'],null,[
+['How can we check an octal answer?','كيف نتحقق من الجواب الثماني؟'],
+['We use the values of the places: 512, 64, 8 and 1, and each one is 8 times the next.','نستخدم قيم المراتب: 512 و64 و8 و1، وكل واحدة 8 أضعاف التي تليها.'],
+['For the number two three two two, we multiply each digit by the value of its place.','في العدد اثنان ثلاثة اثنان اثنان، نضرب كل رقم في قيمة مرتبته.'],
+['We get 1024, then 192, then 16, then 2.','فنحصل على 1024، ثم 192، ثم 16، ثم 2.'],
+['The sum is exactly 1234, so the conversion is correct.','والمجموع 1234 تماماً، إذن التحويل صحيح.']],
+ ()=>l2Chips([['2','× 512',1,G2],['3','× 64',1,G2],['2','× 8',1,G2],['2','× 1',1,G2]],36,104)+l2Chips([['1024','2 × 512',3,'#fff'],['192','3 × 64',3,'#fff'],['16','2 × 8',3,'#fff'],['2','2 × 1',3,'#fff']],26,104)+l2Cap('<bdi dir="ltr">1024 + 192 + 16 + 2 = 1234 ✓</bdi>','<bdi dir="ltr">1024 + 192 + 16 + 2 = 1234 ✓</bdi>',4)),
+l2S(['Pause and try: 500 into octal','أوقف الفيديو وجرّب: 500 إلى ثماني'],null,[
+['Here is one for you: convert 500 into octal, and stop the video while you work.','وهذا مثال لك: حوّل 500 إلى الثماني، وأوقف الفيديو في أثناء الحل.'],
+['500 divided by 8 is 62.5, and 0.5 times 8 is 4, so the first remainder is 4.','500 تقسيم 8 يساوي 62.5، و0.5 ضرب 8 يساوي 4، فالباقي الأول 4.',0,'0.5 × 8 = 4'],
+['62 gives 7, and 0.75 times 8 is 6, so the remainder is 6.','62 يعطي 7، و0.75 ضرب 8 يساوي 6، فالباقي 6.',1,'0.75 × 8 = 6'],
+['7 is smaller than 8, so it gives 0 and stays as the last remainder.','7 أصغر من 8، فيعطي 0 ويبقى هو الباقي الأخير.',2,'0.875 × 8 = 7'],
+['From the last to the first, 500 in octal is seven six four.','من الأخير إلى الأول، 500 في الثماني يساوي سبعة ستة أربعة.',3,'7 × 64 + 6 × 8 + 4 = 500 ✓'],
+['Notice that no digit is larger than 7, and this must always be true.','لاحظ أنه لا يوجد رقم أكبر من 7، ويجب أن يتحقق هذا دائماً.']],l2Box('o500')),
 l2S(['42.356 into octal: 42','42.356 إلى ثماني: العدد 42'],[6,.04,.38],[
 ['For 42.356 we start with 42: divided by 8 it gives 5, remainder 2.','في العدد 42.356 نبدأ بالعدد 42: بالقسمة على 8 يعطي 5 والباقي 2.',0,'42 − 5 × 8 = 2'],
 ['5 gives 0, remainder 5.','5 يعطي 0 والباقي 5.',1],
@@ -572,6 +651,13 @@ l2S(['2550 into hexadecimal','العدد 2550 إلى سداسي عشر'],[7,.02,
 ['159 gives 9, and 9 times 16 is 144, so the remainder is 15, which we write as F.','159 يعطي 9، و9 ضرب 16 يساوي 144، فالباقي 15، ونكتبه F.',1,'159 − 144 = 15 → F'],
 ['9 gives 0, remainder 9.','9 يعطي 0 والباقي 9.',2],
 ['So 2550 in hexadecimal is: nine, F, six.','إذن 2550 في السداسي عشر يساوي: تسعة، F، ستة.',3,'9 × 256 + 15 × 16 + 6 = 2550 ✓']],l2Box('h2550')),
+l2S(['Pause and try: 700 into hexadecimal','أوقف الفيديو وجرّب: 700 إلى سداسي عشر'],null,[
+['Now try 700 in hexadecimal, and be ready for letters.','والآن جرّب 700 في السداسي عشر، واستعد لظهور الحروف.'],
+['700 divided by 16 is 43.75, and 0.75 times 16 is 12, so we write C.','700 تقسيم 16 يساوي 43.75، و0.75 ضرب 16 يساوي 12، فنكتب C.',0,'0.75 × 16 = 12 → C'],
+['43 gives 2, and 2 times 16 is 32, so 11 is left, and we write B.','43 يعطي 2، و2 ضرب 16 يساوي 32، فيبقى 11، ونكتب B.',1,'43 − 32 = 11 → B'],
+['2 is smaller than 16, so it gives 0 with remainder 2.','2 أصغر من 16، فيعطي 0 والباقي 2.',2,'2 − 0 × 16 = 2'],
+['From the last to the first, the answer is two, B, C.','من الأخير إلى الأول، الجواب هو اثنان، B، C.',3,'2 × 256 + 11 × 16 + 12 = 700 ✓'],
+['If you wrote 2 11 12, you forgot to change the values into letters.','إذا كتبت 2 11 12، فقد نسيت تحويل القيم إلى حروف.']],l2Box('h700')),
 l2S(['67.7 into hexadecimal: 67','67.7 إلى سداسي عشر: العدد 67'],[7,.5,.85],[
 ['The last example is 67.7: 67 divided by 16 gives 4, remainder 3.','المثال الأخير هو 67.7: العدد 67 تقسيم 16 يعطي 4 والباقي 3.',0,'67 − 4 × 16 = 3'],
 ['4 gives 0, remainder 4.','4 يعطي 0 والباقي 4.',1],
@@ -582,6 +668,22 @@ l2S(['67.7 into hexadecimal: 0.7','67.7 إلى سداسي عشر: الكسر 0.7
 ['0.2 is left again, so 3 will repeat forever.','يبقى 0.2 مرة أخرى، فسيتكرر الرقم 3 إلى ما لا نهاية.',2],
 ['So 0.7 is: zero point B three three.','إذن 0.7 يساوي: صفر فاصلة B ثلاثة ثلاثة.',3],
 ['Joining the two parts gives the final result.','وبجمع الجزأين نحصل على النتيجة النهائية.','fin']],l2Box('m7',['67.7','43.B33..'],16)),
+l2S(['One number, three systems','عدد واحد وثلاثة أنظمة'],null,[
+['To connect everything, let us convert one number, 100.25, into the three systems.','لنربط كل ما تعلّمناه، سنحوّل عدداً واحداً هو 100.25 إلى الأنظمة الثلاثة.'],
+['In binary, 100 is 64 plus 32 plus 4, and 0.25 is one quarter.','في الثنائي، 100 هو 64 زائد 32 زائد 4، و0.25 هو ربع.'],
+['In octal, the remainders of 100 are 4, 4 and 1, and 0.25 times 8 gives 2.','وفي الثماني، بواقي 100 هي 4 و4 و1، و0.25 ضرب 8 يعطي 2.'],
+['In hexadecimal, the remainders are 4 and 6, and 0.25 times 16 gives 4.','وفي السداسي عشر، البواقي هي 4 و6، و0.25 ضرب 16 يعطي 4.'],
+['The method was the same three times, and we changed only the base.','كانت الطريقة نفسها ثلاث مرات، ولم نغيّر إلا الأساس.'],
+['Notice also that a bigger base gives a shorter number.','ولاحظ أيضاً أن الأساس الأكبر يعطي عدداً أقصر.']],
+ ()=>l2Tab([['Base','الأساس'],['Integer part: 100','الجزء الصحيح: 100'],['Fraction: 0.25','الكسر: 0.25'],['100.25','100.25']],[[['2','64 + 32 + 4 → 1100100','¼ → .01','1100100.01'],1],[['8','R: 4, 4, 1 → 144','0.25 × 8 = 2 → .2','144.2'],2],[['16','R: 4, 6 → 64','0.25 × 16 = 4 → .4','64.4'],3]],23)+l2Cap('Same method, different base','الطريقة نفسها، والأساس مختلف',4)+l2Cap('Bigger base → shorter number','أساس أكبر ← عدد أقصر',5)),
+l2S(['A plan for any question','خطة لأي سؤال'],null,[
+['Before the summary, here is a plan that you can follow with any question.','قبل الخلاصة، إليك خطة يمكنك اتباعها مع أي سؤال.'],
+['First, look at the required base, because it is the number you divide and multiply by.','أولاً، انظر إلى الأساس المطلوب، فهو العدد الذي تقسم عليه وتضرب فيه.'],
+['Second, separate the integer part from the fraction.','ثانياً، افصل الجزء الصحيح عن الكسر.'],
+['Third, divide the integer part until zero, and multiply the fraction until it ends or repeats.','ثالثاً، اقسم الجزء الصحيح حتى الصفر، واضرب الكسر حتى ينتهي أو يتكرر.'],
+['Fourth, put the two results together around the point, with the base written below.','رابعاً، ضع النتيجتين معاً حول الفاصلة، واكتب الأساس في الأسفل.'],
+['Finally, check that every digit is smaller than the base.','وأخيراً، تأكد أن كل رقم أصغر من الأساس.']],
+ l2Rows([['1','Which base is required: 2, 8 or 16?','ما الأساس المطلوب: 2 أو 8 أو 16؟',1,B2],['2','Separate the integer part and the fraction','افصل الجزء الصحيح عن الكسر',2,Y2],['3','Divide the integer part, multiply the fraction','اقسم الجزء الصحيح، واضرب الكسر',3,G2],['4','Join the two results and write the base','اجمع النتيجتين واكتب الأساس',4,B2],['✓','Every digit must be smaller than the base','كل رقم يجب أن يكون أصغر من الأساس',5,P2]],560)),
 l2S(['Summary','الخلاصة'],null,[
 ['To sum up, only the base changes: 2, 8, or 16.','الخلاصة: لا يتغيّر إلا الأساس، 2 أو 8 أو 16.'],
 ['For the integer part, divide by the base and read the remainders from the last to the first.','في الجزء الصحيح: اقسم على الأساس، واقرأ البواقي من الأخير إلى الأول.'],
@@ -664,18 +766,19 @@ function viewLecture(S,L,keep){
  bindPlayer(S,L,keep);quiz(L);
 }
 /* ================= player ================= */
-/*narration-data*/window.AUDIO={"logic/2":{"base":"audio/02/","dur":{"en":[12.83,13,30.73,27.53,53.99,29.33,27.66,36.44,21.47,27.83,19.06,40.39,18.29,35.02,13.19,32.96,24.1,13.49,31.57,11.88,25.86,21.8,28.48,22.13,28.27,26.34,13.88,25.21,22.98,11.15],"ar":[17.54,16.24,40.31,35.06,68.3,35.56,32.72,49.11,29.26,34.34,24.14,57.69,25.01,52.98,19.3,48.48,33.03,20.63,45.78,14.92,35.6,27.89,38.18,34.97,35.14,32.91,18.86,37.47,31.32,16.69]},"cues":{"en":[[0,7.06],[0,2.28,5.64,9.05],[0,4.58,10.94,19.88,26.3],[0,6.82,8.66,15.98,20.98,24.19],[0,7.77,16.44,23.09,30.54,33.51,36.28,38.94,47.59],[0,3.71,12.58,16.85,22.47],[0,6.53,13.19,15.96,18.62,22.69],[0,5.86,16.38,21.24,25.91,28.91],[0,5.47,8.44,15.48],[0,3.29,9.58,12.57,17.69,19.28],[0,6.7,15.15],[0,3.59,13.22,20.02,27.2,33.07],[0,5,13.95],[0,7.12,11.15,14.6,20.98,26.68,31.81],[0,4.51,6.77],[0,4.24,10.43,17.8,21.42,24.36,29.73],[0,9.89,13.48,16.61,19.94],[0,7.72,10.43],[0,9.72,13.82,17.1,19.7,24.11,28.36],[0,3.71,6.09],[0,3.41,11.48,17.81,21.31],[0,3.3,9.18,16.27],[0,7.62,12.75,16.78,22.92],[0,3.53,12.22,18],[0,10.99,21.6,25],[0,10.12,19.35,21.95],[0,7.47,10.16],[0,9.09,14.18,18.25,22],[0,4.56,10.57,17.01],[0]],"ar":[[0,10.03],[0,3.69,7.61,11.74],[0,5.03,15.1,26.89,35.09],[0,8.27,10.32,20.85,26.54,30.43],[0,11.37,21.14,29.33,38.84,42.32,45.38,48.41,58.81],[0,4.75,14.33,19.08,27.14],[0,7.39,14.89,17.95,20.98,25.33],[0,8.4,22.32,28.61,34.42,39.62],[0,7.92,11.66,21.25],[0,4.65,12.41,16.01,21.6,23.4],[0,8.56,18.74],[0,5.32,19.04,29.29,38.54,45.87],[0,7.17,18.9],[0,10.42,16.67,22.8,31.77,40.94,48.24],[0,6.7,8.73],[0,7.17,16.88,27.58,32.7,36.27,43.18],[0,12.45,17.69,21.49,26.05],[0,11.9,15.19],[0,13.18,18.97,24.26,28.64,34.4,41.04],[0,4.74,6.86],[0,5.08,15.24,24.21,30.12],[0,4.54,11.3,20.41],[0,8.51,15.65,22.71,31.11],[0,5.27,17.98,28.78],[0,14.46,26.01,30.58],[0,12.25,23.04,26.04],[0,10.14,13.57],[0,11.77,19.09,26.88,32.73],[0,6.3,14.21,22.65],[0]]}}};/*end*/
+/*narration-data*/window.AUDIO={"logic/2":{"base":"audio/02/","cues":{"en":[[0,7.06],[0,2.28,5.64,9.05],[0,4.58,10.94,19.88,26.3],[0,6.82,8.66,15.98,20.98,24.19],[0.0,7.17,11.0,15.68,20.21],[0,7.77,16.44,23.09,30.54,33.51,36.28,38.94,47.59],[0,3.71,12.58,16.85,22.47],[0,6.53,13.19,15.96,18.62,22.69],[0.0,7.17,12.71,16.96,22.94,28.05,32.04],[0,5.86,16.38,21.24,25.91,28.91],[0,5.47,8.44,15.48],[0.0,5.49,10.62,18.72,24.3],[0.0,4.06,9.87,14.72,19.12],[0.0,5.12,12.39,19.03,24.84],[0,3.29,9.58,12.57,17.69,19.28],[0,6.7,15.15],[0,3.59,13.22,20.02,27.2,33.07],[0,5,13.95],[0,7.12,11.15,14.6,20.98,26.68,31.81],[0.0,5.76,12.04,18.87,26.39,32.02],[0.0,7.54,13.59,21.92,29.09,35.37,41.33],[0,4.51,6.77],[0,4.24,10.43,17.8,21.42,24.36,29.73],[0,9.89,13.48,16.61,19.94],[0.0,2.5,11.4,16.97,22.72],[0.0,6.19,15.93,23.22,28.79,33.67],[0,7.72,10.43],[0,9.72,13.82,17.1,19.7,24.11,28.36],[0,3.71,6.09],[0,3.41,11.48,17.81,21.31],[0,3.3,9.18,16.27],[0,7.62,12.75,16.78,22.92],[0,3.53,12.22,18],[0,10.99,21.6,25],[0,10.12,19.35,21.95],[0.0,4.66,14.4,21.89,26.72,30.64],[0,7.47,10.16],[0,9.09,14.18,18.25,22],[0.0,6.57,13.79,21.48,28.73,33.19],[0.0,4.88,10.69,14.46,20.93,26.3],[0,4.56,10.57,17.01],[0]],"ar":[[0,10.03],[0,3.69,7.61,11.74],[0,5.03,15.1,26.89,35.09],[0,8.27,10.32,20.85,26.54,30.43],[0.0,8.23,13.63,19.18,25.26],[0,11.37,21.14,29.33,38.84,42.32,45.38,48.41,58.81],[0,4.75,14.33,19.08,27.14],[0,7.39,14.89,17.95,20.98,25.33],[0.0,9.98,16.71,22.49,28.87,34.69,39.69],[0,8.4,22.32,28.61,34.42,39.62],[0,7.92,11.66,21.25],[0.0,8.64,15.39,25.24,32.13],[0.0,5.91,12.98,20.69,25.73],[0.0,6.59,16.13,25.3,33.27],[0,4.65,12.41,16.01,21.6,23.4],[0,8.56,18.74],[0,5.32,19.04,29.29,38.54,45.87],[0,7.17,18.9],[0,10.42,16.67,22.8,31.77,40.94,48.24],[0.0,9.64,18.8,29.15,41.07,49.46],[0.0,10.06,18.95,30.67,41.2,49.69,56.95],[0,6.7,8.73],[0,7.17,16.88,27.58,32.7,36.27,43.18],[0,12.45,17.69,21.49,26.05],[0.0,3.49,14.3,21.27,30.12],[0.0,7.9,19.88,28.14,34.46,41.14],[0,11.9,15.19],[0,13.18,18.97,24.26,28.64,34.4,41.04],[0,4.74,6.86],[0,5.08,15.24,24.21,30.12],[0,4.54,11.3,20.41],[0,8.51,15.65,22.71,31.11],[0,5.27,17.98,28.78],[0,14.46,26.01,30.58],[0,12.25,23.04,26.04],[0.0,6.32,18.7,28.36,33.85,38.95],[0,10.14,13.57],[0,11.77,19.09,26.88,32.73],[0.0,9.53,19.42,29.15,38.16,44.2],[0.0,5.26,12.79,16.72,24.39,30.56],[0,6.3,14.21,22.65],[0]]},"dur":{"en":[12.83,13,30.73,27.53,27.73,53.99,29.33,27.66,36.43,36.44,21.47,30.55,25.44,29.42,27.83,19.06,40.39,18.29,35.02,37.48,46.06,13.19,32.96,24.1,28.77,38.69,13.49,31.57,11.88,25.86,21.8,28.48,22.13,28.27,26.34,36.1,13.88,25.21,37.09,30.49,22.98,11.15],"ar":[17.54,16.24,40.31,35.06,36.23,68.3,35.56,32.72,46.28,49.11,29.26,41.51,33.93,39.81,34.34,24.14,57.69,25.01,52.98,56.01,64.23,19.3,48.48,33.03,37.28,48.45,20.63,45.78,14.92,35.6,27.89,38.18,34.97,35.14,32.91,45.82,18.86,37.47,49.3,35.38,31.32,16.69]}}};/*end*/
 const P={S:null,L:null,i:0,t:0,dur:1,playing:false,sents:[],si:0,tok:0,spDone:true,voice:null,voiceOn:true,ended:false};
 let stage=null,wrap=null,ov=null;
 /* recorded narration: AUDIO['subject/lecture']={base,dur:{en,ar},cues:{en,ar}} made by tools/narration */
-function aud(){const A=window.AUDIO,a=A&&!P.auBad&&P.S&&P.L&&A[P.S.id+'/'+P.L.id];return a&&a.dur[LANG]&&a.dur[LANG].length?a:null}
-const sceneDur=s=>{const a=aud(),k=a?P.L.scenes.indexOf(s):-1;return k>=0?a.dur[LANG][k]+.8:Math.max(8,T2(s.n).length/(LANG==='ar'?12.5:14)+2.5)};
+function audA(){const A=window.AUDIO,a=A&&!P.auBad&&P.S&&P.L&&A[P.S.id+'/'+P.L.id];return a&&a.dur[LANG]&&a.dur[LANG].some(x=>x!=null)?a:null}
+function aud(){const a=audA();return a&&a.dur[LANG][P.i]!=null?a:null} // null = this scene is not recorded yet: the browser reads it
+const sceneDur=s=>{const a=audA(),k=a?P.L.scenes.indexOf(s):-1;return k>=0&&a.dur[LANG][k]!=null?a.dur[LANG][k]+.8:Math.max(8,T2(s.n).length/(LANG==='ar'?12.5:14)+2.5)};
 const split=n=>n.split(/(?<=[.؟!?])\s+/).map(x=>x.trim()).filter(Boolean);
 function fmt(s){s=Math.max(0,Math.round(s));return Math.floor(s/60)+':'+String(s%60).padStart(2,'0')}
 function scale(){if(!wrap||!wrap.isConnected)return;const w=wrap.clientWidth,h=wrap.clientHeight;const k=Math.min(w/960,h/540);stage.style.transform=`translate(${(w-960*k)/2}px,${(h-540*k)/2}px) scale(${k})`}
 window.addEventListener('resize',scale);document.addEventListener('fullscreenchange',()=>setTimeout(scale,60));
 function pickVoice(){if(!('speechSynthesis' in window)){P.voice=null;return}const re=LANG==='ar'?/^ar/i:/^en/i;const vs=speechSynthesis.getVoices().filter(v=>re.test(v.lang));const rank=v=>(LANG==='en'&&/\bEmma\b/i.test(v.name)?4:0)+(LANG==='ar'&&/\bRana\b/i.test(v.name)?4:0)+(LANG==='en'&&/^en-US/i.test(v.lang)?1:0)+(/natural|online/i.test(v.name)?1:0);vs.sort((a,b)=>rank(b)-rank(a));P.voice=vs[0]||null;voiceInfo()} // narrators chosen by the user: Microsoft Emma (English) and Microsoft Rana (Arabic, ar-IQ), else the best natural voice
-function voiceInfo(){const v=$('vInfo');if(!v)return;if(aud()){v.innerHTML=tx('🔊 Recorded narration (<b>Supertonic</b> computer voice) — captions are shown in the video too.','🔊 شرح صوتي مسجّل (صوت حاسوبي من <b dir="ltr">Supertonic</b>) — والنص يظهر أسفل الفيديو أيضاً.');return}if(!('speechSynthesis' in window)){v.textContent=tx('ℹ️ This browser has no narration support; the explanation is shown as captions.','ℹ️ المتصفح لا يدعم الشرح الصوتي؛ يظهر الشرح نصاً مكتوباً.');return}
+function voiceInfo(){const v=$('vInfo');if(!v)return;if(audA()){v.innerHTML=tx('🔊 Recorded narration (<b>Supertonic</b> computer voice) — captions are shown in the video too.','🔊 شرح صوتي مسجّل (صوت حاسوبي من <b dir="ltr">Supertonic</b>) — والنص يظهر أسفل الفيديو أيضاً.');return}if(!('speechSynthesis' in window)){v.textContent=tx('ℹ️ This browser has no narration support; the explanation is shown as captions.','ℹ️ المتصفح لا يدعم الشرح الصوتي؛ يظهر الشرح نصاً مكتوباً.');return}
  v.innerHTML=P.voice?tx(`🔊 Narration voice: <b>${esc(P.voice.name)}</b> — captions are shown in the video too.`,`🔊 الشرح الصوتي يعمل بصوت: <b dir="ltr">${esc(P.voice.name)}</b> — والنص يظهر أسفل الفيديو أيضاً.`)
  :tx('ℹ️ No English voice was found in this browser, so the explanation is shown as captions.','ℹ️ لم يُعثر على صوت عربي في هذا المتصفح، لذلك يظهر الشرح نصاً مكتوباً أسفل الفيديو. لسماع الشرح الصوتي افتح الملف في متصفح Microsoft Edge.')}
 if('speechSynthesis' in window){speechSynthesis.onvoiceschanged=pickVoice}
@@ -687,7 +790,7 @@ function speakFrom(k){stopSpeech();const a=aud();if(a){if(!P.voiceOn||P.t>=a.dur
  P.au.onerror=()=>{if(tok!==P.tok)return;P.auBad=true;P.dur=sceneDur(P.L.scenes[P.i]);voiceInfo();speakFrom(P.si)}; // file missing: use the browser's voice
  if(P.au.src!==url(P.i))P.au.src=url(P.i);P.au.currentTime=P.t;
  const pr=P.au.play();if(pr&&pr.catch)pr.catch(e=>{if(tok===P.tok&&e.name==='NotAllowedError')P.spDone=true});
- if(P.i+1<P.L.scenes.length){P.next=P.next||new Audio();P.next.preload='auto';if(P.next.src!==url(P.i+1))P.next.src=url(P.i+1)}return}
+ if(P.i+1<P.L.scenes.length&&a.dur[LANG][P.i+1]!=null){P.next=P.next||new Audio();P.next.preload='auto';if(P.next.src!==url(P.i+1))P.next.src=url(P.i+1)}return}
  if(!useSpeech()){P.spDone=true;return}const tok=P.tok;P.spDone=false;
  const go=j=>{if(tok!==P.tok)return;if(j>=P.sents.length){P.spDone=true;return}const u=new SpeechSynthesisUtterance(P.sents[j]);if(!P.voice)pickVoice();if(P.voice){u.voice=P.voice;u.lang=P.voice.lang}else{u.lang=LANG==='ar'?'ar-SA':'en-US'}u.rate=1;
   u.onstart=()=>{if(tok===P.tok){P.si=j;setCap(j)}};u.onend=()=>go(j+1);u.onerror=()=>{if(tok===P.tok){P.spDone=true}};speechSynthesis.speak(u)};go(k)}
