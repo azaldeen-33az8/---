@@ -194,5 +194,7 @@ describe('Vercel gate', () => {
     process.env.AUTH_SECRET = SECRET;
     if (db) process.env.DATABASE_URL = db;
     assert.equal(isProtected(cleanPath('/apix')), false);
+    assert.equal(isProtected(cleanPath('/api/questions/1')), false); // checked by the server itself
+    assert.equal(isProtected(cleanPath('/api/questionsx')), true);
   });
 });

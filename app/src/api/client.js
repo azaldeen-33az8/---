@@ -159,3 +159,17 @@ export const userAction = (id, action) => post(`/api/admin/users/${id}/${action}
 export const removeDevice = (id, deviceId) => post(`/api/admin/users/${id}/devices/${deviceId}/remove`);
 /** decision: { action: 'extra' } | { action: 'swap', removeDeviceId } | { action: 'refuse' } */
 export const decideRequest = (id, requestId, decision) => post(`/api/admin/users/${id}/requests/${requestId}`, decision);
+
+// --- "Ask me": private conversations between a student and the admin (SPEC "Ask me") ---
+/** -> { items: [{ id, classSlug, chapter, status, name, username, text, last, lastAt, answered, unread }], leftToday } (leftToday: null for the admin) */
+export const getQuestions = (opts) => request('/api/questions', { ...opts, live: true });
+/** -> { count } */
+export const getUnread = (opts) => request('/api/questions/unread', { ...opts, live: true });
+/** -> { id, classSlug, chapter, status, name, username, messages: [{ id, fromAdmin, text, at }] } */
+export const getQuestion = (id, opts) => request(`/api/questions/${enc(id)}`, { ...opts, live: true });
+/** lecture: { classSlug, chapter }. Errors: QUESTION_LIMIT, LECTURE_REQUIRED */
+export const askQuestion = (text, lecture) => post('/api/questions', { text, ...lecture });
+export const replyTo = (id, text) => post(`/api/questions/${enc(id)}/messages`, { text });
+export const markSeen = (id, upTo) => post(`/api/questions/${enc(id)}/seen`, { upTo });
+/** status: 'open' | 'closed' | 'rejected' (admin only) */
+export const setQuestionStatus = (id, status) => post(`/api/questions/${enc(id)}/status`, { status });

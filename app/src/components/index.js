@@ -9,3 +9,6 @@ export { SidePanel, Logo } from './SidePanel';
 export { AppShell, useDrawer } from './AppShell';
 export { Field, Form, Notice } from './Field';
 export { LoginPanel } from './LoginPanel';
+export { UnreadBadge } from './UnreadBadge';
+export { AskCard } from './AskCard';
+export { Bubble, ChatFoot, ChatHead, ChatList, Composer, Messages, useSideBySide } from './Chat';

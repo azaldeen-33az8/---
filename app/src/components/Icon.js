@@ -106,6 +106,7 @@ const ICONS = {
   ),
   shield: <Path d="M12 3l8 3v6c0 4.5-3.2 7.8-8 9-4.8-1.2-8-4.5-8-9V6z" />,
   logout: <Path d="M10 4H5v16h5M15 8l4 4-4 4M19 12H9" />,
+  chat: <Path d="M4 5h16v11H10l-5 4v-4H4zM8 9h8M8 12.5h5" />,
   // landing tiles
   network: (
     <>

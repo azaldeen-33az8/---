@@ -20,7 +20,7 @@ export function cleanPath(pathname) {
 }
 
 export const isProtected = (path) =>
-  path === null || /^\/(files|video)(\/|$)/.test(path) || (/^\/api(\/|$)/.test(path) && !/^\/api\/(auth|admin|server|health)([/.]|$)/.test(path));
+  path === null || /^\/(files|video)(\/|$)/.test(path) || (/^\/api(\/|$)/.test(path) && !/^\/api\/(auth|admin|questions|server|health)([/.]|$)/.test(path));
 
 export default async function middleware(request) {
   if (!isProtected(cleanPath(new URL(request.url).pathname))) return undefined;

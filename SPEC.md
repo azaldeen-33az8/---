@@ -144,3 +144,13 @@ How to run (docker compose; or local: Postgres + `npm run db:migrate && npm run 
 - Pass: `az_pass`, signed with `AUTH_SECRET`, 10 minutes. `middleware.js` checks it in front of the static lesson files on Vercel, so a ban reaches those files within 10 minutes.
 - API: `/api/auth/{login,logout,me,password,device-request}`, `/api/admin/users…`, `/api/admin/events` (`server/src/routes/auth.js`, `admin.js`).
 - Secrets, student lists and passwords are never committed.
+
+## Ask me
+
+- Private conversations between one student and the admin, stored in our own database. No other service is involved.
+- It looks like a messenger: the chat list beside the open chat from 1080px wide, one at a time below that (`/ask`, `/ask/new`, `/ask/:id`).
+- A student opens it from the side panel (under the classes) or from the card under a lecture, which attaches that lecture. From the side panel the student must choose a class and a lecture before sending.
+- Students see only their own conversations; somebody else's answers 404. The admin sees all, with the student's name and username (names can repeat, usernames cannot). The sender is always the logged-in account; the app never sends a name.
+- 10 new questions a day for each student (Baghdad time) and 50 replies a day. At most 2000 characters each.
+- The red number counts conversations with unopened messages from the other side. The admin can close a conversation, reject one that is not about the lectures (the student is told, and it still counts toward the 10), and open either again. Nothing is rejected automatically.
+- API: `/api/questions…` (`server/src/routes/questions.js`). Deleting a student deletes their conversations.

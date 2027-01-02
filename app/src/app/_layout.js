@@ -13,6 +13,7 @@ import { ThemeProvider, useTheme } from '../theme/ThemeProvider';
 import { LanguageProvider, useLang } from '../i18n/LanguageProvider';
 import { ClassesProvider } from '../api/ClassesProvider';
 import { AuthProvider, useAuth } from '../api/AuthProvider';
+import { UnreadProvider } from '../api/UnreadProvider';
 import { AppShell, DirectionRoot, ErrorState, Loading, PatternBackground } from '../components';
 
 /**
@@ -71,25 +72,27 @@ function Root() {
         <DirectionRoot>
           <AuthProvider>
             <ClassesProvider>
-              <AppShell>
-                <Gate>
-                  <NavThemeProvider value={navTheme}>
-                    {Platform.OS === 'web' ? (
-                      // Web: render only the current route. A Stack keeps every pushed screen mounted (hidden),
-                      // which leaves several h1s and stale quiz states in the DOM; browser history still works.
-                      <Slot />
-                    ) : (
-                      <Stack
-                        screenOptions={{
-                          headerShown: false,
-                          contentStyle: { backgroundColor: 'transparent' },
-                          animation: 'fade',
-                        }}
-                      />
-                    )}
-                  </NavThemeProvider>
-                </Gate>
-              </AppShell>
+              <UnreadProvider>
+                <AppShell>
+                  <Gate>
+                    <NavThemeProvider value={navTheme}>
+                      {Platform.OS === 'web' ? (
+                        // Web: render only the current route. A Stack keeps every pushed screen mounted (hidden),
+                        // which leaves several h1s and stale quiz states in the DOM; browser history still works.
+                        <Slot />
+                      ) : (
+                        <Stack
+                          screenOptions={{
+                            headerShown: false,
+                            contentStyle: { backgroundColor: 'transparent' },
+                            animation: 'fade',
+                          }}
+                        />
+                      )}
+                    </NavThemeProvider>
+                  </Gate>
+                </AppShell>
+              </UnreadProvider>
             </ClassesProvider>
           </AuthProvider>
         </DirectionRoot>

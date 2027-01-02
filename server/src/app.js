@@ -9,6 +9,7 @@ import classesRouter from './routes/classes.js';
 import filesRouter from './routes/files.js';
 import healthRouter from './routes/health.js';
 import quizRouter from './routes/quiz.js';
+import questionsRouter from './routes/questions.js';
 
 export function createApp(pool, { contentDir = CONTENT_DIR, secret = AUTH_SECRET, origins = CORS_ORIGINS, trustProxy = TRUST_PROXY } = {}) {
   const app = express();
@@ -25,6 +26,7 @@ export function createApp(pool, { contentDir = CONTENT_DIR, secret = AUTH_SECRET
   app.use('/api', healthRouter(pool));
   app.use('/api/auth', authRouter(pool, secret));
   app.use('/api/admin', adminRouter(pool));
+  app.use('/api/questions', questionsRouter(pool));
   // Everything below is lesson content: students and admins only.
   app.use(['/api/classes', '/api/quiz', '/files'], requireUser(pool));
   app.use('/api', classesRouter(pool));

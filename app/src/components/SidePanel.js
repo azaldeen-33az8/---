@@ -4,9 +4,11 @@ import { useTheme } from '../theme/ThemeProvider';
 import { useLang } from '../i18n/LanguageProvider';
 import { useAuth } from '../api/AuthProvider';
 import { useClasses } from '../api/ClassesProvider';
+import { useUnread } from '../api/UnreadProvider';
 import { layout, radius, space } from '../theme/tokens';
 import { Icon } from './Icon';
 import { Txt } from './Txt';
+import { UnreadBadge } from './UnreadBadge';
 import { focusRing } from './primitives';
 
 const LOGO = require('../../assets/logo.png'); // full logo incl. "AI & ROBOTICS" caption
@@ -35,7 +37,7 @@ export function Logo({ size = 96, variant = 'full' }) {
   );
 }
 
-function NavItem({ href, icon, label, count, active, onNavigate }) {
+function NavItem({ href, icon, image, label, count, unread, active, onNavigate }) {
   const { colors } = useTheme();
   return (
     <Link href={href} asChild>
@@ -56,7 +58,7 @@ function NavItem({ href, icon, label, count, active, onNavigate }) {
               focusRing(focused, colors, true),
             ]}
           >
-            <Icon name={icon} size={22} color={active ? colors.accent : colors.text} />
+            {image ? <Image source={image} style={{ width: 26, height: 26, marginHorizontal: -2 }} /> : <Icon name={icon} size={22} color={active ? colors.accent : colors.text} />}
             <Txt
               variant="body"
               color={active ? 'heading' : 'text'}
@@ -74,6 +76,7 @@ function NavItem({ href, icon, label, count, active, onNavigate }) {
                 </Txt>
               </View>
             ) : null}
+            <UnreadBadge count={unread} />
           </View>
         )}
       </Pressable>
@@ -111,6 +114,7 @@ export function SidePanel({ onNavigate }) {
   const { t, tr, toggleLang, isRTL } = useLang();
   const { classes } = useClasses();
   const { user, logout } = useAuth();
+  const { unread } = useUnread();
   const pathname = usePathname() || '/';
   const activeSlug = pathname.startsWith('/class/') ? decodeURIComponent(pathname.split('/')[2] || '') : null;
 
@@ -149,6 +153,17 @@ export function SidePanel({ onNavigate }) {
           />
         ))}
       </ScrollView>
+
+      {/* Outside the scrolling list, so the red number is always in sight. */}
+      <View style={[styles.divider, { backgroundColor: colors.glassLine }]} />
+      <NavItem
+        href="/ask"
+        image={EMBLEM}
+        label={t(user?.role === 'admin' ? 'askMeQuestions' : 'askMe')}
+        unread={unread}
+        active={pathname === '/ask' || pathname.startsWith('/ask/')}
+        onNavigate={onNavigate}
+      />
 
       {user ? (
         <View style={styles.tools}>
@@ -200,6 +215,7 @@ const styles = StyleSheet.create({
     borderRadius: radius.md,
     borderWidth: 1,
   },
+  divider: { height: 1, marginVertical: 8, marginHorizontal: 10 },
   count: { borderRadius: 10, paddingHorizontal: 7, paddingVertical: 1, minWidth: 24 },
   tools: { flexDirection: 'row', gap: 8, marginTop: 10 },
   tool: {

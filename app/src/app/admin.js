@@ -5,11 +5,11 @@ import { Badge, Button, ErrorState, Field, GlassCard, Loading, Notice, ScreenCon
 import { useLang } from '../i18n';
 import { errorText } from '../i18n/errors';
 import { toCsv, toStudents } from '../lib/classList';
+import { when } from '../lib/when';
 import { useTheme } from '../theme/ThemeProvider';
 
 const isWeb = Platform.OS === 'web';
 const PART = 20; // students per import request
-const when = (d, lang) => (d ? new Date(d).toLocaleString(lang === 'ar' ? 'ar-IQ' : 'en-GB', { dateStyle: 'medium', timeStyle: 'short' }) : '—');
 
 function saveCsv(name, text) {
   const url = URL.createObjectURL(new Blob([text], { type: 'text/csv;charset=utf-8' }));

@@ -10,6 +10,14 @@
       "destination": "/api/server"
     },
     {
+      "source": "/api/questions",
+      "destination": "/api/server"
+    },
+    {
+      "source": "/api/questions/(.*)",
+      "destination": "/api/server"
+    },
+    {
       "source": "/((?!api/|files/|video/|_expo/|assets/).*)",
       "destination": "/index.html"
     }

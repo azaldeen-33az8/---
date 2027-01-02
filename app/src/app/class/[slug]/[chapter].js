@@ -1,9 +1,9 @@
 // Chapter page: breadcrumb, lesson (block renderers), Downloads, Chapter Quiz, prev/next navigation.
 import { Platform, Pressable, StyleSheet, View } from 'react-native';
 import { router, useLocalSearchParams } from 'expo-router';
-import { getChapter, useClasses, useFetch } from '../../../api';
+import { getChapter, useAuth, useClasses, useFetch } from '../../../api';
 import { useLang } from '../../../i18n';
-import { Button, EmptyState, ErrorState, GlassCard, Icon, Loading, ScreenContainer, Txt, focusRing } from '../../../components';
+import { AskCard, Button, EmptyState, ErrorState, GlassCard, Icon, Loading, ScreenContainer, Txt, focusRing } from '../../../components';
 import { useTheme } from '../../../theme/ThemeProvider';
 import { useLayoutMode } from '../../../hooks/useLayoutMode';
 import { radius, space } from '../../../theme/tokens';
@@ -95,6 +95,7 @@ export default function ChapterScreen() {
   const n = validNumber ? Number(chapter) : NaN;
   const { t, tr } = useLang();
   const { bySlug } = useClasses();
+  const { user } = useAuth();
   // This component renders the title block directly on the page background (inside ScreenContainer's
   // <OnBackground>), but its own hook runs outside it — so take the on-background tokens explicitly.
   const { backgroundColors: colors } = useTheme();
@@ -159,6 +160,8 @@ export default function ChapterScreen() {
         </GlassCard>
 
         <Downloads files={ch.files} stacked={narrow} />
+
+        {user?.role === 'student' ? <AskCard slug={slug} chapter={ch.number} /> : null}
 
         <Quiz key={`${slug}/${ch.number}`} slug={slug} chapter={ch.number} />
 

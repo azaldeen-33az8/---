@@ -5,12 +5,14 @@ import { useSafeAreaInsets } from 'react-native-safe-area-context';
 import { OnBackground, useTheme } from '../theme/ThemeProvider';
 import { useLang } from '../i18n/LanguageProvider';
 import { useAuth } from '../api/AuthProvider';
+import { useUnread } from '../api/UnreadProvider';
 import { useLayoutMode } from '../hooks/useLayoutMode';
 import { layout, space } from '../theme/tokens';
 import { Glass } from './Glass';
 import { SidePanel, Logo } from './SidePanel';
 import { Button, IconButton } from './primitives';
 import { Txt } from './Txt';
+import { UnreadBadge } from './UnreadBadge';
 
 const isWeb = Platform.OS === 'web';
 const DrawerContext = createContext({ open: false, openDrawer() {}, closeDrawer() {}, isDesktop: true });
@@ -24,13 +26,17 @@ function MobileTopBar({ onMenu }) {
   const { colors } = useTheme();
   const { t } = useLang();
   const insets = useSafeAreaInsets();
+  const { unread } = useUnread();
   return (
     <Glass
       color={colors.topbar}
       intensity={28}
       style={[styles.topbar, { paddingTop: insets.top + 10, borderBottomColor: colors.glassLine }]}
     >
-      <IconButton icon="menu" label={t('openMenu')} onPress={onMenu} />
+      <View>
+        <IconButton icon="menu" label={t('openMenu')} onPress={onMenu} />
+        <UnreadBadge count={unread} style={styles.menuBadge} />
+      </View>
       <Logo size={36} variant="emblem" />
       <Txt variant="label" color="heading" numberOfLines={1} style={{ flex: 1 }}>
         {t('dept')}
@@ -193,6 +199,7 @@ const styles = StyleSheet.create({
     borderBottomWidth: 1,
     zIndex: 5,
   },
+  menuBadge: { position: 'absolute', top: -6, end: -8, pointerEvents: 'none' },
   plainBar: { flexDirection: 'row', alignItems: 'center', gap: space.md, paddingHorizontal: 20, paddingBottom: 8 },
   brand: { flex: 1, minWidth: 0, flexDirection: 'row', alignItems: 'center', gap: space.md, minHeight: layout.minTouch },
   lang: { minHeight: layout.minTouch, paddingHorizontal: 14, borderWidth: 1, borderRadius: 12, justifyContent: 'center' },
